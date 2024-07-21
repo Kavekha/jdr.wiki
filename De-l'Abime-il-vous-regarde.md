@@ -13,5 +13,7 @@
 ## Déroulement
 
 ## Récompenses
+- 560 xp.
+- Progression au niveau 3.
 
 ## Conséquences
