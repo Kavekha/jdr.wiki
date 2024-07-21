@@ -2,7 +2,7 @@
 
 | Date | 3 Juillet 2024|
 |---|---|
-| Joueurs | [Namikigama](https://github.com/Kavekha/jdr/wiki/Namikigama), moine lvl 1.<br>Draky, druide lvl 1. |
+| Joueurs | [Namikigama](https://github.com/Kavekha/jdr/wiki/Namikigama), moine lvl 1.<br>[Draky](https://github.com/Kavekha/jdr/wiki/Draky), druide lvl 1. |
 | Lieu | Region de Pydemian |
 | Campagne | Oeil des Abysses |
 | Chapitre | 1 |
