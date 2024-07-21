@@ -8,7 +8,7 @@
 | Chapitre | 1 |
 
 ## Contexte
-Alors que deux aventuriers partent à la recherche d'un soit-disant trésor dans les ruines d'une vieille tour dans un bois éloigné de la ville, le Seigneur-Troll Vashnu lance l'attaque contre la cité de Pydemian.  
+Alors que deux aventuriers partent à la recherche d'un soit-disant trésor dans les ruines d'une vieille tour dans un bois éloigné de la ville, le Seigneur-Troll [Vashnu](https://github.com/Kavekha/jdr/wiki/Vashnu) lance l'attaque contre la cité de Pydemian.  
 
 ## Déroulement
 Les deux compagnons cherchent un trésor inventé par [Namikigama](https://github.com/Kavekha/jdr/wiki/Namikigama) pour le crédule [Draky](https://github.com/Kavekha/jdr/wiki/Draky), un etrange drakeide noir de 2m prétendant avoir un an d'age.  
