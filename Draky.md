@@ -7,3 +7,4 @@
 | Classe | Druide |
 | Niveau | 3 |
 | Campagne | Oeil des Abysses |
+| Apparition | Chapitre 1 |
