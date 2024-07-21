@@ -1,7 +1,8 @@
 # Namikigama
 
-| Joueuse | G. |
+|||
 |---|---|
+| Joueuse | G. |
 | Race | Tiffelin |
 | Historique | Charlatan |
 | Classe | Moine |
