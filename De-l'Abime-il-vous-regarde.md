@@ -13,7 +13,7 @@ La cité de Pydemian est assiégée par les armées de [Vashnu](https://github.c
 Dans le quartier maritime de la basse-ville, des nappes de brouillard sont le centre de rumeurs: des disparitions auraient lieux. 
 
 ## Déroulement
-### Une mission de Oriastr
+### Une mission de Oriastr (session 1)
 Nos aventuriers sont invités par la cheffe officieuse de la basse ville, [Oriastr](https://github.com/Kavekha/jdr/wiki/Oriastr), pour une mission pour laquelle [Namikigama](https://github.com/Kavekha/jdr/wiki/Namikigama) négocie une bonne somme d'or.  
 Sur place, ils font la rencontre de [Jager](https://github.com/Kavekha/jdr/wiki/Jager), une légende locale de la basse ville. Chacun l'imaginait plus grand.  
 La Naine leur parle de disparitions dans le quartier maritime, de nappes de brouillard empêchant l'arrivée des bateaux marchands nécessaires à tenir le siège.  
@@ -38,11 +38,13 @@ Les deux espions sont renvoyés, et le groupe pénètre dans la grotte.
 
 ### Le Rituel de l'Oeil des Abysses. 
 
+### Prisonnière et interrogatoire (Session 2)
 
-
+### Quiproquo et conflits.
 
 ## Récompenses
 - 560 xp.
 - Progression au niveau 3.
+- 20 pièces d'or chacun.
 
 ## Conséquences
