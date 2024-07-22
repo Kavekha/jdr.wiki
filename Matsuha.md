@@ -3,7 +3,7 @@
 |  |  |
 |---|---|
 | Surnoms | |
-| Race | Drakeide blanc |
+| Race | Drakeide noir |
 | Classe | Barbare |
 | Niveau | 1 |
 | Historique | Enfant des rues |
