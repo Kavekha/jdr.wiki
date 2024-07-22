@@ -1,4 +1,4 @@
-# Hanessie(Divinité)
+# Hanessie (Divinité)
 
 |  |  |
 |---|---|
