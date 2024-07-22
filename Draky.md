@@ -4,6 +4,7 @@
 |---|---|
 | Race | Drakeide Noir |
 | Historique | Enfant des Rues |
+| Origine | Inconnue |
 | Classe | Druide |
 | Niveau | 3 |
 | Campagne | Sous le regard des Abysses |
