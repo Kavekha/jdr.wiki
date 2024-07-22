@@ -11,7 +11,7 @@
 | Apparition | Chapitre 3 |
 
 ## Origines
-_"Je le pensais plus grand"_
+_"Je le pensais plus grand"_  
 Le nom de Jager s'est propagé dans la cité de Pydemian lorsqu'il s'est impliqué dans une revolte paysanne, ce qui lui a valu l'hostilité de l'aristocratie de la haute ville et en particulier du Prince Marchand [Flavian de Pydemian](https://github.com/Kavekha/jdr/wiki/Flavian-de-Pydemian).
 
 ## Histoire
