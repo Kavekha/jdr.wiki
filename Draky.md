@@ -9,19 +9,19 @@
 | Campagne | Oeil des Abysses |
 | Apparition | Chapitre 1 |
 
-== Origines ==
+## Origines
 Draky affirme être un drakeide de une année, bien qu'il mesure 2m de haut. Plus outrageant encore, il raconte avoir été accompagné, alors qu'il etait un enfant des rues, par un autre drakeide de presque 4m du nom de [Matsuha](https://github.com/Kavekha/jdr/wiki/Matsuha). Un Drakeide qui a pu être apperçu plusieurs fois ces derniers mois dans la cité de Pydemian, avant de disparaitre.  
 
-== Motivations ==
+##  Motivations
 Retrouver [Matsuha](https://github.com/Kavekha/jdr/wiki/Matsuha).
 
-== Histoire ==
+## Histoire
 Pour autant qu'il se souvienne, Draky a vécu dans les rues de Pydemian. D'abord aux cotés de son ami Matsuha avant qu'il ne disparaisse, puis seul, jusqu'à sa rencontre avec Namikigama et sa proposition de trouver un trésor dans les ruines de la tour.   
 C'est lors de cette exploration qu'il fera la rencontre de ses autres compagnons, le conduisant à s'opposer à l'[oeil des abysses](https://github.com/Kavekha/jdr/wiki/oeil-des-abysses) et découvrir que le Prince Marchand [Flavian de Pydemian](https://github.com/Kavekha/jdr/wiki/Flavian-de-Pydemian) capture des Drakeides pour le compte du Roi Sorcier [Orryn Pilwiken](https://github.com/Kavekha/jdr/wiki/Orryn-Pilwiken) dans le but d'une alliance pour s'opposer aux armées de [Vashnu](https://github.com/Kavekha/jdr/wiki/Vashnu) et du [Dévoreur](https://github.com/Kavekha/jdr/wiki/Dévoreur).  
 
-== Affiliations ==
+## Affiliations 
 Sans aucun lien particulier si ce n'est son compagnon [Matsuha](https://github.com/Kavekha/jdr/wiki/Matsuha), il finit par rejoindre des aventuriers et s'associer à la guilde des Voleurs de Pydemian menée par [Oriastr](https://github.com/Kavekha/jdr/wiki/Oriastr).
 
-== Pouvoirs ==
+## Pouvoirs
 Il suit la voie de la Lune, ce qui lui permets d'adopter un grand nombre de transformations animales.  
 Il est en possession d'une Perle qui permets de servir de boussole vers toute chose ou être auquel il pense.  
