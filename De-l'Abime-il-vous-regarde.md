@@ -9,7 +9,7 @@
 | Chapitre | 3 |
 
 ## Contexte
-La cité de Pydemian est assiégée par les armées de [Vashnu](https://github.com/Kavekha/jdr/wiki/Vashnu), au nom du Dévoreur. La défense est assurée par [Isolde](https://github.com/Kavekha/jdr/wiki/Isolde), [chevalière de Palidane](https://github.com/Kavekha/jdr/wiki/chevalière-de-Palidane), pour le compte du Prince-Marchand [Flavian de Pydemian](https://github.com/Kavekha/jdr/wiki/Flavian-de-Pydemian).  
+La cité de Pydemian est assiégée par les armées de [Vashnu](https://github.com/Kavekha/jdr/wiki/Vashnu), au nom du Dévoreur. La défense est assurée par [Isolde](https://github.com/Kavekha/jdr/wiki/Isolde), chevalière de [Palidane](https://github.com/Kavekha/jdr/wiki/Palidane), pour le compte du Prince-Marchand [Flavian de Pydemian](https://github.com/Kavekha/jdr/wiki/Flavian-de-Pydemian).  
 Dans le quartier maritime de la basse-ville, des nappes de brouillard sont le centre de rumeurs: des disparitions auraient lieux. 
 
 ## Déroulement
