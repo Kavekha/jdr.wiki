@@ -6,5 +6,5 @@
 | Pantheon | Culte de la Civilisation |
 | Symbole | |
 | Puissance | Déité majeure |
-| Domaines | |
+| Domaines | - Guerre,<br> - Lumière |
 | Statut | Active |
