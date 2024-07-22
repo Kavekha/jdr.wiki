@@ -43,6 +43,10 @@ A ce bassin, des créatures-poissons chantent un cantique. Un humain, bien vêtu
 Les autres homme-poissons survivants se jettent dans le bassin dont l'eau se retire en profondeur pour ne laisser voir plus qu'un oeil gigantesque en son fond. [Namikigama](https://github.com/Kavekha/jdr/wiki/Namikigama) se trouve hypnotisée, et ne doit son salut qu'à l'intervention de [Draky](https://github.com/Kavekha/jdr/wiki/Draky).  
 
 ### Prisonnière et interrogatoire (Session 2)
+Alors qu'ils tiennent le Prince-Marchand, les aventuriers découvrent proche de la stèle une elfe prisonnière dans une cage qu'ils libèrent: [Shizumi](https://github.com/Kavekha/jdr/wiki/Shizumi). Elle avait été capturée en haute-ville lors d'une représentation, et destinée à un sacrifice pour l'[Oeil des Abysses](https://github.com/Kavekha/jdr/wiki/oeil-des-abysses). 
+[Jethro](https://github.com/Kavekha/jdr/wiki/Jethro) et [Jager](https://github.com/Kavekha/jdr/wiki/Jager) cherchent un passage secret au bout des escaliers vers lequel fuyait le Prince Marchand, sans succès.  
+Les aventuriers interrogent le Prince Marchand, qui sous la menace leur montre comment ouvrir le passage avec un médaillon à l'effigie de l'[Oeil des Abysses](https://github.com/Kavekha/jdr/wiki/oeil-des-abysses). Il semble clair aux aventuriers que ce passage conduit au palais de la haute ville de Pydemian, un endroit probablement extrêmement dangereux pour eux qu'ils décident de ne pas visiter.  
+[Jethro](https://github.com/Kavekha/jdr/wiki/Jethro) pose la question de l’intérêt du Prince Marchand pour [Draky](https://github.com/Kavekha/jdr/wiki/Draky) et les autres Drakeides. [Flavian de Pydemian](https://github.com/Kavekha/jdr/wiki/Flavian-de-Pydemian) explique qu'un allié, le [Roi Sorcier](https://github.com/Kavekha/jdr/wiki/Orryn-Pilwiken), est prêt à assister Pydemian contre les forces de [Vashnu ](https://github.com/Kavekha/jdr/wiki/Vashnu )en echange de drakeides. Le Prince-Marchand est prêt à tout pour briser le siège qui lui est imposé.  
 
 ### Quiproquo et conflits.
 
