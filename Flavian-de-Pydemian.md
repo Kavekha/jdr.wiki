@@ -12,4 +12,4 @@
 | Campagne | Oeil des Abysses |
 | Première mention | La traversée du retour |
 | Première rencontre | [De l'Abime il vous regarde](https://github.com/Kavekha/jdr/wiki/De-l'Abime-il-vous-regarde) | |
-| Statut | Vivant |
+| Statut | Vivant (Captif) |
