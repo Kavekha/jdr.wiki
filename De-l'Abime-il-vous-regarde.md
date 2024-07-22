@@ -37,6 +37,8 @@ L'interrogatoire qui suit permets d'apprendre qu'il s'agit d'espions de Pydemian
 Les deux espions sont renvoyés, et le groupe pénètre dans la grotte.  
 
 ### Le Rituel de l'Oeil des Abysses. 
+Après avoir traversé plusieurs obstacles, les aventuriers arrivent en surplomb d'une grotte de grande taille au centre de laquelle se trouve un bassin. Devant le bassin, à distance des héros, une stèle et des escaliers montant vers un mur.  
+A ce bassin, des créatures-poissons chantent un cantique. Un humain, bien vêtu, est agenouillé devant un être de grande taille, en toge, avec un corps et visage de poisson. L'humain est [Flavian de Pydemian](https://github.com/Kavekha/jdr/wiki/Flavian-de-Pydemian), et au Prêtre de l'[Oeil des Abysses](https://github.com/Kavekha/jdr/wiki/oeil-des-abysses), il promets d'offrir la basse-ville pour briser le siège infligé par les armées du seigneur Troll [Vashnu](https://github.com/Kavekha/jdr/wiki/Vashnu).  
 
 ### Prisonnière et interrogatoire (Session 2)
 
