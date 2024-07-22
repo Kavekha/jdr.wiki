@@ -6,7 +6,7 @@
 | Historique | Enfant des Rues |
 | Classe | Druide |
 | Niveau | 3 |
-| Campagne | Oeil des Abysses |
+| Campagne | Sous le regard des Abysses |
 | Apparition | Chapitre 1 |
 
 ## Origines
