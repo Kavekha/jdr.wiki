@@ -7,5 +7,5 @@
 | Historique | Heros du peuple |
 | Classe | Rôdeur |
 | Niveau | 3 |
-| Campagne | Oeil des Abysses |
+| Campagne | Sous le regard des Abysses |
 | Apparition | Chapitre 3 |
