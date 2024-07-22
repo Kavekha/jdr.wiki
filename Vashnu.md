@@ -14,3 +14,7 @@
 | Première rencontre | ? |
 | Statut | Vivant |
 
+## Première mention
+Le nom de Vashnu est portée à la connaissance des aventuriers par [Snog](https://github.com/Kavekha/jdr/wiki/Snog), un gobelin deserteur.  
+Le Seigneur Troll est à la tête des armées gobelinoides à l'assaut de Pydemian, au service du [Dévoreur](https://github.com/Kavekha/jdr/wiki/D%C3%A9voreur).  
+
