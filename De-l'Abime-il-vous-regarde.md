@@ -9,8 +9,15 @@
 | Chapitre | 3 |
 
 ## Contexte
+La cité de Pydemian est assiégée par les armées de Vashnu, au nom du Dévoreur. La défense est assurée par Isolde, chevalière de x, pour le compte du Prince-Marchand Flavian de Pydemian.  
+Dans le quartier maritime de la basse-ville, des nappes de brouillard sont le centre de rumeurs: des disparitions auraient lieux. 
 
 ## Déroulement
+### Une mission de Oriastr
+Nos aventuriers sont invités par la cheffe officieuse de la basse ville, Oriastr, pour une mission pour laquelle Namikigami négocie une bonne somme d'or.  
+La Naine leur parle de disparitions dans le quartier maritime, de nappes de brouillard empêchant l'arrivée des bateaux marchands nécessaires à tenir le siège.  
+Elle s'inquiète aussi de l'absence de son agent Pelfort, qu'elle a envoyé enquêter avant eux.  
+Elle s'interroge aussi sur les intentions de la pirate Marigold, invitée par le Prince Marchand pour protéger la cité.
 
 ## Récompenses
 - 560 xp.
