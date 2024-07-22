@@ -63,3 +63,8 @@ Alors qu'elle tente de rejoindre le groupe, elle s’aperçoit que les combattan
 - 20 pièces d'or chacun.
 
 ## Conséquences
+- Le passage secret vers le palais de la haute-ville est scellé dés que les membres du culte s’aperçoivent qu'il a été découvert.  
+- La disparition du [Prince-Marchand de Pydemian](https://github.com/Kavekha/jdr/wiki/Flavian-de-Pydemian) provoque une importante forme de panique dans la haute ville.
+- [Isolde](https://github.com/Kavekha/jdr/wiki/Isolde) prends la tête de l'armée de Pydemian, pendant que les rumeurs d'un conseil pour diriger la ville se diffusent.  
+- [Oriastr](https://github.com/Kavekha/jdr/wiki/Oriastr) acquiert un informateur de haute qualité, et gagne en influence grâce à ses informations.  
+- L'[Oeil des Abysses](https://github.com/Kavekha/jdr/wiki/oeil-des-abysses) perds une influence directe sur la cité de Pydemian, mais peut compter encore sur l'aristocratie.  
