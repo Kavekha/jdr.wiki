@@ -7,5 +7,5 @@
 | Historique | Criminel |
 | Classe | Roublard |
 | Niveau | 3 |
-| Campagne | Oeil des Abysses |
+| Campagne | Sous le regard des Abysses |
 | Apparition | Chapitre 2 |
