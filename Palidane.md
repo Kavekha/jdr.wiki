@@ -2,10 +2,11 @@
 
 |  |  |
 |---|---|
-| Titre | Protectrice de Pydemian |
+| Titre | La Juste <br>  |
 | Pantheon | Porteurs de Civilisation |
 | Symbole | |
 | Puissance | Déité majeure |
 | Domaines | - Guerre,<br> - Lumière |
+| Spheres d'influence | Ordre social <br> Hierarchie |
 | Cultes | |
 | Statut | Active |
