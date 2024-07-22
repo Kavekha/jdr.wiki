@@ -28,5 +28,5 @@ Alors qu'ils sont sur le chemin de la sortie, [Draky](https://github.com/Kavekha
 
 ## Conséquences
 - Une Araignée Géante a été libérée par les deux aventuriers.  
-- Deux gobelins de l'armée du Seigneur-Troll Vashnu ont été tués.  
+- Deux gobelins de l'armée du Seigneur-Troll [Vashnu](https://github.com/Kavekha/jdr/wiki/Vashnu) ont été tués.  
 - Un Méphite de Vent a été libéré de son serment par [Namikigama](https://github.com/Kavekha/jdr/wiki/Namikigama).
