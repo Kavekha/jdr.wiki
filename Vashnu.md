@@ -4,7 +4,7 @@
 |---|---|
 | Surnoms | |
 | Race | Troll |
-| Classe | ? |
+| Classe | Barbare |
 | Niveau | 10 |
 | Région | Pydemian |
 | Titre | Seigneur des armées du Dévoreur |
