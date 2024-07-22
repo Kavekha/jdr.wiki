@@ -1,0 +1,15 @@
+# Flavian de Pydemian (NPC)
+
+|  |  |
+|---|---|
+| Surnoms | Le Prince-Marchand |
+| Race | Humain |
+| Classe | Aucune |
+| Niveau | 2 |
+| Région | Pydemian |
+| Titre | Prince-Marchand de Pydemian |
+| Affiliation | - Cité de Pydemian<br> - Les Princes Marchands |
+| Campagne | Oeil des Abysses |
+| Première mention | La traversée du retour |
+| Première rencontre | [De l'Abime il vous regarde](https://github.com/Kavekha/jdr/wiki/De-l'Abime-il-vous-regarde) | |
+| Statut | Vivant |
