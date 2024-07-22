@@ -9,15 +9,17 @@
 | Chapitre | 3 |
 
 ## Contexte
-La cité de Pydemian est assiégée par les armées de Vashnu, au nom du Dévoreur. La défense est assurée par Isolde, chevalière de x, pour le compte du Prince-Marchand Flavian de Pydemian.  
+La cité de Pydemian est assiégée par les armées de [Vashnu](https://github.com/Kavekha/jdr/wiki/Vashnu), au nom du Dévoreur. La défense est assurée par [Isolde](https://github.com/Kavekha/jdr/wiki/Isolde), chevalière de x, pour le compte du Prince-Marchand [Flavian de Pydemian](https://github.com/Kavekha/jdr/wiki/Flavian-de-Pydemian).  
 Dans le quartier maritime de la basse-ville, des nappes de brouillard sont le centre de rumeurs: des disparitions auraient lieux. 
 
 ## Déroulement
 ### Une mission de Oriastr
-Nos aventuriers sont invités par la cheffe officieuse de la basse ville, Oriastr, pour une mission pour laquelle Namikigami négocie une bonne somme d'or.  
+Nos aventuriers sont invités par la cheffe officieuse de la basse ville, [Oriastr](https://github.com/Kavekha/jdr/wiki/Oriastr), pour une mission pour laquelle [Namikigama](https://github.com/Kavekha/jdr/wiki/Namikigama) négocie une bonne somme d'or.  
 La Naine leur parle de disparitions dans le quartier maritime, de nappes de brouillard empêchant l'arrivée des bateaux marchands nécessaires à tenir le siège.  
 Elle s'inquiète aussi de l'absence de son agent Pelfort, qu'elle a envoyé enquêter avant eux.  
-Elle s'interroge aussi sur les intentions de la pirate Marigold, invitée par le Prince Marchand pour protéger la cité.
+Elle s'interroge aussi sur les intentions de la pirate [Marigold](https://github.com/Kavekha/jdr/wiki/Marigold), invitée par le Prince Marchand pour protéger la cité.
+### Dans le quartier maritime
+Les aventuriers se répartissent pour obtenir des informations. La rumeur parle principalement de créatures monstrueuses. [Jethro](https://github.com/Kavekha/jdr/wiki/Jethro) entends parler par ses contacts de leur concentration dans les profondeurs d'une grotte utilisée pour la contrebande.  
 
 ## Récompenses
 - 560 xp.
