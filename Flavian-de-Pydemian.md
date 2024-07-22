@@ -4,7 +4,7 @@
 |---|---|
 | Surnoms | Le Prince-Marchand |
 | Race | Humain |
-| Classe | Aucune |
+| Classe | Guerrier |
 | Niveau | 2 |
 | Région | Pydemian |
 | Titre | Prince-Marchand de Pydemian |
