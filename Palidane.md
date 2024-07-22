@@ -2,7 +2,6 @@
 
 |  |  |
 |---|---|
-| Surnoms | |
 | Titre | Protectrice de Pydemian |
 | Pantheon | Culte de la Civilisation |
 | Symbole | |
