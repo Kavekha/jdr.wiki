@@ -7,4 +7,4 @@
 | Symbole | |
 | Puissance | Déité majeure |
 | Domaines | |
-| Statut | Vivant |
+| Statut | Active |
