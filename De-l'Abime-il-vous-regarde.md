@@ -15,11 +15,17 @@ Dans le quartier maritime de la basse-ville, des nappes de brouillard sont le ce
 ## Déroulement
 ### Une mission de Oriastr
 Nos aventuriers sont invités par la cheffe officieuse de la basse ville, [Oriastr](https://github.com/Kavekha/jdr/wiki/Oriastr), pour une mission pour laquelle [Namikigama](https://github.com/Kavekha/jdr/wiki/Namikigama) négocie une bonne somme d'or.  
+Sur place, ils font la rencontre de [Jager](https://github.com/Kavekha/jdr/wiki/Jager), une légende locale de la basse ville. Chacun l'imaginait plus grand.  
 La Naine leur parle de disparitions dans le quartier maritime, de nappes de brouillard empêchant l'arrivée des bateaux marchands nécessaires à tenir le siège.  
 Elle s'inquiète aussi de l'absence de son agent Pelfort, qu'elle a envoyé enquêter avant eux.  
 Elle s'interroge aussi sur les intentions de la pirate [Marigold](https://github.com/Kavekha/jdr/wiki/Marigold), invitée par le Prince Marchand pour protéger la cité.
 ### Dans le quartier maritime
-Les aventuriers se répartissent pour obtenir des informations. La rumeur parle principalement de créatures monstrueuses. [Jethro](https://github.com/Kavekha/jdr/wiki/Jethro) entends parler par ses contacts de leur concentration dans les profondeurs d'une grotte utilisée pour la contrebande.  
+Les aventuriers se répartissent pour obtenir des informations. La rumeur parle principalement de créatures monstrueuses. [Jethro](https://github.com/Kavekha/jdr/wiki/Jethro) entends parler par ses contacts de leur concentration dans les profondeurs d'une grotte utilisée pour la contrebande. 
+### Altercation avec la noblesse
+Un noble escorté par quelques soldats passe dans le quartier, et par erreur [Namikigama](https://github.com/Kavekha/jdr/wiki/Namikigama) tient un propos insultant à son encontre, que le noble entends. Tous les autres aventuriers l'ont bien reconnu : il s'agit de [Flavian de Pydemian](https://github.com/Kavekha/jdr/wiki/Flavian-de-Pydemian).  
+Curieusement, le noble décide de s'en prendre à [Draky](https://github.com/Kavekha/jdr/wiki/Draky) bien que ce soit évident pour chacun que la responsable soit [Namikigama](https://github.com/Kavekha/jdr/wiki/Namikigama).  
+Le héros local [Jager](https://github.com/Kavekha/jdr/wiki/Jager) prends la parole pour mettre fin au conflit contre le tyran. L'agitation du lieu oblige le Prince-Marchand à partir en sauvant la face comme il peut.  
+
 
 ## Récompenses
 - 560 xp.
