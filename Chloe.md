@@ -14,3 +14,7 @@
 | Première mention | [De l'Abime il vous regarde](https://github.com/Kavekha/jdr/wiki/De-l'Abime-il-vous-regarde) |
 | Première rencontre | [De l'Abime il vous regarde](https://github.com/Kavekha/jdr/wiki/De-l'Abime-il-vous-regarde) |
 | Statut | Vivante |
+
+## Apparence
+
+## Historique
