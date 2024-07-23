@@ -9,7 +9,9 @@
 | Classe | Clerc de [Hanessie](https://github.com/Kavekha/jdr/wiki/Hanessie) |
 | Niveau | 3 |
 | Campagne | Sous le regard des Abysses |
-| Apparition | Chapitre 3 |
+| Apparition | [De l'Abime il vous regarde](https://github.com/Kavekha/jdr/wiki/De-l'Abime-il-vous-regarde) |
+| Dernière apparition | |
+| Statut | Vivante |
 
 ## Origines
 Une artiste haute elfe du domaine de la Grande Foret du Corbeau,au service de la déesse [Hanessie](https://github.com/Kavekha/jdr/wiki/Hanessie), elle se retrouve pris dans une serie d'évènements impliquant scandale et vol de son instrument fétiche. L'aventure la conduit dans les mains d'un culte monstrueux dans la cité de Pydemian, où elle est sauvée par les aventuriers.
