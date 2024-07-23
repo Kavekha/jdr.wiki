@@ -14,3 +14,14 @@
 | Première mention | [De l'Abime il vous regarde](https://github.com/Kavekha/jdr/wiki/De-l'Abime-il-vous-regarde) |
 | Première rencontre | [De l'Abime il vous regarde](https://github.com/Kavekha/jdr/wiki/De-l'Abime-il-vous-regarde) |
 | Statut | Vivant |
+
+
+## Apparence
+Un Nain avec une barbe blonde soigneusement entretenue et une queue de cheval. Une cicatrice sur la joue. Il porte une armure sombre.  
+
+## Première rencontre
+Il a confié l'équipement nécessaire aux aventuriers lors de leur enquête sur les nappes de brouillard dans les quartiers maritimes de Pydemian.  
+Il est celui qui est venu récupèrer le Prince Marchand [Flavian de Pydemian](https://github.com/Kavekha/jdr/wiki/Flavian-de-Pydemian) capturé par les aventuriers.  
+
+## Influence
+En tant que bras droit d'[Oriastr](https://github.com/Kavekha/jdr/wiki/Oriastr), il semble gérer les opérations particulières au sein de la ville. Il semble lui être loyal.   
