@@ -8,7 +8,8 @@
 | Classe | Roublard |
 | Niveau | 3 |
 | Campagne | Sous le regard des Abysses |
-| Apparition | Chapitre 2 |
+| Apparition | [La traversée du retour](https://github.com/Kavekha/jdr/wiki/La-travers%C3%A9e-du-retour) |
+| Statut | Vivant |
 
 ## Origines
 
