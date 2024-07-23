@@ -14,3 +14,15 @@
 | Première mention | [En dessous](https://github.com/Kavekha/jdr/wiki/En-dessous) |
 | Première rencontre | [En dessous](https://github.com/Kavekha/jdr/wiki/En-dessous) |
 | Statut | Vivant |
+
+## Apparence
+Il porte une barbe pleine de perles qui tintent à chaque mouvement. De petites lunettes au bout du nez, un chapeau rond sur la tête.  
+
+## Première rencontre
+Les aventuriers sont mis en contact avec Eimrich pour explorer les grottes sous la ville à la demande de [Jeffrey](https://github.com/Kavekha/jdr/wiki/Jeffrey).  
+
+## Motivations connues
+Découvrir les secrets des ruines sous la ville.  
+
+## Influence
+Il semble respecté des nains de la guilde des voleurs.  
