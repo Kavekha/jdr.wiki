@@ -5,11 +5,12 @@
 | Joueuse | G. |
 | Race | Tiffelin |
 | Historique | Charlatan |
-| Origine | Inconnue? |
+| Origine | Inconnue |
 | Classe | Moine |
 | Niveau | 3 |
 | Campagne | Sous le regard des Abysses |
-| Apparition | Chapitre 1 |
+| Apparition | [Les ruines de la vieille tour](https://github.com/Kavekha/jdr/wiki/Les-ruines-de-la-vieille-tour) |
+| Statut | Vivante |
 
 ## Origines
 D'où vient Namikigama est un mystère, on sait seulement qu'elle traine ses tours de charlatan dans la basse ville depuis quelques années à présent.  
