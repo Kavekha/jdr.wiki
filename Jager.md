@@ -8,7 +8,9 @@
 | Classe | Rôdeur |
 | Niveau | 3 |
 | Campagne | Sous le regard des Abysses |
-| Apparition | Chapitre 3 |
+| Apparition | [De l'Abime il vous regarde](https://github.com/Kavekha/jdr/wiki/De-l'Abime-il-vous-regarde) |
+| Dernière apparition | [En dessous](https://github.com/Kavekha/jdr/wiki/En-dessous) |
+| Statut | Vivant |
 
 ## Origines
 _"Je le pensais plus grand"_  
