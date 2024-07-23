@@ -12,6 +12,7 @@
 | Campagne | Sous le regard des Abysses |
 | Première mention | [La traversée du retour](https://github.com/Kavekha/jdr/wiki/La-travers%C3%A9e-du-retour) |
 | Première rencontre | [La traversée du retour](https://github.com/Kavekha/jdr/wiki/La-travers%C3%A9e-du-retour) |
+| Dernière rencontre | [De l'Abime il vous regarde](https://github.com/Kavekha/jdr/wiki/De-l'Abime-il-vous-regarde) | 
 | Statut | Vivante |
 
 ## Apparence
