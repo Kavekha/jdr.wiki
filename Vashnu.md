@@ -10,7 +10,7 @@
 | Titre | Seigneur des armées du Dévoreur |
 | Affiliation | - Culte du Devoreur <br> - Armée du Dévoreur |
 | Campagne | Sous le regard des Abysses |
-| Première mention | La traversée du retour |
+| Première mention | [La traversée du retour](https://github.com/Kavekha/jdr/wiki/La-travers%C3%A9e-du-retour) |
 | Première rencontre | ? |
 | Statut | Vivant |
 
