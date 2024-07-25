@@ -19,6 +19,8 @@
 
 ## Histoire régionale
 
+## Influence
+
 ## Rumeurs et intrigues
 
 ## Personnalités connues
