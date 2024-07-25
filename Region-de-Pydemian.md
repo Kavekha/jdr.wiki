@@ -9,4 +9,4 @@
 | Imports | |
 | Exports | |
 | Campagne | Sous le regard des Abysses |
-| Statut | |
+| Statut | Assiégée |
