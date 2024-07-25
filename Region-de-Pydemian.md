@@ -5,7 +5,7 @@
 | Capitale | Pydemian |
 | Population | 10 000 (Capitale) <br> 100 000 |
 | Gouvernement | Principauté (Prince Marchand) |
-| Religion | Panthéon de la Civilisation |
+| Religion | [Porteurs de Civilisation](https://github.com/Kavekha/jdr/wiki/Porteurs-de-Civilisation-(Pantheon)) |
 | Imports | |
 | Exports | |
 | Campagne | Sous le regard des Abysses |
