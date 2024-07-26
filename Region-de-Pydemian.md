@@ -13,9 +13,14 @@
 
 ## Société
 
+## Gouvernement
+La région est dirigée depuis la cité de Pydemian, par [Flavian de Pydemian](https://github.com/Kavekha/jdr/wiki/Flavian-de-Pydemian), membre des Princes Marchands.  
+L'enlèvement de ce dernier a provoqué un vide politique que les aristocrates tentent de contrôler par la mise en place d'une régence tenue par Aldéric de la Maison Jangar, comptant sur l'enlèvement pour nuire aux possibles prétentions d’hégémonie de [Isolde](https://github.com/Kavekha/jdr/wiki/Isolde) et au delà des [Porteurs de Civilisation](https://github.com/Kavekha/jdr/wiki/Porteurs-de-Civilisation-(Pantheon)).
+
 ## Points géographiques d’intérêt
 
 ## Sites d'importance
+**Vieille tour et ses ruines**
 
 ## Histoire régionale
 
