@@ -11,7 +11,7 @@
 | Apparition | Chapitre 1 |
 
 ## Origines
-Draky affirme être un drakeide de une année, bien qu'il mesure 2m de haut. Plus outrageant encore, il raconte avoir été accompagné, alors qu'il etait un enfant des rues, par un autre drakeide de presque 4m du nom de [Matsuha](https://github.com/Kavekha/jdr/wiki/Matsuha). Un Drakeide qui a pu être apperçu plusieurs fois ces derniers mois dans la cité de Pydemian, avant de disparaitre.  
+Draky affirme être un drakeide de une année, bien qu'il mesure 2m de haut. Plus outrageant encore, il raconte avoir été accompagné, alors qu'il etait un enfant des rues, par un autre drakeide de presque 4m du nom de [Mitsuha](https://github.com/Kavekha/jdr/wiki/Mitsuha). Un Drakeide qui a pu être apperçu plusieurs fois ces derniers mois dans la cité de Pydemian, avant de disparaitre.  
 
 ##  Motivations
 Retrouver [Matsuha](https://github.com/Kavekha/jdr/wiki/Matsuha).
