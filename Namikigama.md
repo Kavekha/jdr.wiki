@@ -3,8 +3,8 @@
 |||
 |---|---|
 | Joueuse | G. |
-| Race | Tiffelin |
-| Historique | Charlatan |
+| Race | Tieffelin |
+| Historique | Charlatanne |
 | Origine | Inconnue |
 | Classe | Moine |
 | Niveau | 3 |
