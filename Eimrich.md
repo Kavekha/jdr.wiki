@@ -11,8 +11,8 @@
 | Affiliation(s) | - Basse ville de Pydemian <br> - Guilde des Voleurs (Pydemian) <br> - Clan Nain Flokraken |
 | Ancienne(s) affiliation(s) | Grande Bibliothèque des Vents |
 | Campagne | Sous le regard des Abysses |
-| Première mention | [Les choses d'En dessous](https://github.com/Kavekha/jdr/wiki/En-dessous) |
-| Première rencontre | [Les choses d'En dessous](https://github.com/Kavekha/jdr/wiki/En-dessous) |
+| Première mention | [Les Choses d'En dessous](https://github.com/Kavekha/jdr/wiki/Les-Choses-d'en-dessous)|
+| Première rencontre | [Les Choses d'En dessous](https://github.com/Kavekha/jdr/wiki/Les-Choses-d'en-dessous) |
 | Statut | Vivant |
 
 ## Apparence
