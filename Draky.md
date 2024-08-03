@@ -14,7 +14,7 @@
 Draky affirme être un drakeide de une année, bien qu'il mesure 2m de haut. Plus outrageant encore, il raconte avoir été accompagné, alors qu'il etait un enfant des rues, par un autre drakeide de presque 4m du nom de [Mitsuha](https://github.com/Kavekha/jdr/wiki/Mitsuha). Un Drakeide qui a pu être apperçu plusieurs fois ces derniers mois dans la cité de Pydemian, avant de disparaitre.  
 
 ##  Motivations
-Retrouver [Matsuha](https://github.com/Kavekha/jdr/wiki/Matsuha).
+Retrouver [Mitsuha](https://github.com/Kavekha/jdr/wiki/Mitsuha).
 
 ## Histoire
 Pour autant qu'il se souvienne, Draky a vécu dans les rues de Pydemian. D'abord aux cotés de son ami Matsuha avant qu'il ne disparaisse, puis seul, jusqu'à sa rencontre avec Namikigama et sa proposition de trouver un trésor dans les ruines de la tour.   
