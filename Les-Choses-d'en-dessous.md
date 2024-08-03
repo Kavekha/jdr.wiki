@@ -13,9 +13,9 @@ Les nappes de brouillard ont cessés depuis que le prêtre de l'[Oeil des Abysse
 La disparition du Prince Marchand [Flavian de Pydemian](https://github.com/Kavekha/jdr/wiki/Flavian-de-Pydemian) provoque des remous dans la haute ville, mais une régence semble se mettre en place.  
 Le siège des armées du Seigneur Troll [Vashnu](https://github.com/Kavekha/jdr/wiki/Vashnu) se poursuit, et la population craint un assaut imminent.  
 
-## Déroulement (Session 1)
+## Déroulement 
 
-### Une escorte vers les profondeurs.
+### Une escorte vers les profondeurs. (Session 1)
 C'est [Jeffrey](https://github.com/Kavekha/jdr/wiki/Jeffrey), pour le compte de [Oriastr](https://github.com/Kavekha/jdr/wiki/Oriastr), qui réuni les aventuriers. Il partage quelques informations obtenues de leur nouveau prisonnier.    
 Il souhaite leur assistance pour explorer plus en profondeur les grottes associées à ce temple de l'[Oeil des Abysses](https://github.com/Kavekha/jdr/wiki/oeil-des-abysses), en escortant un savant nain du nom de [Eimrich](https://github.com/Kavekha/jdr/wiki/Eimrich).  
 
