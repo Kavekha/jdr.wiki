@@ -1,4 +1,4 @@
-# Oriastr (NPC)
+# Mitsuha (NPC)
 
 |  |  |
 |---|---|
