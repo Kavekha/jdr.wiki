@@ -17,7 +17,7 @@ Draky affirme être un drakeide de une année, bien qu'il mesure 2m de haut. Plu
 Retrouver [Mitsuha](https://github.com/Kavekha/jdr/wiki/Mitsuha).
 
 ## Histoire
-Pour autant qu'il se souvienne, Draky a vécu dans les rues de Pydemian. D'abord aux cotés de son ami Matsuha avant qu'il ne disparaisse, puis seul, jusqu'à sa rencontre avec Namikigama et sa proposition de trouver un trésor dans les ruines de la tour.   
+Pour autant qu'il se souvienne, Draky a vécu dans les rues de Pydemian. D'abord aux cotés de son ami [Mitsuha](https://github.com/Kavekha/jdr/wiki/Mitsuha) avant qu'il ne disparaisse, puis seul, jusqu'à sa rencontre avec [Namikigama](https://github.com/Kavekha/jdr/wiki/Namikigama) et sa proposition de trouver un trésor dans les ruines de la tour.   
 C'est lors de cette exploration qu'il fera la rencontre de ses autres compagnons, le conduisant à s'opposer à l'[oeil des abysses](https://github.com/Kavekha/jdr/wiki/oeil-des-abysses) et découvrir que le Prince Marchand [Flavian de Pydemian](https://github.com/Kavekha/jdr/wiki/Flavian-de-Pydemian) capture des Drakeides pour le compte du Roi Sorcier [Orryn Pilwiken](https://github.com/Kavekha/jdr/wiki/Orryn-Pilwiken) dans le but d'une alliance pour s'opposer aux armées de [Vashnu](https://github.com/Kavekha/jdr/wiki/Vashnu) et du [Dévoreur](https://github.com/Kavekha/jdr/wiki/Dévoreur).  
 
 ## Affiliations 
