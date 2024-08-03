@@ -13,7 +13,7 @@ Les nappes de brouillard ont cessés depuis que le prêtre de l'[Oeil des Abysse
 La disparition du Prince Marchand [Flavian de Pydemian](https://github.com/Kavekha/jdr/wiki/Flavian-de-Pydemian) provoque des remous dans la haute ville, mais une régence semble se mettre en place.  
 Le siège des armées du Seigneur Troll [Vashnu](https://github.com/Kavekha/jdr/wiki/Vashnu) se poursuit, et la population craint un assaut imminent.  
 
-## Déroulement
+## Déroulement (Session 1)
 
 ### Une escorte vers les profondeurs.
 C'est [Jeffrey](https://github.com/Kavekha/jdr/wiki/Jeffrey), pour le compte de [Oriastr](https://github.com/Kavekha/jdr/wiki/Oriastr), qui réuni les aventuriers. Il partage quelques informations obtenues de leur nouveau prisonnier.    
@@ -25,7 +25,7 @@ Les aventuriers pénètrent dans la grotte de nouveau, camouflés par la guilde 
 Les aventuriers découvrent au delà de ce boyau une énorme surface sous la terre, sous la cité: des tentacules immenses se propagent au milieu de ruines et d’énormes roches rependus partout. L'une de ces tentacules s'accroche à une tour, vers laquelle les aventuriers décident de se rendre. 
 Des cliquetis autour d'eux se révèlent être des crabes géants qui les attaquent. Une première vague est repoussée, mais lorsque la seconde vague frappe les aventuriers sont séparés : [Shizumi](https://github.com/Kavekha/jdr/wiki/Shizumi), [Jager](https://github.com/Kavekha/jdr/wiki/Jager) et Boggard, le garde du corps de [Eimrich](https://github.com/Kavekha/jdr/wiki/Eimrich) sont perdus de vue.  
 
-### Exploration: Les fouilles et le Pont.
+### Exploration: Les fouilles et le Pont. (Session 2)
 Traversant d'abord des ruines en bois, les aventuriers parviennent à un pont ornementé de statues sommaires d'un coté, représentant des guerriers humains qu'ils prennent d'abord pour de potentielles créatures: gargouilles ou trolls. De l'autre coté, juste les socles : les statues ont été retirés. Selon [Eimrich](https://github.com/Kavekha/jdr/wiki/Eimrich), celles-là devaient être naines.   
 De l'autre coté du pont, les bâtisses sont désormais en pierre. Le Nain fouille et trouve ici et là des pierres, sans quitter des yeux [Namikigama](https://github.com/Kavekha/jdr/wiki/Namikigama).  Le chemin vers la tour, objectif de leur visite, est interrompu par l'une des tentacules gigantesques du Kraken sous les roches.  
 
