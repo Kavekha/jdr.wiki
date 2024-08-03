@@ -21,7 +21,7 @@ Pour autant qu'il se souvienne, Draky a vécu dans les rues de Pydemian. D'abord
 C'est lors de cette exploration qu'il fera la rencontre de ses autres compagnons, le conduisant à s'opposer à l'[oeil des abysses](https://github.com/Kavekha/jdr/wiki/oeil-des-abysses) et découvrir que le Prince Marchand [Flavian de Pydemian](https://github.com/Kavekha/jdr/wiki/Flavian-de-Pydemian) capture des Drakeides pour le compte du [Roi Sorcier](https://github.com/Kavekha/jdr/wiki/Orryn-Pilwiken) dans le but d'une alliance pour s'opposer aux armées de [Vashnu](https://github.com/Kavekha/jdr/wiki/Vashnu) et du [Dévoreur](https://github.com/Kavekha/jdr/wiki/Dévoreur).  
 
 ## Affiliations 
-Sans aucun lien particulier si ce n'est son compagnon [Matsuha](https://github.com/Kavekha/jdr/wiki/Matsuha), il finit par rejoindre des aventuriers et s'associer à la guilde des Voleurs de Pydemian menée par [Oriastr](https://github.com/Kavekha/jdr/wiki/Oriastr).
+Sans aucun lien particulier si ce n'est son compagnon [Mitsuha](https://github.com/Kavekha/jdr/wiki/Mitsuha), il finit par rejoindre des aventuriers et s'associer à la guilde des Voleurs de Pydemian menée par [Oriastr](https://github.com/Kavekha/jdr/wiki/Oriastr).
 
 ## Pouvoirs
 Il suit la voie de la Lune, ce qui lui permets d'adopter un grand nombre de transformations animales.  
