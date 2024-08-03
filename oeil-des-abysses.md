@@ -17,7 +17,7 @@ Il est même probable que plusieurs membres de l'aristocratie lui soit associé.
 [Namikigama](https://github.com/Kavekha/jdr/wiki/Namikigama) a été identifié par l'Oeil.  
 
 ## Ruines de la première cité.
-Selon [Eimrich](https://github.com/Kavekha/jdr/wiki/Eimrich) l'erudit Nain, ce culte a dominé Pydemian par le passé. L'expedition vers les ruines de la première cité ont pour but de comprendre tout cela ([En dessous](https://github.com/Kavekha/jdr/wiki/En-dessous)).
+Selon [Eimrich](https://github.com/Kavekha/jdr/wiki/Eimrich) l'erudit Nain, ce culte a dominé Pydemian par le passé. L'expedition vers les ruines de la première cité ont pour but de comprendre tout cela ([Les Choses d'En dessous](https://github.com/Kavekha/jdr/wiki/Les-Choses-d'en-dessous)).
 
 ## Influence
 Une partie de l'Aristocratie est en lien avec ce culte.  
