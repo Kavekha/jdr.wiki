@@ -9,7 +9,7 @@
 | Niveau | 3 |
 | Campagne | Sous le regard des Abysses |
 | Apparition | [De l'Abime il vous regarde](https://github.com/Kavekha/jdr/wiki/De-l'Abime-il-vous-regarde) |
-| Dernière apparition | [En dessous](https://github.com/Kavekha/jdr/wiki/En-dessous) |
+| Dernière apparition | [Les Choses d'En dessous](https://github.com/Kavekha/jdr/wiki/Les-Choses-d'en-dessous)|
 | Statut | Vivant |
 
 ## Origines
