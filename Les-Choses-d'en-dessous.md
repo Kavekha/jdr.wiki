@@ -70,9 +70,9 @@ l'[oeil](https://github.com/Kavekha/jdr/wiki/oeil-des-abysses) discuter au trave
 ### La conversation.
 Plusieurs sujets sont abordés par les deux individus:  
 - La créature est appelée "Vénérable" par l'humain.  
-- Les négociations pour des renforts militaires avec le Roi Sorcier, en échange de Drakeides. [Draky](https://github.com/Kavekha/jdr/wiki/Draky) pense aussitôt à son ami Mitsuha.  
+- Les négociations pour des renforts militaires avec le Roi Sorcier, en échange de Drakeides. [Draky](https://github.com/Kavekha/jdr/wiki/Draky) pense aussitôt à son ami [Mitsuha](https://github.com/Kavekha/jdr/wiki/Mitsuha).  
 - Les négociations avec les Nains ont échouées. Ils vont partir sans fournir de soutien armé.  
-- Ils cherchent le Prince Marchand disparu. Ils ont pu écarter Isolde.  
+- Ils cherchent le Prince Marchand disparu. Ils ont pu écarter [Isolde](https://github.com/Kavekha/jdr/wiki/Isolde).  
 
 ### La confrontation avec le Vénérable.
 [Jethro](https://github.com/Kavekha/jdr/wiki/Jethro) attaque par surprise le Vénérable, le transperçant de toutes parts et avec violence. Il fuit sous les coups jusqu'à une autre salle où se trouve un bassin où flotte un Disque. Il s'empare de son arme et son bouclier, révélant être probablement l'humain mentionné dans la fresque. Sa bague cesse de luire et le Portail s’éteint.  
@@ -82,7 +82,7 @@ Soudainement, le Mort-Vivant pousse un cri effrayant! Pris de terreur, [Namikiga
 Le combat se poursuit seul avec [Draky](https://github.com/Kavekha/jdr/wiki/Draky) qui parvient, malgré les tentacules magiques créés par la bague, à lui arracher la tête. Le Drakeide reprends la bague et ouvre de nouveau le portail, tandis que la tour commence à s'effondrer.  
 [Namikigama](https://github.com/Kavekha/jdr/wiki/Namikigama) ne peut s’empêcher de profiter de l'absence de [Eimrich](https://github.com/Kavekha/jdr/wiki/Eimrich) pour récupérer le Disque Flottant et se trouve brutalement prise d'une vision.  
 [Jethro](https://github.com/Kavekha/jdr/wiki/Jethro), essoufflé par sa fuite, rejoint le groupe pendant l'effondrement.  
-Les voici désormais de l'autre coté du Portail, sans retour possible désormais que la tour s'est effondrée, dans un lieu obscur fait de pierres froides. Le portail est au dessus d'une chaire, et des bancs en bois lui font face. Pour [Jethro](https://github.com/Kavekha/jdr/wiki/Jethro), ils sont désormais dans la Haute Ville de Pydemian, dans la gueule du loup.  
+Les voici désormais de l'autre coté du Portail, sans retour possible désormais que la tour s'est effondrée, dans un lieu obscur fait de pierres froides. Le portail est au dessus d'une chaire, et des bancs en bois lui font face. Pour [Jethro](https://github.com/Kavekha/jdr/wiki/Jethro), ils sont désormais dans la Haute Ville de [Pydemian](https://github.com/Kavekha/jdr/wiki/Region-de-Pydemian), dans la gueule du loup.  
 
 #### La vision provoquée par le Disque Flottant.
 Quand [Namikigama](https://github.com/Kavekha/jdr/wiki/Namikigama) a pris le Disque Flottant, elle s'est senti extirpée de son corps et emportée au dessus de l'océan. En vue, un archipel d'iles. Au centre, un œil apparait. Ses tentacules provoquent un tourbillon gigantesque, et d’énormes vagues partent de toutes les directions, la renvoyant dans son corps. Un froid terrible la glace.    
