@@ -95,6 +95,7 @@ Quand [Namikigama](https://github.com/Kavekha/jdr/wiki/Namikigama) a pris le Dis
 ## Conséquences
 - Le [Vénérable](https://github.com/Kavekha/jdr/wiki/Venerable), fondateur de la Première Cité de [Pydemian](https://github.com/Kavekha/jdr/wiki/Region-de-Pydemian) est tué. Sans son dirigeant, le Culte de l'[oeil des abysses](https://github.com/Kavekha/jdr/wiki/oeil-des-abysses), est largement affaibli bien que ses membres restent présents à la tête de la ville.  
 - Les aventuriers sont désormais en possession d'une bague de l'[oeil des abysses](https://github.com/Kavekha/jdr/wiki/oeil-des-abysses). Ils avaient donné celle de [Flavian de Pydemian](https://github.com/Kavekha/jdr/wiki/Flavian-de-Pydemian) à [Oriastr](https://github.com/Kavekha/jdr/wiki/Oriastr).  
+- [Namikigama](https://github.com/Kavekha/jdr/wiki/Namikigama) a récupéré le Disque Flottant et a eu la vision de l'Archipel.  
 - Les aventuriers sont dans un lieu inconnu, peut-être la haute ville, et l'[interlocuteur](https://github.com/Kavekha/jdr/wiki/Cedoric-Jangar) du [Vénérable](https://github.com/Kavekha/jdr/wiki/Venerable) est au courant de leur présence.   
 - Le Grand Ver et le Kraken s'affrontent sous la Ville, avec le danger que cela représente pour l'ensemble de la cité et ses habitants!  
 - Grace aux aventuriers, [Eimrich](https://github.com/Kavekha/jdr/wiki/Eimrich) a obtenu les connaissances du secret de la cité.  
