@@ -65,14 +65,14 @@ Un nain cependant semble y avoir échappé, et ce nain a fait tomber sur la cit�
 ### Explorer la Tour.
 Les aventuriers montent chaque étage, et chacun dévoile un peu plus l'histoire de la fresque. Chaque étage aussi a ses runes et ses gardiens squelettes. [Namikigama](https://github.com/Kavekha/jdr/wiki/Namikigama) trouve un peu d'or, qu'elle donne à [Eimrich](https://github.com/Kavekha/jdr/wiki/Eimrich), peut-être pour faire la paix avec lui ou par culpabilité d'avoir pris discrètement une opale.  
 [Jethro](https://github.com/Kavekha/jdr/wiki/Jethro) entends au dernier étage une conversation étouffé, et s'approche discrètement avec [Draky](https://github.com/Kavekha/jdr/wiki/Draky). Ils découvrent une créature sans doute morte-vivante et vêtue d'une riche et neuve toge au symbole de 
-l'[oeil](https://github.com/Kavekha/jdr/wiki/oeil-des-abysses) discuter au travers d'un portail magique avec un humain richement habillé, un chapeau-béret et une barbe sombre bien taillée.  
+l'[oeil](https://github.com/Kavekha/jdr/wiki/oeil-des-abysses) discuter au travers d'un portail magique avec un [humain richement habillé](https://github.com/Kavekha/jdr/wiki/Cedoric-Jangar), un chapeau-béret et une barbe sombre bien taillée.  
 
 ### La conversation.
 Plusieurs sujets sont abordés par les deux individus:  
 - La créature est appelée "[Vénérable](https://github.com/Kavekha/jdr/wiki/Venerable)" par l'humain.  
-- Les négociations pour des renforts militaires avec le Roi Sorcier, en échange de Drakeides. [Draky](https://github.com/Kavekha/jdr/wiki/Draky) pense aussitôt à son ami [Mitsuha](https://github.com/Kavekha/jdr/wiki/Mitsuha).  
+- Les négociations pour des renforts militaires avec le [Roi Sorcier](https://github.com/Kavekha/jdr/wiki/Orryn-Pilwiken), en échange de Drakeides. [Draky](https://github.com/Kavekha/jdr/wiki/Draky) pense aussitôt à son ami [Mitsuha](https://github.com/Kavekha/jdr/wiki/Mitsuha).  
 - Les négociations avec les Nains ont échouées. Ils vont partir sans fournir de soutien armé.  
-- Ils cherchent le Prince Marchand disparu. Ils ont pu écarter [Isolde](https://github.com/Kavekha/jdr/wiki/Isolde).  
+- Ils cherchent le [Prince Marchand](https://github.com/Kavekha/jdr/wiki/Flavian-de-Pydemian) disparu. Ils ont pu écarter [Isolde](https://github.com/Kavekha/jdr/wiki/Isolde).  
 
 ### La confrontation avec le Vénérable.
 [Jethro](https://github.com/Kavekha/jdr/wiki/Jethro) attaque par surprise le [Vénérable](https://github.com/Kavekha/jdr/wiki/Venerable), le transperçant de toutes parts et avec violence. Il fuit sous les coups jusqu'à une autre salle où se trouve un bassin où flotte un Disque. Il s'empare de son arme et son bouclier, révélant être probablement l'humain mentionné dans la fresque. Sa bague cesse de luire et le Portail s’éteint.  
@@ -93,3 +93,11 @@ Quand [Namikigama](https://github.com/Kavekha/jdr/wiki/Namikigama) a pris le Dis
 - 530 xp (session 3).
 
 ## Conséquences
+- Le [Vénérable](https://github.com/Kavekha/jdr/wiki/Venerable), fondateur de la Première Cité de [Pydemian](https://github.com/Kavekha/jdr/wiki/Region-de-Pydemian) est tué. Sans son dirigeant, le Culte de l'[oeil des abysses](https://github.com/Kavekha/jdr/wiki/oeil-des-abysses), est largement affaibli bien que ses membres restent présents à la tête de la ville.  
+- Les aventuriers sont désormais en possession d'une bague de l'[oeil des abysses](https://github.com/Kavekha/jdr/wiki/oeil-des-abysses). Ils avaient donné celle de [Flavian de Pydemian](https://github.com/Kavekha/jdr/wiki/Flavian-de-Pydemian) à [Oriastr](https://github.com/Kavekha/jdr/wiki/Oriastr).  
+- Les aventuriers sont dans un lieu inconnu, peut-être la haute ville, et l'[interlocuteur](https://github.com/Kavekha/jdr/wiki/Cedoric-Jangar) du [Vénérable](https://github.com/Kavekha/jdr/wiki/Venerable) est au courant de leur présence.   
+- Le Grand Ver et le Kraken s'affrontent sous la Ville, avec le danger que cela représente pour l'ensemble de la cité et ses habitants!  
+- Grace aux aventuriers, [Eimrich](https://github.com/Kavekha/jdr/wiki/Eimrich) a obtenu les connaissances du secret de la cité.  
+
+## Notes
+- L'origine des tambours n'a pas été identifiée. Ils semblent toutefois la cause de l'attaque du Grand Ver contre le Kraken.    
