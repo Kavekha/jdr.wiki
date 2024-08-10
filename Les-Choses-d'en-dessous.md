@@ -58,7 +58,7 @@ Les aventuriers passent le tentacule qui recouvre l'entrée, et manquent de marc
 La fouille du rez-de-chaussé de la tour ne permets de trouver aucun trésor. Mais [Jethro](https://github.com/Kavekha/jdr/wiki/Jethro) découvre contre le mur une fresque a demi-cachée par la poussière. Elle semble raconter l'histoire de la fondation de la première cité de Pydemian.  
 
 ### L'histoire de la Fresque
-D'après ces gravures faites de formes simples, des humains et des nains sont arrivés en bateau dans cette région. Ils y ont battis une ville, et subit les attaques de créatures. Un grand personnage, armé d'un bouclier et d'une épée, s'est tourné vers le symbole de l'[oeil des abysses](https://github.com/Kavekha/jdr/wiki/oeil-des-abysses) avec le soutien des autres humains mais pas celui des nains. L'Oeil a détruit les créatures.  
+D'après ces gravures faites de formes simples, des humains et des nains sont arrivés en bateau dans cette région. Ils y ont battis une ville, et subit les attaques de créatures. Un [grand personnage](https://github.com/Kavekha/jdr/wiki/Venerable), armé d'un bouclier et d'une épée, s'est tourné vers le symbole de l'[oeil des abysses](https://github.com/Kavekha/jdr/wiki/oeil-des-abysses) avec le soutien des autres humains mais pas celui des nains. L'Oeil a détruit les créatures.  
 Toujours selon cette fresque, les Nains ont fait tomber des roches sur l'Oeil, provoquant la colère des humains qui les ont enfermés dans une bâtisse et les ont maudits.  
 Un nain cependant semble y avoir échappé, et ce nain a fait tomber sur la cité des rochers. C'est sur ces rochers que se serait construit la nouvelle ville de Pydemian, sous la protection de l'[oeil des abysses](https://github.com/Kavekha/jdr/wiki/oeil-des-abysses).
 
@@ -69,16 +69,16 @@ l'[oeil](https://github.com/Kavekha/jdr/wiki/oeil-des-abysses) discuter au trave
 
 ### La conversation.
 Plusieurs sujets sont abordés par les deux individus:  
-- La créature est appelée "Vénérable" par l'humain.  
+- La créature est appelée "[Vénérable](https://github.com/Kavekha/jdr/wiki/Venerable)" par l'humain.  
 - Les négociations pour des renforts militaires avec le Roi Sorcier, en échange de Drakeides. [Draky](https://github.com/Kavekha/jdr/wiki/Draky) pense aussitôt à son ami [Mitsuha](https://github.com/Kavekha/jdr/wiki/Mitsuha).  
 - Les négociations avec les Nains ont échouées. Ils vont partir sans fournir de soutien armé.  
 - Ils cherchent le Prince Marchand disparu. Ils ont pu écarter [Isolde](https://github.com/Kavekha/jdr/wiki/Isolde).  
 
 ### La confrontation avec le Vénérable.
-[Jethro](https://github.com/Kavekha/jdr/wiki/Jethro) attaque par surprise le Vénérable, le transperçant de toutes parts et avec violence. Il fuit sous les coups jusqu'à une autre salle où se trouve un bassin où flotte un Disque. Il s'empare de son arme et son bouclier, révélant être probablement l'humain mentionné dans la fresque. Sa bague cesse de luire et le Portail s’éteint.  
+[Jethro](https://github.com/Kavekha/jdr/wiki/Jethro) attaque par surprise le [Vénérable](https://github.com/Kavekha/jdr/wiki/Venerable), le transperçant de toutes parts et avec violence. Il fuit sous les coups jusqu'à une autre salle où se trouve un bassin où flotte un Disque. Il s'empare de son arme et son bouclier, révélant être probablement l'humain mentionné dans la fresque. Sa bague cesse de luire et le Portail s’éteint.  
 Au même moment, le Grand Ver apparait soudainement et attaque le Kraken, provoquant un formidable séisme dans la grotte.  
-[Draky](https://github.com/Kavekha/jdr/wiki/Draky) transformé en loup sanguinaire et [Namikigama](https://github.com/Kavekha/jdr/wiki/Namikigama) se mêlent au combat et le Vénérable est mis sur la défensive.  
-Soudainement, le Mort-Vivant pousse un cri effrayant! Pris de terreur, [Namikigama](https://github.com/Kavekha/jdr/wiki/Namikigama) et [Jethro](https://github.com/Kavekha/jdr/wiki/Jethro) partent en courant, accompagnés par [Eimrich](https://github.com/Kavekha/jdr/wiki/Eimrich) qui ne prends aucun risque.  
+[Draky](https://github.com/Kavekha/jdr/wiki/Draky) transformé en loup sanguinaire et [Namikigama](https://github.com/Kavekha/jdr/wiki/Namikigama) se mêlent au combat et le [Vénérable](https://github.com/Kavekha/jdr/wiki/Venerable) est mis sur la défensive.  
+Soudainement, le [Mort-Vivant](https://github.com/Kavekha/jdr/wiki/Venerable) pousse un cri effrayant! Pris de terreur, [Namikigama](https://github.com/Kavekha/jdr/wiki/Namikigama) et [Jethro](https://github.com/Kavekha/jdr/wiki/Jethro) partent en courant, accompagnés par [Eimrich](https://github.com/Kavekha/jdr/wiki/Eimrich) qui ne prends aucun risque.  
 Le combat se poursuit seul avec [Draky](https://github.com/Kavekha/jdr/wiki/Draky) qui parvient, malgré les tentacules magiques créés par la bague, à lui arracher la tête. Le Drakeide reprends la bague et ouvre de nouveau le portail, tandis que la tour commence à s'effondrer.  
 [Namikigama](https://github.com/Kavekha/jdr/wiki/Namikigama) ne peut s’empêcher de profiter de l'absence de [Eimrich](https://github.com/Kavekha/jdr/wiki/Eimrich) pour récupérer le Disque Flottant et se trouve brutalement prise d'une vision.  
 [Jethro](https://github.com/Kavekha/jdr/wiki/Jethro), essoufflé par sa fuite, rejoint le groupe pendant l'effondrement.  
