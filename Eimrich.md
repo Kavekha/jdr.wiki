@@ -8,11 +8,12 @@
 | Niveau | 2 |
 | Région | Pydemian |
 | Titre | Le Savant |
-| Affiliation(s) | - Basse ville de Pydemian <br> - Guilde des Voleurs (Pydemian) <br> - Clan Nain Flokraken |
+| Affiliation(s) | - Communauté Naine (Pydemian) <br> - Clan Nain Flekraken <br> Académie du Savoir |
 | Ancienne(s) affiliation(s) | Grande Bibliothèque des Vents |
 | Campagne | Sous le regard des Abysses |
 | Première mention | [Les Choses d'En dessous](https://github.com/Kavekha/jdr/wiki/Les-Choses-d'en-dessous)|
 | Première rencontre | [Les Choses d'En dessous](https://github.com/Kavekha/jdr/wiki/Les-Choses-d'en-dessous) |
+| Dernière rencontre | [Les Choses d'En dessous](https://github.com/Kavekha/jdr/wiki/Les-Choses-d'en-dessous) |
 | Statut | Vivant |
 
 ## Apparence
@@ -21,8 +22,12 @@ Il porte une barbe pleine de perles qui tintent à chaque mouvement. De petites 
 ## Première rencontre
 Les aventuriers sont mis en contact avec Eimrich pour explorer les grottes sous la ville à la demande de [Jeffrey](https://github.com/Kavekha/jdr/wiki/Jeffrey).  
 
-## Motivations connues
-Découvrir les secrets des ruines sous la ville.  
-
 ## Influence
-Il semble respecté des nains de la guilde des voleurs.  
+- Respecté de la communauté Naine de Pydémian.  
+- Savant aventurier du clan Flekraken, d'où provient le héros [Devonroar](https://github.com/Kavekha/jdr/wiki/Devonroar).
+- Membre de l'Académie du Savoir.
+
+## Objectifs & Motivations
+- Se faire reconnaitre de l'Académie du Savoir.
+- Quitter Pydemian avant l'assaut final pour rester en vie.
+- Rapporter ses découvertes sur le héros [Devonroar](https://github.com/Kavekha/jdr/wiki/Devonroar) et la première cité de Pydemian à son Clan.
