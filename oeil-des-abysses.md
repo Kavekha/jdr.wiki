@@ -32,4 +32,8 @@ Une partie de l'Aristocratie est en lien avec ce culte.
 L'enlèvement du Prince Marchand a mis en péril cette influence, mais le nouveau Régent en reprends peut-être le flambeau.  
 
 ## Motivations & objectifs
-- Reprendre le controle du Culte à [Pydemian](https://github.com/Kavekha/jdr/wiki/Region-de-Pydemian).
+- Renforcer le Culte à [Pydemian](https://github.com/Kavekha/jdr/wiki/Region-de-Pydemian) après son affaiblissement.  
+- Retrouver le Prince Marchand [Flavian de Pydemian](https://github.com/Kavekha/jdr/wiki/Flavian-de-Pydemian).  
+- Récupérer le Disque Flottant volé par [Namikigama](https://github.com/Kavekha/jdr/wiki/Namikigama).  
+- Vaincre son ancien ennemi le [Dévoreur](https://github.com/Kavekha/jdr/wiki/D%C3%A9voreur).  
+- Réduire l'influence des [Porteurs de Civilisation](https://github.com/Kavekha/jdr/wiki/Porteurs-de-Civilisation-(Pantheon)) représenté notamment par [Isolde](https://github.com/Kavekha/jdr/wiki/Isolde).
