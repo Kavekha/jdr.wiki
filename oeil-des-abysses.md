@@ -9,17 +9,27 @@
 | Domaines | - Tempête |
 | Spheres d'influence | Element Eau <br> Pydemian|
 | Cultes | - Aristocratie de Pydemian <br> |
+| Première mention | [De l'Abime il vous regarde](https://github.com/Kavekha/jdr/wiki/De-l'Abime-il-vous-regarde) |
+| Première rencontre | [De l'Abime il vous regarde](https://github.com/Kavekha/jdr/wiki/De-l'Abime-il-vous-regarde) |
+| Dernière rencontre | [Les Choses d'en dessous](https://github.com/Kavekha/jdr/wiki/Les-Choses-d'en-dessous) |  
 | Statut | Active |
 
-## Découverte
+## Origine & Histoire
+Une Créature-Dieu appelée par [Pyralian](https://github.com/Kavekha/jdr/wiki/Venerable) contre la horde du [Dévoreur](https://github.com/Kavekha/jdr/wiki/D%C3%A9voreur), et dont l'influence a grandit avec la ville.  
+
+## Première rencontre
 Les aventuriers ont découverts ce culte sous la cité de Pydemian, menés par des hommes-poissons, et collaborant pleinement avec le prince marchand [Flavian de Pydemian](https://github.com/Kavekha/jdr/wiki/Flavian-de-Pydemian).  
 Il est même probable que plusieurs membres de l'aristocratie lui soit associé.  
-[Namikigama](https://github.com/Kavekha/jdr/wiki/Namikigama) a été identifié par l'Oeil.  
 
-## Ruines de la première cité.
-Selon [Eimrich](https://github.com/Kavekha/jdr/wiki/Eimrich) l'erudit Nain, ce culte a dominé Pydemian par le passé. L'expedition vers les ruines de la première cité ont pour but de comprendre tout cela ([Les Choses d'En dessous](https://github.com/Kavekha/jdr/wiki/Les-Choses-d'en-dessous)).
+## Relation avec les Aventuriers.
+- [Namikigama](https://github.com/Kavekha/jdr/wiki/Namikigama) a été identifié par l'Oeil lorsque [le Sacrifice de la Basse Ville](https://github.com/Kavekha/jdr/wiki/De-l'Abime-il-vous-regarde) a été interrompu en tuant le Grand Pretre Homme-Poisson.  
+- [Namikigama](https://github.com/Kavekha/jdr/wiki/Namikigama) et [Draky](https://github.com/Kavekha/jdr/wiki/Draky) ont été liés avec la destruction du [Vénérable](https://github.com/Kavekha/jdr/wiki/Venerable) lors de [l'exploration de la Première Cité de Pydemian](https://github.com/Kavekha/jdr/wiki/Les-Choses-d'en-dessous). 
+- [Namikigama](https://github.com/Kavekha/jdr/wiki/Namikigama) a été remarqué plus particulièrement lors du vol du Disque Flottant.  
+- [Jethro](https://github.com/Kavekha/jdr/wiki/Jethro) a été aperçu par [Cedoric Jangar](https://github.com/Kavekha/jdr/wiki/Cedoric-Jangar) lorsque la conversation avec [Pyralian](https://github.com/Kavekha/jdr/wiki/Venerable) a été interrompu.  
 
 ## Influence
 Une partie de l'Aristocratie est en lien avec ce culte.  
-L'enlèvement du Prince Marchand pourrait mettre en péril cette influence selon le successeur.  
-Le fait que son existence soit connue des aventuriers pourrait le mettre en difficulté aussi.  
+L'enlèvement du Prince Marchand a mis en péril cette influence, mais le nouveau Régent en reprends peut-être le flambeau.  
+
+## Motivations & objectifs
+- Reprendre le controle du Culte à [Pydemian](https://github.com/Kavekha/jdr/wiki/Region-de-Pydemian).
