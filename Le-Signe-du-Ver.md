@@ -9,15 +9,29 @@
 | Chapitre | 5 |
 
 # Contexte
-L’expédition dans la Première Cité de Pydemian a pris une mauvaise tournure: le Grand Ver s'attaque au Kraken, provoquant l'effondrement de la voute de la grotte. Les aventuriers fuient par le Portail magique qui servait au Venerable à communiquer avec son interlocuteur, et se retrouvent dans un sanctuaire qu'ils supposent être au coeur de la Haute Ville de Pydemian.
+L’expédition dans la Première Cité de Pydemian a pris une mauvaise tournure: le Grand Ver s'attaque au Kraken, provoquant l'effondrement de la voute de la grotte. Les aventuriers fuient par le Portail magique qui servait au Vénérable à communiquer avec son interlocuteur, et se retrouvent dans un sanctuaire qu'ils supposent être au coeur de la Haute Ville de Pydemian.
 
 # Sortir du Palais ! (Session 1)
 
 ## Le sanctuaire de l'Oeil au coeur du Palais.
+Les aventuriers déduisent qu'ils sont dans un temple dédié à l'Oeil des Abysses. Jethro craint que l'interlocuteur, au courant de leur présence, revienne avec des renforts: cela les empêche de se reposer. Ils doivent compter sur leurs potions et la magie de Draky pour se guérir de leurs blessures.  
+Un vase en pierre contient des offrandes diverses, que Draky souhaite donner à Eimrich, mais le nain préfère les partager: ils ne sont plus dans la première cité, le contrat n'a pas court ici.  
+Namikigama partage avec Jethro sa découverte du Disque Flottant: l'homme constate que ce disque ressemble à une sorte de clé magique.  
+Deux chemins se présentent à eux: un escalier descendant dans les profondeurs, où l'on peut entendre les bruits du combat entre le Grand Ver et le Kraken ainsi que le son des tambours, et une anti-chambre avec une porte ouvrant vers une cour en extérieur. Le choix est fait de sortir.  
 
 ## Un comité d'accueil.
+La nuit commence à tomber. La cour extérieure est vide, il ne s'y trouve que des outils, des échafaudages. Mais surtout Namikigama constate qu'ils ne sont pas dans la Haute Ville, qu'elle connait un peu, comme ils le pensaient: ils sont plus probablement dans le Palais de Pydemian. Dans la gueule du loup!  
+Alors que les aventuriers mettent en place un plan où Draky serait capturé pour de faux, Namikigama entends les voix d'un trio en embuscade. Deux guerriers dirigés par un jeune mage rouquin au tatouage de Kraken au cou.  
+Un combat commence immédiatement, où les aventuriers en sale état parviennent à sortir vainqueurs. Hélas le Mage réussit à s'enfuir grâce à un sort de repli expéditif. Nul doute qu'il va chercher des renforts.  
+A coté de cette cour en travaux se trouve un camp de tentes où se reposent des ouvriers de diverses espèces: Nains, demi-orcs, gnomes. Les aventuriers se mélangent rapidement à eux, esquivant ainsi le retour du Mage accompagné de gardes officiels. Profitant que ces derniers examinent les cadavres des deux guerriers vaincus, les aventuriers s’éclipsent dans le palais en constatant le Mage en difficulté dans ses explications à la garde: manifestement, il n'a pas partagé la véritable situation ou l'existence du temple caché à la gloire de l'Oeil des Abysses.  
 
 ## Un peu trop proche de nos ennemis.
+Dans le couloir du palais, les aventuriers croisent une servante en train de nettoyer le sol. D'abord agacée par les saletés que les aventuriers laissent, la servante réagit à la présence de Draky. Jethro et Namikigama l'intimident en lui faisant croire qu'ils sont en mission et que tout cela est normal: il est impératif qu'elle garde le secret. En larmes, celle-ci promets de ne rien dire.  
+Le couloir conduit les aventuriers à un jardin où se trouve la sortie du palais sous bonne garde. Au centre du jardin, une statue de Pyralan le Fondateur, entouré de bourgeois en prière. Étonnamment discrets, les aventuriers voient sans se repérer deux groupes de personnes intriguant:  
+D'abord un homme en armure noire avec une tunique verte portant le symbole d'un dragon mangeant une pomme. Bien qu'aucun n'identifie le blason, Draky est pris de frayeur, de tristesse et d'un besoin de retrouver la protection de son amie Mitsuha. L'homme en armure est accompagné de deux gnomes écuyers portant son énorme épée à deux mains.  
+Plus loin dans le jardin, Isolde dans son armure d'argent est en discussion avec l'interlocuteur du vénérable que Jethro soupçonne être le successeur du Prince Marchand. Cela ressemble à une dispute, mais ils n'en savent pas plus.
+Le groupe continue sa stratégie d'un Draky capturé par leurs soins et avancent vers les gardes sans se faire repérer. Les gardes sont surpris et ne veulent pas les laisser passer : les Drakeides sont à déposer dans le bateau de l'homme en armure noire, qui se trouve au Port de la Prison que se partage la Haute Ville et le Palais. Namikigama a le souvenir de la prison, car c'est là où Hessorn le père de Chloé est emprisonné. Par ses beaux discours, Jethro parvient à les convaincre qu'ils sont en mission. Les gardes leur montrent la bonne direction: un batiment qui conduit dans les souterrains menant à la prison et au port.  
+Alors qu'ils s'y rendent, le groupe entends la conversation de Isolde et de l'Interlocuteur: la chevalière demande à ce que soit fait une cérémonie en l'honneur de Alidane la déesse de l'Ordre Social, ce que l'homme refuse en reprochant à Isolde de ne pas avoir retrou
 
 ## Fuite par les tunnels.
 
