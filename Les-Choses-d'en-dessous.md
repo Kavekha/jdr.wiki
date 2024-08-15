@@ -91,6 +91,7 @@ Quand [Namikigama](https://github.com/Kavekha/jdr/wiki/Namikigama) a pris le Dis
 - 100 xp (session 1).
 - 560 xp (session 2).
 - 530 xp (session 3).
+- Draky récupère la Bague de l'Oeil des Abysses du Vénérable, capable d'invoquer un tentacule pour Entraver sa cible.
 
 ## Conséquences
 - Le [Vénérable](https://github.com/Kavekha/jdr/wiki/Venerable), fondateur de la Première Cité de [Pydemian](https://github.com/Kavekha/jdr/wiki/Region-de-Pydemian) est tué. Sans son dirigeant, le Culte de l'[oeil des abysses](https://github.com/Kavekha/jdr/wiki/oeil-des-abysses), est largement affaibli bien que ses membres restent présents à la tête de la ville.  
