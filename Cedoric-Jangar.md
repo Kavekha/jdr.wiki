@@ -13,7 +13,7 @@
 | Campagne | Sous le regard des Abysses |
 | Première mention | Non mentionné. |
 | Première rencontre | [Les Choses d'en dessous](https://github.com/Kavekha/jdr/wiki/Les-Choses-d'en-dessous) |
-| Dernière rencontre | [Les Choses d'en dessous](https://github.com/Kavekha/jdr/wiki/Les-Choses-d'en-dessous) | 
+| Dernière rencontre | [Le Signe du Ver](https://github.com/Kavekha/jdr/wiki/Le-Signe-du-Ver) | 
 | Statut | Vivant |
 
 ## Apparence
