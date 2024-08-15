@@ -13,15 +13,22 @@
 | Statut | Vivante |
 
 ## Origines
-D'où vient Namikigama est un mystère, on sait seulement qu'elle traine ses tours de charlatan dans la basse ville depuis quelques années à présent.  
-Depuis quelques mois elle suit l'entrainement du maitre gnome  [Sindri Garrick](https://github.com/Kavekha/jdr/wiki/Sindri-Garrick), un moine de la Voie de l'Ombre qui enseigne l'auto-défense à quelques habitants.  
+Jeune Tieffelin de 13 ans, Namikigama a vécu son enfance avec sa mère sans rien connaitre de son père.   
+A 7 ans, elle a décidé de partir à sa recherche. S'adonnant à quelques arnaques, elle a obtenu l'argent nécessaire pour acheter une ânesse à laquelle elle a donné le nom de sa mère.  
+Voyageant de ville en ville, elle s'est faites attaquée par une araignée géante. Elle n'a dû sa survie qu'à l'intervention d'un groupe de paysans armés et révoltés contre le pouvoir en place à Pydemian, où elle décida de s'installer quelque temps.  
+Ayant obtenu l'accès à la haute ville grâce à une fausse identité, Namikigama est parvenue à tromper une famille marchande. L'affaire a mal tournée et elle n'a su en tirer le gain qu'elle espérait. Quand à la famille concernée, elle en a payée le prix fort : le père Hessorn a fini en prison et les autres jetés dans la basse-ville. La jeune fille de la famille, [Chloe](https://github.com/Kavekha/jdr/wiki/Chloe), est désormais servante à l'auberge de la Sirène à Deux Queues. C'est une situation qui déplait fortement à Namikigama.
+
+## Ses débuts
+C'est dans les rues de la Basse Ville que Namikigama a fait la rencontre du maitre gnome [Sindri Garrick](https://github.com/Kavekha/jdr/wiki/Sindri-Garrick), un moine de la Voie de l'Ombre, qui lui montra de l’intérêt et commença son entrainement.  
+Elle y fait aussi la rencontre du naïf Draky, qu'elle emmène dans une chasse au trésor et le début de ses aventures avec lui et Jethro.  
 
 ## Motivations
-Acquérir de l'or.
-
-## Histoire
-Ayant obtenu l'accès à la haute ville, Namikigama est parvenue à tromper une famille marchande. L'affaire a mal tournée et elle n'a su en tirer le gain qu'elle espérait. Quand à la famille concernée, elle en a payée le prix fort : le père a fini en prison et les autres jetés dans la basse-ville. La jeune fille de la famille, [Chloe](https://github.com/Kavekha/jdr/wiki/Chloe), est désormais servante à l'auberge de la Sirène à Deux Queues. C'est une situation qui déplait fortement à Namikigama.
+Retrouver son père.  
+Acquérir de l'or.  
 
 ## Affiliations
+- Les aventuriers.  
+- Son maitre [Sindri Garrick](https://github.com/Kavekha/jdr/wiki/Sindri-Garrick).
+- La guilde des voleurs de Pydemian menée par [Oriastr](https://github.com/Kavekha/jdr/wiki/Oriastr).  
 
 ## Pouvoirs
