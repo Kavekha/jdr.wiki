@@ -6,7 +6,7 @@
 | Race | Humain |
 | Historique | Criminel |
 | Classe | Roublard |
-| Niveau | 3 |
+| Niveau | 4 |
 | Campagne | Sous le regard des Abysses |
 | Apparition | [La traversée du retour](https://github.com/Kavekha/jdr/wiki/La-travers%C3%A9e-du-retour) |
 | Statut | Vivant |
