@@ -37,7 +37,7 @@ Alors qu'ils s'y rendent, le groupe entends la conversation de Isolde et de l'In
 
 ## Fuite par les tunnels.
 Dans les sous-sols du Palais qui les mèneraient au port, les aventuriers constatent une entrée dédiée aux fournitures. Un chariot vient d'entrer et est en train d'être déchargés. Jethro fait quelques signes de voleur pour voir si l'un des manœuvriers appartiennent à la guilde d'Oriastr, et le Nain à la tête du chariot se signale à lui. Après un bref échange, le Nain accepte d'aider le groupe à partir une fois les caisses déchargées.  
-Un brutal tremblement, provoqué par le combat entre le Grand Ver et le Kraken sans doute, manque de faire tomber Draky qui se retrouve nez à nez avec l'un des deux gnomes écuyers de l'homme en armure noire du Dragon à la Pomme. Le gnome panique à la vue du Drakeide, et Namikigama le soulève du sol avant qu'il ne parvienne à fuir. Le Nain leur fait signe de monter dans le chariot ce que le groupe fait prestemment en abandonnant le gnome sur place. Eimrich lance quelques pièces d'or pour créer la panique tandis que le chariot se jette dans le tunnel.  
+Un brutal tremblement, provoqué par le combat entre le Grand Ver et le Kraken sans doute, manque de faire tomber Draky qui se retrouve nez à nez avec l'un des deux gnomes écuyers de l'homme en armure noire du Dragon à la Pomme. Le gnome panique à la vue du Drakeide, et Namikigama le soulève du sol avant qu'il ne parvienne à fuir. Le Nain leur fait signe de monter dans le chariot ce que le groupe fait prestement en abandonnant le gnome sur place. Eimrich lance quelques pièces d'or pour créer la panique tandis que le chariot se jette dans le tunnel.  
 Alors que le chariot traverse le tunnel souterrain, Jethro offre les quelques biens trouvés dans le temple de l'Oeil en compensation des ennuis causés, ce que le Nain accepte.  
 
 ## Enfin en Haute Ville!
@@ -51,7 +51,15 @@ Les aventuriers vont se reposer. Demain, ils décideront ce qu'ils feront. La Ba
 - 420 xp (Session 1. Passage au Niveau 4).
 
 # Conséquences
+- Le mage rouquin au tatouage de kraken a survécu à la confrontation, mais semble s'être mis dans de mauvais draps avec la garde.  
+- Namikigama a partagé avec Jethro la vision reçue lorsqu'elle a touché le Disque Flottant, qui s'avère semble-t-il être une clé magique.   
+- Draky a été pris de frayeur et de tristesse à la vue de l'Homme en armure Noire au symbole de Dragon mangeant une pomme. C'est un agent du Roi Sorcier, venu pour récupérer les prisonniers Drakeides. Se pourrait-il que Mitsuha soit là, dans les geoles?  
+- Namikigama a été confrontée au souvenir de Hessorn emprisonné et la pauvre Chloé abandonnée. La jeune fille se trouve en Haute Ville, pour quelle raison?  
+- Isolde et l'Interlocuteur semblent en conflit autour d'une cérémonie en l'honneur d'Alidane et la disparition du Prince Marchand.  
+- L'un des gnomes écuyers de l'agent du Roi Sorcier a repéré Draky en allant dans les cuisines. Ils savent désormais la présence du Drakeide, ce qui pourrait provoquer quelques tensions politiques.  
+- Jethro a rencontré un Nain de sa guilde, qui lui a rendu une faveur. Bien qu'il ait été payé en dédommagement, le groupe lui a probablement fait perdre ses entrées dans le Palais.  
+- L'expedition d'Eimrich est enfin finie officiellement, et le groupe est payé au delà de ce qui était prévu.  
+- Le groupe n'a pas de nouvelles de Jagger et Shizumi.  
+- Le combat entre le Grand Ver et le Kraken commence à se répercuter sur la ville. On entends toujours les tambours!
 
-# Notes
-
-## 
+ 
