@@ -15,7 +15,7 @@
 | Statut | Active |
 
 ## Origine & Histoire
-Une Créature-Dieu appelée par [Pyralian](https://github.com/Kavekha/jdr/wiki/Venerable) contre la horde du [Dévoreur](https://github.com/Kavekha/jdr/wiki/D%C3%A9voreur), et dont l'influence a grandit avec la ville.  
+Une Créature-Dieu appelée par [Pyralan](https://github.com/Kavekha/jdr/wiki/Venerable) contre la horde du [Dévoreur](https://github.com/Kavekha/jdr/wiki/D%C3%A9voreur), et dont l'influence a grandit avec la ville.  
 
 ## Première rencontre
 Les aventuriers ont découverts ce culte sous la cité de Pydemian, menés par des hommes-poissons, et collaborant pleinement avec le prince marchand [Flavian de Pydemian](https://github.com/Kavekha/jdr/wiki/Flavian-de-Pydemian).  
