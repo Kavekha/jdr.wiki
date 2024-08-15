@@ -18,7 +18,7 @@
 
 ## Historique
 
-## Premières rencontre
+## Première rencontre
 Lors de leur fuite du Palais, Jethro arrive à prendre contact avec un membre de la guilde des voleurs présent sur place: infiltré en tant que fournisseur de denrées via le tunnel liant le Palais à la Haute Ville, il cache les aventuriers dans son chariot pour les faire sortir.  
 La fuite s'est plutot mal passé quand Draky s'est fait remarqué par l'un des gnomes écuyers de l'agent du Roi Sorcier: il est probable qu'il ait perdu son affaire dans l'histoire.  
 Le groupe l'a dédommagé avec des biens d'une valeur de 50 pièces d'or, ainsi qu'une douzaine de pieces d'or.  
