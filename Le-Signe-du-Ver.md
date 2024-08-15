@@ -10,7 +10,7 @@
 | Chapitre | 5 |
 
 # Contexte
-L’expédition dans la Première Cité de Pydemian a pris une mauvaise tournure: le Grand Ver s'attaque au Kraken, provoquant l'effondrement de la voute de la grotte. Les aventuriers fuient par le Portail magique qui servait au Vénérable à communiquer avec son interlocuteur, et se retrouvent dans un sanctuaire qu'ils supposent être au coeur de la Haute Ville de Pydemian.
+L’expédition dans la Première Cité de Pydemian a pris une mauvaise tournure: le Grand Ver s'attaque au Kraken, provoquant l'effondrement de la voute de la grotte. Les aventuriers fuient par le Portail magique qui servait au [Venerable](https://github.com/Kavekha/jdr/wiki/Venerable) à communiquer avec son interlocuteur, et se retrouvent dans un sanctuaire qu'ils supposent être au coeur de la Haute Ville de Pydemian.
 
 # Sortir du Palais ! (Session 1)
 
@@ -28,7 +28,7 @@ A coté de cette cour en travaux se trouve un camp de tentes où se reposent des
 
 ## Un peu trop proche de nos ennemis.
 Dans le couloir du palais, les aventuriers croisent une servante en train de nettoyer le sol. D'abord agacée par les saletés que les aventuriers laissent, la servante réagit à la présence de [Draky](https://github.com/Kavekha/jdr/wiki/Draky). [Jethro](https://github.com/Kavekha/jdr/wiki/Jethro) et [Namikigama](https://github.com/Kavekha/jdr/wiki/Namikigama) l'intimident en lui faisant croire qu'ils sont en mission et que tout cela est normal: il est impératif qu'elle garde le secret. En larmes, celle-ci promets de ne rien dire.  
-Le couloir conduit les aventuriers à un jardin où se trouve la sortie du palais sous bonne garde. Au centre du jardin, une statue de Pyralan le Fondateur, entouré de bourgeois en prière. Étonnamment discrets, les aventuriers voient sans se repérer deux groupes de personnes intriguant:  
+Le couloir conduit les aventuriers à un jardin où se trouve la sortie du palais sous bonne garde. Au centre du jardin, une statue de [Pyralan](https://github.com/Kavekha/jdr/wiki/Venerable) le Fondateur, entouré de bourgeois en prière. Étonnamment discrets, les aventuriers voient sans se repérer deux groupes de personnes intriguant:  
 D'abord un homme en armure noire avec une tunique verte portant le symbole d'un dragon mangeant une pomme. Bien qu'aucun n'identifie le blason, [Draky](https://github.com/Kavekha/jdr/wiki/Draky) est pris de frayeur, de tristesse et d'un besoin de retrouver la protection de son amie Mitsuha. L'homme en armure est accompagné de deux gnomes écuyers portant son énorme épée à deux mains.  
 Plus loin dans le jardin, Isolde dans son armure d'argent est en discussion avec l'interlocuteur du vénérable que [Jethro](https://github.com/Kavekha/jdr/wiki/Jethro) soupçonne être le successeur du Prince Marchand. Cela ressemble à une dispute, mais ils n'en savent pas plus.
 
@@ -44,7 +44,7 @@ Alors que le chariot traverse le tunnel souterrain, [Jethro](https://github.com/
 ## Enfin en Haute Ville!
 Le groupe sort enfin du tunnel : les voila dans la Haute Ville. [Namikigama](https://github.com/Kavekha/jdr/wiki/Namikigama) reconnait l'endroit, c'est le quartier des artisans où vivait la famille d'Hessorn qu'elle a arnaqué. Elle apperçoit Chloé devant son ancienne maison en train de pleurer mais l'humaine ne les voit pas. Le groupe remercie le Nain et poursuit à pied en direction de la maison de l'ambassadeur nain Iggriston de Brisewyrm.  
 Soudainement, une vibration violente provoque l'effondrement du sol un peu plus loin: un bâtiment entier disparait provoquant un énorme nuage de poussière. Le combat entre le Grand Ver et le Kraken semble se poursuivre, et le son des tambours s’entend toujours.  
-A la maison de l'ambassadeur, la porte leur est ouverte par une Naine qui les fait entrer précipitemment. Le groupe découvre que les bagages sont en train d'être fait. Iggriston félicite le groupe pour son expédition, et [Eimrich](https://github.com/Kavekha/jdr/wiki/Eimrich) paie le groupe avec un supplement comme convenu. Il donne aussi à [Jethro](https://github.com/Kavekha/jdr/wiki/Jethro) la broche ramassée par [Draky](https://github.com/Kavekha/jdr/wiki/Draky) sur le corps du Vénérable.  
+A la maison de l'ambassadeur, la porte leur est ouverte par une Naine qui les fait entrer précipitemment. Le groupe découvre que les bagages sont en train d'être fait. Iggriston félicite le groupe pour son expédition, et [Eimrich](https://github.com/Kavekha/jdr/wiki/Eimrich) paie le groupe avec un supplement comme convenu. Il donne aussi à [Jethro](https://github.com/Kavekha/jdr/wiki/Jethro) la broche ramassée par [Draky](https://github.com/Kavekha/jdr/wiki/Draky) sur le corps du [Venerable](https://github.com/Kavekha/jdr/wiki/Venerable).  
 Les aventuriers vont se reposer. Demain, ils décideront ce qu'ils feront. La Basse Ville reste hors d'atteinte pour ce soir.  
 
 # Récompenses
@@ -53,6 +53,7 @@ Les aventuriers vont se reposer. Demain, ils décideront ce qu'ils feront. La Ba
 
 # Conséquences
 - Le [mage rouquin au tatouage de kraken](https://github.com/Kavekha/jdr/wiki/Morelm) a survécu à la confrontation, mais semble s'être mis dans de mauvais draps avec la garde.  
+- Le Culte de l'[Oeil des abysses](https://github.com/Kavekha/jdr/wiki/Oeil-des-abysses) a désormais la confirmation de la destruction du [Venerable](https://github.com/Kavekha/jdr/wiki/Venerable) par les aventuriers!  
 - [Namikigama](https://github.com/Kavekha/jdr/wiki/Namikigama) a partagé avec [Jethro](https://github.com/Kavekha/jdr/wiki/Jethro) la vision reçue lorsqu'elle a touché le Disque Flottant, qui s'avère semble-t-il être une clé magique.   
 - [Draky](https://github.com/Kavekha/jdr/wiki/Draky) a été pris de frayeur et de tristesse à la vue de l'Homme en armure Noire au symbole de Dragon mangeant une pomme. C'est un agent du Roi Sorcier, venu pour récupérer les prisonniers Drakeides. Se pourrait-il que Mitsuha soit là, dans les geoles?  
 - [Namikigama](https://github.com/Kavekha/jdr/wiki/Namikigama) a été confrontée au souvenir de Hessorn emprisonné et la pauvre Chloé abandonnée. La jeune fille se trouve en Haute Ville, pour quelle raison?  
@@ -60,7 +61,7 @@ Les aventuriers vont se reposer. Demain, ils décideront ce qu'ils feront. La Ba
 - L'un des gnomes écuyers de l'agent du Roi Sorcier a repéré Draky en allant dans les cuisines. Ils savent désormais la présence du Drakeide, ce qui pourrait provoquer quelques tensions politiques.  
 - [Jethro](https://github.com/Kavekha/jdr/wiki/Jethro) a rencontré un Nain de sa guilde, qui lui a rendu une faveur. Bien qu'il ait été payé en dédommagement, le groupe lui a probablement fait perdre ses entrées dans le Palais.  
 - L'expedition d'[Eimrich](https://github.com/Kavekha/jdr/wiki/Eimrich) est enfin finie officiellement, et le groupe est payé au delà de ce qui était prévu.  
-- Le groupe n'a pas de nouvelles de Jagger et Shizumi.  
+- Le groupe n'a pas de nouvelles de Jager et Shizumi.  
 - Le combat entre le Grand Ver et le Kraken commence à se répercuter sur la ville. On entends toujours les tambours!
 
  
