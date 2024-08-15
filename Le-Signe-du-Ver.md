@@ -62,7 +62,7 @@ Les aventuriers vont se reposer. Demain, ils décideront ce qu'ils feront. La Ba
 - L'un des gnomes écuyers de l'[agent du Roi Sorcier](https://github.com/Kavekha/jdr/wiki/Carrel-Heyder) a repéré Draky en allant dans les cuisines. Ils savent désormais la présence du Drakeide, ce qui pourrait provoquer quelques tensions politiques.  
 - [Jethro](https://github.com/Kavekha/jdr/wiki/Jethro) a rencontré un [Nain de sa guilde](https://github.com/Kavekha/jdr/wiki/Helgarg-Mudbrand), qui lui a rendu une faveur. Bien qu'il ait été payé en dédommagement, le groupe lui a probablement fait perdre ses entrées dans le Palais.  
 - L’expédition d'[Eimrich](https://github.com/Kavekha/jdr/wiki/Eimrich) est enfin finie officiellement, et le groupe est payé au delà de ce qui était prévu.  
-- Le groupe n'a pas de nouvelles de Jager et Shizumi.  
+- Le groupe n'a pas de nouvelles de [Jager](https://github.com/Kavekha/jdr/wiki/Jager) et [Shizumi](https://github.com/Kavekha/jdr/wiki/Shizumi).  
 - Le combat entre le Grand Ver et le Kraken commence à se répercuter sur la ville. On entends toujours les tambours!
 
  
