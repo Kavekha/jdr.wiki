@@ -7,7 +7,7 @@
 | Historique | Charlatanne |
 | Origine | Inconnue |
 | Classe | Moine |
-| Niveau | 3 |
+| Niveau | 4 |
 | Campagne | Sous le regard des Abysses |
 | Apparition | [Les ruines de la vieille tour](https://github.com/Kavekha/jdr/wiki/Les-ruines-de-la-vieille-tour) |
 | Statut | Vivante |
