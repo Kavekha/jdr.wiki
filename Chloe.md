@@ -13,6 +13,7 @@
 | Campagne | Sous le regard des Abysses |
 | Première mention | [De l'Abime il vous regarde](https://github.com/Kavekha/jdr/wiki/De-l'Abime-il-vous-regarde) |
 | Première rencontre | [De l'Abime il vous regarde](https://github.com/Kavekha/jdr/wiki/De-l'Abime-il-vous-regarde) |
+| Dernière rencontre | [Le Signe du Ver](https://github.com/Kavekha/jdr/wiki/Le-Signe-du-Ver) |
 | Statut | Vivante |
 | Parents | Hessorn, captif à la Haute Prison |
 
@@ -23,7 +24,7 @@ Née dans la Haute Ville, sa famille a été ruinée par [Namikigama](https://gi
 
 ## Premières rencontres
 Chloé est rencontrée rapidement à l'auberge de la Sirène à deux Queues.  
-Lorsque les aventuriers fuient le Palais après leur expédition dans la Première cité de Pydemian, Namikigama l'apperçoit pleurer devant leur ancienne maison. Que faisait-elle là?
+Lorsque les aventuriers fuient le Palais après leur expédition dans la Première cité de Pydemian, [Namikigama](https://github.com/Kavekha/jdr/wiki/Namikigama) l'apperçoit pleurer devant leur ancienne maison. Que faisait-elle là?
 
 ## Hessorn en prison
 Son père Hessorn est dans la Prison de la Haute Ville, comme tous les autres prisonniers politiques de la cité.  
