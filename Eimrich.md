@@ -23,7 +23,10 @@ Il porte une barbe pleine de perles qui tintent à chaque mouvement. De petites 
 Les aventuriers sont mis en contact avec Eimrich pour explorer les grottes sous la ville à la demande de [Jeffrey](https://github.com/Kavekha/jdr/wiki/Jeffrey).  
 
 ## L’Expédition de la Première Cité de Pydemian.
-_(Suite à cette aventure, Eimrich est devenu guerrier niveau 3 Champion)_
+_(Suite à cette aventure, Eimrich est devenu guerrier niveau 3 Champion)_  
+Avec le soutien de Iggriston et BriseWyrm, Eimrich s'est lancé dans une expedition pour découvrir l'histoire du héros Devonroar et son combat contre le Devoreur à Pydemian.  
+Cette expedition, soutenue par Oriastr et menée par les aventuriers, a conduit à la découverte de la soumission de Pyralan et la future artisocratie de Pydemian à l'Oeil des Abysses en échange de son soutien contre le Devoreur et le chatiment de Devonroar qui s'est opposé à ce pacte.  
+Elle s'est surtout conclu par un affrontement avec un Pyralan mort-vivant maintenu par l'Oeil des Abysses et toujours en charge du culte à Pydemian, et surtout sa destruction.  
 
 
 ## Influence
