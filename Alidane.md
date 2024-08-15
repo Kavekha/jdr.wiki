@@ -1,4 +1,4 @@
-# Palidane (Divinité)
+# Alidane (Divinité)
 
 |  |  |
 |---|---|
