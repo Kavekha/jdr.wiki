@@ -18,6 +18,8 @@
 | Parents | Hessorn, captif à la Haute Prison |
 
 ## Apparence
+Environ 16 ans, elle est plutôt maigre. Elle a une longue queue de cheval blonde, le visage fin. Un petit foulard rouge et blanc recouvre sa tête.   
+A l'auberge, elle porte un tablier sur sa robe marron.  
 
 ## Historique
 Née dans la Haute Ville, sa famille a été ruinée par [Namikigama](https://github.com/Kavekha/jdr/wiki/Namikigama) dans une arnaque qui mit son père Hessorn sous les verrous. Elle travaille désormais à l'auberge de la Sirène à deux Queues.  
