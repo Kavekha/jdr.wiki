@@ -18,7 +18,7 @@
 
 ## Historique
 
-## Premières rencontre
+## Première rencontre
 En Ambassade à Pydemian, Iggriston ouvre les portes de sa maison aux aventuriers après leur [fuite du Palais(https://github.com/Kavekha/jdr/wiki/Le-Signe-du-Ver).  
  
 
