@@ -3,7 +3,7 @@
 |  |  |
 |---|---|
 | Veritable nom | Pyralan |
-| Race | Humain |
+| Race | Humain Mort vivant |
 | Classe | Necrophage (Ancien Guerrier) |
 | Niveau | FP 3 |
 | Région | Pydemian |
