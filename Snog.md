@@ -4,7 +4,7 @@
 |---|---|
 | Surnoms | Le deserteur |
 | Race | Gobelin |
-| Classe | Guerrier |
+| Classe | Barde |
 | Niveau | 1 |
 | Région | Pydemian |
 | Titre | Aucun |
