@@ -1,4 +1,4 @@
-La Compagnie des Maladroits est composé d'aventuriers de niveau 3.
+La Compagnie des Maladroits est composée d'aventuriers de niveau 3.
 
 # Membres réguliers
 **Barbara**, _Drakeide barbare_.  
