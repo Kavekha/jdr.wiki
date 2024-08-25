@@ -1,5 +1,3 @@
-## Sous le regard des Abysses
-
 ### Cycle 1 : Le Ver dans la Cité / Le Siège de Pydemian.
 Avec: [Draky](https://github.com/Kavekha/jdr/wiki/Draky), [Namikigama](https://github.com/Kavekha/jdr/wiki/Namikigama), [Jethro](https://github.com/Kavekha/jdr/wiki/Jethro), [Jager](https://github.com/Kavekha/jdr/wiki/Jager), [Shizumi](https://github.com/Kavekha/jdr/wiki/Shizumi).
 - [Les Ruines de la Vieille Tour](https://github.com/Kavekha/jdr/wiki/Les-ruines-de-la-vieille-tour)
