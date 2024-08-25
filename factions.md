@@ -1,6 +1,6 @@
 ✝ mort  
-? Non-rencontré
-x Captif / disparu
+? Non-rencontré  
+x Captif / disparu  
 
 
 # Clan Flekraken
