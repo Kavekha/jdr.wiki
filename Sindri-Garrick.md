@@ -4,9 +4,9 @@
 |---|---|
 | Race | Gnome |
 | Classe | Moine |
-| Niveau | 6 |
+| Niveau | 10 |
 | Région | Pydemian |
-| Titre | Aucune |
+| Titre | Le Moine Vagabond |
 | Affiliation(s) | Monastère des Ombres |
 | Ancienne(s) affiliation(s) | Inconnue |
 | Campagne | Sous le regard des Abysses |
