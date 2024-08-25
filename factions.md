@@ -5,8 +5,8 @@ x Captif / disparu
 
 # Clan Flekraken
 - ✝ [Devonroar](https://github.com/Kavekha/jdr/wiki/Devonroar)  
-- [Eimrich](https://github.com/Kavekha/jdr/wiki/Eimrich)
 - [Iggriston](https://github.com/Kavekha/jdr/wiki/Iggriston)
+- [Eimrich](https://github.com/Kavekha/jdr/wiki/Eimrich)
 - [Oriastr](https://github.com/Kavekha/jdr/wiki/Oriastr)
 
 # Roi Sorcier
@@ -17,18 +17,22 @@ x Captif / disparu
 - [Draky](https://github.com/Kavekha/jdr/wiki/Draky)
 
 # Cité de Pydemian
-- x [Flavian de Pydemian](https://github.com/Kavekha/jdr/wiki/Flavian-de-Pydemian)  
+## Conseil
 - [Cedoric Jangar](https://github.com/Kavekha/jdr/wiki/Cedoric-Jangar)
-- [Chloe](https://github.com/Kavekha/jdr/wiki/Chloe) 
-- [Draky](https://github.com/Kavekha/jdr/wiki/Draky)
 - [Isolde](https://github.com/Kavekha/jdr/wiki/Isolde)
-- [Jager](https://github.com/Kavekha/jdr/wiki/Jager)
-- [Jeffrey](https://github.com/Kavekha/jdr/wiki/Jeffrey)
-- [Jethro](https://github.com/Kavekha/jdr/wiki/Jethro)
+## Notables
+- x [Flavian de Pydemian](https://github.com/Kavekha/jdr/wiki/Flavian-de-Pydemian)  
 - [Morelm](https://github.com/Kavekha/jdr/wiki/Morelm)
-- [Namikigama](https://github.com/Kavekha/jdr/wiki/Namikigama)
+## Personnalités
+- [Jager](https://github.com/Kavekha/jdr/wiki/Jager)
 - [Oriastr](https://github.com/Kavekha/jdr/wiki/Oriastr)
 - [Sindri Garrick](https://github.com/Kavekha/jdr/wiki/Sindri-Garrick)
+- [Jeffrey](https://github.com/Kavekha/jdr/wiki/Jeffrey)
+## Habitants
+- [Chloe](https://github.com/Kavekha/jdr/wiki/Chloe) 
+- [Draky](https://github.com/Kavekha/jdr/wiki/Draky)
+- [Jethro](https://github.com/Kavekha/jdr/wiki/Jethro)
+- [Namikigama](https://github.com/Kavekha/jdr/wiki/Namikigama)
 
 # Culte de l'Oeil des Abysses
 - [Oeil des abysses](https://github.com/Kavekha/jdr/wiki/Oeil-des-abysses)
@@ -38,10 +42,12 @@ x Captif / disparu
 - x [Flavian de Pydemian](https://github.com/Kavekha/jdr/wiki/Flavian-de-Pydemian) 
 - [Morelm](https://github.com/Kavekha/jdr/wiki/Morelm)  
 
-# Armées du Devoreur
+# Armées du Dévoreur
 - [Dévoreur](https://github.com/Kavekha/jdr/wiki/D%C3%A9voreur)
+## Elus
 - [Vashnu](https://github.com/Kavekha/jdr/wiki/Vashnu)
 - [Vaarl](https://github.com/Kavekha/jdr/wiki/Vaarl)
+## Armée
 - [Snog](https://github.com/Kavekha/jdr/wiki/Snog)
 
 # Académie du Savoir
@@ -59,10 +65,12 @@ x Captif / disparu
 - [Shizumi](https://github.com/Kavekha/jdr/wiki/Shizumi)
 
 # Guilde des Voleurs (Pydemian)
-- [Helgarg Mudbrand](https://github.com/Kavekha/jdr/wiki/Helgarg-Mudbrand)
-- [Jeffrey](https://github.com/Kavekha/jdr/wiki/Jeffrey)
-- [Jethro](https://github.com/Kavekha/jdr/wiki/Jethro)
+## Têtes
 - [Oriastr](https://github.com/Kavekha/jdr/wiki/Oriastr)
+- [Jeffrey](https://github.com/Kavekha/jdr/wiki/Jeffrey)
+## Bras
+- [Helgarg Mudbrand](https://github.com/Kavekha/jdr/wiki/Helgarg-Mudbrand)
+- [Jethro](https://github.com/Kavekha/jdr/wiki/Jethro)
 
 # Chasseurs d'Ecume de Pallagorn 
 - [Pallagorn](https://github.com/Kavekha/jdr/wiki/Pallagorn)
