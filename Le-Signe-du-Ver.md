@@ -8,6 +8,8 @@
 | Lieu | Pydemian (Palais) |
 | Campagne | Sous le regard des Abysses |
 | Chapitre | 5 |
+| Suivant | |
+| Précédent | [Les Choses d'En dessous](https://github.com/Kavekha/jdr/wiki/Les-Choses-d'en-dessous) |
 
 # Contexte
 L’expédition dans la Première Cité de Pydemian a pris une mauvaise tournure: le Grand Ver s'attaque au Kraken, provoquant l'effondrement de la voute de la grotte. Les aventuriers fuient par le Portail magique qui servait au [Venerable](https://github.com/Kavekha/jdr/wiki/Venerable) à communiquer avec son interlocuteur, et se retrouvent dans un sanctuaire qu'ils supposent être au coeur de la Haute Ville de Pydemian.
