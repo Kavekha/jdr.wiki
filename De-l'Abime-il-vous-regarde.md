@@ -8,6 +8,8 @@
 | Lieu | Cité de Pydemian |
 | Campagne | Sous le regard des Abysses |
 | Chapitre | 3 |
+| Suivant | [Les Choses d'En dessous](https://github.com/Kavekha/jdr/wiki/Les-Choses-d'en-dessous) |
+| Précédent | [De l'Abime il vous regarde](https://github.com/Kavekha/jdr/wiki/De-l'Abime-il-vous-regarde) |
 
 ## Contexte
 La cité de Pydemian est assiégée par les armées de [Vashnu](https://github.com/Kavekha/jdr/wiki/Vashnu), au nom du Dévoreur. La défense est assurée par [Isolde](https://github.com/Kavekha/jdr/wiki/Isolde), chevalière de [Palidane](https://github.com/Kavekha/jdr/wiki/Palidane), pour le compte du Prince-Marchand [Flavian de Pydemian](https://github.com/Kavekha/jdr/wiki/Flavian-de-Pydemian).  
