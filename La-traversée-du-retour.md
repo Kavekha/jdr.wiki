@@ -7,6 +7,8 @@
 | Lieu | Region de Pydemian |
 | Campagne | Sous le regard des Abysses |
 | Chapitre | 2 |
+| Suivant | [De l'Abime il vous regarde](https://github.com/Kavekha/jdr/wiki/De-l'Abime-il-vous-regarde) |
+| Précédent |[Les Ruines de la Vieille Tour](https://github.com/Kavekha/jdr/wiki/Les-ruines-de-la-vieille-tour) | 
 
 ## Contexte
 Le voyage de retour vers Pydemian ne sera pas aussi simple que prévu: les armées du Seigneur Troll [Vashnu](https://github.com/Kavekha/jdr/wiki/Vashnu) sont en route vers la cité!
