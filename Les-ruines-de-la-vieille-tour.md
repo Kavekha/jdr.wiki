@@ -6,6 +6,7 @@
 | Lieu | Region de Pydemian |
 | Campagne | Sous le regard des Abysses |
 | Chapitre | 1 |
+| Suivant | [La traversée du retour](https://github.com/Kavekha/jdr/wiki/La-travers%C3%A9e-du-retour) |
 
 ## Contexte
 Alors que deux aventuriers partent à la recherche d'un soit-disant trésor dans les ruines d'une vieille tour dans un bois éloigné de la ville, le Seigneur-Troll [Vashnu](https://github.com/Kavekha/jdr/wiki/Vashnu) lance l'attaque contre la cité de Pydemian.  
