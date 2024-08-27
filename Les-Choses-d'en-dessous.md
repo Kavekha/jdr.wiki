@@ -9,6 +9,8 @@
 | Lieu | Première Cité de Pydemian |
 | Campagne | Sous le regard des Abysses |
 | Chapitre | 4 |
+| Suivant | [Le Signe du Ver](https://github.com/Kavekha/jdr/wiki/Le-Signe-du-Ver) |
+| Précédent | [De l'Abime il vous regarde](https://github.com/Kavekha/jdr/wiki/De-l'Abime-il-vous-regarde) |
 
 ## Contexte
 Les nappes de brouillard ont cessés depuis que le prêtre de l'[Oeil des Abysses](https://github.com/Kavekha/jdr/wiki/oeil-des-abysses) a été tué. La cité de Pydemian peut de nouveau être approvisionnée.  
