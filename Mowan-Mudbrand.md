@@ -9,7 +9,7 @@
 | Titre | Aucune |
 | Affiliation(s) | Guilde des Voleurs (Pydemian) |
 | Campagne | Sous le regard des Abysses |
-| Première mention | Nom inconnu. |
+| Première mention | [Le Signe du Ver](https://github.com/Kavekha/jdr/wiki/Le-Signe-du-Ver) |
 | Première rencontre | [Le Signe du Ver](https://github.com/Kavekha/jdr/wiki/Le-Signe-du-Ver)  |
 | Dernière rencontre | [Le Signe du Ver](https://github.com/Kavekha/jdr/wiki/Le-Signe-du-Ver) |
 | Statut | Vivant |
