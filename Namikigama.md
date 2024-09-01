@@ -13,7 +13,7 @@
 | Statut | Vivante |
 
 ## Origines
-Jeune Tieffelin de 13 ans, Namikigama a vécu son enfance avec sa mère sans rien connaitre de son père.   
+Jeune Tieffelin de 13 ans, Namikigama a vécu son enfance avec sa mère Fang sans rien connaitre de son père Lee.   
 A 7 ans, elle a décidé de partir à sa recherche. S'adonnant à quelques arnaques, elle a obtenu l'argent nécessaire pour acheter une ânesse à laquelle elle a donné le nom de sa mère.  
 Voyageant de ville en ville, elle s'est faites attaquée par une araignée géante. Elle n'a dû sa survie qu'à l'intervention d'un groupe de paysans armés et révoltés contre le pouvoir en place à Pydemian, où elle décida de s'installer quelque temps.   
 Ayant obtenu l'accès à la haute ville grâce à une fausse identité, Namikigama est parvenue à tromper une famille marchande. L'affaire a mal tournée et elle n'a su en tirer le gain qu'elle espérait. Quand à la famille concernée, elle en a payée le prix fort : le père Hessorn a fini en prison et les autres jetés dans la basse-ville. La jeune fille de la famille, [Chloe](https://github.com/Kavekha/jdr/wiki/Chloe), est désormais servante à l'auberge de la Sirène à Deux Queues. C'est une situation qui déplait fortement à Namikigama.
