@@ -8,7 +8,7 @@
 | Historique | Enfant des rues |
 | Région | Pydemian |
 | Affiliation | Soeur de [Draky](https://github.com/Kavekha/jdr/wiki/Draky) |
-| Campagne | Sous le regard des Abysses |
+| Campagne | [Sous le regard des Abysses](https://github.com/Kavekha/jdr/wiki/sous-le-regard-des-abysses) |
 | Première mention | [Les ruines de la vieille tour](https://github.com/Kavekha/jdr/wiki/Les-ruines-de-la-vieille-tour) |
 | Première rencontre | [Le Signe du Ver](https://github.com/Kavekha/jdr/wiki/Le-Signe-du-Ver) |
 | Dernière rencontre | [Le Signe du Ver](https://github.com/Kavekha/jdr/wiki/Le-Signe-du-Ver) |
