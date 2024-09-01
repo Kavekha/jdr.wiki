@@ -13,7 +13,7 @@ x Captif / disparu
 - ? [Orryn Pilwiken](https://github.com/Kavekha/jdr/wiki/Orryn-Pilwiken)
 - [Carrel Heyder](https://github.com/Kavekha/jdr/wiki/Carrel-Heyder) 
 - [Kaz et Kin](https://github.com/Kavekha/jdr/wiki/Kaz-et-Kin)
-- x [Mitsuha](https://github.com/Kavekha/jdr/wiki/Mitsuha)
+- [Mitsuha](https://github.com/Kavekha/jdr/wiki/Mitsuha)
 - [Draky](https://github.com/Kavekha/jdr/wiki/Draky)
 
 ## Cité de Pydemian
@@ -33,6 +33,7 @@ x Captif / disparu
   - [Draky](https://github.com/Kavekha/jdr/wiki/Draky)
   - [Jethro](https://github.com/Kavekha/jdr/wiki/Jethro)
   - [Namikigama](https://github.com/Kavekha/jdr/wiki/Namikigama)
+  - [Mowan Mudbrand](https://github.com/Kavekha/jdr/wiki/Mowan-Mudbrand)
 
 ## Culte de l'Oeil des Abysses
 - [Oeil des abysses](https://github.com/Kavekha/jdr/wiki/Oeil-des-abysses)
@@ -69,7 +70,7 @@ x Captif / disparu
   - [Oriastr](https://github.com/Kavekha/jdr/wiki/Oriastr)
   - [Jeffrey](https://github.com/Kavekha/jdr/wiki/Jeffrey)
 + Bras
-  - [Helgarg Mudbrand](https://github.com/Kavekha/jdr/wiki/Helgarg-Mudbrand)
+  - [Mowan Mudbrand](https://github.com/Kavekha/jdr/wiki/Mowan-Mudbrand)
   - [Jethro](https://github.com/Kavekha/jdr/wiki/Jethro)
 
 ## Chasseurs d'Ecume de Pallagorn 
