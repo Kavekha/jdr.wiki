@@ -2,9 +2,9 @@
 
 |||
 |---|---|
-| Date | 15 Aout 2024 (Session 1) |
+| Date | 15 Aout 2024 (Session 1) <br> 1 Septembre 2024 (Session 2) |
 | Joueurs | [Namikigama](https://github.com/Kavekha/jdr/wiki/Namikigama), moine lvl 3-4.<br>[Draky](https://github.com/Kavekha/jdr/wiki/Draky), druide lvl 3-4.<br>[Jethro](https://github.com/Kavekha/jdr/wiki/Jethro), roublard lvl 3-4. |
-| Compagnons | [Eimrich](https://github.com/Kavekha/jdr/wiki/Eimrich) |
+| Compagnons | [Eimrich](https://github.com/Kavekha/jdr/wiki/Eimrich) (Session 1) |
 | Lieu | Pydemian (Palais) |
 | Campagne | Sous le regard des Abysses |
 | Chapitre | 5 |
@@ -50,9 +50,43 @@ Soudainement, une vibration violente provoque l'effondrement du sol un peu plus 
 A la maison de l'ambassadeur, la porte leur est ouverte par une Naine qui les fait entrer précipitamment. Le groupe découvre que les bagages sont en train d'être fait. [Iggriston](https://github.com/Kavekha/jdr/wiki/Iggriston) félicite le groupe pour son expédition, et [Eimrich](https://github.com/Kavekha/jdr/wiki/Eimrich) paie le groupe avec un supplement comme convenu. Il donne aussi à [Jethro](https://github.com/Kavekha/jdr/wiki/Jethro) la broche ramassée par [Draky](https://github.com/Kavekha/jdr/wiki/Draky) sur le corps du [Venerable](https://github.com/Kavekha/jdr/wiki/Venerable).  
 Les aventuriers vont se reposer. Demain, ils décideront ce qu'ils feront. La Basse Ville reste hors d'atteinte pour ce soir.  
 
-# Récompenses
+# Libérer les Drakeides! (Session 2)
+
+## Cauchemars
+Alors qu'ils prennent un repos bien mérité, nos aventuriers sont pris de cauchemars.  
+Pour [Draky](https://github.com/Kavekha/jdr/wiki/Draky), il est dans un liquide vert. A travers une vitre, il distingue le visage sinistre d'un homme aux cheveux noirs filandreux et les yeux gris, dans une armure noire. Un autre visage, plein de cicatrices et semblant fait de plein de peaux différentes, parle avec lui. Derrière, un cylindre de grande taille contenant le même liquide. Une forme drakeide, gigantesque. [Mitsuha](https://github.com/Kavekha/jdr/wiki/Mitsuha) peut-être? Soudain cette forme brise la vitre du cylindre et fonce sur celle de [Draky](https://github.com/Kavekha/jdr/wiki/Draky), l'explosant et provoquant son réveil.  
+Pour [Namikigama](https://github.com/Kavekha/jdr/wiki/Namikigama), elle est au sommet d'une vague au dessus de l'archipel, et chute vers l'Oeil des Abysses. Dans l’œil du monstre, une autre forme féminine et sombre fonce: soudain des tatouages rouges flamboyants apparaissent sur son corps et frappe à toute puissance. Elle se réveille à son tour.  
+Pour [Jethro](https://github.com/Kavekha/jdr/wiki/Jethro), il est sur un bâtiment contemplant le Palais. Soudainement il explose sous l'apparition d'une tête de poulpe au visage humanoïde, et ses tentacules tiennent à leur bout, comme des marionnettes, le Prince de Pydemian et son remplaçant, et de nombreux autres visages de ses connaissances. Il se réveille.  
+Les aventuriers partagent leurs rêves, sauf [Draky](https://github.com/Kavekha/jdr/wiki/Draky) préférant le garder secret.  
+Tambours et vibrations persistent dans la ville.  
+
+## Nains & séparations.
+- Echange avec Mesveri sur la situation.  
+- Contact Mowan.  
+- Séparation.  
+
+## Haute Ville en panique.
+- Bourgeois sous protection  
+- Rencontre avec Mowan, plan du monte-charge, déguisement de Draky, lettre à Oriastr.  
+- Depart et maison de gnolls.  
+- Vue de la Prison / Palais / muraille, bateaux.  
+- Décision de liberer les Drakeides.
+
+## Dans la nuit
+- Récupération de barques.
+- Le bateau de Carrel
+- DemiOrc et Halfelin déposent Drakeides.
+- Plan d'infiltration: zone silencieuse, assommage, crochetage. 
+- C'est Mitsuha!
+- Depart précipité: répéré par Carrel et flèches!
+- Agitations 
+
+
+# Récompenses & trésors
 - Une broche magique, donnée par [Eimrich](https://github.com/Kavekha/jdr/wiki/Eimrich) à [Jethro](https://github.com/Kavekha/jdr/wiki/Jethro). Ses effets sont inconnus pour le moment.
 - 420 xp (Session 1. Passage au Niveau 4).
+- 540 xp (Session 2)
+- Potions d'escalade et de guérison majeure. 
 
 # Conséquences
 - Le [mage rouquin au tatouage de kraken](https://github.com/Kavekha/jdr/wiki/Morelm) a survécu à la confrontation, mais semble s'être mis dans de mauvais draps avec la garde.  
@@ -62,9 +96,12 @@ Les aventuriers vont se reposer. Demain, ils décideront ce qu'ils feront. La Ba
 - [Namikigama](https://github.com/Kavekha/jdr/wiki/Namikigama) a été confrontée au souvenir de [Hessorn](https://github.com/Kavekha/jdr/wiki/Chloe) emprisonné et la pauvre [Chloe](https://github.com/Kavekha/jdr/wiki/Chloe) abandonnée. La jeune fille se trouve en Haute Ville, pour quelle raison?  
 - [Isolde](https://github.com/Kavekha/jdr/wiki/Isolde) et l'[interlocuteur](https://github.com/Kavekha/jdr/wiki/Cedoric-Jangar) semblent en conflit autour d'une cérémonie en l'honneur d'[Alidane](https://github.com/Kavekha/jdr/wiki/Alidane) et la disparition du [Prince Marchand](https://github.com/Kavekha/jdr/wiki/Flavian-de-Pydemian).  
 - L'un des gnomes écuyers de l'[agent du Roi Sorcier](https://github.com/Kavekha/jdr/wiki/Carrel-Heyder) a repéré Draky en allant dans les cuisines. Ils savent désormais la présence du Drakeide, ce qui pourrait provoquer quelques tensions politiques.  
-- [Jethro](https://github.com/Kavekha/jdr/wiki/Jethro) a rencontré un [Nain de sa guilde](https://github.com/Kavekha/jdr/wiki/Helgarg-Mudbrand), qui lui a rendu une faveur. Bien qu'il ait été payé en dédommagement, le groupe lui a probablement fait perdre ses entrées dans le Palais.  
+- [Jethro](https://github.com/Kavekha/jdr/wiki/Jethro) a rencontré un Nain de sa guilde, Mowan Mudbrand(https://github.com/Kavekha/jdr/wiki/Helgarg-Mudbrand), qui lui a rendu une faveur. Bien qu'il ait été payé en dédommagement, le groupe lui a probablement fait perdre ses entrées dans le Palais.  
 - L’expédition d'[Eimrich](https://github.com/Kavekha/jdr/wiki/Eimrich) est enfin finie officiellement, et le groupe est payé au delà de ce qui était prévu.  
-- Le groupe n'a pas de nouvelles de [Jager](https://github.com/Kavekha/jdr/wiki/Jager) et [Shizumi](https://github.com/Kavekha/jdr/wiki/Shizumi).  
-- Le combat entre le Grand Ver et le Kraken commence à se répercuter sur la ville. On entends toujours les tambours!
-
- 
+- Le groupe n'a pas de nouvelles de [Jager](https://github.com/Kavekha/jdr/wiki/Jager) et [Shizumi](https://github.com/Kavekha/jdr/wiki/Shizumi).
+- [Jethro](https://github.com/Kavekha/jdr/wiki/Jethro) en veut à [Eimrich](https://github.com/Kavekha/jdr/wiki/Eimrich) de les avoir laissé seuls, sans solution de repli pour retourner à la Basse Ville.  
+- Mitsuha libérée!
+- Un dernier Drakeide emporté vers Norbrande.
+- Comment Carrel va-t-il s'emparer des Drakeides en fuite?
+- Comment le directeur va-t-il tolerer une evasion?
+- Le combat entre le Grand Ver et le Kraken commence à se répercuter sur la ville. On entends toujours les tambours! 
