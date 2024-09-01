@@ -61,16 +61,19 @@ Les aventuriers partagent leurs rêves, sauf [Draky](https://github.com/Kavekha/
 Tambours et vibrations persistent dans la ville.  
 
 ## Nains & séparations.
-- Echange avec Mesveri sur la situation.  
-- Contact [Mowan Mudbrand](https://github.com/Kavekha/jdr/wiki/Mowan-Mudbrand).  
-- Séparation.  
+Dans la salle de la maison de l'Ambassadeur [Iggriston](https://github.com/Kavekha/jdr/wiki/Iggriston), les aventuriers rencontrent Mesveri en discussion avec les Nains. Il explique qu'il faut partir rapidement, car le Port va bientôt être fermé pour permettre à Carrel d'emporter les Drakeides prisonniers en Norbrande.  
+[Jethro](https://github.com/Kavekha/jdr/wiki/Jethro) souhaite que les Nains leur trouvent un moyen de revenir en Basse-Ville mais l'assaut prochain rends cela impossible selon eux. Il leur est proposé de les accompagner à BriseWyrm ce que les aventuriers rejettent.  
+[Eimrich](https://github.com/Kavekha/jdr/wiki/Eimrich) donne le nom du contact assurant la communication entre l'Ambassade et Oriastr: un certain [Mowan](https://github.com/Kavekha/jdr/wiki/Mowan-Mudbrand), dans le quartier des artisans.  
+Les Nains partent en chariot vers le port, escorté par Mesveri et un trio de combattants.
 
 ## Haute Ville en panique.
-- Bourgeois sous protection  
-- Rencontre avec [Mowan Mudbrand](https://github.com/Kavekha/jdr/wiki/Mowan-Mudbrand), plan du monte-charge, déguisement de Draky, lettre à Oriastr.  
-- Depart et maison de gnolls.  
-- Vue de la Prison / Palais / muraille, bateaux.  
-- Décision de liberer les Drakeides.
+Les aventuriers traversent une haute ville paniquée, où les bourgeois se rassemblent dans leurs maisons sous la protection de leurs serviteurs, craignant de faire face aux Gnolls qui erreraient dans la cité selon les rumeurs.  
+Là, grâce aux signes de la Guilde, [Jethro](https://github.com/Kavekha/jdr/wiki/Jethro) trouve le quartier géneral de [Mowan Mudbrand](https://github.com/Kavekha/jdr/wiki/Mowan-Mudbrand). Un Nain imberbe leur ouvre.  
+[Mowan Mudbrand](https://github.com/Kavekha/jdr/wiki/Mowan-Mudbrand) les informe d'une possible sortie vers la Basse-Ville: le Monte-Charge du Port qui assure la fourniture en nourriture et en bien de la Haute Ville. Elle sera sans doute sans protection.  
+Namikigama déguise tant bien que mal Draky pour que son aspect drakeide soit moins perceptible, pendant que [Jethro](https://github.com/Kavekha/jdr/wiki/Jethro) rédige une un rapport pour Oriastr contenant des informations claires et précises de la situation, notamment de la connivence entre l'Oeil des Abysses et le nouveau Régent.  
+En route vers le port, les aventuriers passent devant une maison abandonnée d'où sortent des bruits d'armes et des grognements. Possiblement une troupe gnoll, mais ils ne veulent pas vérifier.  
+Ils arrivent au port, d'où ils aperçoivent le Palais et la prison. Au port de la Haute Ville, les nains de [Iggriston](https://github.com/Kavekha/jdr/wiki/Iggriston) peuvent être aperçus embarquant. Au port de la prison, un bateau étrange attire l'attention de [Jethro](https://github.com/Kavekha/jdr/wiki/Jethro) : aucune voile, et une forme de créature gigantesque autour de laquelle le bateau semble construit.  
+Voyant cela, il propose à ses compagnons de s'opposer au Roi-Sorcier et libérer les Drakeides qu'il sait prisonniers.  
 
 ## Dans la nuit
 - Récupération de barques.
