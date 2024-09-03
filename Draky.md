@@ -8,7 +8,7 @@
 | Classe | Druide |
 | Niveau | 4 |
 | Campagne | Sous le regard des Abysses |
-| Apparition | [Les ruines de la vieille tour](https://github.com/Kavekha/jdr/wiki/Les-ruines-de-la-vieille-tour) |
+| Première apparition | [Les ruines de la vieille tour](https://github.com/Kavekha/jdr/wiki/Les-ruines-de-la-vieille-tour) |
 
 ## Origines
 Draky affirme être un drakeide de une année, bien qu'il mesure 2m de haut. Plus outrageant encore, il raconte avoir été accompagné, alors qu'il etait un enfant des rues, par un autre drakeide de presque 4m du nom de [Mitsuha](https://github.com/Kavekha/jdr/wiki/Mitsuha). Un Drakeide qui a pu être apperçu plusieurs fois ces derniers mois dans la cité de Pydemian, avant de disparaitre.  
@@ -18,7 +18,13 @@ Retrouver [Mitsuha](https://github.com/Kavekha/jdr/wiki/Mitsuha).
 
 ## Histoire
 Pour autant qu'il se souvienne, Draky a vécu dans les rues de Pydemian. D'abord aux cotés de son ami [Mitsuha](https://github.com/Kavekha/jdr/wiki/Mitsuha) avant qu'il ne disparaisse, puis seul, jusqu'à sa rencontre avec [Namikigama](https://github.com/Kavekha/jdr/wiki/Namikigama) et sa proposition de trouver un trésor dans les ruines de la tour.   
-C'est lors de cette exploration qu'il fera la rencontre de ses autres compagnons, le conduisant à s'opposer à l'[oeil des abysses](https://github.com/Kavekha/jdr/wiki/oeil-des-abysses) et découvrir que le Prince Marchand [Flavian de Pydemian](https://github.com/Kavekha/jdr/wiki/Flavian-de-Pydemian) capture des Drakeides pour le compte du [Roi Sorcier](https://github.com/Kavekha/jdr/wiki/Orryn-Pilwiken) dans le but d'une alliance pour s'opposer aux armées de [Vashnu](https://github.com/Kavekha/jdr/wiki/Vashnu) et du [Dévoreur](https://github.com/Kavekha/jdr/wiki/Dévoreur).  
+C'est lors de cette exploration qu'il fera la rencontre de ses autres compagnons, le conduisant à s'opposer à l'[oeil des abysses](https://github.com/Kavekha/jdr/wiki/oeil-des-abysses) et découvrir que le Prince Marchand [Flavian de Pydemian](https://github.com/Kavekha/jdr/wiki/Flavian-de-Pydemian) capture des Drakeides pour le compte du [Roi Sorcier](https://github.com/Kavekha/jdr/wiki/Orryn-Pilwiken) dans le but d'une alliance pour s'opposer aux armées de [Vashnu](https://github.com/Kavekha/jdr/wiki/Vashnu) et du [Dévoreur](https://github.com/Kavekha/jdr/wiki/Dévoreur). 
+
+## Libération de Mitsuha et proie du Roi-Sorcier.
+- Recherché par le Roi Sorcier.
+- Mené par Carrel en Pydemian.
+- Evasion de Mitsuha à la veille de l'assaut.
+
 
 ## Affiliations 
 Sans aucun lien particulier si ce n'est son compagnon [Mitsuha](https://github.com/Kavekha/jdr/wiki/Mitsuha), il finit par rejoindre des aventuriers et s'associer à la guilde des Voleurs de Pydemian menée par [Oriastr](https://github.com/Kavekha/jdr/wiki/Oriastr).
