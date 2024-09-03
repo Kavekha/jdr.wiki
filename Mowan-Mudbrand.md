@@ -34,3 +34,4 @@ Les aventuriers partent, et Mowan promets de remonter l'information si lui et se
 ## Motivations & Objectifs
 - Mener sa vie au jour le jour.  
 - Monter dans la hierarchie de la guilde des voleurs de Pydemian.  
+- Survivre à l'assaut de l'Armée du Devoreur.  
