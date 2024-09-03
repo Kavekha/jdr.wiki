@@ -76,20 +76,18 @@ Ils arrivent au port, d'où ils aperçoivent le Palais et la prison. Au port de 
 Voyant cela, il propose à ses compagnons de s'opposer au Roi-Sorcier et libérer les Drakeides qu'il sait prisonniers.  
 
 ## Dans la nuit
-- Récupération de barques.
-- Le bateau de Carrel
-- DemiOrc et Halfelin déposent Drakeides.
-- Plan d'infiltration: zone silencieuse, assommage, crochetage. 
-- C'est Mitsuha!
-- Depart précipité: répéré par Carrel et flèches!
-- Agitations 
-
+Le plan est de pénétrer dans la prison part son port, où se trouve l’étrange bateau. Pour cela le groupe acquiert des barques dans un entrepôt proche servant à l'entretien et la surveillance générale du lieu.  
+Assez surprenamment, le groupe parvient à manœuvrer plusieurs barques - en prévision d'une possible évasion en grand nombre - et prends position pour faire un état des lieux.  
+L’étrange bateau a trois archers surveillant un demi-orc et un halfelin poussant une grosse cage en fer dans laquelle semble se trouver un drakeide impossible à identifier dans l'obscurité. Ils viennent de la prison, dont l'entrée est gardée par deux archers.  
+Le groupe monte discrètement dans le bateau et, grâce à une zone de silence invoquée par Namikigama, assomme le soldat présent de ce coté. Jethro commence à ouvrir la cage, et Draky identifie la prisonnière: il s'agit de son amie Mitsuha!  
+Tandis que Namikigama surveille les deux soldats restants, prêts à créer une illusion sonore pour détourner leur attention, Jethro remarque le retour du demi-orc et de l'halfelin avec une nouvelle cage, ainsi que l'arrivée de l'homme en armure noire et ses deux écuyers gnomes. Le groupe accélère son évasion en se rendant rapidement à leurs barques. Il est décidé d'abandonner la tentative de libérer d'avantage de prisonniers.  
+Malheureusement, bien que leur maniement de la barque est sans reproche, l'un des gnomes les remarque brièvement et donne l'alarme. Une volée de flèches part en leur direction avant qu'ils ne parviennent à s'éloigner de leur portée.  
 
 # Récompenses & trésors
 - Une broche magique, donnée par [Eimrich](https://github.com/Kavekha/jdr/wiki/Eimrich) à [Jethro](https://github.com/Kavekha/jdr/wiki/Jethro). Ses effets sont inconnus pour le moment.
 - 420 xp (Session 1. Passage au Niveau 4).
 - 540 xp (Session 2)
-- Potions d'escalade et de guérison majeure. 
+- Potions d'escalade et de guérison majeure. Les potions sont bues pour pénétrer dans le bateau etrange de Carrel.  
 
 # Conséquences
 - Le [mage rouquin au tatouage de kraken](https://github.com/Kavekha/jdr/wiki/Morelm) a survécu à la confrontation, mais semble s'être mis dans de mauvais draps avec la garde.  
@@ -103,8 +101,8 @@ Voyant cela, il propose à ses compagnons de s'opposer au Roi-Sorcier et libére
 - L’expédition d'[Eimrich](https://github.com/Kavekha/jdr/wiki/Eimrich) est enfin finie officiellement, et le groupe est payé au delà de ce qui était prévu.  
 - Le groupe n'a pas de nouvelles de [Jager](https://github.com/Kavekha/jdr/wiki/Jager) et [Shizumi](https://github.com/Kavekha/jdr/wiki/Shizumi).
 - [Jethro](https://github.com/Kavekha/jdr/wiki/Jethro) en veut à [Eimrich](https://github.com/Kavekha/jdr/wiki/Eimrich) de les avoir laissé seuls, sans solution de repli pour retourner à la Basse Ville.  
-- Mitsuha libérée!
-- Un dernier Drakeide emporté vers Norbrande.
-- Comment Carrel va-t-il s'emparer des Drakeides en fuite?
-- Comment le directeur va-t-il tolerer une evasion?
+- Mitsuha est libérée et réunie avec Draky!  
+- Il y a au moins encore un Drakeide prisonnier et destiné au Roi Sorcier.  
+- Le directeur de la prison fait face à une évasion alors qu'il est en effectif réduit.  
+- Un groupe s’apprête à les poursuivre.
 - Le combat entre le Grand Ver et le Kraken commence à se répercuter sur la ville. On entends toujours les tambours! 
