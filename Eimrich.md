@@ -36,5 +36,5 @@ Elle s'est surtout conclu par un affrontement avec un Pyralan mort-vivant mainte
 
 ## Objectifs & Motivations
 - Se faire reconnaitre de l'Académie du Savoir.
-- Quitter Pydemian avant l'assaut final pour rester en vie.
-- Rapporter ses découvertes sur le héros [Devonroar](https://github.com/Kavekha/jdr/wiki/Devonroar) et la première cité de Pydemian à son Clan.
+- ~~Quitter Pydemian avant l'assaut final pour rester en vie~~.
+- ~~Rapporter ses découvertes sur le héros [Devonroar](https://github.com/Kavekha/jdr/wiki/Devonroar) et la première cité de Pydemian à son Clan~~.
