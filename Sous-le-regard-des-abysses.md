@@ -1,5 +1,6 @@
 ### Cycle 1 : Le Ver dans la Cité / Le Siège de Pydemian.
-Avec: [Draky](https://github.com/Kavekha/jdr/wiki/Draky), [Namikigama](https://github.com/Kavekha/jdr/wiki/Namikigama), [Jethro](https://github.com/Kavekha/jdr/wiki/Jethro), [Jager](https://github.com/Kavekha/jdr/wiki/Jager), [Shizumi](https://github.com/Kavekha/jdr/wiki/Shizumi).
+Avec: [Draky](https://github.com/Kavekha/jdr/wiki/Draky), [Namikigama](https://github.com/Kavekha/jdr/wiki/Namikigama), [Jethro](https://github.com/Kavekha/jdr/wiki/Jethro).  
+Invités: [Jager](https://github.com/Kavekha/jdr/wiki/Jager), [Shizumi](https://github.com/Kavekha/jdr/wiki/Shizumi).  
 - [Les Ruines de la Vieille Tour](https://github.com/Kavekha/jdr/wiki/Les-ruines-de-la-vieille-tour)
 - [La traversée du retour](https://github.com/Kavekha/jdr/wiki/La-travers%C3%A9e-du-retour)
 - [De l'Abime il vous regarde](https://github.com/Kavekha/jdr/wiki/De-l'Abime-il-vous-regarde)
