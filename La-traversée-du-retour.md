@@ -6,7 +6,7 @@
 | Joueurs | [Namikigama](https://github.com/Kavekha/jdr/wiki/Namikigama), moine lvl 1.<br>[Draky](https://github.com/Kavekha/jdr/wiki/Draky), druide lvl 1.<br>[Jethro](https://github.com/Kavekha/jdr/wiki/Jethro), roublard lvl 1. |
 | Lieu | Region de Pydemian |
 | Campagne | Sous le regard des Abysses |
-| Chapitre | 2 |
+| Chapitre | 1x2 |
 | Suivant | [De l'Abime il vous regarde](https://github.com/Kavekha/jdr/wiki/De-l'Abime-il-vous-regarde) |
 | Précédent |[Les Ruines de la Vieille Tour](https://github.com/Kavekha/jdr/wiki/Les-ruines-de-la-vieille-tour) | 
 
