@@ -7,7 +7,7 @@
 | Invités | [Jager](https://github.com/Kavekha/jdr/wiki/Jager), rodeur lvl 2-3.<br>[Shizumi](https://github.com/Kavekha/jdr/wiki/Shizumi), clerc lvl 3.  |
 | Lieu | Cité de Pydemian |
 | Campagne | Sous le regard des Abysses |
-| Chapitre | 3 |
+| Chapitre | 1x3 |
 | Suivant | [Les Choses d'En dessous](https://github.com/Kavekha/jdr/wiki/Les-Choses-d'en-dessous) |
 | Précédent | [La traversée du retour](https://github.com/Kavekha/jdr/wiki/La-travers%C3%A9e-du-retour) |
 
