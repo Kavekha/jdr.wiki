@@ -5,7 +5,7 @@
 | Joueurs | [Namikigama](https://github.com/Kavekha/jdr/wiki/Namikigama), moine lvl 1.<br>[Draky](https://github.com/Kavekha/jdr/wiki/Draky), druide lvl 1. |
 | Lieu | Region de Pydemian |
 | Campagne | Sous le regard des Abysses |
-| Chapitre | 1 |
+| Chapitre | 1x1 |
 | Suivant | [La traversée du retour](https://github.com/Kavekha/jdr/wiki/La-travers%C3%A9e-du-retour) |
 
 ## Contexte
