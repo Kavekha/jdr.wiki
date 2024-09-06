@@ -7,7 +7,7 @@
 | Compagnons | [Eimrich](https://github.com/Kavekha/jdr/wiki/Eimrich) (Session 1) |
 | Lieu | Pydemian (Palais) |
 | Campagne | Sous le regard des Abysses |
-| Chapitre | 5 |
+| Chapitre | 1x5 |
 | Suivant | |
 | Précédent | [Les Choses d'En dessous](https://github.com/Kavekha/jdr/wiki/Les-Choses-d'en-dessous) |
 
