@@ -8,7 +8,7 @@
 | Compagnons | [Eimrich](https://github.com/Kavekha/jdr/wiki/Eimrich) |
 | Lieu | Première Cité de Pydemian |
 | Campagne | Sous le regard des Abysses |
-| Chapitre | 4 |
+| Chapitre | 1x4 |
 | Suivant | [Le Signe du Ver](https://github.com/Kavekha/jdr/wiki/Le-Signe-du-Ver) |
 | Précédent | [De l'Abime il vous regarde](https://github.com/Kavekha/jdr/wiki/De-l'Abime-il-vous-regarde) |
 
