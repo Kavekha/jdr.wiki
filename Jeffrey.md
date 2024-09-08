@@ -13,7 +13,7 @@
 | Campagne | Sous le regard des Abysses |
 | Première mention | [De l'Abime il vous regarde](https://github.com/Kavekha/jdr/wiki/De-l'Abime-il-vous-regarde) |
 | Première rencontre | [De l'Abime il vous regarde](https://github.com/Kavekha/jdr/wiki/De-l'Abime-il-vous-regarde) |
-| Dernière rencontre | [Les choses d'En dessous](https://github.com/Kavekha/jdr/wiki/Les-Choses-d'en-dessous) |
+| Dernière rencontre | [Le Signe du Ver](https://github.com/Kavekha/jdr/wiki/Le-Signe-du-Ver) |
 | Statut | Vivant |
 
 
@@ -23,6 +23,9 @@ Un Nain avec une barbe blonde soigneusement entretenue et une queue de cheval. U
 ## Première rencontre
 Il a confié l'équipement nécessaire aux aventuriers lors de leur enquête sur les nappes de brouillard dans les quartiers maritimes de Pydemian.  
 Il est celui qui est venu récupérer le Prince Marchand [Flavian de Pydemian](https://github.com/Kavekha/jdr/wiki/Flavian-de-Pydemian) capturé par les aventuriers.  
+
+## Le Siège de Pydemian 
+Il organise la protection de la Basse Ville lors du Signe du Ver. Il est blessé lors de la bataille.  
 
 ## Influence
 En tant que bras droit d'[Oriastr](https://github.com/Kavekha/jdr/wiki/Oriastr), il semble gérer les opérations particulières au sein de la ville. Il semble lui être loyal.  
