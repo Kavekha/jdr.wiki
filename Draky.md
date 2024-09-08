@@ -18,7 +18,8 @@ Après la disparition de sa sœur Mitsuha, Draky est devenue le protégé de Mon
 
 ##  Motivations
 - ~~Retrouver [Mitsuha](https://github.com/Kavekha/jdr/wiki/Mitsuha)~~.
-- Retrouver les marécages recherchés par Saark, qu'il pense lié au liquide verdâtre dans lequel il fut enfermé par Fresnek et Carrel à Norbrande.
+- Retrouver les marécages recherchés par Saark, qu'il pense lié au liquide verdâtre dans lequel il fut enfermé par Fresnek et Carrel à Norbrande.  
+- Retrouver Monique.  
 
 ## Histoire
 Pour autant qu'il se souvienne, Draky a vécu dans les rues de Pydemian. D'abord aux cotés de son ami [Mitsuha](https://github.com/Kavekha/jdr/wiki/Mitsuha) avant qu'il ne disparaisse, puis seul, jusqu'à sa rencontre avec [Namikigama](https://github.com/Kavekha/jdr/wiki/Namikigama) et sa proposition de trouver un trésor dans les ruines de la tour.   
