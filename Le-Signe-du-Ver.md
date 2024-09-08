@@ -106,7 +106,12 @@ Les aventuriers prennent un temps pour se reposer, se nourrir et discuter ensemb
 Mitsuha demande à Draky s'il utilise toujours sa cachette sous le temple de Hansë. Elle a quelque chose pour lui là bas.  
 
 ## Cachette de Mitsuha & attaque Gnolls
+Sortant de l'auberge, le groupe constate que les murs d'épines se sont propagées dans la basse ville. Draky se souvient d'explications de Monique sur un rituel utilisé par certains peuples Orcs de murs d'épines magiques pour protéger leurs campements. Il semblerait que ce soit un rituel similaire qui soit utilisé pour réduire les mouvements des protecteurs de la cité et isolés les gens.  
+Dans la cachette, Mitsuha donne à Draky des gantelets de puissance volés à Norbrande. Alors que Draky les enfile, les murs commencent à être poussés par les ronces qui ne finissent plus de grandir.  
+Le groupe sort rapidement, et se retrouve attaqués par des gnolls menés par Hagren au visage brulé lors de leur précédente rencontre, sortant d'un tunnel d'où semblent provenir les ronces. Le combat est violent mais les aventuriers triomphent: les yeux de Namikigama deviennent blancs, son bras tatoué s'illumine et une décharge d’énergie accompagne son uppercut qui envoie voler le chef des gnolls.  
+
 ## Shaeleg la Couronnée d'épines 
+Voyant que les racines sortent du tunnel, et entendant une litanie venant de ses profondeurs, Draky décide d'interrompre le rituel à l'origine des murs d'épines qui entourent la ville peu à peu. 
 
 # Récompenses & trésors
 - Une broche magique, donnée par [Eimrich](https://github.com/Kavekha/jdr/wiki/Eimrich) à [Jethro](https://github.com/Kavekha/jdr/wiki/Jethro). Ses effets sont inconnus pour le moment.
