@@ -11,10 +11,14 @@
 | Première apparition | [Les ruines de la vieille tour](https://github.com/Kavekha/jdr/wiki/Les-ruines-de-la-vieille-tour) |
 
 ## Origines
-Draky affirme être un drakeide de une année, bien qu'il mesure 2m de haut. Plus outrageant encore, il raconte avoir été accompagné, alors qu'il etait un enfant des rues, par un autre drakeide de presque 4m du nom de [Mitsuha](https://github.com/Kavekha/jdr/wiki/Mitsuha). Un Drakeide qui a pu être apperçu plusieurs fois ces derniers mois dans la cité de Pydemian, avant de disparaitre.  
+Draky affirme être un drakeide de une année, bien qu'il mesure 2m de haut. Plus outrageant encore, il raconte avoir été accompagné, alors qu'il était un enfant des rues, par un autre drakeide de presque 4m du nom de [Mitsuha](https://github.com/Kavekha/jdr/wiki/Mitsuha). Un Drakeide qui a pu être aperçu plusieurs fois ces derniers mois dans la cité de Pydemian, avant de disparaitre. 
+
+## Découverte du druidisme.
+Après la disparition de sa sœur Mitsuha, Draky est devenue le protégé de Monique, une humaine druidesse. Elle lui a enseignée les bases du druidisme autant qu'elle le pouvait, avant de quitter la ville pour vivre en tant que blaireau sanguinaire dans les forêts avoisinantes.   
 
 ##  Motivations
-Retrouver [Mitsuha](https://github.com/Kavekha/jdr/wiki/Mitsuha).
+- ~~Retrouver [Mitsuha](https://github.com/Kavekha/jdr/wiki/Mitsuha)~~.
+- Retrouver les marécages recherchés par Saark, qu'il pense lié au liquide verdâtre dans lequel il fut enfermé par Fresnek et Carrel à Norbrande.
 
 ## Histoire
 Pour autant qu'il se souvienne, Draky a vécu dans les rues de Pydemian. D'abord aux cotés de son ami [Mitsuha](https://github.com/Kavekha/jdr/wiki/Mitsuha) avant qu'il ne disparaisse, puis seul, jusqu'à sa rencontre avec [Namikigama](https://github.com/Kavekha/jdr/wiki/Namikigama) et sa proposition de trouver un trésor dans les ruines de la tour.   
