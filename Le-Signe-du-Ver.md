@@ -97,7 +97,7 @@ Jeffrey est en discussion avec différentes personnes importantes de la ville: l
 En quelques mots, Jeffrey explique que tout le monde est en alerte et que la famille de Jeffrey est protégée. Oriastr mène les défenses de la Basse-Ville du sud. A la demande de Jethro, des gars sont envoyés gérés leurs poursuivants. 
 Jeffrey raconte que le monde de demain sera différent, et que si chacun survit il y aura une place pour Jethro dans ce nouveau monde. Il lui donne un gage d'estime avec un bracelet mécanique.  
 
-### Echanges avec Sindri Garrick
+### Échanges avec Sindri Garrick
 Namikigama rejoint dans la cuisine son maitre le gnome Sindri Garrick, a qui elle raconte l'ensemble de ses aventures et notamment son rêve de la femme au tatouage rouge feu. Le gnome explique qu'il s'agit de la légendaire Fureur Sanglante, une vision que tous les moines finissent par avoir et que lui-même il cherche en parcourant le monde de monastère en monastère, ne s'arretant qu'en quelques occasions pour partager son savoir.  
 Il propose à Namikigama de lui faire un tatouage: cela représente des griffes occultes.  
 
@@ -111,7 +111,30 @@ Dans la cachette, Mitsuha donne à Draky des gantelets de puissance volés à No
 Le groupe sort rapidement, et se retrouve attaqués par des gnolls menés par Hagren au visage brulé lors de leur précédente rencontre, sortant d'un tunnel d'où semblent provenir les ronces. Le combat est violent mais les aventuriers triomphent: les yeux de Namikigama deviennent blancs, son bras tatoué s'illumine et une décharge d’énergie accompagne son uppercut qui envoie voler le chef des gnolls.  
 
 ## Shaeleg la Couronnée d'épines 
-Voyant que les racines sortent du tunnel, et entendant une litanie venant de ses profondeurs, Draky décide d'interrompre le rituel à l'origine des murs d'épines qui entourent la ville peu à peu. 
+Voyant que les racines sortent du tunnel, et entendant une litanie venant de ses profondeurs, Draky décide d'interrompre le rituel à l'origine des murs d'épines qui entourent la ville peu à peu. Mitsuha le suit pour le protéger, et Jethro et Namikigama de même en rechignant un peu.  
+Le tunnel a été créé par des vers des roches en grand nombre, et est parcouru par des veines de lianes à épines se rependant dans la roche et la terre. Le chemin conduit à une salle naturelle au centre de laquelle se trouve Shaeleg, une Shaman du Dévoreur, entourée de gobelins.  
+Le groupe attaque par surprise: Namikigama et Draky concentrent leurs attaques sur la shaman tandis que Jethro et Mitsuha s'occupent des gobelins alentours. La Shaman riposte par divers sorts. Des renforts gobelins rejoignent le combat, mais l'un d'entre eux - que Jethro reconnait comme Snog - prends soudainement le parti des héros à tirs de flèches sur ses congénères.  
+Le combat prends une mauvaise tournure quand Namikigama tombe au sol, agonisante, sous un sort de Représailles infernales par Shaeleg. La Shaman parvient à éviter plusieurs attaques de Draky, transformé en loup sanguinaire, tandis que les gobelins entourent Mitsuha qui les supprime d'un souffle acide. Jethro danse parmi les gobelins, les tuant à la chaine. De son coté, Snog agite son cimetière contre un autre gobelin qui agite le sien de la même façon ridicule.  
+Une vision rapide de la Fureur Sanglante apparait à Namikigama qui se relève soudainement pour reprendre le combat. Draky attrape Shaeleg à la gorge, la secoue dans tous les sens, brisant sa couronne d'épines, avant de la jetée sur les ronces. Jethro conclut le combat en jetant une dague sur le dernier gobelin: l'adversaire de Snog. Celui-ci s'approprie aussitôt la victoire et félicite tout le groupe.
+
+## Victoire.
+Avec la mort de Shaeleg, les ronces périssent et se transforment en liquide marron gluant et pourrissant. Celles à la surface, dans la ville, semblent connaitre le même sort: à nouveau chacun peut circuler dans la ville, et les renforts peuvent se rendre là où ils sont nécessaires pour repousser les gnolls.  
+Snog explique que bien que déserteur, il a été de nouveau incorporé à l'armée du Dévoreur. Il compte cette fois se cacher dans la ville et partir ailleurs dés que ce sera possible.  
+Les héros se partagent le butin trouvé sur Shaeleg: des armes et une baguette magique.  
+
+## Fin du Siège.
+Alors que les murs d'épine cessent d'exister, la bataille se poursuit dans la cité.  
+Dans les jours qui viendront, les rumeurs apporteront au groupe différentes nouvelles de la situation:
+- L'Armée du Dévoreur a été repoussée.  
+- Le Grand Ver, grièvement blessé, a retrouvé refuge dans le sol de Pydemian. Des aventuriers seront certainement envoyés l'achever.
+- Isolde a survécu à la bataille, mais a perdu de nombreux soldats.  
+- Le Régent Cedoric Jangar aurait été blessé alors qu'il tentait de s'enfuir, ce qui est un sujet de scandale et de moquerie.  
+- Un mage rouquin - Morelm - aurait accompli un acte de bravoure pendant la bataille.  
+- Il est question dans la basse ville d'un acte héroïque d'un gnome aux cheveux verts nommé Kin et de Xaes, son compagnon Homme-lezard. Se sont les traqueurs de nos héros, au service de Carrel et du Roi Sorcier.  
+- Les Chasseurs d’Écumes ont repoussés une attaque de l'Armée du Dévoreur depuis la mer, avec succès.  
+- Jeffrey a subit des blessures lors de la défense de la Basse Ville.  
+- Oriastr quand à elle s'en est sortie héroïquement, et le prestige de la Guilde en est sorti grandit.  
+- Il se raconte que le héros Jager, accompagné de Shizumi, ont repoussés un assaut Gnoll dans la Basse Ville.  
 
 # Récompenses & trésors
 - Une broche magique, donnée par [Eimrich](https://github.com/Kavekha/jdr/wiki/Eimrich) à [Jethro](https://github.com/Kavekha/jdr/wiki/Jethro). Ses effets sont inconnus pour le moment.
@@ -128,19 +151,18 @@ Voyant que les racines sortent du tunnel, et entendant une litanie venant de ses
 - Une baguette de projectiles magiques, récupérée sur le corps de Shaeleg par Draky.
 
 # Conséquences
-- Le [mage rouquin au tatouage de kraken](https://github.com/Kavekha/jdr/wiki/Morelm) a survécu à la confrontation, mais semble s'être mis dans de mauvais draps avec la garde.  
-- Le Culte de l'[Oeil des abysses](https://github.com/Kavekha/jdr/wiki/Oeil-des-abysses) a désormais la confirmation de la destruction du [Venerable](https://github.com/Kavekha/jdr/wiki/Venerable) par les aventuriers!  
+- Le [mage rouquin au tatouage de kraken](https://github.com/Kavekha/jdr/wiki/Morelm) a survécu à la confrontation avec les héros, mais aussi à la bataille du palais où il aurait accompli un acte de bravoure.  
+- Le Culte de l'[Oeil des abysses](https://github.com/Kavekha/jdr/wiki/Oeil-des-abysses) a désormais la confirmation de la destruction du [Venerable](https://github.com/Kavekha/jdr/wiki/Venerable) par les héros!  
 - [Namikigama](https://github.com/Kavekha/jdr/wiki/Namikigama) a partagé avec [Jethro](https://github.com/Kavekha/jdr/wiki/Jethro) la vision reçue lorsqu'elle a touché le Disque Flottant, qui s'avère semble-t-il être une clé magique.   
-- [Draky](https://github.com/Kavekha/jdr/wiki/Draky) a été pris de frayeur et de tristesse à la vue de l'[Homme en armure Noire au symbole de Dragon mangeant une pomme](https://github.com/Kavekha/jdr/wiki/Carrel-Heyder). C'est un agent du Roi Sorcier, venu pour récupérer les prisonniers Drakeides. Se pourrait-il que [Mitsuha](https://github.com/Kavekha/jdr/wiki/Mitsuha) soit là, dans les geoles?  
-- [Namikigama](https://github.com/Kavekha/jdr/wiki/Namikigama) a été confrontée au souvenir de [Hessorn](https://github.com/Kavekha/jdr/wiki/Chloe) emprisonné et la pauvre [Chloe](https://github.com/Kavekha/jdr/wiki/Chloe) abandonnée. La jeune fille se trouve en Haute Ville, pour quelle raison?  
-- [Isolde](https://github.com/Kavekha/jdr/wiki/Isolde) et l'[interlocuteur](https://github.com/Kavekha/jdr/wiki/Cedoric-Jangar) semblent en conflit autour d'une cérémonie en l'honneur d'[Alidane](https://github.com/Kavekha/jdr/wiki/Alidane) et la disparition du [Prince Marchand](https://github.com/Kavekha/jdr/wiki/Flavian-de-Pydemian).  
-- L'un des gnomes écuyers de l'[agent du Roi Sorcier](https://github.com/Kavekha/jdr/wiki/Carrel-Heyder) a repéré [Draky](https://github.com/Kavekha/jdr/wiki/Draky) en allant dans les cuisines. Ils savent désormais la présence du Drakeide, ce qui pourrait provoquer quelques tensions politiques.  
-- [Jethro](https://github.com/Kavekha/jdr/wiki/Jethro) a rencontré un Nain de sa guilde, [Mowan Mudbrand](https://github.com/Kavekha/jdr/wiki/Helgarg-Mudbrand), qui lui a rendu une faveur. Bien qu'il ait été payé en dédommagement, le groupe lui a probablement fait perdre ses entrées dans le Palais.  
-- L’expédition d'[Eimrich](https://github.com/Kavekha/jdr/wiki/Eimrich) est enfin finie officiellement, et le groupe est payé au delà de ce qui était prévu.  
-- Le groupe n'a pas de nouvelles de [Jager](https://github.com/Kavekha/jdr/wiki/Jager) et [Shizumi](https://github.com/Kavekha/jdr/wiki/Shizumi).
-- [Jethro](https://github.com/Kavekha/jdr/wiki/Jethro) en veut à [Eimrich](https://github.com/Kavekha/jdr/wiki/Eimrich) de les avoir laissé seuls, sans solution de repli pour retourner à la Basse Ville.  
+- [Namikigama](https://github.com/Kavekha/jdr/wiki/Namikigama) a été confrontée au souvenir de [Hessorn](https://github.com/Kavekha/jdr/wiki/Chloe) emprisonné et la pauvre [Chloe](https://github.com/Kavekha/jdr/wiki/Chloe) abandonnée. La jeune fille se trouve en Haute Ville, pour quelle raison?
+- [Isolde](https://github.com/Kavekha/jdr/wiki/Isolde) et l'[interlocuteur](https://github.com/Kavekha/jdr/wiki/Cedoric-Jangar) semblent en conflit autour d'une cérémonie en l'honneur d'[Alidane](https://github.com/Kavekha/jdr/wiki/Alidane) et la disparition du [Prince Marchand](https://github.com/Kavekha/jdr/wiki/Flavian-de-Pydemian). 
+- Carrel a envoyé Kin et Xaes pour traquer dans Pydemian Draky et Mitsuha. L'intervention des hommes de Jeffrey à la demande Jethro ont permis de les écarter, mais ils sont restés en Basse Ville où ils ont protégés la population lors d'attaques gnolls. Ils comptent certainement poursuivre leur mission.  
+- [Jethro](https://github.com/Kavekha/jdr/wiki/Jethro) a rencontré un Nain de sa guilde, [Mowan Mudbrand](https://github.com/Kavekha/jdr/wiki/Helgarg-Mudbrand), qui lui a rendu une faveur. Il a été blessé pendant la bataille, et a perdu plusieurs camarades. Jethro a laissé un message pour Oriastr dans son repère.  
+- [Eimrich](https://github.com/Kavekha/jdr/wiki/Eimrich) et Iggriston sont retournés à BriseWyrm, avec l'aide des Chevaucheurs d'Ecume.  
 - [Mitsuha](https://github.com/Kavekha/jdr/wiki/Mitsuha) est libérée et réunie avec [Draky](https://github.com/Kavekha/jdr/wiki/Draky)!  
 - Il y a au moins encore un Drakeide prisonnier et destiné au Roi Sorcier.  
 - Le directeur de la prison fait face à une évasion alors qu'il est en effectif réduit.  
 - Un groupe s’apprête à les poursuivre.
-- Le combat entre le Grand Ver et le Kraken commence à se répercuter sur la ville. On entends toujours les tambours! 
+- L'Armée du Dévoreur a été repoussée, mais continue d'errer dans la campagne de Pydemian. La région demeure peu sûre.  
+- Snog est de nouveau libre et attends caché de pouvoir quitter la ville.  
+- Namikigama a eu une nouvelle vision de la Fureur Sanglante, qu'elle a décidé de rechercher à son tour, comme le fait son maitre Sindri Garrick.  
