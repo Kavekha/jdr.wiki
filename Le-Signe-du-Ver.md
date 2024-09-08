@@ -2,7 +2,7 @@
 
 |||
 |---|---|
-| Date | 15 Aout 2024 (Session 1) <br> 1 Septembre 2024 (Session 2) |
+| Date | 15 Aout 2024 (Session 1) <br> 1 Septembre 2024 (Session 2) <br> 8 Septembre 2024 (Session 3) |
 | Joueurs | [Namikigama](https://github.com/Kavekha/jdr/wiki/Namikigama), moine lvl 3-4.<br>[Draky](https://github.com/Kavekha/jdr/wiki/Draky), druide lvl 3-4.<br>[Jethro](https://github.com/Kavekha/jdr/wiki/Jethro), roublard lvl 3-4. |
 | Compagnons | [Eimrich](https://github.com/Kavekha/jdr/wiki/Eimrich) (Session 1) |
 | Lieu | Pydemian (Palais) |
@@ -83,11 +83,29 @@ Le groupe monte discrètement dans le bateau et, grâce à une zone de silence i
 Tandis que [Namikigama](https://github.com/Kavekha/jdr/wiki/Namikigama) surveille les deux soldats restants, prêts à créer une illusion sonore pour détourner leur attention, [Jethro](https://github.com/Kavekha/jdr/wiki/Jethro) remarque le retour du demi-orc et de l'halfelin avec une nouvelle cage, ainsi que l'arrivée de l'homme en armure noire et ses deux écuyers gnomes. Le groupe accélère son évasion en se rendant rapidement à leurs barques. Il est décidé d'abandonner la tentative de libérer d'avantage de prisonniers.  
 Malheureusement, bien que leur maniement de la barque est sans reproche, l'un des gnomes les remarque brièvement et donne l'alarme. Une volée de flèches part en leur direction avant qu'ils ne parviennent à s'éloigner de leur portée.  
 
+# Des épines partout (Session 3)
+## Poursuivis
+## L'auberge de la Sirène à Deux Queues
+### Rencontre avec Jeffrey
+### Révelations de Mitsuha
+### Echanges avec Sindri Garrick
+
+## Cachette de Mitsuha & attaque Gnolls
+## Shaeleg la Couronnée d'épines 
+
 # Récompenses & trésors
 - Une broche magique, donnée par [Eimrich](https://github.com/Kavekha/jdr/wiki/Eimrich) à [Jethro](https://github.com/Kavekha/jdr/wiki/Jethro). Ses effets sont inconnus pour le moment.
 - 420 xp (Session 1. Passage au Niveau 4).
 - 540 xp (Session 2)
+- 1120 xp (Session 3)
 - Potions d'escalade et de guérison majeure. Les potions sont bues pour pénétrer dans le bateau etrange de [Carrel Heyder](https://github.com/Kavekha/jdr/wiki/Carrel-Heyder).  
+- Gantelets de Puissance, offert par Mitsuha à Draky.
+- Tatouage de griffes occultes, tatoué par Sindri Garrick aux bras de Namikigama
+- Bracelet mécanique, donné par Jeffrey à Jethro.
+- Bouclier Sentinelle, trouvé sur Hagren et récupéré par Draky.
+- Une épée attirante, récupérée sur le corps de Shaeleg par Draky et offerte à Namikigama.
+- Une dague magique, récupérée sur le corps de Shaeleg par Jethro.
+- Une baguette de projectiles magiques, récupérée sur le corps de Shaeleg par Draky.
 
 # Conséquences
 - Le [mage rouquin au tatouage de kraken](https://github.com/Kavekha/jdr/wiki/Morelm) a survécu à la confrontation, mais semble s'être mis dans de mauvais draps avec la garde.  
