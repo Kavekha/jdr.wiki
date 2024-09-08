@@ -13,3 +13,9 @@ Shaeleg
 | Première rencontre | [Le Signe du Ver](https://github.com/Kavekha/jdr/wiki/Le-Signe-du-Ver) |
 | Dernière rencontre | [Le Signe du Ver](https://github.com/Kavekha/jdr/wiki/Le-Signe-du-Ver) |
 | Statut | Mort |
+
+## Apparence
+
+## Le convoi explosif
+
+## Protecteur de Shaeleg
