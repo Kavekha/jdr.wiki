@@ -7,7 +7,7 @@
 | Niveau | 3 |
 | Région | Norbrander |
 | Titre | Aucune |
-| Affiliation(s) | Roi Sorcier de Norbrander |
+| Affiliation(s) | Roi Sorcier de Norbrande <br> Vouivres Déchainées |
 | Campagne | Sous le regard des Abysses |
 | Première mention | Nom inconnu. |
 | Première rencontre | [Le Signe du Ver](https://github.com/Kavekha/jdr/wiki/Le-Signe-du-Ver)  |
@@ -15,6 +15,8 @@
 | Statut | Vivants |
 
 ## Apparence
+Kin (L'archer) est un gnome aux cheveux verts.  
+Kaz (Bouclier) est un gnome aux cheveux roses.  
 
 ## Historique
 
@@ -32,4 +34,3 @@ Quand les gnolls attaquent, Kin et Xaes se mêlent au combat et protègent quelq
 ## Motivations & Objectifs
 - Retrouver Mitsuha et Draky pour leur Maitre.  
 - Revenir à Norbrande.
- 
