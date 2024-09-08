@@ -90,12 +90,12 @@ Ils longent la muraille séparant la haute et basse-cité, en direction de l’e
 En raison du poids du groupe, il est décidé de descendre en deux temps: d'abord [Jethro](https://github.com/Kavekha/jdr/wiki/Jethro) et [Mitsuha](https://github.com/Kavekha/jdr/wiki/Mitsuha) puis Namikigama et Draky. Lors de cette première descente, [Jethro](https://github.com/Kavekha/jdr/wiki/Jethro) constate que des plantes semblent pousser de l’intérieur la muraille. Alors que [Namikigama](https://github.com/Kavekha/jdr/wiki/Namikigama) et [Draky](https://github.com/Kavekha/jdr/wiki/Draky) entament leur descente, ils entendent des voix : "Allons voir l’entrepôt!". Alors qu'ils sont prêts d'atteindre le sol, ils voient le gnome [Kin](https://github.com/Kavekha/jdr/wiki/Kaz-et-Kin) et une forme aux yeux jaunes en hauteur. Des flèches avec des bouts assommants sont tirées sur [Draky](https://github.com/Kavekha/jdr/wiki/Draky), qui semble ensuite marqué magiquement. Les deux aventuriers parviennent à sauter hors du monte-charge après l'avoir saboté pour empêcher qu'ils ne soient suivi trop facilement.   
 
 ## L'auberge de la Sirène à Deux Queues
-Désormais en basse ville, le groupe s'éloigne rapidement en terrain connu mais constate d'abord que les plantes semblent se rependre, mais surtout que chacun est sur le pied de guerre. Il est décidé de se diriger vers l'Auberge de la Sirène à Deux Queues, où ils espèrent rencontrer Jeffrey.  
+Désormais en basse ville, le groupe s'éloigne rapidement en terrain connu mais constate d'abord que les plantes semblent se rependre, mais surtout que chacun est sur le pied de guerre. Il est décidé de se diriger vers l'Auberge de la Sirène à Deux Queues, où ils espèrent rencontrer [Jeffrey](https://github.com/Kavekha/jdr/wiki/Jeffrey).  
 
 ### Rencontre avec Jeffrey
-Jeffrey est en discussion avec différentes personnes importantes de la ville: le gestionnaire du port - désormais vide -, le prêtre local de Pallagorn, un maitre-artisan mais aussi Sindri Garrick qui se goinfre dans la cuisine.  
-En quelques mots, Jeffrey explique que tout le monde est en alerte et que la famille de Jeffrey est protégée. Oriastr mène les défenses de la Basse-Ville du sud. A la demande de [Jethro](https://github.com/Kavekha/jdr/wiki/Jethro), des gars sont envoyés gérés leurs poursuivants. 
-Jeffrey raconte que le monde de demain sera différent, et que si chacun survit il y aura une place pour [Jethro](https://github.com/Kavekha/jdr/wiki/Jethro) dans ce nouveau monde. Il lui donne un gage d'estime avec un bracelet mécanique.  
+[Jeffrey](https://github.com/Kavekha/jdr/wiki/Jeffrey) est en discussion avec différentes personnes importantes de la ville: le gestionnaire du port - désormais vide -, le prêtre local de Pallagorn, un maitre-artisan mais aussi Sindri Garrick qui se goinfre dans la cuisine.  
+En quelques mots, [Jeffrey](https://github.com/Kavekha/jdr/wiki/Jeffrey) explique que tout le monde est en alerte et que la famille de [Jeffrey](https://github.com/Kavekha/jdr/wiki/Jeffrey) est protégée. Oriastr mène les défenses de la Basse-Ville du sud. A la demande de [Jethro](https://github.com/Kavekha/jdr/wiki/Jethro), des gars sont envoyés gérés leurs poursuivants. 
+[Jeffrey](https://github.com/Kavekha/jdr/wiki/Jeffrey) raconte que le monde de demain sera différent, et que si chacun survit il y aura une place pour [Jethro](https://github.com/Kavekha/jdr/wiki/Jethro) dans ce nouveau monde. Il lui donne un gage d'estime avec un bracelet mécanique.  
 
 ### Échanges avec Sindri Garrick
 [Namikigama](https://github.com/Kavekha/jdr/wiki/Namikigama) rejoint dans la cuisine son maitre le gnome Sindri Garrick, a qui elle raconte l'ensemble de ses aventures et notamment son rêve de la femme au tatouage rouge feu. Le gnome explique qu'il s'agit de la légendaire Fureur Sanglante, une vision que tous les moines finissent par avoir et que lui-même il cherche en parcourant le monde de monastère en monastère, ne s'arretant qu'en quelques occasions pour partager son savoir.  
@@ -132,7 +132,7 @@ Dans les jours qui viendront, les rumeurs apporteront au groupe différentes nou
 - Un mage rouquin - Morelm - aurait accompli un acte de bravoure pendant la bataille.  
 - Il est question dans la basse ville d'un acte héroïque d'un gnome aux cheveux verts nommé [Kin](https://github.com/Kavekha/jdr/wiki/Kaz-et-Kin) et de Xaes, son compagnon Homme-lezard. Se sont les traqueurs de nos héros, au service de Carrel et du Roi Sorcier.  
 - Les Chasseurs d’Écumes ont repoussés une attaque de l'Armée du Dévoreur depuis la mer, avec succès.  
-- Jeffrey a subit des blessures lors de la défense de la Basse Ville.  
+- [Jeffrey](https://github.com/Kavekha/jdr/wiki/Jeffrey) a subit des blessures lors de la défense de la Basse Ville.  
 - Oriastr quand à elle s'en est sortie héroïquement, et le prestige de la Guilde en est sorti grandit.  
 - Il se raconte que le héros Jager, accompagné de Shizumi, ont repoussés un assaut Gnoll dans la Basse Ville.  
 
@@ -144,7 +144,7 @@ Dans les jours qui viendront, les rumeurs apporteront au groupe différentes nou
 - Potions d'escalade et de guérison majeure. Les potions sont bues pour pénétrer dans le bateau etrange de [Carrel Heyder](https://github.com/Kavekha/jdr/wiki/Carrel-Heyder).  
 - Gantelets de Puissance, offert par [Mitsuha](https://github.com/Kavekha/jdr/wiki/Mitsuha) à [Draky](https://github.com/Kavekha/jdr/wiki/Draky).
 - Tatouage de griffes occultes, tatoué par Sindri Garrick aux bras de Namikigama
-- Bracelet mécanique, donné par Jeffrey à [Jethro](https://github.com/Kavekha/jdr/wiki/Jethro).
+- Bracelet mécanique, donné par [Jeffrey](https://github.com/Kavekha/jdr/wiki/Jeffrey) à [Jethro](https://github.com/Kavekha/jdr/wiki/Jethro).
 - Bouclier Sentinelle, trouvé sur Hagren et récupéré par [Draky](https://github.com/Kavekha/jdr/wiki/Draky).
 - Une épée attirante, récupérée sur le corps de Shaeleg par [Draky](https://github.com/Kavekha/jdr/wiki/Draky) et offerte à [Namikigama](https://github.com/Kavekha/jdr/wiki/Namikigama).
 - Une dague magique, récupérée sur le corps de Shaeleg par [Jethro](https://github.com/Kavekha/jdr/wiki/Jethro).
@@ -156,7 +156,7 @@ Dans les jours qui viendront, les rumeurs apporteront au groupe différentes nou
 - [Namikigama](https://github.com/Kavekha/jdr/wiki/Namikigama) a partagé avec [Jethro](https://github.com/Kavekha/jdr/wiki/Jethro) la vision reçue lorsqu'elle a touché le Disque Flottant, qui s'avère semble-t-il être une clé magique.   
 - [Namikigama](https://github.com/Kavekha/jdr/wiki/Namikigama) a été confrontée au souvenir de [Hessorn](https://github.com/Kavekha/jdr/wiki/Chloe) emprisonné et la pauvre [Chloe](https://github.com/Kavekha/jdr/wiki/Chloe) abandonnée. La jeune fille se trouve en Haute Ville, pour quelle raison?
 - [Isolde](https://github.com/Kavekha/jdr/wiki/Isolde) et l'[interlocuteur](https://github.com/Kavekha/jdr/wiki/Cedoric-Jangar) semblent en conflit autour d'une cérémonie en l'honneur d'[Alidane](https://github.com/Kavekha/jdr/wiki/Alidane) et la disparition du [Prince Marchand](https://github.com/Kavekha/jdr/wiki/Flavian-de-Pydemian). 
-- Carrel a envoyé [Kin](https://github.com/Kavekha/jdr/wiki/Kaz-et-Kin) et Xaes pour traquer dans Pydemian [Draky](https://github.com/Kavekha/jdr/wiki/Draky) et [Mitsuha](https://github.com/Kavekha/jdr/wiki/Mitsuha). L'intervention des hommes de Jeffrey à la demande Jethro ont permis de les écarter, mais ils sont restés en Basse Ville où ils ont protégés la population lors d'attaques gnolls. Ils comptent certainement poursuivre leur mission.  
+- Carrel a envoyé [Kin](https://github.com/Kavekha/jdr/wiki/Kaz-et-Kin) et Xaes pour traquer dans Pydemian [Draky](https://github.com/Kavekha/jdr/wiki/Draky) et [Mitsuha](https://github.com/Kavekha/jdr/wiki/Mitsuha). L'intervention des hommes de [Jeffrey](https://github.com/Kavekha/jdr/wiki/Jeffrey) à la demande Jethro ont permis de les écarter, mais ils sont restés en Basse Ville où ils ont protégés la population lors d'attaques gnolls. Ils comptent certainement poursuivre leur mission.  
 - [Jethro](https://github.com/Kavekha/jdr/wiki/Jethro) a rencontré un Nain de sa guilde, [Mowan Mudbrand](https://github.com/Kavekha/jdr/wiki/Helgarg-Mudbrand), qui lui a rendu une faveur. Il a été blessé pendant la bataille, et a perdu plusieurs camarades. [Jethro](https://github.com/Kavekha/jdr/wiki/Jethro) a laissé un message pour Oriastr dans son repère.  
 - [Eimrich](https://github.com/Kavekha/jdr/wiki/Eimrich) et Iggriston sont retournés à BriseWyrm, avec l'aide des Chevaucheurs d'Ecume.  
 - [Mitsuha](https://github.com/Kavekha/jdr/wiki/Mitsuha) est libérée et réunie avec [Draky](https://github.com/Kavekha/jdr/wiki/Draky)!  
