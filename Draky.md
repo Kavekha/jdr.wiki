@@ -4,7 +4,7 @@
 |---|---|
 | Race | Drakeide Noir |
 | Historique | Enfant des Rues |
-| Origine | Inconnue |
+| Origine | Norbrande |
 | Classe | Druide |
 | Niveau | 4 |
 | Campagne | Sous le regard des Abysses |
