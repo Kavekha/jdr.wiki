@@ -23,8 +23,9 @@ C'est dans les rues de la Basse Ville que Namikigama a fait la rencontre du mait
 Elle y fait aussi la rencontre du naïf Draky, qu'elle emmène dans une chasse au trésor et le début de ses aventures avec lui et Jethro.  
 
 ## Motivations
-Retrouver son père.  
-Acquérir de l'or.  
+- Retrouver son père.  
+- Acquérir de l'or.  
+- Rencontrer "la fureur sanglante", la femme couverte de tatouages rouge feu dont elle a eu des visions.
 
 ## Affiliations
 - Les aventuriers.  
