@@ -93,12 +93,12 @@ En raison du poids du groupe, il est décidé de descendre en deux temps: d'abor
 Désormais en basse ville, le groupe s'éloigne rapidement en terrain connu mais constate d'abord que les plantes semblent se rependre, mais surtout que chacun est sur le pied de guerre. Il est décidé de se diriger vers l'Auberge de la Sirène à Deux Queues, où ils espèrent rencontrer [Jeffrey](https://github.com/Kavekha/jdr/wiki/Jeffrey).  
 
 ### Rencontre avec Jeffrey
-[Jeffrey](https://github.com/Kavekha/jdr/wiki/Jeffrey) est en discussion avec différentes personnes importantes de la ville: le gestionnaire du port - désormais vide -, le prêtre local de Pallagorn, un maitre-artisan mais aussi Sindri Garrick qui se goinfre dans la cuisine.  
+[Jeffrey](https://github.com/Kavekha/jdr/wiki/Jeffrey) est en discussion avec différentes personnes importantes de la ville: le gestionnaire du port - désormais vide -, le prêtre local de [Pallagorn](https://github.com/Kavekha/jdr/wiki/Pallagorn), un maitre-artisan mais aussi [Sindri Garrick](https://github.com/Kavekha/jdr/wiki/Sindri-Garrick) qui se goinfre dans la cuisine.  
 En quelques mots, [Jeffrey](https://github.com/Kavekha/jdr/wiki/Jeffrey) explique que tout le monde est en alerte et que la famille de [Jeffrey](https://github.com/Kavekha/jdr/wiki/Jeffrey) est protégée. Oriastr mène les défenses de la Basse-Ville du sud. A la demande de [Jethro](https://github.com/Kavekha/jdr/wiki/Jethro), des gars sont envoyés gérés leurs poursuivants. 
 [Jeffrey](https://github.com/Kavekha/jdr/wiki/Jeffrey) raconte que le monde de demain sera différent, et que si chacun survit il y aura une place pour [Jethro](https://github.com/Kavekha/jdr/wiki/Jethro) dans ce nouveau monde. Il lui donne un gage d'estime avec un bracelet mécanique.  
 
 ### Échanges avec Sindri Garrick
-[Namikigama](https://github.com/Kavekha/jdr/wiki/Namikigama) rejoint dans la cuisine son maitre le gnome Sindri Garrick, a qui elle raconte l'ensemble de ses aventures et notamment son rêve de la femme au tatouage rouge feu. Le gnome explique qu'il s'agit de la légendaire Fureur Sanglante, une vision que tous les moines finissent par avoir et que lui-même il cherche en parcourant le monde de monastère en monastère, ne s'arretant qu'en quelques occasions pour partager son savoir.  
+[Namikigama](https://github.com/Kavekha/jdr/wiki/Namikigama) rejoint dans la cuisine son maitre le gnome [Sindri Garrick](https://github.com/Kavekha/jdr/wiki/Sindri-Garrick), a qui elle raconte l'ensemble de ses aventures et notamment son rêve de la femme au tatouage rouge feu. Le gnome explique qu'il s'agit de la légendaire Fureur Sanglante, une vision que tous les moines finissent par avoir et que lui-même il cherche en parcourant le monde de monastère en monastère, ne s'arretant qu'en quelques occasions pour partager son savoir.  
 Il propose à [Namikigama](https://github.com/Kavekha/jdr/wiki/Namikigama) de lui faire un tatouage: cela représente des griffes occultes.  
 
 ### Révélations de Mitsuha
@@ -143,7 +143,7 @@ Dans les jours qui viendront, les rumeurs apporteront au groupe différentes nou
 - 1120 xp (Session 3)
 - Potions d'escalade et de guérison majeure. Les potions sont bues pour pénétrer dans le bateau etrange de [Carrel Heyder](https://github.com/Kavekha/jdr/wiki/Carrel-Heyder).  
 - Gantelets de Puissance, offert par [Mitsuha](https://github.com/Kavekha/jdr/wiki/Mitsuha) à [Draky](https://github.com/Kavekha/jdr/wiki/Draky).
-- Tatouage de griffes occultes, tatoué par Sindri Garrick aux bras de Namikigama
+- Tatouage de griffes occultes, tatoué par [Sindri Garrick](https://github.com/Kavekha/jdr/wiki/Sindri-Garrick) aux bras de Namikigama
 - Bracelet mécanique, donné par [Jeffrey](https://github.com/Kavekha/jdr/wiki/Jeffrey) à [Jethro](https://github.com/Kavekha/jdr/wiki/Jethro).
 - Bouclier Sentinelle, trouvé sur Hagren et récupéré par [Draky](https://github.com/Kavekha/jdr/wiki/Draky).
 - Une épée attirante, récupérée sur le corps de Shaeleg par [Draky](https://github.com/Kavekha/jdr/wiki/Draky) et offerte à [Namikigama](https://github.com/Kavekha/jdr/wiki/Namikigama).
@@ -165,4 +165,4 @@ Dans les jours qui viendront, les rumeurs apporteront au groupe différentes nou
 - Un groupe s’apprête à les poursuivre.
 - L'Armée du Dévoreur a été repoussée, mais continue d'errer dans la campagne de Pydemian. La région demeure peu sûre.  
 - Snog est de nouveau libre et attends caché de pouvoir quitter la ville.  
-- [Namikigama](https://github.com/Kavekha/jdr/wiki/Namikigama) a eu une nouvelle vision de la Fureur Sanglante, qu'elle a décidé de rechercher à son tour, comme le fait son maitre Sindri Garrick.  
+- [Namikigama](https://github.com/Kavekha/jdr/wiki/Namikigama) a eu une nouvelle vision de la Fureur Sanglante, qu'elle a décidé de rechercher à son tour, comme le fait son maitre [Sindri Garrick](https://github.com/Kavekha/jdr/wiki/Sindri-Garrick).  
