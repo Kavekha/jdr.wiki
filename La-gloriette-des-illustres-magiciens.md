@@ -9,7 +9,7 @@
 | Compagnons | Celestio |
 | Lieu | Gildrit (Ilzagal) |
 | Campagne | Academie du Savoir |
-| Épisode | 1x1 |
+| Épisode | Sx1 |
 
 ## Résumé
 C'est la cérémonie funéraire de Kalepo, membre fraichement décédé du groupe. La compagnie paie leur respect, pleurant sa maladresse. Soudain, son fantôme apparait et leur demande un ultime service: conduire son urne à la Gloriette des Illustres Magiciens, où tous les sages gnomes sont déposés.
