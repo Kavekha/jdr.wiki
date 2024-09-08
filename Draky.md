@@ -14,7 +14,7 @@
 Draky affirme être un drakeide de une année, bien qu'il mesure 2m de haut. Plus outrageant encore, il raconte avoir été accompagné, alors qu'il était un enfant des rues, par un autre drakeide de presque 4m du nom de [Mitsuha](https://github.com/Kavekha/jdr/wiki/Mitsuha). Un Drakeide qui a pu être aperçu plusieurs fois ces derniers mois dans la cité de Pydemian, avant de disparaitre. 
 
 ## Découverte du druidisme.
-Après la disparition de sa sœur Mitsuha, Draky est devenue le protégé de Monique, une humaine druidesse. Elle lui a enseignée les bases du druidisme autant qu'elle le pouvait, avant de quitter la ville pour vivre en tant que blaireau sanguinaire dans les forêts avoisinantes.   
+Après la disparition de sa sœur Mitsuha, Draky est devenue le protégé de Monique, une humaine druidesse. Elle lui a enseigné les bases du druidisme autant qu'elle le pouvait, avant de quitter la ville pour vivre en tant que gloutton sanguinaire dans les forêts avoisinantes.   
 
 ##  Motivations
 - ~~Retrouver [Mitsuha](https://github.com/Kavekha/jdr/wiki/Mitsuha)~~.
