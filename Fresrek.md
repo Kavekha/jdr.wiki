@@ -1,0 +1,1 @@
+Fresrek (NPC)
