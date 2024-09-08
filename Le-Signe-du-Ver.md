@@ -93,10 +93,17 @@ En raison du poids du groupe, il est décidé de descendre en deux temps: d'abor
 Désormais en basse ville, le groupe s'éloigne rapidement en terrain connu mais constate d'abord que les plantes semblent se rependre, mais surtout que chacun est sur le pied de guerre. Il est décidé de se diriger vers l'Auberge de la Sirène à Deux Queues, où ils espèrent rencontrer Jeffrey.  
 
 ### Rencontre avec Jeffrey
-Jeffrey est en discussion avec differentes personnes importantes de la ville: le gestionnaire du port - désormais vide -, le pretre local de Pallagorn, un maitre-artisan mais aussi Sindri Garrick qui se goinfre dans la cuisine.  
-En quelques mots, Jeffrey explique que tout le monde est en alerte et que la famille de Jeffrey est protégée. Oriastr mène les defenses de la Basse-Ville du sud. A la demande de Jethro, des gars sont envoyés gérés leurs poursuivants.  
-### Révelations de Mitsuha
+Jeffrey est en discussion avec différentes personnes importantes de la ville: le gestionnaire du port - désormais vide -, le prêtre local de Pallagorn, un maitre-artisan mais aussi Sindri Garrick qui se goinfre dans la cuisine.  
+En quelques mots, Jeffrey explique que tout le monde est en alerte et que la famille de Jeffrey est protégée. Oriastr mène les défenses de la Basse-Ville du sud. A la demande de Jethro, des gars sont envoyés gérés leurs poursuivants. 
+Jeffrey raconte que le monde de demain sera différent, et que si chacun survit il y aura une place pour Jethro dans ce nouveau monde. Il lui donne un gage d'estime avec un bracelet mécanique.  
+
 ### Echanges avec Sindri Garrick
+Namikigama rejoint dans la cuisine son maitre le gnome Sindri Garrick, a qui elle raconte l'ensemble de ses aventures et notamment son rêve de la femme au tatouage rouge feu. Le gnome explique qu'il s'agit de la légendaire Fureur Sanglante, une vision que tous les moines finissent par avoir et que lui-même il cherche en parcourant le monde de monastère en monastère, ne s'arretant qu'en quelques occasions pour partager son savoir.  
+Il propose à Namikigama de lui faire un tatouage: cela représente des griffes occultes.  
+
+### Révélations de Mitsuha
+Les aventuriers prennent un temps pour se reposer, se nourrir et discuter ensemble. Mitsuha explique au groupe qu'elle est la sœur de Draky, qu'ils ont été capturés dans leur village à Norbrande par les mercenaires de Carrel et transformés dans des cylindres de liquide vert par un être au visage plein de coutures du nom de Fresrek. D'autres Drakeides Noirs ont été enlevés et ont subits les transmutations alchimiques de l'homme. Jethro émets l'hypothèse que le but du Roi Sorcier est de les transformer, et Mitsuha pense de même si elle en croit sa métamorphose en cours bien qu'elle ne comprenne pas qu'elle conserve sa liberté de pensée.  
+Mitsuha demande à Draky s'il utilise toujours sa cachette sous le temple de Hansë. Elle a quelque chose pour lui là bas.  
 
 ## Cachette de Mitsuha & attaque Gnolls
 ## Shaeleg la Couronnée d'épines 
