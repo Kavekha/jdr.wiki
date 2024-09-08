@@ -85,8 +85,16 @@ Malheureusement, bien que leur maniement de la barque est sans reproche, l'un de
 
 # Des épines partout (Session 3)
 ## Poursuivis
+Fuyant la prison et leurs poursuivants, le groupe bifurque dans les ruelles de la haute ville pour les semer. Les tambours changent de rythme, et soudainement le sol bouge sous leurs pieds alors que le Grand Ver passe en dessous d'eux en direction du palais.  
+Ils longent la muraille séparant la haute et basse-cité, en direction de l’entrepôt où est stocké la nourriture et où se trouve le monte-charge qui leur servira à retourner chez eux. En montant les escaliers, ils aperçoivent au loin le Grand Ver s'élever devant le palais et commencer à l'attaquer sous les flèches de ses défenseurs. Des formes humanoïdes semblent sortir des trous laissés par le Ver.  
+En raison du poids du groupe, il est décidé de descendre en deux temps: d'abord Jethro et Mitsuha puis Namikigama et Draky. Lors de cette première descente, Jethro constate que des plantes semblent pousser de l’intérieur la muraille. Alors que Namikigama et Draky entament leur descente, ils entendent des voix : "Allons voir l’entrepôt!". Alors qu'ils sont prets d'atteindre le sol, ils voient le gnome Kin et une forme aux yeux jaunes en hauteur. Des flèches avec des bouts assommants sont tirées sur Draky, qui semble ensuite marqué magiquement. Les deux aventuriers parviennent à sauter hors du monte-charge après l'avoir saboté pour empêcher qu'ils ne soient suivi trop facilement.   
+
 ## L'auberge de la Sirène à Deux Queues
+Désormais en basse ville, le groupe s'éloigne rapidement en terrain connu mais constate d'abord que les plantes semblent se rependre, mais surtout que chacun est sur le pied de guerre. Il est décidé de se diriger vers l'Auberge de la Sirène à Deux Queues, où ils espèrent rencontrer Jeffrey.  
+
 ### Rencontre avec Jeffrey
+Jeffrey est en discussion avec differentes personnes importantes de la ville: le gestionnaire du port - désormais vide -, le pretre local de Pallagorn, un maitre-artisan mais aussi Sindri Garrick qui se goinfre dans la cuisine.  
+En quelques mots, Jeffrey explique que tout le monde est en alerte et que la famille de Jeffrey est protégée. Oriastr mène les defenses de la Basse-Ville du sud. A la demande de Jethro, des gars sont envoyés gérés leurs poursuivants.  
 ### Révelations de Mitsuha
 ### Echanges avec Sindri Garrick
 
