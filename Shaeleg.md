@@ -16,6 +16,4 @@ Shaeleg
 
 ## Apparence
 
-## Le convoi explosif
-
-## Protecteur de Shaeleg
+## Le Siège de Pydemian
