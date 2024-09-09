@@ -10,8 +10,9 @@
 | Titre | Aucun |
 | Affiliation | - Cercle de la Lune |
 | Campagne | Sous le regard des Abysses |
-| Première mention | La traversée du retour |
-| Première rencontre | La traversée du retour |
+| Première mention | [La traversée du retour](https://github.com/Kavekha/jdr/wiki/La-travers%C3%A9e-du-retour) |
+| Première rencontre | [La traversée du retour](https://github.com/Kavekha/jdr/wiki/La-travers%C3%A9e-du-retour) |
+| Dernière rencontre | [Le Signe du Ver](https://github.com/Kavekha/jdr/wiki/Le-Signe-du-Ver) |
 | Statut | Vivant |
 
 ## Apparence
@@ -23,7 +24,8 @@ Il leur a partagé l'objet de ses recherches et manifesté de la curiosité pour
 La présence des armées du Seigneur Troll ne l'ont pas intéressé.
 
 ## Motivations supposées
-Il dit enquêter sur la transformation de certains lieux en marécages, un phénomène dont il cherche la cause. Il a laissé une pierre verte aux aventuriers pour qu'ils puissent le contacter s'ils en rencontraient.  
+- Trouver la cause de la transformation de certains lieux en marécage.
+- Rejoindre Draky à Pydemian, pour écouter ses informations.
 
 ## Influence
 Il semble lié aux meutes de loups, qui lui servent sans doute d'informateurs.  
