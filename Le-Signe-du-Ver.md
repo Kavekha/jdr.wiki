@@ -103,6 +103,7 @@ Il propose à [Namikigama](https://github.com/Kavekha/jdr/wiki/Namikigama) de lu
 
 ### Révélations de Mitsuha
 Les aventuriers prennent un temps pour se reposer, se nourrir et discuter ensemble. [Mitsuha](https://github.com/Kavekha/jdr/wiki/Mitsuha) explique au groupe qu'elle est la sœur de [Draky](https://github.com/Kavekha/jdr/wiki/Draky), qu'ils ont été capturés dans leur village à Norbrande par les mercenaires de [Carrel](https://github.com/Kavekha/jdr/wiki/Carrel-Heyder) et transformés dans des cylindres de liquide vert par un être au visage plein de coutures du nom de [Fresrek](https://github.com/Kavekha/jdr/wiki/Fresrek). D'autres Drakeides Noirs ont été enlevés et ont subits les transmutations alchimiques de l'homme. [Jethro](https://github.com/Kavekha/jdr/wiki/Jethro) émets l'hypothèse que le but du Roi Sorcier est de les transformer, et [Mitsuha](https://github.com/Kavekha/jdr/wiki/Mitsuha) pense de même si elle en croit sa métamorphose en cours bien qu'elle ne comprenne pas qu'elle conserve sa liberté de pensée.  
+A la mention du liquide vert, [Draky](https://github.com/Kavekha/jdr/wiki/Draky) se souvient de la pierre de [Saark](https://github.com/Kavekha/jdr/wiki/Saark) et prends contact avec le druide demi-orc. Celui-ci accepte de les rejoindre dés que possible à Pydemian.  
 [Mitsuha](https://github.com/Kavekha/jdr/wiki/Mitsuha) demande à [Draky](https://github.com/Kavekha/jdr/wiki/Draky) s'il utilise toujours sa cachette sous le temple de [Hansë](https://github.com/Kavekha/jdr/wiki/Hanse). Elle a quelque chose pour lui là bas.  
 
 ## Cachette de Mitsuha & attaque Gnolls
@@ -166,3 +167,4 @@ Dans les jours qui viendront, les rumeurs apporteront au groupe différentes nou
 - L'Armée du [Dévoreur](https://github.com/Kavekha/jdr/wiki/D%C3%A9voreur) a été repoussée, mais continue d'errer dans la campagne de Pydemian. La région demeure peu sûre.  
 - [Snog](https://github.com/Kavekha/jdr/wiki/Snog) est de nouveau libre et attends caché de pouvoir quitter la ville.  
 - [Namikigama](https://github.com/Kavekha/jdr/wiki/Namikigama) a eu une nouvelle vision de la [Fureur Sanglante](https://github.com/Kavekha/jdr/wiki/Fureur-Sanglante), qu'elle a décidé de rechercher à son tour, comme le fait son maitre [Sindri Garrick](https://github.com/Kavekha/jdr/wiki/Sindri-Garrick).  
+- [Draky](https://github.com/Kavekha/jdr/wiki/Draky) a pris contact avec [Saark](https://github.com/Kavekha/jdr/wiki/Saark), pour parler du liquide vert et des marais putrides.  
