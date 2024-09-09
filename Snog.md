@@ -27,6 +27,7 @@ Il les a aussi informé du Seigneur Troll [Vashnu](https://github.com/Kavekha/jd
 ## Siège de Pydemian
 Snog est enrôlé de force de nouveau dans l'armée du Dévoreur pour infiltrer Pydemian aux cotés de [Shaeleg](https://github.com/Kavekha/jdr/wiki/Shaeleg). Il doit, avec d'autres gobelins, la protéger lorsque son rituel déploiera des murs d'épines dans toute la cité afin d'affaiblir ses défenses.  
 Quand les Héros interviennent, Snog décide de parier sur eux et commence à tirer sur les gardiens de la shaman. La victoire acquise, il annonce qu'il se cachera dans la cité avant de repartir au plus vite quelque part.  
+__Snog passe au niveau 2 suite à cela.__
 
 ## Motivations supposées
 - ~~Éviter de se faire tuer à la guerre~~.  
