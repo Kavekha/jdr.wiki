@@ -4,7 +4,7 @@ Shaeleg
 |---|---|
 | Race | Orc |
 | Classe | Occultiste |
-| Niveau | 4 |
+| Niveau | 4 (Élite) |
 | Région | Pydemian |
 | Titre | La Couronne des Épines |
 | Affiliation(s) | Armée du Dévoreur <br> Elus du Dévoreur |
