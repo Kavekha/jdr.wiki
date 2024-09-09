@@ -3,8 +3,8 @@
 |  |  |
 |---|---|
 | Race | Drakeide noir |
-| Classe | Barbare |
-| Niveau | 4 |
+| Classe | Aucune |
+| Niveau | 0 |
 | Historique | Enfant des rues |
 | Région | Pydemian |
 | Affiliation | Soeur de [Draky](https://github.com/Kavekha/jdr/wiki/Draky) |
