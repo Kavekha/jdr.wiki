@@ -5,7 +5,7 @@
 | Surnoms | |
 | Race | Naine |
 | Classe | Roublarde |
-| Niveau | 6 |
+| Niveau | 7 |
 | Région | Pydemian |
 | Titre | Cheffe de guilde |
 | Affiliation | - Guilde des Voleurs (Pydemian) <br> - Basse-Ville de Pydemian |
