@@ -22,4 +22,5 @@ L'intervention des héros se solde par l'explosion du convoi et le laisse pour m
 
 ## Protecteur de Shaeleg
 Hagren survit à ses brûlures grâce à l'intervention de Shaeleg et ses vers blancs régénérants. Afin de répondre à la colère du Seigneur Troll Vashnu, il revient en Pydemian. Lors du Signe du Ver il escorte et protège la Shaman.  
-Il périt au combat contre Namikigama et ses camarades.  
+Il semble avoir été tué au combat contre Namikigama et ses camarades.  
+Aucune action n'a été faites pour retirer ses vers blancs régénérants cependant.  
