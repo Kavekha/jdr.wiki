@@ -1,4 +1,4 @@
-# Saark (NPC)
+Saark (NPC)
 
 |  |  |
 |---|---|
