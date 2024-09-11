@@ -1,3 +1,0 @@
-### La Compagnie des Maladroits 
-Avec: [Barbara](https://github.com/Kavekha/jdr/wiki/compagnie-des-maladroits#barbara-drakeide-barbare), [Acabadabra](https://github.com/Kavekha/jdr/wiki/compagnie-des-maladroits#acabadabra-humaine-ensorceleuse), [Lenin](https://github.com/Kavekha/jdr/wiki/compagnie-des-maladroits#lenin-nain-roublard), [Celestio](https://github.com/Kavekha/jdr/wiki/compagnie-des-maladroits#celestio-felys-r%C3%B4deur)
-- [La gloriette des Illustres Magiciens](https://github.com/Kavekha/jdr/wiki/La-gloriette-des-illustres-magiciens)

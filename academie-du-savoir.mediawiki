@@ -1,0 +1,38 @@
+== Aventuriers de l'Académie == 
+* [[Barbara]]
+* [[Acabadabra]]  
+* [[Lenin]]  
+* [[Celestio]]  (compagnon)
+
+== Aventures ==
+{| class="wikitable"
+!No
+|Titre
+|Date 
+|-
+|Sx1
+|[[La gloriette des Illustres Magiciens]]
+|24 Aout 2024
+|-
+| Résumé
+|colspan="2"| Kalepo, camarade de la compagnie, demande aux aventuriers de déposer ses cendres dans la gloriette des Illustres magiciens, sur son île natale.
+|}
+
+== Infos ==
+
+{| class="wikitable"
+!colspan="3"|Les Aventuriers de l'Academie du Savoir
+|-
+!rowspan="3"|Personnes
+|Alliés
+|[[Kalepo]]
+|-
+|Opposants
+|[[Zakin]] · [[Pavi]]
+|-
+| Autres
+| [[Onegia]] · [[Augal]]
+|-
+!Lieux
+|colspan="2"|[[Gildrit]] · [[Ilzagal]] · [[Gloriette des Illustres Magiciens]] · [[Academie du Savoir]]
+|}
