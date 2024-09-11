@@ -52,7 +52,7 @@ Des héros en devenir se trouvent mêlés à un ancien conflit entre le Dévoreu
 |colspan="2"| Blabla
 |}
 
-
+== Infos ==
 
 {| class="wikitable"
 !colspan="3"|Arc 1 : Le Ver dans la Cité
