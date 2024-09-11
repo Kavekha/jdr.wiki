@@ -1,0 +1,13 @@
+{| class="wikitable"
+!colspan="3"|Arc 1 : Le Ver dans la Cité
+|-
+!rowspan="2"|Personnes
+|Alliés
+|Ici se trouvent les alliés
+|-
+|Opposants
+|Ici se trouvent les opposants
+|-
+!Lieux
+|colspan="2"|Ici se trouvent les lieux
+|}
