@@ -1,11 +1,60 @@
-Avec: 
+= Le Ver dans la Cité =
+
+Des héros en devenir se trouvent mêlés à un ancien conflit entre le Dévoreur et l'Oeil des Abysses, et qui frappera bientot la cité de Pydemian où ils vivent.
+
+=== Héros === 
 * [[Draky]]
 * [[Namikigama]]  
 * [[Jethro]]  
 
-Invités: 
+=== Compagnons ===
 * [[Jager]]  
 * [[Shizumi]]    
+
+== Aventures ==
+
+{| class="wikitable"
+!No
+|Titre
+|Date 
+|-
+|1x1
+|[[Les Ruines de la Vieille Tour]]
+|3 Juillet 2024
+|-
+| Résumé
+|colspan="2"| Blabla
+|-
+|1x2
+|[[La traversée du retour]]
+|7 Juillet 2024
+|-
+| Résumé
+|colspan="2"| Blabla
+|-
+|1x3
+|[[De l'Abime il vous regarde]]
+|12 Juillet 2024
+|-
+| Résumé
+|colspan="2"| Blabla
+|-
+|1x4
+|[[Les Choses d'en dessous]]
+|15 Juillet 2024, 3 Aout 2024, 10 Aout 2024
+|-
+| Résumé
+|colspan="2"| Blabla
+|-
+|1x5
+|[[Le Signe du Ver]]
+|15 Aout 2024, 1 Septembre 2024, 8 Septembre 2024
+|-
+| Résumé
+|colspan="2"| Blabla
+|}
+
+
 
 {| class="wikitable"
 !colspan="3"|Arc 1 : Le Ver dans la Cité
@@ -21,5 +70,5 @@ Invités:
 | [[Chloe]] · [[Devonroar]] · [[Fresrek]] · [[Fureur Sanglante]] · [[Iggriston]] · [[Isolde]] · [[Marigold]] · [[Mesveri]] · [[Monique]] · [[Saark]] · [[Vaarl]] · [[Vashnu]]  
 |-
 !Lieux
-|colspan="2"|Ici se trouvent les lieux
+|colspan="2"|Ruines de la vieille tour · Basse Ville (Pydemian) · Première Ville (Pydemian) · Haute Ville (Pydemian) · Palais (Pydemian)
 |}
