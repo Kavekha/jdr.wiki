@@ -1,4 +1,6 @@
 == Aventuriers de l'Académie == 
+
+[[compagnie des maladroits]]
 * [[Barbara]]
 * [[Acabadabra]]  
 * [[Lenin]]  
