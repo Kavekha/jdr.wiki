@@ -1,12 +1,24 @@
+Avec: 
+* [[Draky]]
+* [[Namikigama]]  
+* [[Jethro]]  
+
+Invités: 
+* [[Jager]]  
+* [[Shizumi]]    
+
 {| class="wikitable"
 !colspan="3"|Arc 1 : Le Ver dans la Cité
 |-
-!rowspan="2"|Personnes
+!rowspan="3"|Personnes
 |Alliés
-|Ici se trouvent les alliés
+|[[Eimrich]] · [[Mitsuha]] · [[Mowan Mudbrand]] · [[Oriastr]] · [[Sindri Garrick]] · [[Snog]]
 |-
 |Opposants
-|Ici se trouvent les opposants
+|[[Carrel Heyder]] · [[Cedoric Jangar]] · [[Dévoreur]] · [[Flavian de Pydemian]] · [[Hagren]] · [[Kaz et Kin]] · [[Morelm]] · [[Oeil des abysses]] · [[Shaeleg]] · [[Venerable]] · [[Xaes]]
+|-
+| Autres
+| [[Chloe]] · [[Devonroar]] · [[Fresrek]] · [[Fureur Sanglante]] · [[Iggriston]] · [[Isolde]] · [[Marigold]] · [[Mesveri]] · [[Monique]] · [[Saark]] · [[Vaarl]] · [[Vashnu]]  
 |-
 !Lieux
 |colspan="2"|Ici se trouvent les lieux
