@@ -1,12 +1,45 @@
-== Aventuriers de l'Académie == 
+L'Académie du Savoir envoie ses plus jeunes membres à la recherche d'objets, connaissances. Ces aventures se déroulent à la même période et dans la même région que [[Sous le regard des Abysses]].
 
-[[compagnie des maladroits]]
-* [[Barbara]]
-* [[Acabadabra]]  
-* [[Lenin]]  
-* [[Celestio]]  (compagnon)
 
-== Aventures ==
+= Personnages principaux = 
+
+{| class="wikitable"
+!Joué par 
+|Nom
+|Classe
+|Race 
+|-
+| M. 
+| [[Barbara]]
+| Barbare 
+| Drakeide femelle
+|-
+| N.
+| [[Acabadabra]]  
+| Sorcière
+| Humaine 
+|-
+| G.
+| [[Le Nain]]
+| Roublard (Assassin)
+| Nain
+|}
+
+= Invité.e.s =
+
+{| class="wikitable"
+!Joué par 
+|Nom
+|Classe
+|Race 
+|-
+|Am.
+|[[Celestio]] 
+|Rôdeur (Chasseur)
+|Felys
+|}
+
+= Aventures =
 {| class="wikitable"
 !No
 |Titre
@@ -20,7 +53,7 @@
 |colspan="2"| Kalepo, camarade de la compagnie, demande aux aventuriers de déposer ses cendres dans la gloriette des Illustres magiciens, sur son île natale.
 |}
 
-== Infos ==
+= Infos =
 
 {| class="wikitable"
 !colspan="3"|Les Aventuriers de l'Academie du Savoir
