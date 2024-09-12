@@ -66,7 +66,7 @@ Un petit gobelin tout sec, un peu bravache mais prompt à la fuite dés que la s
 [[Draky]], [[Jethro]] et [[Namikigama]] l'ont rencontrés lors de leur retour des ruines de la tour.  
 
 Il venait de déserter de la troupe de [[Hagren]], et a fourni aux aventuriers les informations nécessaires pour qu'ils puissent empêcher l'explosion de la muraille de Pydemian. 
- 
+
 Il les a aussi informé de l'attaque par le Seigneur Troll [[Vashnu]] sous la bénédiction du [[Dévoreur]].  
 
 = Siège de Pydemian =
@@ -77,6 +77,6 @@ Quand les Héros interviennent, Snog décide de parier sur eux et commence à ti
   Snog passe au niveau 2 suite à cela.
 
 = Motivations supposées =
-* ~~Éviter de se faire tuer à la guerre~~.  
+* <strike>Éviter de se faire tuer à la guerre</strike>.  
 * Quitter la cité de Pydemian en restant en vie.  
 * Revenir dans son village gobelin, dans les montagnes à la frontière de la Grande Foret du Corbeau.  
