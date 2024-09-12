@@ -1,0 +1,81 @@
+{| class="wikitable"
+!colspan="2"|Kaz et Kin
+|-
+|Type
+|NPC
+|-
+!colspan="2"|Informations
+|-
+| Autres noms 
+| Les Jumeaux
+|-
+|Ascendance
+|Gnomes
+|-
+|Classe
+|Chevaliers occultes
+|-
+|Niveau
+|3
+|-
+|Age
+| La vingtaine
+|-
+|Lieu
+| [[Norbrande]] · [[Ilzagal]]
+|-
+|Connexions
+|[[Carrel Heyder]]
+|-
+|Affiliations connues
+| [[Norbrande|Souverain Roi Sorcier]] · [[Vouivres déchainées]]
+|-
+|Position
+| Garde de [[Carrel Heyder]]
+|-
+|Religion
+|Non-mentionnée (draconique?)
+|-
+!colspan="2"|Statut
+|-
+|statut
+|Vivant
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+|[[Sous le regard des Abysses]]
+|-
+|Mentionné dans
+|[[Le Signe du Ver]]
+|-
+|Première rencontre
+|[[Le Signe du Ver]]
+|-
+|Dernière rencontre
+|[[Le Signe du Ver]]
+|}
+
+
+
+= Apparence =
+Kin (L'archer) est un gnome aux cheveux verts.  
+Kaz (Bouclier) est un gnome aux cheveux roses.  
+
+= Première rencontre
+Ils ont été aperçus par les aventuriers fuyant le Palais alors qu'ils accompagnaient leur maitre attendant la livraison des drakeides pour le [[Roi Sorcier]]. Ils portaient son épée à deux mains.  
+
+Lorsque les aventuriers sont passés par les pièces souterraines du Palais pour s'évader via un chariot par l'entrée des fournitures, [[Draky]] s'est fait remarqué par l'un d'eux venu récupérer à manger pour son maitre. 
+
+Il a été soulevé de terre et menacé par [[Namikigama]], mais relâché au moment de la fuite finale.   
+
+= La traque de Draky et Mitsuha=
+Lorsque les héros libèrent [[Mitsuha]] pendant le Signe du Ver, [[Carrel Heyder]] part avec son dernier prisonnier Drakeide et confit à Kin et [[Xaes]] la tâche de récupérer Mitsuha.  
+La poursuite les a conduit à la Basse Ville, où ils ont pu apercevoir Draky et Namikigama.  
+
+Leur traque les mène à l'Auberge de la [[Sirène à Deux Queues]], où les hommes de [[Jeffrey]] à la demande de [[Jethro]] les éconduisent et les surveillent de très prêts.  
+Quand les gnolls attaquent, Kin et [[Xaes]] se mêlent au combat et protègent quelques familles alentours.  
+
+## Motivations & Objectifs
+- Retrouver Mitsuha et Draky pour leur Maitre.  
+- Revenir à Norbrande.
