@@ -1,0 +1,55 @@
+= Personnages principaux = 
+
+{| class="wikitable"
+!Joué par 
+|Nom
+|Classe
+|Race 
+|-
+| M. 
+| [[Draky]]
+| Druide (Cercle de la Lune)
+| Drakeide mâle
+|-
+| N.
+| [[Jethro]]  
+| Roublard (Assassin)
+| Humain
+|-
+| G.
+| [[Namikigama]]
+| Moine (Voie de l'Ombre)
+| Tieffelin
+|}
+
+= Invités =
+{| class="wikitable"
+!Joué par 
+|Nom
+|Classe
+|Race 
+|-
+| Jo. 
+| [[Jager]]
+| Rôdeur (Chasseur)
+| Halfelin pieds-legers
+|-
+| Bl.
+| [[Shizumi]]  
+| Prêtresse de [[Hanse|Hansë]] (Vie)
+| Elfe
+|}
+
+= Arcs =
+{| class="wikitable"
+!Arc
+|Premier épisode
+|Dernier épisode
+|-
+|[[Le Ver dans la Cité]]
+|[[Les Ruines de la Vieille Tour]]
+|[[Le Signe du Ver]]
+|-
+| Résumé
+|colspan="3"| Trois aventuriers dans une ville assiégée par les armées du Dévoreur découvrent un culte secret tenu par l'aristocratie. Sous fond de développement de la guilde des voleurs, de captures de drakeides pour le compte d'un souverain voisin et de visions d'une moine légendaire, les héros doivent jongler avec les différentes menaces autour d'eux.  
+|}
