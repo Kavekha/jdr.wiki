@@ -1,0 +1,92 @@
+{| class="wikitable"
+!colspan="2"|Pyralan le Venerable
+|-
+|Type
+|NPC
+|-
+!colspan="2"|Informations
+|-
+| Autres noms 
+| Le Venerable
+|-
+|Ascendance
+|Mort-Vivant (Anciennement humain)
+|-
+|Classe
+|Nécrophage (Guerrier)
+|-
+|Niveau de danger
+|3
+|-
+|Age
+| Plusieurs siècles.
+|-
+|Lieu
+| [[Region de Pydemian|Première Cité de Pydemian]].
+|-
+|Connexions
+|[[Flavian de Pydemian]] · [[Cedoric Jangar]]
+|-
+|Affiliations connues
+| [[Oeil des Abysses|Culte de l'Oeil de Pydemian]]
+|-
+|Position
+| Grand Maitre du Culte de l'Oeil de Pydemian.
+|-
+|Religion
+|[[Oeil des Abysses]]
+|-
+!colspan="2"|Statut
+|-
+|statut
+| Detruit
+|-
+|tué par
+|Les crocs de [[Draky]], sous forme de Loup Sanguinaire.
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+|[[Sous le regard des Abysses]]
+|-
+|Mentionné dans
+|[[Les Choses d'en dessous]]
+|-
+|Première rencontre
+|[[Les Choses d'en dessous]]
+|-
+|Dernière rencontre
+|[[Les Choses d'en dessous]]
+|}
+
+= Apparence =
+Représenté dans les fresques comme un homme de grande taille, en toge, armée d'une épée et d'un bouclier.  
+
+Lors de la rencontre avec lui, il mesurait deux mètres, avait le crane a demi exposé. Animé par des runes bénies par l' [Oeil des Abysses], il a pu exister sous forme de Nécrophage.  
+
+Une statue de lui trône dans la Haute Ville et dans le Palais. Il est connu de l'Aristocratie locale.  
+
+= Première rencontre =
+Les aventuriers l'ont trouvé au sommet de la tour de la première cité de Pydemian, où ils l'ont affronté et tué.
+ 
+Ils ont pris sa bague, qui disposait d'un pouvoir de générer une tentacule spectrale pour emprisonner un attaquant et permettait d'ouvrir un portail magique. Peut être d'autres. A quel prix?
+
+Il avait aussi la garde d'un objet, le [[Disque Flottant]], récupéré par [[Namikigama]].
+
+= Pouvoirs & Objets =
+* [[Anneau Abyssal]]  
+* Cri épouvantable (Provoque la frayeur à tout adversaire au contact)
+* Résistance aux attaques physiques.
+
+= Influence =
+Il est celui qui lia le destin de Pydemian avec L' [[Oeil des Abysses]] il y a plusieurs siècles. Il a fait tuer les Nains, notamment le héros [[Devonroar]], et fait disparaitre leur influence de la ville.  
+
+Grace au Portail Magique, il a pu continuer de diriger le Culte d'abord via [[Flavian de Pydemian]], puis par le régent [[Cedoric Jangar]].  
+
+Détruit, son âme liée à L' [[Oeil des Abysses]] l'a renvoyé vers les [[Profondeurs impénétrables]] de [[Thangor]]. Peut-être pourra-t-il y retrouver une nouvelle existence, bien qu'il ait perdu le [[Disque Flottant]]?
+
+= Motivations & objectifs =
+- Retrouver une existence matérielle.  
+- Se venger de [[Draky]] son assassin.  
+- Retrouver le Disque Flottant pour se faire pardonner.
+- Renforcer le culte de l'Oeil à Pydemian.  
