@@ -1,0 +1,72 @@
+{| class="wikitable"
+!colspan="2"|Marigold
+|-
+|Type
+|NPC
+|-
+!colspan="2"|Informations
+|-
+| Autres noms 
+| 
+|-
+|Ascendance
+|Humaine
+|-
+|Classe
+|Inconnue
+|-
+|Niveau
+|?
+|-
+|Age
+| La petite trentaine
+|-
+|Lieu
+| [[Region de Pydemian|Pydemian]].
+|-
+|Connexions
+|
+|-
+|Affiliations connues
+|[[Chasseurs d'Ecumes]] · [[Pallagorn]]
+|-
+|Position
+|Capitaine des [[Chasseurs d'Ecumes]]
+|-
+|Religion
+|[[Pallagorn]]
+|-
+!colspan="2"|Statut
+|-
+|statut
+|Vivante
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+|[[Sous le regard des Abysses]]
+|-
+|Mentionné dans
+|[[De l'Abime il vous regarde]]
+|-
+|Première rencontre
+|
+|-
+|Dernière rencontre
+|
+|}
+
+
+= Première mention =
+[[Oriastr]] informe les aventuriers de son arrivée dans Pydemian, et souhaite des renseignements à son sujet.  
+
+Les maigres informations remontées sont celles d'un paiement par le Prince Marchand [[Flavian de Pydemian]] pour protéger la ville et la venue de commerce pour soutenir le siège infligé par le Seigneur Troll [[Vashnu]].  
+
+= Influence =
+Elle est à la tête de la compagnie pirate des [[Chasseurs d'Ecumes]], une flotte suffisamment importante pour décider de quels navires peuvent entrer et sortir de Pydemian. 
+ 
+Après la disparition de Flavian de Pydemian, l'accord semble malgré tout maintenu.  
+
+= Objectifs & motivations =
+* <strike>Protéger Pydemian le temps du siège et être payée pour cela.</strike> (Succès)
+* Inconnu
