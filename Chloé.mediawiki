@@ -72,5 +72,5 @@ Lorsque les aventuriers fuient le Palais après leur expédition dans la Premiè
 Son père Hessorn est dans la Prison de la Haute Ville, comme tous les autres prisonniers politiques de la cité.  
 
 = Motivations & Objectifs =
-- Retrouver la personne à l'origine de la ruine de sa famille.  
-- Faire libérer son père Hessorn des prisons de Pydemian.  
+* Retrouver la personne à l'origine de la ruine de sa famille.  
+* Faire libérer son père Hessorn des prisons de Pydemian.  
