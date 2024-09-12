@@ -70,7 +70,7 @@ A la sortie du passage les accueille Oriastr et ses hommes de la guilde des vole
 * 360 xp
 * Progression au niveau 2.
 
-== Conséquences ==
+= Conséquences =
 * La muraille de Pydemian a été sauvée, mais personne ne le sait.  
 * Snog le gobelin déserteur retourne dans son village dans les montagnes du sud de la région.  
 * Le Demi-Orc Saark a connaissance de Draky, mais ce n'est pas sa priorité pour le moment.  
