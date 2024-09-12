@@ -1,0 +1,73 @@
+{| class="wikitable"
+!colspan="2"|Saark
+|-
+|Type
+|NPC
+|-
+!colspan="2"|Informations
+|-
+| Autres noms 
+| Le Vieux Loup
+|-
+|Ascendance
+|Demi-Orc
+|-
+|Classe
+|Druide (Cercle de la Lune)
+|-
+|Niveau
+|6
+|-
+|Age
+| La soixantaine
+|-
+|Lieu
+| [[Region de Pydemian|Pydemian]].
+|-
+|Connexions
+|[[Draky]] · [[Monique]]
+|-
+|Affiliations connues
+|Aucune
+|-
+|Position
+|Vagabond.
+|-
+|Religion
+|Non mentionnée.
+|-
+!colspan="2"|Statut
+|-
+|statut
+|Vivant
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+|[[Sous le regard des Abysses]]
+|-
+|Mentionné dans
+|[[La traversée du retour]]
+|-
+|Première rencontre
+|[[La traversée du retour]]
+|-
+|Dernière rencontre
+|[[Le Signe du Ver]]
+|}
+
+= Apparence =
+Un vieux demi-orc pas très propre, en pagne. Il voyage le plus souvent sous forme de Loup sanguinaire.  
+
+= Première rencontre =
+[[Draky]], [[Jethro]] et [[Namikigama]] l'ont rencontrés lors de leur retour des ruines de la tour.  
+
+Il leur a partagé l'objet de ses recherches et manifesté de la curiosité pour Draky.  
+La présence des armées du [[Vashnu | Seigneur Troll]] ne l'ont pas intéressé.
+
+= Influence =
+Il semble lié aux meutes de loups, qui lui servent sans doute d'informateurs. 
+
+= Motivations supposées =
+* Trouver la cause de la transformation de certains lieux en marécage.
+* Rejoindre Draky à Pydemian, pour écouter ses informations. 
