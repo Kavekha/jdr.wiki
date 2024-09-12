@@ -1,0 +1,69 @@
+{| class="wikitable"
+!colspan="2"|Orryn Pilwiken
+|-
+|Type
+|NPC
+|-
+!colspan="2"|Informations
+|-
+| Autres noms 
+| Le Roi Sorcier · Le Dragon mangeur de Pomme
+|-
+|Ascendance
+|Gnome (Lignée Draconique)
+|-
+|Classe
+|Sorcier
+|-
+|Niveau
+|7
+|-
+|Age
+| La quarantaine
+|-
+|Lieu
+| [[Norbrande]].
+|-
+|Connexions
+|[[Carrel Heyder]] · [[Kaz et Kin]] · [[Xaes]] · [[Fresrek]] 
+|-
+|Affiliations connues
+|
+|-
+|Position
+|Souverain de Norbrande.
+|-
+|Religion
+|Liée aux dragons.
+|-
+!colspan="2"|Statut
+|-
+|statut
+|Vivant
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+|[[Sous le regard des Abysses]]
+|-
+|Mentionné dans
+|[[De l'Abime il vous regarde]]
+|-
+|Première rencontre
+|
+|-
+|Dernière rencontre
+|
+|}
+
+= Apparence =
+Inconnue, il n'a pas été rencontré.  
+
+= Première mention =
+Les aventuriers prennent connaissance de son existence lorsque les espions du [[Flavian de Pydemian|Prince Marchand de Pydemian]] leur explique que leur employeur cherche des drakeides, et notamment [[Draky]], pour un pacte de soutien militaire avec le Roi Sorcier.  
+
+= Interet pour les Drakeides =
+Aucune information à ce sujet, si ce n'est qu'il monnaie son soutien militaire ainsi.  
+
+= Influence =
+Son influence n'est pas connue, mais il semblerait qu'il soit capable de fournir une force militaire.  
