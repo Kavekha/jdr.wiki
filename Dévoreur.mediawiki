@@ -46,6 +46,7 @@
 |-
 |Objets légendaires
 |
+|-
 !colspan="2"|Statut
 |-
 |statut
