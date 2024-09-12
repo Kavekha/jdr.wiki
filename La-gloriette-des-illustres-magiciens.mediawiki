@@ -1,6 +1,4 @@
-C'est la cérémonie funéraire de Kalepo, membre fraichement décédé du groupe. La compagnie paie leur respect, pleurant sa maladresse. Soudain, son fantôme apparait et leur demande un ultime service: conduire son urne à la Gloriette des Illustres Magiciens, où tous les sages gnomes sont déposés.
-
-{| class="wikitable" style="float:right; margin-left: 10px;"
+{| class="wikitable"
 !colspan="2"|La gloriette des Illustres magiciens
 |-
 |Campagne
@@ -24,6 +22,8 @@ C'est la cérémonie funéraire de Kalepo, membre fraichement décédé du group
 | Antagoniste(s)
 | Graine maléfique
 |}
+
+C'est la cérémonie funéraire de Kalepo, membre fraichement décédé du groupe. La compagnie paie leur respect, pleurant sa maladresse. Soudain, son fantôme apparait et leur demande un ultime service: conduire son urne à la Gloriette des Illustres Magiciens, où tous les sages gnomes sont déposés.
 
 = Évènements notables =
 * Venus aux frais de leur défunt ami en beau navire. 2 jours de voyage depuis l’Académie vers Gildrit la ville gnome où se trouve la Gloriette.  
