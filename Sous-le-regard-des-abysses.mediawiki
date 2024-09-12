@@ -40,6 +40,25 @@
 | Elfe
 |}
 
+= Progression =
+{| class="wikitable"
+!Niveau
+!Atteint pendant / à la fin de l'épisode
+|-
+|1
+|[[Les Ruines de la Vieille Tour]]
+|-
+|2
+|[[La traversée du retour]]
+|-
+|3
+|[[De l'Abime il vous regarde]]
+|-
+|5
+|[[Le Signe du Ver]]
+|}
+
+
 = Arcs =
 {| class="wikitable"
 |Arc narratif
