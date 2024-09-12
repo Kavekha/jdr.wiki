@@ -84,7 +84,7 @@ Aucun d'entre eux n'est réellement identifiés, malgré les survivants de la tr
 = Influence =
 Via le Seigneur Troll Vashnu, le Dévoreur a grande influence sur les armées d'orcs, trolls, hobgobelins, gnolls et gobelins.  
 
-Sous la cité de Pydemian existe le Grand Ver issu d'une guerre ancienne d'il y a plusieurs siècles. Des Hobgobelins ont été envoyés pour l’éveiller pendant les évènements des [Les choses d'En dessous](https://github.com/Kavekha/jdr/wiki/Les-Choses-d'en-dessous) et déclencher l'assaut.  
+Sous la cité de Pydemian existe le Grand Ver issu d'une guerre ancienne d'il y a plusieurs siècles. Des Hobgobelins ont été envoyés pour l’éveiller pendant les évènements des [[Les choses d'En dessous]] et déclencher l'assaut.  
 
 = Objectifs & Motivations =
 * Faire tomber la cité de Pydemian et les mettre en esclavage.  
