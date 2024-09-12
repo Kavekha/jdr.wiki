@@ -77,6 +77,6 @@ Quand les Héros interviennent, Snog décide de parier sur eux et commence à ti
   Snog passe au niveau 2 suite à cela.
 
 = Motivations supposées =
-- ~~Éviter de se faire tuer à la guerre~~.  
-- Quitter la cité de Pydemian en restant en vie.  
-- Revenir dans son village gobelin, dans les montagnes à la frontière de la Grande Foret du Corbeau.  
+* ~~Éviter de se faire tuer à la guerre~~.  
+* Quitter la cité de Pydemian en restant en vie.  
+* Revenir dans son village gobelin, dans les montagnes à la frontière de la Grande Foret du Corbeau.  
