@@ -12,6 +12,12 @@
 |Ascendance
 |Naine
 |-
+|Classe
+|Roublarde
+|-
+|Niveau
+|6
+|-
 |Age
 | La trentaine
 |-
