@@ -1,42 +1,77 @@
-# De l'Abime il vous regarde
+{| class="wikitable"
+!colspan="2"|De l'Abime il vous regarde
+|-
+|Campagne
+|[[Sous le regard des Abysses]]
+|-
+|Episode
+|1x3
+|-
+|Date
+|12 Juillet 2024
+|-
+| Avec
+| [[Draky]] · [[Namikigama]] · [[Jethro]]
+|-
+|Invités
+|[[Jager]]
+|-
+| Lieu
+| [[Region de Pydemian | Basse Ville (Pydemian)]] · [[Region de Pydemian | Souterrains de Pydemian]]
+|-
+| Antagoniste(s)
+| [[Flavian de Pydemian]] · [[Oeil des Abysses | Culte de l'Oeil (Pydemian)]]
+|-
+| Allié(s)
+| [[Oriastr]] · [[Jeffrey]]
+|-
+| Autre(s)
+| [[Chloé]] · [[Pelfort]]
+|-
+!colspan="2"| Ordre
+|-
+|Précédent
+|Suivant
+|-
+|[[La traversée du retour]]
+|
+|}
 
-|||
-|---|---|
-| Date | 12 Juillet 2024|
-| Joueurs | [Namikigama](https://github.com/Kavekha/jdr/wiki/Namikigama), moine lvl 2-3.<br>[Draky](https://github.com/Kavekha/jdr/wiki/Draky), druide lvl 2-3.<br>[Jethro](https://github.com/Kavekha/jdr/wiki/Jethro), roublard lvl 2-3.|
-| Invités | [Jager](https://github.com/Kavekha/jdr/wiki/Jager), rodeur lvl 2-3.<br>[Shizumi](https://github.com/Kavekha/jdr/wiki/Shizumi), clerc lvl 3.  |
-| Lieu | Cité de Pydemian |
-| Campagne | Sous le regard des Abysses |
-| Chapitre | 1x3 |
-| Suivant | [Les Choses d'En dessous](https://github.com/Kavekha/jdr/wiki/Les-Choses-d'en-dessous) |
-| Précédent | [La traversée du retour](https://github.com/Kavekha/jdr/wiki/La-travers%C3%A9e-du-retour) |
+La cité de Pydemian est assiégée par les armées de [[Vashnu]], au nom du [[Dévoreur]]. La défense est assurée par [[Isolde]], chevalière d'[[Alidane]] pour le compte du Prince-Marchand [[Flavian de Pydemian]].
+  
+Dans le quartier maritime de la basse-ville, des nappes de brouillard sont le centre de rumeurs: des disparitions auraient lieues. 
 
-## Contexte
-La cité de Pydemian est assiégée par les armées de [Vashnu](https://github.com/Kavekha/jdr/wiki/Vashnu), au nom du Dévoreur. La défense est assurée par [Isolde](https://github.com/Kavekha/jdr/wiki/Isolde), chevalière de [Palidane](https://github.com/Kavekha/jdr/wiki/Palidane), pour le compte du Prince-Marchand [Flavian de Pydemian](https://github.com/Kavekha/jdr/wiki/Flavian-de-Pydemian).  
-Dans le quartier maritime de la basse-ville, des nappes de brouillard sont le centre de rumeurs: des disparitions auraient lieux. 
+= Déroulement =
+== Une mission de Oriastr ==
+Nos aventuriers sont invités par la cheffe officieuse de la basse ville, [[Oriastr]], pour une mission pour laquelle [[Namikigama]] négocie une bonne somme d'or.  
 
-## Déroulement
-### Une mission de Oriastr (session 1)
-Nos aventuriers sont invités par la cheffe officieuse de la basse ville, [Oriastr](https://github.com/Kavekha/jdr/wiki/Oriastr), pour une mission pour laquelle [Namikigama](https://github.com/Kavekha/jdr/wiki/Namikigama) négocie une bonne somme d'or.  
-Sur place, ils font la rencontre de [Jager](https://github.com/Kavekha/jdr/wiki/Jager), une légende locale de la basse ville. Chacun l'imaginait plus grand.  
-La Naine leur parle de disparitions dans le quartier maritime, de nappes de brouillard empêchant l'arrivée des bateaux marchands nécessaires à tenir le siège.  
-Elle s'inquiète aussi de l'absence de son agent Pelfort, qu'elle a envoyé enquêter avant eux.  
-Elle s'interroge aussi sur les intentions de la pirate [Marigold](https://github.com/Kavekha/jdr/wiki/Marigold), invitée par le Prince Marchand pour protéger la cité.
-Le bras droit de la Naine, [Jeffrey](https://github.com/Kavekha/jdr/wiki/Jeffrey), fourni l'équipe en matériel et se chargera de la suite de l'opération.  
+Sur place, ils font la rencontre de [[Jager]], une légende locale de la basse ville. Chacun l'imaginait plus grand.  
 
-### Dans le quartier maritime
-Les aventuriers se répartissent pour obtenir des informations. La rumeur parle principalement de créatures monstrueuses. [Jethro](https://github.com/Kavekha/jdr/wiki/Jethro) entends parler par ses contacts de leur concentration dans les profondeurs d'une grotte utilisée pour la contrebande.
+La Naine leur parle de disparitions dans le quartier maritime, de nappes de brouillard empêchant l'arrivée des bateaux marchands nécessaires à tenir le siège.
+  
+Elle s'inquiète aussi de l'absence de son agent [[Pelfort]], qu'elle a envoyé enquêter avant eux. 
  
-### Altercation avec la noblesse
-Un noble escorté par quelques soldats passe dans le quartier, et par erreur [Namikigama](https://github.com/Kavekha/jdr/wiki/Namikigama) tient un propos insultant à son encontre, que le noble entends. Tous les autres aventuriers l'ont bien reconnu : il s'agit de [Flavian de Pydemian](https://github.com/Kavekha/jdr/wiki/Flavian-de-Pydemian).  
-Curieusement, le noble décide de s'en prendre à [Draky](https://github.com/Kavekha/jdr/wiki/Draky) bien que ce soit évident pour chacun que la responsable soit [Namikigama](https://github.com/Kavekha/jdr/wiki/Namikigama).  
-Le héros local [Jager](https://github.com/Kavekha/jdr/wiki/Jager) prends la parole pour mettre fin au conflit contre le tyran. L'agitation du lieu oblige le Prince-Marchand à partir en sauvant la face comme il peut.  
+Elle s'interroge aussi sur les intentions de la pirate [[Marigold]], invitée par le [[Flavian de Pydemian|Prince Marchand]] pour protéger la cité.
 
-### Suivis
-Le groupe décide de se rendre à l'auberge pour obtenir de nouvelles informations et se reposer. C'est ici que [Namikigama](https://github.com/Kavekha/jdr/wiki/Namikigama) revoit la jeune [Chloe](https://github.com/Kavekha/jdr/wiki/Chloe), dont elle est responsable de la déchéance sociale, en servante ce qui la gène terriblement. Mais la présence de [Jager](https://github.com/Kavekha/jdr/wiki/Jager) détourne l'attention.  
+Le bras droit de la Naine, [[Jeffrey]], fourni l'équipe en matériel et se chargera de la suite de l'opération.  
+
+== Dans le quartier maritime ==
+Les aventuriers se répartissent pour obtenir des informations. La rumeur parle principalement de créatures monstrueuses. Jethro entends parler par ses contacts de leur concentration dans les profondeurs d'une grotte utilisée pour la contrebande.
+ 
+== Altercation avec la noblesse ==
+Un noble escorté par quelques soldats passe dans le quartier, et par erreur Namikigama tient un propos insultant à son encontre, que le noble entends. Tous les autres aventuriers l'ont bien reconnu : il s'agit de [[Flavian de Pydemian]].  
+
+Curieusement, le noble décide de s'en prendre à [[Draky]] bien que ce soit évident pour chacun que la responsable soit Namikigama.  
+
+Le héros local Jager prends la parole pour mettre fin au conflit contre le tyran. L'agitation du lieu oblige le Prince-Marchand à partir en sauvant la face comme il peut.  
+
+== Suivis ==
+Le groupe décide de se rendre à l'auberge pour obtenir de nouvelles informations et se reposer. C'est ici que Namikigama revoit la jeune [[Chloe]], dont elle est responsable de la déchéance sociale, en servante ce qui la gène terriblement. Mais la présence de Jager détourne l'attention.
+  
 Les aventuriers décident de se rendre à la grotte des contrebandiers, d'où viendraient les monstres-poissons mentionnés ici et là dans les rumeurs.  
-Alors qu'ils passent rue par rue, [Jethro](https://github.com/Kavekha/jdr/wiki/Jethro) se sent espionné et se cache. Deux humains suivent le groupe, des professionnels, mais [Jethro](https://github.com/Kavekha/jdr/wiki/Jethro) parvient à les surprendre.  
-L'interrogatoire qui suit permets d'apprendre qu'il s'agit d'espions de Pydemian, envoyé par le Prince Marchand pour garder [Jager](https://github.com/Kavekha/jdr/wiki/Jager). Questionné sur l’intérêt de leur employeur pour [Draky](https://github.com/Kavekha/jdr/wiki/Draky), ils ne peuvent répondre spécifiquement mais expliquent que d'autres drakeides sont visés et capturés.  
+Alors qu'ils passent rue par rue Jethro se sent espionné et se cache. Deux humains suivent le groupe, des professionnels, mais Jethro parvient à les surprendre.  
+
+L'interrogatoire qui suit permets d'apprendre qu'il s'agit d'espions de Pydemian, envoyé par le Prince Marchand pour garder Jager. Questionné sur l’intérêt de leur employeur pour Draky, ils ne peuvent répondre spécifiquement mais expliquent que d'autres drakeides sont visés et capturés.  
 Les deux espions sont renvoyés, et le groupe pénètre dans la grotte.  
 
 ### Le Rituel de l'Oeil des Abysses. 
