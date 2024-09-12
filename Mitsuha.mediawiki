@@ -1,0 +1,86 @@
+{| class="wikitable"
+!colspan="2"|Mitsuha
+|-
+|Type
+|NPC
+|-
+!colspan="2"|Informations
+|-
+| Autres noms 
+| La Géante
+|-
+|Ascendance
+|Drakeide Noire 
+|-
+|Classe
+|Aucune
+|-
+|Niveau
+|0
+|-
+|Age
+| La quinzaine
+|-
+|Lieu
+| [[Region de Pydemian|Pydemian]] · [[Norbrande]].
+|-
+|Connexions
+|[[Draky]] (frère) · [[Skaltus]] (compagnon) · [[Carrel Heyder]] (Ennemi) · [[Fresrek]] (Ennemi)
+|-
+|Affiliations connues
+| [[Prisonniers drakeides]]
+|-
+|Position
+|
+|-
+|Religion
+|Non mentionnée
+|-
+!colspan="2"|Statut
+|-
+|statut
+|Vivante
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+|[[Sous le regard des Abysses]]
+|-
+|Mentionné dans
+|[[Les ruines de la vieille tour]]
+|-
+|Première rencontre
+|[[Le Signe du Ver]]
+|-
+|Dernière rencontre
+|[[Le Signe du Ver]]
+|}
+
+= Apparence =
+Elle est gigantesque, pratiquement 4 mètres si elle se mets debout.  
+
+La plupart du temps, elle est obligée de se déplacer à quatre pattes comme un animal. Elle fait penser un peu à un dragon.  
+
+= Historique =
+Elle a fuit [[Norbrande]] avec son frère [[Draky]] peu de temps après les expérimentations de [[Fresrek]] sur eux. Elle l'a aidé à faire ses premiers pas comme enfant des rues dans Pydemian avant qu'ils ne soient séparés.  
+
+Lorsqu'il a vu [[Carrel Heyder|l'agent du Roi Sorcier]] lors de [[Le Signe du Ver|la fuite du palais]], Draky a ressenti la terrible envie d'être consolée par elle de nouveau.   
+
+= Premières mentions =
+Draky parle d'elle à [[Namikigama]] lors de leurs premières aventures.  
+
+La Drakeide géante est aussi mentionnée comme rumeur quand il est question de disparitions de Drakeide pour le compte du [[Flavian de Pydemian|Prince Marchand]].  
+
+Elle était captive dans les geôles de Pydemian pour être livrée au [[Orryn Pilwiken|Roi Sorcier]].  
+
+Draky rêve d'elle dans la haute ville, après [[Le Signe du Ver| leur fuite du palais]].  
+
+= Première rencontre. =
+Les aventuriers la libèrent lors de son transfert de la prison au bateau de [[Carrel Heyder]], sans se faire repérer. Ils fuient avec elle vers la Basse-Ville alors que l'assaut de l'Armée des Trolls est sur le point d'avoir lieu. 
+
+Elle raconte aux héros son histoire: son enfance en [[Norbrande]] avant d'être capturés par les mercenaires de [[Carrel Heyder]] et les expérimentations de [[Fresrek]] sur elle et [[Draky]], provoquant leurs transformations. Grâce à sa force, elle a pu s'évader avec Draky, [[Skaltus]] et d'autres Drakeides jusqu'à Pydemian où hélas ils ont été capturés de nouveau. 
+
+= Objectifs & Motivations =
+* Mettre Draky et elle-même à l'abri du danger du Roi Sorcier.
+* Retrouver [[Skaltus]] et le liberer.
+* Mettre [[Fresrek]] hors d'etat de nuire.
