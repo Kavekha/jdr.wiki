@@ -1,0 +1,122 @@
+{| class="wikitable"
+!colspan="2"|Oeil des Abysses
+|-
+|Type
+|NPC
+|-
+!colspan="2"|Informations 
+|-
+|Divinité
+|Créature-Dieu Majeure
+|-
+|Panthéon(s)
+|Maitres des Monstres
+|-
+| Autres noms 
+| 
+|-
+|Spheres d'influence 
+| Element Eau · obscurité · gravité
+|-
+|Symbole
+|Un oeil entouré de rayons / tentacules.
+|-
+|Alignement
+|Loyal Mauvais
+|-
+| Plan d'existence
+| [[Thangor]]
+|-
+|Royaume
+|[[Profondeurs impénétrables]]
+|-
+!colspan="2"|Cultes
+|-
+|Fidèles
+|Humanoides · Sahuaguins · Kuo-Toa · Batraciens · Slaag · Kraken · Leviathan · autres monstres marins
+|-
+|Héros
+|[[Kraken de Pydemian]]
+|-
+|Domaine(s)
+|Tempête · Savoir
+|-
+|Temples majeurs
+|Inconnu
+|-
+|Cultes connues
+|Culte secret de l'Oeil (Pydemian)
+|-
+|Objets légendaires
+|
+|-
+!colspan="2"|Statut
+|-
+|statut
+|Vivant
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+|[[Sous le regard des Abysses]]
+|-
+|Mentionné dans
+|[[De l'Abime il vous regarde]]
+|-
+|Première rencontre
+|[[De l'Abime il vous regarde]]
+|-
+|Dernière rencontre
+|[[Le signe du Ver]]
+|}
+
+
+
+= Relation avec les Aventuriers. =
+== Première rencontre ==
+Les aventuriers ont découverts ce culte sous la cité de Pydemian, menés par des hommes-poissons, et collaborant pleinement avec le prince marchand [[Flavian de Pydemian]].  
+
+Il est même probable que plusieurs membres de l'aristocratie lui soit associé.  
+
+== Interactions directes ==
+* [[Namikigama]] a été identifié par l'Oeil lorsque [[De l'Abime il vous regarde|le Sacrifice de la Basse Ville]] a été interrompu en tuant le Grand Pretre Homme-Poisson.  
+* Namikigama et [[Draky]] ont été liés avec la destruction du [[Venerable]] lors de [[Les Choses d'en dessous|l'exploration de la Première Cité de Pydemian]]. 
+* Namikigama a été remarqué plus particulièrement lors du vol du [[Disque Flottant]].  
+* [[Jethro]] a été aperçu par [[Cedoric Jangar]] lorsque la conversation avec [[Venerable|Pyralan]] a été interrompu.  
+
+
+= Le Culte dans l'Aristocratie de Pydemian. =
+Une Créature-Dieu appelée par  [[Venerable | Pyralan]] contre la horde du [[Dévoreur]], et dont l'influence a grandit avec la ville.  
+
+
+= Hiérarchie =
+
+{| class="wikitable"
+!colspan="4"|Cultes de l'Oeil des Abysses
+|-
+|rowspan="4"| Pydemian
+| Grand-Maitre
+| [[Venerable|Pyralan]] (Détruit)
+|-
+| Maitre
+| [[Flavian de Pydemian]] · [[Cedoric Jangar]]
+|-
+| Pretres
+| [[Pretre Sahuaguin]]
+|-
+| Membres connus
+| [[Morelm]]
+|}
+
+
+= Influence =
+Une partie de l'Aristocratie est en lien avec ce culte.  
+
+L'enlèvement du Prince Marchand a mis en péril cette influence, mais le nouveau Régent en reprends peut-être le flambeau.  
+
+= Motivations & objectifs =
+* Renforcer le Culte à [[Region de Pydemian |Pydemian]] après son affaiblissement.  
+* Retrouver le Prince Marchand [[Flavian de Pydemian]].  
+* Récupérer le Disque Flottant volé par Namikigama.  
+* Vaincre son ancien ennemi le [[Dévoreur]].  
+* Réduire l'influence des [[Porteurs de Civilisation]] représentés notamment par [[Isolde]].
