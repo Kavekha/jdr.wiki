@@ -77,7 +77,7 @@ Alors que le chariot traverse le tunnel souterrain, Jethro offre les quelques bi
 
 == Enfin en Haute Ville!==
 Le groupe sort enfin du tunnel : les voila dans la Haute Ville. Namikigama reconnait l'endroit, c'est le quartier des artisans où vivait la famille d'Hessorn qu'elle a arnaqué. Elle aperçoit Chloé devant son ancienne maison en train de pleurer mais l'humaine ne les voit pas. 
- 
+
 Le groupe remercie le Nain et poursuit à pied en direction de la maison de l'ambassadeur nain [[Iggriston]] de Brisewyrm.  
 
 Soudainement, une vibration violente provoque l'effondrement du sol un peu plus loin: un bâtiment entier disparait provoquant un énorme nuage de poussière. Le combat entre le Grand Ver et le Kraken semble se poursuivre, et le son des tambours s’entend toujours.  
@@ -98,7 +98,7 @@ Pour [[Namikigama]], elle est au sommet d'une vague au dessus de l'archipel, et 
 Pour [[Jethro]], il est sur un bâtiment contemplant le Palais. Soudainement il explose sous l'apparition d'une tête de poulpe au visage humanoïde, et ses tentacules tiennent à leur bout, comme des marionnettes, le [[Flavian de Pydemian|Prince de Pydemian]] et son [[Cedoric Jangar|remplaçant]], et de nombreux autres visages de ses connaissances. Il se réveille.  
 
 Les aventuriers partagent leurs rêves, sauf Draky préférant le garder secret. 
- 
+
 Tambours et vibrations persistent dans la ville.  
 
 ==Nains & séparations.==
@@ -142,7 +142,7 @@ Malheureusement, bien que leur maniement de la barque est sans reproche, l'un de
 Fuyant la prison et leurs poursuivants, le groupe bifurque dans les ruelles de la haute ville pour les semer. Les tambours changent de rythme, et soudainement le sol bouge sous leurs pieds alors que le Grand Ver passe en dessous d'eux en direction du palais.  
 
 Ils longent la muraille séparant la haute et basse-cité, en direction de l’entrepôt où est stocké la nourriture et où se trouve le monte-charge qui leur servira à retourner chez eux. En montant les escaliers, ils aperçoivent au loin le Grand Ver s'élever devant le palais et commencer à l'attaquer sous les flèches de ses défenseurs. Des formes humanoïdes semblent sortir des trous laissés par le Ver.
-  
+
 En raison du poids du groupe, il est décidé de descendre en deux temps: d'abord [[Jethro]] et [[Mitsuha]] puis [[Namikigama]] et [[Draky]]. Lors de cette première descente, Jethro constate que des plantes semblent pousser de l’intérieur la muraille. Alors que Namikigama et Draky entament leur descente, ils entendent des voix : "Allons voir l’entrepôt!". Alors qu'ils sont prêts d'atteindre le sol, ils voient le gnome [[Kaz et Kin|Kin]] et une [[Xaes|forme aux yeux jaunes]] en hauteur. Des flèches avec des bouts assommants sont tirées sur Draky, qui semble ensuite marqué magiquement. Les deux aventuriers parviennent à sauter hors du monte-charge après l'avoir saboté pour empêcher qu'ils ne soient suivi trop facilement.   
 
 ==L'auberge de la Sirène à Deux Queues==
@@ -175,7 +175,7 @@ Le groupe sort rapidement, et se retrouve attaqués par des gnolls menés par [[
 
 == Shaeleg la Couronnée d'épines ==
 Voyant que les racines sortent du tunnel, et entendant une litanie venant de ses profondeurs, Draky décide d'interrompre le rituel à l'origine des murs d'épines qui entourent la ville peu à peu. Mitsuha le suit pour le protéger, et Jethro et Namikigama de même en rechignant un peu. 
- 
+
 Le tunnel a été créé par des vers des roches en grand nombre, et est parcouru par des veines de lianes à épines se rependant dans la roche et la terre. Le chemin conduit à une salle naturelle au centre de laquelle se trouve [[Shaeleg]], une Shaman du [Dévoreur](https://github.com/Kavekha/jdr/wiki/D%C3%A9voreur), entourée de gobelins.  
 
 Le groupe attaque par surprise: Namikigama et Draky concentrent leurs attaques sur la shaman tandis que Jethro et Mitsuha s'occupent des gobelins alentours. La Shaman riposte par divers sorts. Des renforts gobelins rejoignent le combat, mais l'un d'entre eux - que Jethro reconnait comme [[Snog]] - prends soudainement le parti des héros à tirs de flèches sur ses congénères.  
