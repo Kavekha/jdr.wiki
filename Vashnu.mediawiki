@@ -1,0 +1,72 @@
+{| class="wikitable"
+!colspan="2"|Vashnu
+|-
+|Type
+|NPC
+|-
+!colspan="2"|Informations
+|-
+| Autres noms 
+| Le Seigneur Troll · [[Elu du Dévoreur|Elu du Dévoreur]]
+|-
+|Ascendance
+|Troll
+|-
+|Age
+|Inconnu
+|-
+|Lieu
+|Non-rencontré.
+|-
+|Connexions
+|[[Vaarl]] (fils) · [[Shaeleg]] (Shaman) · [[Hagren]] (Soldat)
+|-
+|Affiliations connues
+| [[Armée du Dévoreur]] · [[Elus du Dévoreur]]
+|-
+|Position
+|Meneur de l'Armée du [[Dévoreur]]
+|-
+|Religion
+|[[Dévoreur]]
+|-
+!colspan="2"|Statut
+|-
+|statut
+|Vivant
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+|[[Sous le regard des Abysses]]
+|-
+|Mentionné dans
+|[[La traversée du retour]]
+|-
+|Première rencontre
+|
+|-
+|Dernière rencontre
+|
+|}
+
+= Apparence =
+Il n'a pas encore été rencontré.
+
+= Première mention =
+Le nom de Vashnu est portée à la connaissance des aventuriers par [[Snog]], un gobelin deserteur.
+
+Le Seigneur Troll est à la tête des armées gobelinoides à l'assaut de Pydemian, au service du [[Dévoreur]].
+
+
+= Influence =
+Il est à la tête d'une formidable armée de gobelins, orcs, gnolls et trolls.
+
+Son armée assiège plusieurs domaines alentours.
+
+= Motivations & objectifs =
+* Faire tomber la cité de Pydemian pour son entité le Dévoreur.
+* S'emparer du [[Domaine du Corbeau]].
+* Faire tomber le Clan de Flekraken.
+
+ 
