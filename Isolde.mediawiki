@@ -1,0 +1,84 @@
+{| class="wikitable"
+!colspan="2"|Isolde
+|-
+|Type
+|NPC
+|-
+!colspan="2"|Informations
+|-
+| Autres noms 
+| 
+|-
+|Ascendance
+|Humaine
+|-
+|Classe
+|Paladine
+|-
+|Niveau
+|6
+|-
+|Age
+| La trentaine
+|-
+|Lieu
+| [[Region de Pydemian|Pydemian]].
+|-
+|Connexions
+|
+|-
+|Affiliations connues
+|[[Alidane|Culte d'Alidane]] · [[Porteurs de la Civilisation]]
+|-
+|Position
+|Cheffe des Armées de Pydemian · Maitresse du Culte d'[[Alidane]]
+|-
+|Religion
+|[[Alidane]] · [[Porteurs de la Civilisation]]
+|-
+!colspan="2"|Statut
+|-
+|statut
+|Vivante
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+|[[Sous le regard des Abysses]]
+|-
+|Mentionné dans
+|[[La traversée du retour]]
+|-
+|Première rencontre
+|[[De l'Abime il vous regarde]]
+|-
+|Dernière rencontre
+|[[Le Signe du Ver]]
+|}
+
+= Apparence =
+Une humaine de grande taille aux cheveux blancs coupés courts. Elle porte le bouclier au symbole de sa déesse [[Alidane]].
+
+= Première rencontre =
+Elle était aux cotés de [[Flavian de Pydemian]] lors de son altercation avec [[Jager]] et [[Draky]].
+
+= Siège de Pydemian =
+Elle affronte le [[Grand Ver de Pydemian]] au Palais lors de [[Le Signe du Ver| L'assaut de l'Armée du Dévoreur]], et en sort triomphante. Elle perds une partie de ses troupes dans la bataille.  
+  Elle passe niveau 7 suite à cette bataille.
+
+= Influence =
+Connue de Pydemian comme le bras armé et protecteur de la ville, chacun sait qu'elle est celle qui fait échec aux armées du Seigneur de [[Vashnu]].
+
+Avec la disparition du Prince Marchand Flavian de Pydemian, sa réputation s'est effondrée au sein de la Haute Ville. Les aristocrates la tiennent pour responsable de cet échec de la sécurité.  
+
+Elle se préoccupe peu de la basse ville.  
+
+Avec le nouveau Régent [[Cedoric Jangar]], elle tente d'obtenir une cérémonie en l'honneur de sa déesse Alidane avant l'assaut du [[Dévoreur]] mais essuie un refus.  
+
+= Motivations & objectifs =
+* <strike>Briser le siège de Pydemian.</Strike>(Succès)
+* Vaincre les armées de Vashnu.
+* Vaincre les [[Elus du Dévoreur]].
+* Mettre les [[Porteurs de Civilisation]] et sa déesse Alidane au centre du culte de Pydemian.
+* Retrouver Flavian de Pydemian pour reprendre son influence sur Pydemian.
+* Réduire l'influence de [[Pallagorn]].
