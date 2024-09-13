@@ -1,10 +1,34 @@
 Le panthéon des Porteurs de Civilisation sont présents dans la plupart des régions humaines ou affiliées.  
 
 = Liste des divinités =
-== Hauts Cultes ==
 * [[Alidane]]
 * [[Hanse|Hansë, Hanessie]]
 * Liloe
-
-== Cultes mineurs ==
 * [[Pallagorn]]
+
+
+= Organisation =
+{| class="wikitable"
+!territoire
+!Divinités
+!rôle
+!statut
+|-
+|rowspan="4"| [[Pydemian]]
+|[[Alidane]]
+| Ordre Social
+| Majeure
+|-
+|[[Hanse|Hansë]]
+| Charité  & Travail
+| Mineure
+|-
+| Liloe
+| Commerce & famille
+| Majeure
+|-
+|[[Pallagorn]]
+| Transport & pêche
+| Mineur
+|}
+
