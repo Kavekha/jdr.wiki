@@ -16,7 +16,7 @@
 !colspan="2"|Membres
 |-
 |Individus
-|500
+|1 000
 |-
 |Ascendances
 |Multiples (Majorité Humain et Gnome).
