@@ -1,0 +1,73 @@
+{| class="wikitable"
+!colspan="2"|Hansë
+|-
+|Type
+|NPC
+|-
+!colspan="2"|Informations 
+|-
+|Divinité
+|Divinité Majeure
+|-
+|Panthéon(s)
+|[[Divinités indépendantes]]
+|-
+| Autres noms 
+| La Charitable
+|-
+|Sphères d'influence 
+| Misère · Pauvreté · Ignorance · Charité · Travail
+|-
+|Symbole
+| Une main tendue vers le bas.
+|-
+|Alignement
+|Neutre
+|-
+| Plan d'existence
+| [[Domaines divins]]
+|-
+|Royaume
+|[[Cité oubliée]]
+|-
+!colspan="2"|Cultes
+|-
+|Fidèles
+|Humains
+|-
+|Héros
+|[[Shizumi]]
+|-
+|Domaine(s)
+|Duperie · Vie
+|-
+|Temples majeurs
+|Inconnu
+|-
+|Cultes connues
+|
+|-
+|Objets légendaires
+|
+|-
+!colspan="2"|Statut
+|-
+|statut
+|Vivante
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+|[[Sous le regard des Abysses]]
+|-
+|Mentionné dans
+|[[De l'Abime il vous regarde]]
+|-
+|Première rencontre
+|
+|-
+|Dernière rencontre
+|
+|}
+
+
