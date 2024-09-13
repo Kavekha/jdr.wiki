@@ -1,0 +1,72 @@
+{| class="wikitable"
+!colspan="2"|Xaes
+|-
+|Type
+|NPC
+|-
+!colspan="2"|Informations
+|-
+| Autres noms 
+| Yeux Jaunes
+|-
+|Ascendance
+|Homme-Lézard
+|-
+|Classe
+|Rôdeur
+|-
+|Niveau
+|4
+|-
+|Age
+| La vingtaine
+|-
+|Lieu
+| [[Region de Pydemian|Pydemian]] · [[Norbrande]].
+|-
+|Connexions
+|[[Kaz et Kin]] · [[Carrel Heyder]] · [[Fresrek]]
+|-
+|Affiliations connues
+| [[Norbrande | Royaume de Norbrande]] · [[Tribu Xylath]]
+|-
+|Position
+| Traqueur du [[Roi Sorcier]].
+|-
+|Religion
+|Non mentionnée (Draconique?)
+|-
+!colspan="2"|Statut
+|-
+|statut
+|Vivant
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+|[[Sous le regard des Abysses]]
+|-
+|Mentionné dans
+|[[Le Signe du Ver]]
+|-
+|Première rencontre
+|[[Le Signe du Ver]]
+|-
+|Dernière rencontre
+|[[Le Signe du Ver]]
+|}
+
+= Apparence=
+Il n'a été aperçu que brièvement: des yeux jaunes sous son capuchon.  
+
+=A la poursuite des Drakeides.=
+[[Carrel Heyder]], le bras droit du [[Roi Sorcier]], le charge avec [[Kaz et Kin|Kin]] de récupérer [[Mitsuha]] juste après son évasion par les héros. C'est lors de cette poursuite qu'il aperçoit [[Draky]] et [[Namikigama]].
+
+L'intervention des gars de [[Jeffrey]] puis les murs d'épines de [[Shaeleg]] les empêchent de retrouver Mitsuha ou de les capturer.  
+
+Pris au milieu de la bataille, ils sont amenés à protéger des habitants de la Basse Ville et pouvoir commencer à s’intégrer localement.   
+
+= Objectifs=
+* Capturer Mitsuha et le rapporter à Norbrande.  
+* Capturer Draky par la même occasion.  
+* Retourner au plus vite à Norbrande.  
