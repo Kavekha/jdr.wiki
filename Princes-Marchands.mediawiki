@@ -1,0 +1,57 @@
+{| class="wikitable"
+!colspan="2"|Princes Marchands
+|-
+|Type
+| Organisation marchande
+|-
+|Base
+|Inconnue
+|-
+|Objectifs
+|Contrôle total des commerces du Bassin.
+|-
+!colspan="2"|Membres
+|-
+|Individus
+|200 000
+|-
+|Ascendances
+|Multiple et diverses
+|-
+!colspan="2"|Relations diplomatiques
+|-
+|Allégeance
+|Aucune
+|-
+|Alliés
+|[[Pydemian]]
+|-
+|Ennemis
+|
+|-
+|Neutres
+|[[Académie du Savoir]]
+|-
+!colspan="2"|Histoire
+|-
+|Date de création
+|
+|}
+
+
+= Membres =
+== Princes  ==
+* [[Flavian de Pydemian]]
+
+== Conseillers ==
+*
+
+== Délégués / Représentants ==
+* [[Cedoric Jangar]]
+
+== Membres ==
+
+== Anciens membres ==
+* [[Hessorn]]
+
+= Histoire =
