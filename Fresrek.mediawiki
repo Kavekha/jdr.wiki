@@ -1,0 +1,63 @@
+{| class="wikitable"
+!colspan="2"|Fresrek
+|-
+|Type
+|NPC
+|-
+!colspan="2"|Informations
+|-
+| Autres noms 
+| L'Alchimiste · Le couturé
+|-
+|Ascendance
+|Golem de chair?
+|-
+|Classe
+|?
+|-
+|Niveau
+|?
+|-
+|Age
+|Inconnu
+|-
+|Lieu
+|[[Norbrande]].
+|-
+|Connexions
+|[[Draky]] (sujet) · [[Mitsuha]] (sujet) · [[Skaltus]] (sujet) · [[Carrel Heyder]] (allié) · [[Roi Sorcier]] (allié)
+|-
+|Affiliations connues
+| [[Roi Sorcier]]
+|-
+|Position
+| Alchimiste de la cour du [[Roi Sorcier]].
+|-
+|Religion
+|Non mentionnée
+|-
+!colspan="2"|Statut
+|-
+|statut
+|Vivant
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+|[[Sous le regard des Abysses]]
+|-
+|Mentionné dans
+|[[Le Signe du Ver]]
+|-
+|Première rencontre
+|[[Le Signe du Ver]]
+|-
+|Dernière rencontre
+|[[Le Signe du Ver]]
+|}
+
+= Apparence=
+Son visage est couvert de cicatrices, et semble fait de plusieurs peaux de couleur différentes.
+
+= Première mention=
+[[Mitsuha]] raconte à [[Draky]] et ses compagnons les expériences sur les Drakeides noirs commises par Fresrek, à [[Norbrande]], pour le compte du [[Roi Sorcier]] s'il existe ou au moins pour [[Carrel Heyder]].  
