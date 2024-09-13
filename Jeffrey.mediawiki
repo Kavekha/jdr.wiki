@@ -22,16 +22,16 @@
 | La trentaine
 |-
 |Lieu
-| [[Region de Pydemian|Pydemian]].
+| [[Pydemian]].
 |-
 |Connexions
 |[[Oriastr]] · [[Jethro]]
 |-
 |Affiliations connues
-| [[Guilde des Voleurs | La Guilde]] · [[Region de Pydemian | Basse Ville (Pydemian)]]
+| [[Guilde des Voleurs | La Guilde]] · [[Pydemian | Basse Ville (Pydemian)]]
 |-
 |Position
-| Bras-Droit d' [[Oriastr]] à [[Region de Pydemian|Pydemian]]
+| Bras-Droit d' [[Oriastr]] à [[Pydemian|Pydemian]]
 |-
 |Religion
 |Non mentionnée
