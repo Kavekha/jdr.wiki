@@ -4,6 +4,7 @@
 * [[Pydemian| Principauté de Pydemian]]
 * [[Shurborog|Territoires de Shurborog]]
 * [[Ilzagal|Ile gnome d'Ilzagal]]
+* [[Domaine du Corbeau]]
 
 = Organisations =
 * [[Académie du Savoir]]
@@ -15,6 +16,9 @@
 * [[Oeil des Abysses | Culte de l'Oeil]]
 * [[Dévoreur | Elus du Dévoreur]]
 * [[Porteurs de Civilisation]]
+
+= Familles =
+* Clan [[Flekkraken]]
 
 = Forces militaires =
 * [[Armée du Dévoreur]]
