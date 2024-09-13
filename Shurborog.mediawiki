@@ -1,0 +1,63 @@
+{| class="wikitable"
+!colspan="2"|Shurborog
+|-
+|Autres noms
+|L'Armée du Dévoreur
+|-
+|Type
+| Territoire
+|-
+|Dirigeant
+|[[Vashnu]] (Grand chef)
+|-
+|Membres importants
+|[[Vaarl]] · [[Shaeleg]]
+|-
+|Cultes
+|[[Dévoreur]]
+|-
+!colspan="2"|Relations diplomatiques
+|-
+|Alliés
+|
+|-
+|Ennemis
+|[[BriseWyrm]] · [[Pydemian]]
+|-
+|Neutres
+|[[Princes Marchands]]
+|-
+!colspan="2"|Géographie
+|-
+|Plan d'existence
+|Monde
+|-
+|Région
+|Bassin
+|-
+|Cité
+|La Gorge du Grand Ver
+|-
+!colspan="2"|Histoire
+|-
+|Date de création
+|
+|}
+
+= Population =
+
+== Figures historiques ==
+
+== Dirigeant ==
+* [[Vashnu]]
+
+== Membres de l'Armée du Dévoreur ==
+* [[Vaarl]]
+* [[Hagren]]
+* [[Shaeleg]]
+
+= Histoire =
+
+= Gouvernement =
+
+= Société =
