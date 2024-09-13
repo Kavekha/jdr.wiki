@@ -1,0 +1,72 @@
+{| class="wikitable"
+!colspan="2"|Royaume de Norbrande
+|-
+|Type
+| Royaume
+|-
+|Dirigeant
+|[[Roi Sorcier]] (Souverain)
+|-
+|Armée
+|[[Carrel Heyder]] (Chef)
+|-
+|Cultes
+|
+|-
+!colspan="2"|Relations diplomatiques
+|-
+|Alliés
+|
+|-
+|Ennemis
+|[[Armée du Dévoreur]]
+|-
+|Neutres
+|[[Princes Marchands]] · [[BriseWyrm]] · [[Pydemian]]
+|-
+!colspan="2"|Géographie
+|-
+|Plan d'existence
+|Monde
+|-
+|Région
+|Bassin
+|-
+|Cité
+|Norbrande
+|-
+!colspan="2"|Histoire
+|-
+|Date de création
+|
+|}
+
+= Population =
+
+== Figures historiques ==
+
+== Dirigeant ==
+* [[Roi Sorcier]]
+
+== Conseil  ==
+* [[Fresrek]], alchimiste du Roi Sorcier.
+* [[Carrel Heyder]], chef des armées du royaume.
+
+== Armée ==
+* [[Kaz et Kin]]
+* [[Xaes]]
+
+== Habitants ==
+
+== Anciens habitants ==
+* [[Skaltus]]
+* [[Draky]]
+* [[Mitsuha]]
+
+
+
+= Histoire =
+
+= Gouvernement =
+
+= Société =
