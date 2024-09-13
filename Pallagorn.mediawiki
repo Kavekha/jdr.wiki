@@ -1,0 +1,71 @@
+{| class="wikitable"
+!colspan="2"|Pallagorn
+|-
+|Type
+|NPC
+|-
+!colspan="2"|Informations 
+|-
+|Divinité
+|Divinité Majeure
+|-
+|Panthéon(s)
+|[[Porteurs de Civilisation]]
+|-
+| Autres noms 
+| 
+|-
+|Spheres d'influence 
+| Océan · Littoral · Mercenariat
+|-
+|Symbole
+|Une goutte d'eau tombant sur une pièce d'or.
+|-
+|Alignement
+|Neutre Mauvais
+|-
+| Plan d'existence
+| [[Domaines divins]]
+|-
+|Royaume
+|[[Mers tempétueuses]]
+|-
+!colspan="2"|Cultes
+|-
+|Fidèles
+|Humains
+|-
+|Héros
+|[[Marigold]]
+|-
+|Domaine(s)
+|Guerre · Tempête
+|-
+|Temples majeurs
+|Inconnu
+|-
+|Cultes connues
+|
+|-
+|Objets légendaires
+|
+|-
+!colspan="2"|Statut
+|-
+|statut
+|Vivant
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+|[[Sous le regard des Abysses]]
+|-
+|Mentionné dans
+|[[De l'Abime il vous regarde]]
+|-
+|Première rencontre
+|
+|-
+|Dernière rencontre
+|
+|}
