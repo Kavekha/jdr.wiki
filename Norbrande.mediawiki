@@ -19,7 +19,7 @@
 |
 |-
 |Ennemis
-|[[Armée du Dévoreur]]
+|[[Shurborog]]
 |-
 |Neutres
 |[[Princes Marchands]] · [[BriseWyrm]] · [[Pydemian]]
