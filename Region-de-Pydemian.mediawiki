@@ -1,0 +1,62 @@
+{| class="wikitable"
+!colspan="2"|Principauté de Pydemian
+|-
+|Type
+| Principauté
+|-
+|Dirigeant
+|[[Flavian de Pydemian]](Prince) · [[Cedoric Jangar]](Régent)
+|-
+|Armée
+|[[Isolde]](Cheffe)
+|-
+|Cultes
+|[[Porteurs de Civilisation]](mineur) · [[Divinités indépendantes]](mineur) · [[Oeil des Abysses]](officieux)
+|-
+!colspan="2"|Relations diplomatiques
+|-
+|Alliés
+|[[Princes Marchands]]
+|-
+|Ennemis
+|[[Armée du Dévoreur]]
+|-
+|Neutres
+|[[Norbrande]] · [[BriseWyrm]]
+|-
+!colspan="2"|Géographie
+|-
+|Plan d'existence
+|Monde
+|-
+|Région
+|Bassin
+|-
+|Cité
+|Pydemian
+|-
+!colspan="2"|Histoire
+|-
+|Date de création
+|
+|}
+
+= Histoire =
+
+= Personnalités connues =
+* [[Venerable | Pyralan]], fondateur de la Première Cité.  
+* [[Flavian de Pydemian]], Prince-Marchand de la cité. Disparu.  
+* [[Cedoric Jangar]], Régent temporaire.  
+* [[Isolde]], Cheffe des armées de Pydemian et Porte Parole des [[Porteurs de Civilisation]].
+* [[Jager]], Héros du peuple après son soutien aux paysans opposés à [[Flavian de Pydemian]].
+* [[Oriastr]], représentante officieuse de la communauté Naine de Pydémian.  
+* [[Sindri Garrick]], moine voyageur. De passage.  
+
+= Gouvernement =
+La région est dirigée depuis la cité de Pydemian, par [Flavian de Pydemian](https://github.com/Kavekha/jdr/wiki/Flavian-de-Pydemian), membre des Princes Marchands.  
+L'enlèvement de ce dernier a provoqué un vide politique que les aristocrates tentent de contrôler par la mise en place d'une régence tenue par Aldéric de la Maison Jangar, comptant sur l'enlèvement pour nuire aux possibles prétentions d’hégémonie de [Isolde](https://github.com/Kavekha/jdr/wiki/Isolde) et au delà des [Porteurs de Civilisation](https://github.com/Kavekha/jdr/wiki/Porteurs-de-Civilisation-(Pantheon)).
+
+= Société =
+Les riches en Haute Ville, les pauvres dans la Basse Ville.  
+Cité Etat, portuaire, vivant du commerce avec les cités voisines.  
+
