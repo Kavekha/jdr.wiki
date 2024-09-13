@@ -51,19 +51,20 @@
 |colspan="2" |[[Marigold]]
 |-
 | Grand Second
-|
+|colspan="2" |
 |-
 | Conseil Pirates
-|colspan="2" |[[Mesravi]] · Autres
+|colspan="2" |[[Mesveri]] · Autres
 |-
 |rowspan="3"| Virevolte
 | Capitaine
 | [[Marigold]]
 |-
 | Second
+|
 |-
 | Equipage
-| [[Mesravi]] · Autres
+| [[Mesveri]] · Autres
 |-
 |rowspan="3"| La Mouette
 | Capitaine
