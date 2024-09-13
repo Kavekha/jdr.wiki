@@ -1,0 +1,68 @@
+{| class="wikitable"
+!colspan="2"|Monique
+|-
+|Type
+|NPC
+|-
+!colspan="2"|Informations
+|-
+| Autres noms 
+| 
+|-
+|Ascendance
+|Humain
+|-
+|Classe
+|Druide (Cercle de Lune)
+|-
+|Niveau
+|3
+|-
+|Age
+| La vingtaine
+|-
+|Lieu
+| [[Region de Pydemian|Pydemian]].
+|-
+|Connexions
+|[[Draky]] (élève)
+|-
+|Affiliations connues
+|
+|-
+|Position
+|
+|-
+|Religion
+|Non mentionnée.
+|-
+!colspan="2"|Statut
+|-
+|statut
+|Vivant
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+|[[Sous le regard des Abysses]]
+|-
+|Mentionné dans
+|
+|-
+|Première rencontre
+|
+|-
+|Dernière rencontre
+|
+|}
+
+
+
+= Apparence=
+
+= Histoire=
+Monique est celle qui a fait découvrir à un Draky abandonné de Mitsuha le druidisme.  
+Elle finit par quitter la cité pour vivre dans la foret comme glouton sanguinaire.  
+
+= Objectifs=
+* Vivre en glouton sanguinaire.   
