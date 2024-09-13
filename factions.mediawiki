@@ -22,13 +22,6 @@
 * [[Divinités indépendantes]]
 
 
-## Culte de l'Oeil des Abysses
-- [Oeil des abysses](https://github.com/Kavekha/jdr/wiki/Oeil-des-abysses)
-+ Branche de Pydemian.
-  - ✝ [Venerable](https://github.com/Kavekha/jdr/wiki/Venerable)
-  - [Cedoric Jangar](https://github.com/Kavekha/jdr/wiki/Cedoric-Jangar)
-  - x [Flavian de Pydemian](https://github.com/Kavekha/jdr/wiki/Flavian-de-Pydemian) 
-  - [Morelm](https://github.com/Kavekha/jdr/wiki/Morelm)  
 
 
 ## Académie du Savoir
