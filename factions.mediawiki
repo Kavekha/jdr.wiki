@@ -1,0 +1,61 @@
+= Régions =
+* [[Norbrande | Royaume de Norbrande]]
+* [[BriseWyrm | Cité de BriseWyrm]]
+* [[Pydemian| Principauté de Pydemian]]
+
+= Organisations =
+* [[Académie du Savoir]]
+* [[Princes Marchands]]
+* [[Guilde des Voleurs]]
+* [[Chasseurs d'Ecumes]]
+
+= Cultes religieux = 
+* [[Oeil des Abysses | Culte de l'Oeil]]
+* [[Elus du Dévoreur]]
+* [[Porteurs de Civilisation]]
+
+= Forces militaires =
+* [[Armée du Dévoreur]]
+
+= Divinités =
+* [[Dévoreur]]
+* [[Divinités indépendantes]]
+
+
+## Culte de l'Oeil des Abysses
+- [Oeil des abysses](https://github.com/Kavekha/jdr/wiki/Oeil-des-abysses)
++ Branche de Pydemian.
+  - ✝ [Venerable](https://github.com/Kavekha/jdr/wiki/Venerable)
+  - [Cedoric Jangar](https://github.com/Kavekha/jdr/wiki/Cedoric-Jangar)
+  - x [Flavian de Pydemian](https://github.com/Kavekha/jdr/wiki/Flavian-de-Pydemian) 
+  - [Morelm](https://github.com/Kavekha/jdr/wiki/Morelm)  
+
+
+## Académie du Savoir
+- [Eimrich](https://github.com/Kavekha/jdr/wiki/Eimrich)
+
+## Princes Marchands
+  - x [Flavian de Pydemian](https://github.com/Kavekha/jdr/wiki/Flavian-de-Pydemian)
+
+## Porteurs de Civilisation
+- [Alidane](https://github.com/Kavekha/jdr/wiki/Alidane)
+- [Isolde](https://github.com/Kavekha/jdr/wiki/Isolde)
+
+# Divinités indépendantes
+- [Hanessie](https://github.com/Kavekha/jdr/wiki/Hanessie)
+- [Shizumi](https://github.com/Kavekha/jdr/wiki/Shizumi)
+
+# Guilde des Voleurs (Pydemian)
++ Têtes
+  - [Oriastr](https://github.com/Kavekha/jdr/wiki/Oriastr)
+  - [Jeffrey](https://github.com/Kavekha/jdr/wiki/Jeffrey)
++ Bras
+  - [Mowan Mudbrand](https://github.com/Kavekha/jdr/wiki/Mowan-Mudbrand)
+  - [Jethro](https://github.com/Kavekha/jdr/wiki/Jethro)
+
+## Chasseurs d'Ecume de Pallagorn 
+  - [Pallagorn](https://github.com/Kavekha/jdr/wiki/Pallagorn)
+  - [Marigold](https://github.com/Kavekha/jdr/wiki/Marigold)
+
+## Druides
+- [Saark](https://github.com/Kavekha/jdr/wiki/Saark)
