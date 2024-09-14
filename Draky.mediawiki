@@ -1,0 +1,115 @@
+{| class="wikitable"
+!colspan="2"|Draky
+|-
+|Joueur
+|M.
+|-
+!colspan="2"|Informations
+|-
+| Autres noms 
+| 
+|-
+|Ascendance
+|Drakeide Noir (Mâle)
+|-
+|Age
+|Un an
+|-
+| Historique
+| Enfant des rues
+|-
+| Classe
+| Druide (Cercle de la Lune)
+|-
+| Niveau
+| 4
+|-
+|Lieu
+| [[Pydemian]] · [[Norbrande]] (Origine)
+|-
+| Famille
+| [[Mitsuha]]
+|-
+|Connexions
+|[[Monique]] · [[Namikigama]] · [[Jethro]]
+|-
+|Affiliations connues
+| [[Guilde des Voleurs|La Guilde (Pydemian)]]
+|-
+|Religion
+|Inconnue
+|-
+!colspan="2"|Statut
+|-
+|statut
+|Vivant
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+|[[Sous le regard des Abysses]]
+|-
+|Mentionné dans
+|[[Les Ruines de la Vieille Tour]]
+|-
+|Première rencontre
+||[[Les Ruines de la Vieille Tour]]
+|-
+|Dernière rencontre
+||[[Le Signe du Ver]]
+|}
+
+Draky est un enfant Drakeide noir au corps d'adulte. Enfant perdu dans les rues de [[Pydemian]], il suit la voie des druides du Cercle de la Lune. Son étrange existence semble liée à des expérimentations commises par l'alchimiste [[Fresrek]] sur plusieurs drakeides noirs, pour le compte du [[Roi Sorcier]].
+
+= Apparence =
+Draky affirme être un drakeide de une année, bien qu'il mesure 2m de haut. 
+
+= Histoire =
+== Enfance ==
+=== Sujet d'expérimentation ===
+Selon sa soeur [[Mitsuha]], il serait né à [[Norbrande]] le royaume du [[Roi Sorcier]] où il aurait été enlevé par [[Carrel Heyder]] et aurait subit des expérimentations par l'alchimiste [[Fresrek]].  
+
+=== Fuite vers Pydemian ===
+Grace à sa force incroyable provoquée par les expérimentations, sa soeur [[Mitsuha]] a pu provoquer une évasion des drakeides noirs, qu'elle a conduit à [[Pydemian]]. Elle s'y est occupée de son jeune frère jusqu'à ce qu'elle soit capturée par les hommes de [[Flavian de Pydemian]] dans le cadre d'une négociation militaire avec le [[Roi Sorcier]].
+
+=== Découverte du druidisme. ===
+Après la disparition de sa sœur [[Mitsuha]], Draky est devenue le protégé de [[Monique]], une humaine druidesse. Elle lui a enseigné les bases du druidisme autant qu'elle le pouvait, avant de quitter la ville pour vivre en tant que glouton sanguinaire dans les forêts avoisinantes.   
+
+=== La rencontre avec Namikigama ===
+Désormais seul, il a rencontré dans la Basse Ville de [[Pydemian]] la tieffelin [[Namikigama]]. Celle-ci l'invitera à la recherche d'un trésor dans les ruines d'une vieille tour.
+
+== Aventures à Pydemian ==
+=== Le Prince Marchand et les Drakeides ===
+C'est lors de l'exploration de la Vieille tour qu'il fera la rencontre de [[Jethro]]. Avec ses nouveaux compagnons, il s'opposera au culte de l' [[Oeil des Abysses]] et l'un de ses dirigeants, le [[Flavian de Pydemian|Prince Marchand Flavian de Pydemian]]. Ils apprennent lors de leur [[De l'abime il vous regarde|enquête]] que [[Pydemian]] capture les drakeides pour une négociation militaire avec le [[Roi Sorcier]] en vue de briser le siège de la cité qu'impose [[Vashnu]] et l'armée du [[Dévoreur]].
+
+=== Libération de Mitsuha et proie du Roi Sorcier. ===
+Draky et ses compagnons profitent de leur présence à la Haute Ville et de la panique lors du [[Le Signe du Ver|Signe du Ver]] pour intercepter la cage de [[Mitsuha]] alors qu'elle était embarquée sur le bateau-Vouivre de [[Carrel Heyder]] et prête à être conduite à [[Norbrande]] chez le [[Roi Sorcier]].  
+
+Il est désormais connu du gnome aux cheveux verts, [[Kaz et Kin|Kin], qui la traque avec [[Xaes]].
+
+= Informations = 
+== Affiliations ==
+Par l’intermédiaire de [[Jethro]] et en tant qu'habitant de la Basse Ville, il se retrouve impliqué dans la [[Guilde des Voleurs]] de Pydemian mené par [[Oriastr]].
+
+== Pouvoirs ==
+Il suit la voie de la Lune, ce qui lui permets d'adopter un grand nombre de transformations animales.  
+
+Il est en possession d'une Perle qui permets de servir de boussole vers toute chose ou être auquel il pense.  
+
+==  Objectifs & Motivations ==
+
+{| class="wikitable"
+!colspan="2"|Objectifs & Motivations
+|Episode
+|-
+!rowspan="2"|Actuels
+|Retrouver les marécages recherchés par [[Saark]], qu'il pense lié au liquide verdâtre dans lequel il fut enfermé.
+|
+|-
+|Retrouver [[Monique]].  
+|
+|-
+!rowspan="1"|Accomplis
+|Libérer [[Mitsuha]] avant qu'elle ne soit livrée au [[Roi Sorcier]].
+|[[Le Signe du Ver]]
+|}
