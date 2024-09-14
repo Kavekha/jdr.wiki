@@ -107,10 +107,13 @@ Il est en possession d'une Perle qui permets de servir de boussole vers toute ch
 {| class="wikitable"
 !événements
 !Episode
+!No
 |-
 |Rencontre avec le Druide [[Saark]]
 |[[La traversée du retour]]
+|1x2
 |-
 |Libération de sa soeur [[Mitsuha]]
 |[[Le Signe du Ver]]
+|1x5
 |}
