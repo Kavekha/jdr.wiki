@@ -14,7 +14,7 @@
 | [[Draky]] · [[Namikigama]]
 |-
 | Lieu
-| [[Region de Pydemian]] 
+| [[Pydemian |Region de Pydemian]] 
 |-
 | Antagoniste(s)
 | Gobelins de l'Armée du Dévoreur · Araignée géante 
@@ -31,9 +31,9 @@
 Alors que deux aventuriers partent à la recherche d'un soit-disant trésor dans les ruines d'une vieille tour dans un bois éloigné de la ville, le Seigneur-Troll [[Vashnu]] lance l'attaque contre la cité de Pydemian.  
 
 = Déroulement =
-Les deux compagnons cherchent un trésor inventé par [[Namikigama]] pour le crédule [[Draky]], un etrange drakeide noir de 2m prétendant avoir un an d'age.  
+Les deux compagnons cherchent un trésor inventé par [[Namikigama]] pour le crédule [[Draky]], un étrange drakeide noir de 2m prétendant avoir un an d'age.  
 
-Ils se cachent lorsqu'ils entendent arriver deux gobelins, qui discutent d'un tresor caché sous les ruines de la tour. Nos deux héros les suivent et découvrent une base gobeline oubliée, remplie de squelettes et de toiles d'araignée.  
+Ils se cachent lorsqu'ils entendent arriver deux gobelins, qui discutent d'un trésor caché sous les ruines de la tour. Nos deux héros les suivent et découvrent une base gobeline oubliée, remplie de squelettes et de toiles d'araignée.  
 
 Namikigama récupère sur le squelette assis sur un trône un étrange bracelet.  
 Pendant leur fouille, ils sont confrontés aux deux gobelins et finissent par les vaincre.  
@@ -46,7 +46,7 @@ Alors qu'ils sont sur le chemin de la sortie, Draky et Namikigama font face à u
 * 200 xp
 * Une perle magique
 * Un parchemin
-* Potions de guerison 
+* Potions de guérison 
 * Plusieurs dizaines de pièces d'or
 
 = Conséquences =
