@@ -51,7 +51,7 @@
 ! Têtes-Hautes
 |colspan="2" |[[Oriastr]] · [[Jeffrey]] · Autres
 |-
-|rowspan="3"| Pydemian
+|rowspan="4"| Pydemian
 | Tête
 | [[Oriastr]]
 |-
@@ -60,6 +60,9 @@
 |-
 | Membres
 | [[Jethro]] · [[Mowan Mudbrand]]
+|-
+| Alliés
+| [[Draky]] · [[Namikigama]] · [[Jager]] · [[Shizumi]]
 |-
 |rowspan="3"| BriseWyrm
 | Tête
