@@ -17,7 +17,7 @@
 |[[Jager]] · [[Shizumi]]
 |-
 | Lieu
-| [[Region de Pydemian | Première cité de Pydemian]]
+| [[Pydemian | Première cité de Pydemian]]
 |-
 | Antagoniste(s)
 | [[Venerable|Pyralan]] · [[Oeil des Abysses]] · [[Kraken de Pyralan]]
@@ -152,4 +152,4 @@ Quand [[Namikigama]] a pris le [[Disque Flottant]], elle s'est senti extirpée d
 * Grace aux aventuriers, [[Eimrich]] a obtenu les connaissances du secret de la cité.  
 
 = Notes =
-- L'origine des tambours n'a pas été identifiée. Ils semblent toutefois la cause de l'attaque du Grand Ver contre le Kraken.    
+* Dans [[Le Signe du Ver]], on peut supposer que les armées du [[Dévoreur]] sont à l'origine des tambours pour réveiller et guider le Grand Ver.
