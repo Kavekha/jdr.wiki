@@ -97,19 +97,20 @@ Il suit la voie de la Lune, ce qui lui permets d'adopter un grand nombre de tran
 Il est en possession d'une Perle qui permets de servir de boussole vers toute chose ou être auquel il pense.  
 
 ==  Objectifs & Motivations ==
+=== actuels===
+* Retrouver les marécages recherchés par [[Saark]], qu'il pense lié au liquide verdâtre dans lequel il fut enfermé.
+* Retrouver [[Monique]].
+=== accomplis
+* Libérer [[Mitsuha]] avant qu'elle ne soit livrée au [[Roi Sorcier]].
 
+== Evenements importants ==
 {| class="wikitable"
-!colspan="2"|Objectifs & Motivations
-|Episode
+!événements
+!Episode
 |-
-!rowspan="2"|Actuels
-|Retrouver les marécages recherchés par [[Saark]], qu'il pense lié au liquide verdâtre dans lequel il fut enfermé.
-|
+|Rencontre avec le Druide [[Saark]]
+|[[La traversée du retour]]
 |-
-|Retrouver [[Monique]].  
-|
-|-
-!rowspan="1"|Accomplis
-|Libérer [[Mitsuha]] avant qu'elle ne soit livrée au [[Roi Sorcier]].
+|Libération de sa soeur [[Mitsuha]]
 |[[Le Signe du Ver]]
 |}
