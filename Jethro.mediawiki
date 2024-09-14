@@ -1,0 +1,112 @@
+{| class="wikitable"
+!colspan="2"|Jethro
+|-
+|Joueuse
+|N.
+|-
+!colspan="2"|Informations
+|-
+| Autres noms 
+| Jet · "Neuf vies"
+|-
+|Ascendance
+|Humain
+|-
+|Age
+|31 ans
+|-
+| Historique
+| Criminel (Contrebandier)
+|-
+| Classe
+| Roublard (assassin)
+|-
+| Niveau
+| 4
+|-
+|Lieu
+| [[Pydemian]]
+|-
+| Famille
+| Mère · Père
+|-
+|Connexions
+|[[Draky]] · [[Namikigama]] · [[Jeffrey]] · [[Oriastr]]
+|-
+|Affiliations connues
+| [[Guilde des Voleurs|La Guilde (Pydemian)]]
+|-
+|Religion
+|Inconnue
+|-
+!colspan="2"|Statut
+|-
+|statut
+|Vivant
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+|[[Sous le regard des Abysses]]
+|-
+|Mentionné dans
+|[[La Traversée du Retour]]
+|-
+|Première rencontre
+|[[La Traversée du Retour]]
+|-
+|Dernière rencontre
+||[[Le Signe du Ver]]
+|}
+
+Jethro "Neuf vies" dit Jet est un membre de la [[Guilde des Voleurs]] de [[Pydemian]] associé à [[Oriastr]] et [[Jeffrey]]. Homme au bon coeur, il s'attache à [[Draky]] et [[Namikigama]] et se retrouve embarqué dans un conflit contre la domination du culte de l' [[Oeil des Abysses]] et les intrigues du [[Roi Sorcier]] contre les drakeides.
+
+= Historique =
+== Avant l'aventure ==
+=== Contrebandier ===
+Au sein de la [[guilde des voleurs]], il gagne la confiance de [[Oriastr]] et [[Jeffrey]] dans des opérations de contrebande.
+
+=== La rébellion paysanne ===
+Il fournit au héros local [[Jaeger]] des armes pour soutenir l'effort des paysans rebelles contre le tyran [[Flavian de Pydemian]] le Prince Marchand. 
+
+== Aventures à Pydemian ==
+=== Récupération d'un paquetage et rencontre avec ses compagnons ===
+Envoyé à la frontière du [[Domaine Corbeau]] pour y récupérer un miroir magique pour [[Oriastr]], il rencontre [[Draky]] et [[Namikigama]] avec qui il s'associe pour retourner à la cité alors que les armées du [[Dévoreur]] commence l'invasion de la région.
+
+=== Destruction du convoi et héros anonyme ===
+Lors du trajet du retour, Jethro et ses compagnons interceptent un convoi d'explosifs menés par [[Hagren]] dont l'objectif etait de faire exploser l'un des murs d'enceinte de [[Pydemian]], ouvrant la voie à l'invasion.
+
+Cet exploit est resté anonyme, seulement connu d' [[Oriastr]] et [[Jeffrey]].
+
+=== Capture du Prince Marchand ===
+Lors de l' [[De l'Abime il nous regarde|enquête]] sur des disparitions mystérieuses dans la Basse Ville, Jethro découvre le culte de l' [[Oeil des Abysses]] et la tentative du Prince Marchand [[Flavian de Pydemian]] de sacrifier la Basse Ville à sa divinité monstrueuse pour contrer le siège mené par le [[Dévoreur]].  
+
+Il intervient avec ses compagnons et parvient à capturer le Prince Marchand, qu'il livre à [[Jeffrey]] pour jugement. [[Flavian de Pydemian]] restera prisonnier et révèlera à [[Oriastr]] tous ses secrets, permettant à la [[Guilde des Voleurs]] de gagner en influence.
+
+=== Libération de Mitsuha ===
+Au cours de l'assaut du [[Dévoreur]] pendant [[Le signe du ver]], Jethro propose de profiter de la panique pour liberer les Drakeides tenus prisonniers et livrés à [[Carrel Heyder]] dans le cadre d'un pacte avec le [[Roi Sorcier]]. L'opération permets de libérer [[Mitsuha]] la soeur de [[Draky]] mais mets une cible sur leur dos.
+
+= Informations =
+== Affiliations ==
+Lié à la [[guilde des voleurs]] de la cité de [[Pydemian]], Jethro assure des actions de contrebande. 
+
+== Objectifs & Motivations ==
+* Assurer la survie de sa famille, protéger les innocents.
+* Que sa valeur soit reconnue au sein de la [[Guilde des Voleurs]].
+* Ne pas se faire remarquer du public.
+
+== Evenements importants ==
+{| class="wikitable"
+!Evenements importants
+!Episode
+|-
+|Destruction du convoi d'explosifs du [[Docteur Boum-boum]] mené par [[Hagren]]
+|[La traversée du Retour]]
+|-
+|Capture du Prince Marchand [[Flavian de Pydemian]]
+|[[De l'Abime il vous regarde]]
+|-
+|Libération de [[Mitsuha]] des mains de [[Carrel Heyder]]
+|[[Le Signe du Ver]]
+|-
+|}
