@@ -100,7 +100,7 @@ Il est en possession d'une Perle qui permets de servir de boussole vers toute ch
 === actuels===
 * Retrouver les marécages recherchés par [[Saark]], qu'il pense lié au liquide verdâtre dans lequel il fut enfermé.
 * Retrouver [[Monique]].
-=== accomplis
+=== accomplis ===
 * Libérer [[Mitsuha]] avant qu'elle ne soit livrée au [[Roi Sorcier]].
 
 == Evenements importants ==
