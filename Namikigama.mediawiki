@@ -105,11 +105,14 @@ Elle est impliquée dans la [[Guilde des Voleurs]] de [[Pydemian]], avec ses cam
 {| class="wikitable"
 !Evenements importants
 !Episode
+!No
 |-
 |Récupération du [[Disque Flottant]] et vision de l'archipel et de l' [[Oeil des Abysses]]  
 |[[Les Choses d'en dessous]]
+|1x4
 |-
 |Vision de la [[Fureur Sanglante]] et révelation de son existence par [[Sindri Garrick]].
 |[[Le Signe du Ver]]
+|1x5
 |-
 |}
