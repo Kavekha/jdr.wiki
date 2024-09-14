@@ -99,14 +99,18 @@ Lié à la [[guilde des voleurs]] de la cité de [[Pydemian]], Jethro assure des
 {| class="wikitable"
 !Evenements importants
 !Episode
+!No
 |-
 |Destruction du convoi d'explosifs du [[Docteur Boum-boum]] mené par [[Hagren]]
 |[[La Traversée du Retour]]
+|1x2
 |-
 |Capture du Prince Marchand [[Flavian de Pydemian]]
 |[[De l'Abime il vous regarde]]
+|1x3
 |-
 |Libération de [[Mitsuha]] des mains de [[Carrel Heyder]]
 |[[Le Signe du Ver]]
+|1x5
 |-
 |}
