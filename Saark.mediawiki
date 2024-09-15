@@ -53,17 +53,24 @@
 |[[La traversée du retour]]
 |-
 |Dernière rencontre
-|[[Le Signe du Ver]]
+|[[Ou vous portera le vent]]
+|-
+|Nombre d'épisodes
+|2
 |}
 
 = Apparence =
 Un vieux demi-orc pas très propre, en pagne. Il voyage le plus souvent sous forme de Loup sanguinaire.  
 
-= Première rencontre =
+= Interactions avec les aventuriers =
+== Première rencontre ==
 [[Draky]], [[Jethro]] et [[Namikigama]] l'ont rencontrés lors de leur retour des ruines de la tour.  
 
 Il leur a partagé l'objet de ses recherches et manifesté de la curiosité pour Draky.  
 La présence des armées du [[Vashnu | Seigneur Troll]] ne l'ont pas intéressé.
+
+== Rencontre à Pydemian ==
+Contacté par [[Draky]] au sujet des marécages, le vieux druide se rends dans la ville au même moment qu' [[Akebhé]] se qui le mets de très mauvaise humeur. Il rejoint [[Draky]] à la taverne de [[la sirène à deux queues]] où après discussion, il déclare qu'il demandera à [[Monique]], qu'il affirme être un glouton sanguinaire capable de se transformer en humaine, de se rendre à [[Norbrande]] pour enquêter sur la présence de marécages en lien avec le liquide vert de la cuve cylindrique utilisé par le [[Roi Sorcier]] sur les drakeides noirs.
 
 = Influence =
 Il semble lié aux meutes de loups, qui lui servent sans doute d'informateurs. 
