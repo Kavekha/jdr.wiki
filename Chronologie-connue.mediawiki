@@ -1,0 +1,52 @@
+{| class="wikitable"
+!colspan="4"|Chronologie 
+|-
+|Date relative
+|Date officielle  
+|Évènement 
+|Chapitre lié 
+
+
+|-
+| -250 ans
+|
+|Fondation de la Première Cité de Pydemian par [[Venerable|Pyralan]]
+|[[Les Choses d'en dessous|1x4]]
+|-
+| -6 ans
+|
+|[[Namikigama]] part à la recherche de son père.
+|
+|-
+| 0 
+|
+| [[Draky]] et [[Namikigama]] explorent les ruines de la vieille tour de [[Pydemian]]
+| [[Les Ruines de la Vieille Tour|1x1]]
+|-
+| +1j
+|
+| Avec [[Jethro]], [[Namikigama]] et [[Draky]] empêchent l'assaut surprise des forces du [[Dévoreur]] en interceptant le convoi du [[Docteur Boum-Boum]]. Le Siège de Pydemian commence.
+| [[La Traversée du retour|1x2]]
+|-
+| +8j
+|
+| [[Flavian de Pydemian]] disparait mystérieusement.
+| [[De l'Abime Il vous regarde|1x3]]
+|-
+| +17j
+|
+| Éveil du Ver du [[Dévoreur]] et du Kraken de l' [[Oeil des Abysses]] sous la cité de [[Pydemian]].
+| [[Les Choses d'en dessous | 1x4]]
+|-
+| +18j
+|
+| Assaut de la Cité de [[Pydemian]] par les forces du [[Dévoreur]].
+| [[Le Signe du Ver | 1x5]]
+|-
+| +21j
+|
+| Arrivée de [[Akebhé]] et [[Presage]] à [[Pydemian]]. <br/> Réapparition de [[Flavian de Pydemian]] au Palais. <br/> [[Jethro]], [[Namikigama]] et [[Draky]] quittent la cité.
+| [[Ou vous portera le vent|1x6]]
+|-
+|}
+

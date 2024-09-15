@@ -1,8 +1,0 @@
-| Date officielle | Date relative | Évènement | Chapitre lié |
-|---|---|---|---|
-| ? | -250 ans | Fondation de la Première Cité de Pydemian par [Pyralan](https://github.com/Kavekha/jdr/wiki/Venerable). <br> Le heros Nain Devenroar disparait lors d'une guerre contre le [Dévoreur](https://github.com/Kavekha/jdr/wiki/D%C3%A9voreur) dans la région de Pydemian  | [Les Choses d'en dessous](https://github.com/Kavekha/jdr/wiki/Les-Choses-d'en-dessous) |
-| ? | -6 ans | [Namikigama](https://github.com/Kavekha/jdr/wiki/Namikigama) part à la recherche de son père. ||
-| ? | 0 | [Draky](https://github.com/Kavekha/jdr/wiki/Draky) et [Namikigama](https://github.com/Kavekha/jdr/wiki/Namikigama) explorent les ruines de la vieille tour. | [Les ruines de la vieille tour](https://github.com/Kavekha/jdr/wiki/Les-ruines-de-la-vieille-tour) |
-| ? | +1j | [Draky](https://github.com/Kavekha/jdr/wiki/Draky), [Namikigama](https://github.com/Kavekha/jdr/wiki/Namikigama) et [Jethro](https://github.com/Kavekha/jdr/wiki/Jethro) interceptent le convoi du Docteur Boom-Boom, empêchant l'assaut surprise des forces du [Dévoreur](https://github.com/Kavekha/jdr/wiki/D%C3%A9voreur). Le Siège de Pydemian commence! | [La traversée du retour](https://github.com/Kavekha/jdr/wiki/La-travers%C3%A9e-du-retour) |
-| ? | +8j | [Flavian de Pydemian](https://github.com/Kavekha/jdr/wiki/Flavian-de-Pydemian) disparait. | [De l'Abime il vous regarde](https://github.com/Kavekha/jdr/wiki/De-l'Abime-il-vous-regarde) |
-| ? | +17j | Eveil du Ver du [Dévoreur](https://github.com/Kavekha/jdr/wiki/D%C3%A9voreur) et du Kraken de l'[Oeil des abysses](https://github.com/Kavekha/jdr/wiki/oeil-des-abysses)| [Les Choses d'en dessous](https://github.com/Kavekha/jdr/wiki/Les-Choses-d'en-dessous). |
