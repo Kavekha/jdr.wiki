@@ -54,6 +54,9 @@
 |-
 |Dernière rencontre
 |[[Le Signe du Ver]]
+|-
+|Nombre de sessions
+|2
 |}
 
 = Apparence =
