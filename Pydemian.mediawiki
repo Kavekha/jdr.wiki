@@ -41,6 +41,29 @@
 |
 |}
 
+
+
+= Histoire =
+
+== Fondation ==
+
+== Siège de Pydemian ==
+La région est dirigée depuis la cité de Pydemian, par [[Flavian de Pydemian]], membre des Princes Marchands.  
+
+L'enlèvement de ce dernier a provoqué un vide politique que les aristocrates tentent de contrôler par la mise en place d'une régence tenue par [[Cedoric Jangar|Cedoric]] de la Maison Jangar, comptant sur l'enlèvement pour nuire aux possibles prétentions d’hégémonie de [[Isolde]] et au delà des [[Porteurs de Civilisation]].
+
+== Vassal du Prince Marchand Akebhé ==
+
+A l’issue du siège de Pydemian, [[Flavian de Pydemian]] se libère de ses ravisseurs et retourne au palais où il est accueilli par le régent [[Cedoric Jangar]] qui lui redonne les pleins pouvoirs. Le Prince Marchand accuse le héros du peuple [[Jager]] et ses compagnons d'être responsable de son enlèvement. La tête de l'halfelin est mise à prix. 
+
+
+
+= Société =
+Les riches en Haute Ville, les pauvres dans la Basse Ville.  
+
+Cité État, portuaire, vivant du commerce avec les cités voisines.  
+
+
 = Population =
 
 == Figures historiques ==
@@ -69,20 +92,10 @@
 * [[Namikigama]]
 * [[Mowan Mudbrand]]
 * [[Monique]]
+* [[Medelmerick]]
 
 == Anciens habitants ==
 * [[Oriastr]]
 
-
-= Histoire =
-
-= Gouvernement =
-La région est dirigée depuis la cité de Pydemian, par [[Flavian de Pydemian]], membre des Princes Marchands.  
-
-L'enlèvement de ce dernier a provoqué un vide politique que les aristocrates tentent de contrôler par la mise en place d'une régence tenue par [[Cedoric Jangar|Cedoric]] de la Maison Jangar, comptant sur l'enlèvement pour nuire aux possibles prétentions d’hégémonie de [[Isolde]] et au delà des [[Porteurs de Civilisation]].
-
-= Société =
-Les riches en Haute Ville, les pauvres dans la Basse Ville.  
-
-Cité Etat, portuaire, vivant du commerce avec les cités voisines.  
-
+== Criminels recherchés ==
+* [[Jager]], pour l'enlèvement du Prince Marchand [[Flavian de Pydemian]].
