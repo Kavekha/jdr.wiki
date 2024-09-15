@@ -16,7 +16,7 @@
 |Roublarde
 |-
 |Niveau
-|6
+|7
 |-
 |Age
 | La trentaine
