@@ -41,6 +41,9 @@
 |statut
 |Mort
 |-
+|Tué par
+|[[Namikigama]], par une fléchette dans les fesses.
+|-
 !colspan="2"|Apparitions
 |-
 |Campagne
