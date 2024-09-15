@@ -75,5 +75,5 @@ Lors du [[Le Signe du Ver|Signe du Ver]], le groupe rencontre Sindri Garrick à 
 Sindri lui explique qu'il s'agit de la [[Fureur Sanglante]], une moine légendaire qui apparait en vision à certains moines. Lui-même la cherche depuis longtemps, parcourant les Monastères du monde pour la rencontrer, ne s’arrêtant que pour former les jeunes gens.
 
 = Objectifs & Motivations =
-- Former une nouvelle génération de moines.
-- Retrouver la Fureur Sanglante.
+* Former une nouvelle génération de moines.
+* Retrouver la Fureur Sanglante.
