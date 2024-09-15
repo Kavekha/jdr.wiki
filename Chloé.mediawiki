@@ -55,7 +55,7 @@
 |Dernière rencontre / mention
 |[[Ou vous portera le vent]]
 |-
-|Nombre d'épisodes
+|Nombre de sessions
 |2
 |}
 
