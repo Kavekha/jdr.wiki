@@ -52,8 +52,11 @@
 |Première rencontre
 |[[Le Signe du Ver]]
 |-
-|Dernière rencontre
-|[[Le Signe du Ver]]
+|Dernière rencontre / mention
+|[[Ou vous portera le vent]]
+|-
+|Nombre d'épisodes
+|1
 |}
 
 = Apparence=
@@ -68,7 +71,7 @@ Il est revenu ensuite avec quelques gardes du palais pour faire capturer les ave
 
 = Le Siège de Pydemian=
 Pendant l'assaut du Ver contre le Palais, Morelm fait un acte de bravoure aux cotés d'[[Isolde]]. Il espère en tirer un avancement social.  
- Cela lui a permi de passer au niveau 3.
+ Cela lui a permis de passer au niveau 3.
 
 = Motivations & Objectifs=
 * <strike>Gagner en influence dans la cité de Pydemian</strike> (Succès).
