@@ -53,22 +53,30 @@
 |[[De l'Abime il vous regarde]]
 |-
 |Dernière rencontre
-|
+|[[Ou le vent vous portera]]
+|-
+|Nombre d'épisodes
+|2
 |}
 
 = Apparence =
 Richement vêtu, arrogant. Il a la trentaine. Des cheveux sombres, quelques poils au menton.  
 
-= Relations avec les aventuriers =
+= Interactions avec les aventuriers =
 == Autrefois ==
 Par le passé, Flavian s'est opposé à [[Jager]] qui soutenait contre lui une révolte paysanne. Il en tire une importante rancune à son encontre.  
 
-= Première rencontre =
+== Première rencontre ==
 Lors d'une visite de la Basse Ville pour encourager les gueux, il a été pris dans une altercation verbale avec [[Jager]].  
+
+Il a envoyé ses hommes à la recherche de [[Draky]] et d'autres Drakeides. Il s'agirait d'une monnaie d'échange pour avoir le soutien du [[Orryn Pilwiken|Roi Sorcier]]. 
 
 Les aventuriers l'ont retrouvé plus tard lors du rituel du Sacrifice de la Basse Ville à l'Oeil des abysses afin d'avoir son intervention contre les armées du [[Dévoreur]] menée par [[Vashnu]], qu'ils ont interrompu. Ils l'ont capturés et livrés à [[Oriastr]].
 
-Il a envoyé ses hommes à la recherche de [[Draky]] et d'autres Drakeides. Il s'agirait d'une monnaie d'échange pour avoir le soutien du [[Orryn Pilwiken|Roi Sorcier]].  
+== Après le Siège == 
+Au cours de l'assaut pendant [[le Signe du Ver]], des rochers jetés par l'armée du [[Dévoreur]] ont endommagés la maison qui lui servait de prison. Il a pu s'évader peu de temps avant l'arrivée d' [[Akebhé]] et [[Presage]] en [[Pydemian]].  
+
+On ne sait pas encore s'il a été récupéré par les hommes de [[Jeffrey]] ou s'il a pu rejoindre le palais.  
 
 = Influence =
 En tant que Prince Marchand, son influence était quasi totale sur la cité de Pydemian et sa région. 
@@ -78,8 +86,8 @@ Il est lié à un culte d'une entité monstrueuse, l'Oeil des Abysses. D'autres 
 Avec son enlèvement, l'aristocratie de la cité comme les autres [[Princes Marchands]] discutent déjà de son remplacement. [[Isolde]] elle-même pourrait être tentée si elle n'avait une guerre à gérer et si l'aristocratie ne faisait pas peser le soupçon à son encontre.  
 
 = Objectifs & Motivations =
-* S'évader des prisons de Oriastr.  
+* <strike>S'évader des prisons de [[Oriastr]].</strike> (Succès)
 * Retrouver sa place à la tête de Pydemian.  
-* Obtenir le pardon et le soutien de l'Oeil des Abysses.
+* Obtenir le pardon et le soutien de l' [[Oeil des Abysses]].
 * Se venger des aventuriers qu'il a identifié.  
-* Briser le siège de Vashnu contre Pydemian.
+* <strike>Briser le siège de Vashnu contre Pydemian.</strike> (Succès)
