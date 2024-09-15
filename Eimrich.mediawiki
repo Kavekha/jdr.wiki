@@ -22,7 +22,7 @@
 | La cinquantaine
 |-
 |Lieu
-| [[Region de Pydemian|Pydemian]] · [[BriseWyrm]].
+| [[Pydemian]] · [[BriseWyrm]].
 |-
 |Connexions
 |[[Oriastr]] · [[Jeffrey]] · [[Boggard]] · [[Iggriston]]
@@ -52,8 +52,11 @@
 |Première rencontre
 |[[Les Choses d'en dessous]]
 |-
-|Dernière rencontre
+|Dernière rencontre / mention
 |[[Le Signe du Ver]]
+|-
+|Nombre d'épisodes
+|2
 |}
 
 = Apparence =
