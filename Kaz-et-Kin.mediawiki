@@ -16,7 +16,7 @@
 |Chevaliers occultes
 |-
 |Niveau
-|3
+|4
 |-
 |Age
 | La vingtaine
@@ -53,7 +53,10 @@
 |[[Le Signe du Ver]]
 |-
 |Dernière rencontre
-|[[Le Signe du Ver]]
+|[[Ou vous portera le vent]]
+|-
+|Nombre d'épisodes
+|2
 |}
 
 
