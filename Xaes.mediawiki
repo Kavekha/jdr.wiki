@@ -16,13 +16,13 @@
 |Rôdeur
 |-
 |Niveau
-|4
+|3
 |-
 |Age
 | La vingtaine
 |-
 |Lieu
-| [[Region de Pydemian|Pydemian]] · [[Norbrande]].
+| [[Pydemian]] · [[Norbrande]].
 |-
 |Connexions
 |[[Kaz et Kin]] · [[Carrel Heyder]] · [[Fresrek]]
@@ -39,7 +39,7 @@
 !colspan="2"|Statut
 |-
 |statut
-|Vivant
+|Mort
 |-
 !colspan="2"|Apparitions
 |-
@@ -53,7 +53,7 @@
 |[[Le Signe du Ver]]
 |-
 |Dernière rencontre
-|[[Le Signe du Ver]]
+|[[Ou vous portera le vent]]
 |}
 
 = Apparence=
@@ -64,9 +64,15 @@ Il n'a été aperçu que brièvement: des yeux jaunes sous son capuchon.
 
 L'intervention des gars de [[Jeffrey]] puis les murs d'épines de [[Shaeleg]] les empêchent de retrouver Mitsuha ou de les capturer.  
 
-Pris au milieu de la bataille, ils sont amenés à protéger des habitants de la Basse Ville et pouvoir commencer à s’intégrer localement.   
+Pris au milieu de la bataille, ils sont amenés à protéger des habitants de la Basse Ville et pouvoir commencer à s’intégrer localement. 
+
+= Embuscade au port =  
+Avec [[Kaz et Kin|Kin]], il suit [[Medelmerik]] jusqu'au port, en supposant que [[Draky]] et [[Mitsuha]] fuiront par ce moyen. Ils décident de monter une embuscade. 
+
+Malgré une première série d'attaques efficaces manquants de mettre à terre [[Draky]] et [[Jethro]], ils se retrouvent en désavantage et tentent de fuir par l'eau. [[Namikigama]] achève [[Xaes]] d'un dard planté profondément dans son postérieur. Il disparait dans une écume d'eau et de sang.
+
 
 = Objectifs=
-* Capturer Mitsuha et le rapporter à Norbrande.  
-* Capturer Draky par la même occasion.  
-* Retourner au plus vite à Norbrande.  
+* <strike>Capturer Mitsuha et le rapporter à Norbrande. </strike>  
+* <strike>Capturer Draky par la même occasion. </strike>  
+* <strike>Retourner au plus vite à Norbrande.</strike>  
