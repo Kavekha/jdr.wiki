@@ -5,7 +5,7 @@
 | Principauté
 |-
 |Dirigeant
-|[[Flavian de Pydemian]] (Prince) · [[Cedoric Jangar]] (Régent)
+|[[Flavian de Pydemian]] (Prince) · [[Cedoric Jangar]] (Conseiller)
 |-
 |Armée
 |[[Isolde]] (Cheffe)
@@ -16,10 +16,10 @@
 !colspan="2"|Relations diplomatiques
 |-
 |Alliés
-|[[Princes Marchands]]
+|[[Aujir-Tural]]
 |-
 |Ennemis
-|[[Armée du Dévoreur]]
+|[[Dévoreur|Armée du Dévoreur]]
 |-
 |Neutres
 |[[Norbrande]] · [[BriseWyrm]] · [[Ilzagal]]
@@ -48,17 +48,16 @@
 * [[Devonroar]], représentant et héros Nain (Existence effacée de l'histoire).
 
 == Conseil  ==
-* [[Flavian de Pydemian]], Prince-Marchand de la cité. Disparu.  
-* [[Cedoric Jangar]], Régent temporaire. 
+* [[Flavian de Pydemian]], Prince-Marchand de la cité.  
+* [[Cedoric Jangar]], Conseiller. 
 * [[Isolde]], Cheffe des armées de Pydemian et Porte Parole des [[Porteurs de Civilisation]].
 
 == Notables ==
-* [[Flavian de Pydemian]]  
 * [[Morelm]]
+* [[Hessorn]]
 
 == Personnalités ==
 * [[Jager]], Héros du peuple après son soutien aux paysans opposés à [[Flavian de Pydemian]].
-* [[Oriastr]], représentante officieuse de la communauté Naine de Pydémian.  
 * [[Sindri Garrick]], moine voyageur. De passage. 
 * [[Jeffrey]]
 * [[Isolde]]
@@ -70,7 +69,9 @@
 * [[Namikigama]]
 * [[Mowan Mudbrand]]
 * [[Monique]]
-* [[Hessorn]]
+
+== Anciens habitants ==
+* [[Oriastr]]
 
 
 = Histoire =
