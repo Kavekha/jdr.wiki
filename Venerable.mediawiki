@@ -57,6 +57,9 @@
 |-
 |Dernière rencontre
 |[[Les Choses d'en dessous]]
+|-
+|Nombre de sessions
+|1
 |}
 
 = Apparence =
