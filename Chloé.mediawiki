@@ -39,7 +39,7 @@
 !colspan="2"|Statut
 |-
 |statut
-|Vivante
+|Vivante (Grièvement blessée)
 |-
 !colspan="2"|Apparitions
 |-
@@ -71,6 +71,11 @@ Lorsque les aventuriers fuient le Palais après leur expédition dans la Premiè
 = Hessorn en prison =
 Son père Hessorn est dans la Prison de la Haute Ville, comme tous les autres prisonniers politiques de la cité.  
 
+= Siège de Pydemian =
+Au cours du Siège de Pydemian, Chloé est attaquée dans la Haute Ville et grièvement blessée. [[Namikigama]] apprendra par une enquête personnelle qu'elle a été recueillie par des amis de la famille, et qu'un jeune mage du nom de [[Morelm]], un rouquin au tatouage de Kraken sur le cou, leur a rendu visite.  
+
+
 = Motivations & Objectifs =
+* Guérir.
 * Retrouver la personne à l'origine de la ruine de sa famille.  
 * Faire libérer son père Hessorn des prisons de Pydemian.  
