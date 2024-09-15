@@ -66,36 +66,40 @@ Cité État, portuaire, vivant du commerce avec les cités voisines.
 
 = Population =
 
-== Figures historiques ==
-* [[Venerable | Pyralan]], fondateur de la Première Cité.  
-* [[Devonroar]], représentant et héros Nain (Existence effacée de l'histoire).
-
-== Conseil  ==
-* [[Flavian de Pydemian]], Prince-Marchand de la cité.  
-* [[Cedoric Jangar]], Conseiller. 
-* [[Isolde]], Cheffe des armées de Pydemian et Porte Parole des [[Porteurs de Civilisation]].
-
-== Notables ==
-* [[Morelm]]
-* [[Hessorn]]
-
-== Personnalités ==
-* [[Jager]], Héros du peuple après son soutien aux paysans opposés à [[Flavian de Pydemian]].
-* [[Sindri Garrick]], moine voyageur. De passage. 
-* [[Jeffrey]]
-* [[Isolde]]
-
-== Habitants ==
-* [[Chloé]] 
-* [[Draky]]
-* [[Jethro]]
-* [[Namikigama]]
-* [[Mowan Mudbrand]]
-* [[Monique]]
-* [[Medelmerick]]
-
-== Anciens habitants ==
-* [[Oriastr]]
-
-== Criminels recherchés ==
-* [[Jager]], pour l'enlèvement du Prince Marchand [[Flavian de Pydemian]].
+{| class="wikitable"
+!colspan="2"|Population
+|-
+| Figures historiques
+| [[Venerable | Pyralan]], fondateur de la Première Cité. <br/>
+[[Devonroar]], représentant et héros Nain (Existence effacée de l'histoire).
+|-
+| Conseil
+| [[Flavian de Pydemian]], Prince-Marchand de la cité.  <br/>
+[[Cedoric Jangar]], Conseiller. <br/>
+[[Isolde]], Cheffe des armées de Pydemian et Porte Parole des [[Porteurs de Civilisation]].
+|-
+| Notables
+| [[Morelm]] <br/>
+[[Hessorn]] <br/>
+|-
+| Personnalités
+| [[Jager]], Héros du peuple après son soutien aux paysans opposés à [[Flavian de Pydemian]]. <br/>
+[[Sindri Garrick]], moine voyageur. De passage. <br/>
+[[Jeffrey]] <br/>
+[[Isolde]] <br/>
+|-
+| Habitants
+| [[Chloé]] <br/>
+[[Draky]] <br/>
+[[Jethro]] <br/>
+[[Namikigama]] <br/>
+[[Mowan Mudbrand]] <br/>
+[[Monique]] <br/>
+[[Medelmerick]] <br/>
+|-
+| Anciens habitants
+| [[Oriastr]]
+|-
+| Criminels recherchés
+| [[Jager]], pour l'enlèvement du Prince Marchand [[Flavian de Pydemian]].
+|}
