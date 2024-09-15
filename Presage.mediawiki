@@ -50,11 +50,11 @@
 |[[Ou vous portera le vent]]
 |-
 |Première rencontre
-|[[Ou vous portera le vent]]
+|
 |-
 |Dernière rencontre
-|[[Ou vous portera le vent]]
+|
 |-
-|Nombre d'épisodes
+|Nombre de sessions
 |1
 |}
