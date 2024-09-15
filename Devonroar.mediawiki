@@ -52,8 +52,11 @@
 |Première rencontre
 |[[Les Choses d'en dessous]]
 |-
-|Dernière rencontre
+|Dernière rencontre / mention
 |[[Les Choses d'en dessous]]
+|-
+|Nombre d'épisodes
+|1
 |}
 
 = Apparence=
