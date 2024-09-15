@@ -22,7 +22,7 @@
 | La vingtaine
 |-
 |Lieu
-| [[Region de Pydemian|Pydemian]].
+| [[Pydemian]].
 |-
 |Connexions
 |[[Oriastr]] · [[Jeffrey]] · [[Iggriston]]
@@ -54,6 +54,9 @@
 |-
 |Dernière rencontre
 |[[Le Signe du Ver]]
+|-
+|Nombre de sessions
+|2
 |}
 
 = Apparence=
