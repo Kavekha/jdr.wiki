@@ -55,8 +55,8 @@
 |Dernière rencontre / mention
 |[[Le Signe du Ver]]
 |-
-|Nombre d'épisodes
-|2
+|Nombre de sessions
+|5
 |}
 
 = Apparence =
