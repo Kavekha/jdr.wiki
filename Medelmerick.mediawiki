@@ -1,0 +1,60 @@
+{| class="wikitable"
+!colspan="2"|Medelmerick
+|-
+|Type
+|NPC
+|-
+!colspan="2"|Informations
+|-
+| Autres noms 
+| 
+|-
+|Ascendance
+| Humain
+|-
+|Classe
+| Aucune
+|-
+|Niveau
+| 0
+|-
+|Age
+| La quarantaine
+|-
+|Lieu
+| [[Pydemian]]
+|-
+|Connexions
+|[[Jethro]] · [[Jeffrey]]
+|-
+|Affiliations connues
+| [Guilde des Voleurs]]
+|-
+|Position
+| Contrebandier
+|-
+|Religion
+|Non mentionnée
+|-
+!colspan="2"|Statut
+|-
+|statut
+|Vivant
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+|[[Sous le regard des Abysses]]
+|-
+|Mentionné dans
+|[[Ou vous portera le vent]]
+|-
+|Première rencontre
+|[[Ou vous portera le vent]]
+|-
+|Dernière rencontre
+|[[Ou vous portera le vent]]
+|-
+|Nombre d'épisodes
+|1
+|}
