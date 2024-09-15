@@ -22,16 +22,16 @@
 | La vingtaine
 |-
 |Lieu
-| [[Region de Pydemian|Pydemian]].
+| [[Pydemian]].
 |-
 |Connexions
 |[[Hagren]] · [[Vaarl]] · [[Vashnu]]
 |-
 |Affiliations connues
-|[[Armée du Dévoreur]] · [[Élus du Dévoreur]]
+|[[Dévoreur|Armée du Dévoreur]] · [[Élus du Dévoreur]]
 |-
 |Position
-| Shaman de l' [[Armée du Dévoreur]]
+| Shaman du [[Dévoreur]]
 |-
 |Religion
 |[[Dévoreur]]
