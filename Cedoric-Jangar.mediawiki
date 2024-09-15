@@ -22,7 +22,7 @@
 | La quarantaine
 |-
 |Lieu
-| [[Region de Pydemian|Pydemian]].
+| [[Pydemian]].
 |-
 |Connexions
 |[[Venerable|Pyralan le Venerable]] · [[Flavian de Pydemian]]
@@ -54,6 +54,9 @@
 |-
 |Dernière rencontre
 |[[Le Signe du Ver]]
+|-
+|Nombre de sessions
+|2
 |}
 
 = Apparence =
