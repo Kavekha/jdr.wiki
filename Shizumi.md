@@ -1,17 +1,63 @@
-# Shizumi
-
-|||
-|---|---|
-| Joueuse | B. |
-| Race | Haute-Elfe |
-| Historique | Artiste |
-| Origine | Domaine de la Grande Forêt du Corbeau |
-| Classe | Clerc de [Hansë](https://github.com/Kavekha/jdr/wiki/Hanse) |
-| Niveau | 3 |
-| Campagne | Sous le regard des Abysses |
-| Apparition | [De l'Abime il vous regarde](https://github.com/Kavekha/jdr/wiki/De-l'Abime-il-vous-regarde) |
-| Dernière apparition | [Les Choses d'En dessous](https://github.com/Kavekha/jdr/wiki/Les-Choses-d'en-dessous) |
-| Statut | Vivante |
+{| class="wikitable"
+!colspan="2"|Shizumi
+|-
+|Joueur
+|Bl.
+|-
+!colspan="2"|Informations
+|-
+| Autres noms 
+| 
+|-
+|Ascendance
+|Haut-Elfe
+|-
+|Age
+|Inconnu
+|-
+| Historique
+| Artiste
+|-
+| Classe
+| Prêtresse (Vie)
+|-
+| Niveau
+| 3
+|-
+|Lieu
+| [[Pydemian]] · [[Domaine du Corbeau]]
+|-
+| Famille
+| 
+|-
+|Connexions
+|[[Jager]] · [[Flavian de Pydemian]] (Ennemi)
+|-
+|Affiliations connues
+| Aucune
+|-
+|Religion
+|[[Hanse|Hansë]
+|-
+!colspan="2"|Statut
+|-
+|statut
+|Vivante
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+|[[Sous le regard des Abysses]]
+|-
+|Mentionné dans
+|[[De l'Abime il vous regarde]]
+|-
+|Première rencontre
+|[[De l'Abime il vous regarde]]
+|-
+|Dernière rencontre / mention
+||[[Ou vous portera le vent]]
+|}
 
 Une artiste haute elfe du domaine de la Grande Foret du Corbeau,au service de la déesse [Hansë](https://github.com/Kavekha/jdr/wiki/Hanse), elle se retrouve pris dans une série d'évènements impliquant scandale et vol de son instrument fétiche. L'aventure la conduit dans les mains d'un culte monstrueux dans la cité de Pydemian, où elle est sauvée par les aventuriers.
 
