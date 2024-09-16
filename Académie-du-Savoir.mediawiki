@@ -40,25 +40,31 @@
 
 
 = Membres =
-== Conseil  ==
-* Inconnus
 
-== Grands Maitres ==
-*
+{| class="wikitable"
+!colspan="2"|Académie du Savoir
+|-
+| Haut Conseil
+|
+|-
+| Grands Maitres
+|
+|-
+| Maitres
+|
+|-
+| Professeurs
+| [[Eimrich]]
+|-
+| Hauts membres
+| [[Kalepo]] · [[Pavi]] · [[Acabadabra]]
+|-
+| Membres
+| [[Celestio]] · [[Barbara]] · [[Lenain]]
+|-
+| Anciens membres
+|
+|}
 
-== Maitres ==
-
-== Professeurs ==
-* [[Eimrich]]
-
-== Haut Membres ==
-* [[Kalepo]]
-* [[Pavi]]
-* [[Acabadabra]]
-
-== Membres ==
-* [[Celestio]]
-* [[Barbara]]
-* [[Lenain]]
 
 = Histoire =
