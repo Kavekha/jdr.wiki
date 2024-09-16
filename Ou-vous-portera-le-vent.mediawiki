@@ -149,6 +149,8 @@ Les deux ennemis semblent changer soudainement de stratégie, et [[Kaz et Kin|Ki
 == Au revoir Pydemian! ==
 Alors que le combat vient de s'achever, [[Namikigama]] aperçoit les planches du pont se transformer en une multitude d'yeux qui se ferment et disparaissent quand elle croise leur regard. Les cris et bruits d'affrontement semblent se rapprocher à grande vitesse du port, les décidant à sauter dans la barque de [[Medelmerick]] en direction du bateau.
 
+Ils voient des gardes au couleur du bleu et blanc s'approcher d'eux en courant. Des gardes de [[Akebhé]] certainement, mais il est trop tard pour eux pour arrêter le groupe s'ils venaient pour eux.
+
 = Les navires quittent Pydemian =
 Le bateau de [[Medelmerick]] s'éloigne avec nos héros à son bord. [[Pydemian]] se rétrécie peu à peu, alors qu'un air marin leur emplit les poumons. [[Namikigama]] sent comme un petit coup de vent. Ca y est, [[Pydemian]] n'est plus en visu.
 
@@ -162,7 +164,13 @@ Ce que ne savent pas nos héros, c'est que d'autres bateaux quitteront ce jour-l
 = Récompenses =
 * 580 xp
 * Un bracelet transformant l'arme qu'il tient en canne magique et peut revenir à la normale, offert par [[Oriastr]] à [[Jethro]].
-* Un dé de charlatan, obtenu par [[Namikigama]] via l'intermediaire de [[Oriastr]] à la demande d'un certain [[Vision]].
+* Un dé de charlatan, obtenu par [[Namikigama]] via l’intermédiaire de [[Oriastr]] à la demande d'un certain [[Vision]].
 * Un bâton-Serpent transmis à [[Draky]] de la part de [[Monique]] par [[Saark]].
 
 = Conséquences =
+* Le [[Flavian de Pydemian|Prince Marchand Flavian de Pydemian]], évadé de sa prison, a certainement fini par rejoindre le Palais. Ici, il a probablement dénoncer [[Jager]] et possiblement décrit ses autres assaillants à [[Presage]]. 
+* [[Kaz et Kin|Kin]] est désormais seul après la mort de [[Xaes]] et sait que ses proies ont fuient. Il va prévenir quelques espions de [[Carrel Heyder]] pour l'avertir de la situation et commencer à chercher où elles auraient pu se rendre.
+* Des affrontements ont eu lieu dans la Basse Ville avec les gardes d' [[Akebhé]] et les gens de [[Jeffrey]].  
+* Ces yeux magiques apparaissant de nul part, venaient-ils de [[Presage]]? Jusqu'où va son pouvoir?
+* Les doublures engagés par [[Jethro]] circulent dans la Basse-Ville, et attirent sur eux l'attention de ceux qui cherchent le groupe. Cela ralentira certainement quelques espions de [[Flavian de pydemian]] ou d'autres.
+* On ne sait pas encore ce que donnera la rencontre entre [[Flavian de Pydemian]] et [[Akebhé]]. Il faudra attendre les prochaines rumeurs.  
