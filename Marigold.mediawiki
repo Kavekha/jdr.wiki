@@ -22,10 +22,10 @@
 | La petite trentaine
 |-
 |Lieu
-| [[Region de Pydemian|Pydemian]].
+| [[Pydemian]].
 |-
 |Connexions
-|
+|[[Akebhé]] (ennemi?)
 |-
 |Affiliations connues
 |[[Chasseurs d'Ecumes]] · [[Pallagorn]]
@@ -56,16 +56,19 @@
 |
 |}
 
-
-= Première mention =
+= Aventures en Pydemian =
+== Première mention ==
 [[Oriastr]] informe les aventuriers de son arrivée dans Pydemian, et souhaite des renseignements à son sujet.  
 
 Les maigres informations remontées sont celles d'un paiement par le Prince Marchand [[Flavian de Pydemian]] pour protéger la ville et la venue de commerce pour soutenir le siège infligé par le Seigneur Troll [[Vashnu]].  
 
-= Influence =
+== Le Siège de Pydemian ==
 Elle est à la tête de la compagnie pirate des [[Chasseurs d'Ecumes]], une flotte suffisamment importante pour décider de quels navires peuvent entrer et sortir de Pydemian. 
 
-Après la disparition de Flavian de Pydemian, l'accord semble malgré tout maintenu.  
+Après la disparition de [[Flavian de Pydemian]], l'accord semble malgré tout maintenu et ses pirates quittent rapidement les lieux une fois le siège levé.
+
+== Arrivée d'Akebhé ==
+Une rumeur accompagne la venue de [[Presage]] et [[Akebhé]] : ils seraient là pour capturer Marigold, avec qui le Prince Marchand serait en conflit.
 
 = Objectifs & motivations =
 * <strike>Protéger Pydemian le temps du siège et être payée pour cela.</strike> (Succès)
