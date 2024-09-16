@@ -8,10 +8,10 @@
 | Espionnage · Activités criminelles · Influence
 |-
 |Base
-|[[Pydemian| Pydemian (Basse Ville)]]
+|[[Pydemian| Pydemian (Basse Ville)]] · [[BriseWyrm]]
 |-
 |Objectifs
-|Faire tomber les [[Princes Marchands]] · Controler les flux · Protéger les proletaires
+|Faire tomber les [[Princes Marchands]] · Controler les flux · Protéger les prolétaires
 |-
 !colspan="2"|Membres
 |-
@@ -49,40 +49,41 @@
 !colspan="4"|Organisation
 |-
 ! Têtes-Hautes
-|colspan="2" |[[Oriastr]] · [[Jeffrey]] · Autres
+|colspan="2" |[[Oriastr]] · [[Jeffrey]] · [[Jethro]]
 |-
 |rowspan="4"| Pydemian
 | Tête
-| [[Oriastr]]
-|-
-| Bras droit
 | [[Jeffrey]]
 |-
-| Membres
-| [[Jethro]] · [[Mowan Mudbrand]] · [[Medelmerick]]
+| Bras droit
+| Inconnu
 |-
-| Alliés
-| [[Draky]] · [[Namikigama]] · [[Jager]] · [[Shizumi]]
+| Membres
+| [[Mowan Mudbrand]] · [[Medelmerick]]
 |-
 |rowspan="3"| BriseWyrm
 | Tête
-| Inconnu
+| [[Oriastr]]?
 |-
 | Bras droit
 | Inconnu
 |-
 | Membres
-| 
+| Inconnus.
 |-
 |rowspan="3"| Norbrande
 | Tête
-| Inconnu
+| [[Jethro]]
 |-
 | Bras droit
-| Inconnu
+| Aucun
 |-
 | Membres
-| 
+| Aucun
 |}
 
 = Histoire =
+== L'origine de la guilde ==
+== Developpement à Pydemian ==
+=== L'ère Oriastr ===
+=== L'ère Jeffrey ===
