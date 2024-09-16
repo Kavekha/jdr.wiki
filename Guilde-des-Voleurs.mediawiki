@@ -51,7 +51,7 @@
 ! Têtes-Hautes
 |colspan="2" |[[Oriastr]] · [[Jeffrey]] · [[Jethro]]
 |-
-|rowspan="4"| Pydemian
+|rowspan="3"| Pydemian
 | Tête
 | [[Jeffrey]]
 |-
