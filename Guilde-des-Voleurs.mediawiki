@@ -11,7 +11,7 @@
 |[[Pydemian| Pydemian (Basse Ville)]] · [[BriseWyrm]]
 |-
 |Objectifs
-|Faire tomber les [[Princes Marchands]] · Controler les flux · Protéger les prolétaires
+|Faire tomber les [[Princes Marchands]] · Contrôler les flux · Protéger les prolétaires
 |-
 !colspan="2"|Membres
 |-
@@ -84,6 +84,11 @@
 
 = Histoire =
 == L'origine de la guilde ==
-== Developpement à Pydemian ==
+== Développement à Pydemian ==
 === L'ère Oriastr ===
 === L'ère Jeffrey ===
+
+= Objectifs & Motivations =
+* Faire tomber les [[Princes Marchands]]
+* Faire tomber les hiérarchies établies.
+* Développer de nouvelles branches.
