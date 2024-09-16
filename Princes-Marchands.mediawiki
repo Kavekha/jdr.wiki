@@ -5,7 +5,7 @@
 | Organisation marchande
 |-
 |Base
-|Inconnue
+|
 |-
 |Objectifs
 |Contrôle total des commerces du Bassin.
@@ -40,18 +40,37 @@
 
 
 = Membres =
-== Princes  ==
-* [[Flavian de Pydemian]]
 
-== Conseillers ==
-*
+{| class="wikitable"
+!colspan="3"|Princes Marchands
+|-
+!rowspan="4"|[[Akebhé]]
+| Base 
+| [[Aujir-Tural]]
+|-
+| Conseillers
+| [[Presage]]
+|-
+| Membres connus
+|
+|-
+| Anciens membres
+| [[Medelmerick]]
+|-
+!rowspan="4"|[[Flavian de Pydemian]]
+| Base 
+| [[Pydemian]]
+|-
+| Conseillers
+| [[Cedoric Jangar]]
+|-
+| Membres connus
+| [[Morelm]]
+|-
+| Anciens membres
+| [[Hessorn]]
+|}
 
-== Délégués / Représentants ==
-* [[Cedoric Jangar]]
 
-== Membres ==
-
-== Anciens membres ==
-* [[Hessorn]]
 
 = Histoire =
