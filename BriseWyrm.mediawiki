@@ -50,23 +50,26 @@
 
 = Population =
 
-== Figures historiques ==
-* [[Devonroar]]
-
-== Dirigeants de Clan ==
-* Inconnus
-
-== Ambassadeurs ==
-* [[Iggriston]]
-
-== Habitants ==
-* [[Eimrich]]
-
-== Expatriés ==
-* [[Jeffrey]]
-* [[Oriastr]]
-
-== Visiteurs ==
+{| class="wikitable"
+!colspan="2"|BriseWyrm
+|-
+| Figures historiques
+| [[Devonroar]]
+|-
+| Dirigeants
+| Inconnus
+|-
+| Nobles
+| [[Iggriston]]
+|-
+| Habitants
+| [[Eimrich]]
+|-
+| Expatriés
+| [[Jeffrey]] · [[Oriastr]]
+|-
+| Visiteurs 
+|}
 
 
 
