@@ -49,23 +49,24 @@
 
 = Population =
 
-== Figures historiques ==
-
-== Dirigeant ==
-* [[Onegia]]
-
-== Conseil des Sages ==
-* [[Kalepo]]
-* [[Pavi]]
-* Autres membres.
-
-== Habitants ==
-* [[Augal]]
-* [[Zakin]]
-
-== Anciens habitants ==
-* [[Kaz et Kin]]
-* [[Orryn Pilwiken]]
+{| class="wikitable"
+!colspan="2"|Population
+|-
+| Figures historiques
+|
+|-
+| Dirigeante
+| [[Onegia]]
+|-
+| Conseil des sages
+| [[Kalepo]] · [[Pavi]] · Autres fantomes & mages.
+|-
+| Habitants
+| [[Augal]] · [[Zakin]]
+|-
+| Anciens habitants
+| [[Kaz et Kin]] · [[Orryn Pilwiken]]
+|}
 
 = Histoire =
 
