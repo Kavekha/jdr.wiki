@@ -62,10 +62,11 @@
 = Apparence =
 Il porte une barbe pleine de perles qui tintent à chaque mouvement. De petites lunettes au bout du nez, un chapeau rond sur la tête.  
 
-= Première rencontre =
+= Aventures en Pydemian =
+== Première rencontre ==
 Les aventuriers sont mis en contact avec Eimrich pour explorer les grottes sous la ville à la demande de [[Jeffrey]].  
 
-= L’Expédition de la Première Cité de Pydemian.=
+== L’Expédition de la Première Cité de Pydemian.==
 Avec le soutien de [[Iggriston]] et [[BriseWyrm]], Eimrich s'est lancé dans une expédition pour découvrir l'histoire du héros [[Devonroar]] et son combat contre le [[Dévoreur]] à Pydemian.  
 
 Cette expédition, soutenue par [[Oriastr]] et menée par les aventuriers, a conduit à la découverte de la soumission de [[Venerable|Pyralan]] et la future aristocratie de Pydemian à l' [[Oeil des Abysses]] en échange de son soutien contre le Dévoreur et le châtiment de Devonroar qui s'est opposé à ce pacte.  
@@ -74,12 +75,14 @@ Elle s'est surtout conclu par un affrontement avec un Pyralan mort-vivant mainte
 
  Suite à cette aventure, Eimrich est devenu guerrier niveau 3 Champion 
 
+== L'assaut du Devoreur ==
+[[Eimrich]] guide les héros jusqu'à l'ambassadeur [[Iggriston]]. C'est là que [[Mesveri Marlow]] doit le conduire hors de [[Pydemian]] en direction de [[BriseWyrm]] avant que l'assaut n'ait lieu. Il invite chacun à prendre contact avec lui s'ils se rendent à l' [[académie du Savoir]] ou à [[BriseWyrm]]. 
+
 = Influence =
-* Respecté de la communauté Naine de Pydémian.  
-* Savant aventurier du clan Flekraken, d'où provient le héros Devonroar.
-* Membre de l'Académie du Savoir.
+* Savant aventurier du clan Flekraken, d'où provient le héros [[Devonroar]].
+* Membre de l' [[Académie du Savoir]].
 
 = Objectifs & Motivations =
-* Se faire reconnaitre de l'Académie du Savoir.
+* Se faire reconnaitre de l' [[Académie du Savoir]].
 * <strike>Quitter Pydemian avant l'assaut final pour rester en vie.</strike> (Succès)
-* <strike>Rapporter ses découvertes sur le héros Devonroar et la première cité de Pydemian à son Clan.</strike> (Succès)
+* <strike>Rapporter ses découvertes sur le héros [[Devonroar]] et la première cité de Pydemian à son Clan.</strike> (Succès)
