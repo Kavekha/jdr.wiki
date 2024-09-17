@@ -1,5 +1,5 @@
 {| class="wikitable"
-!colspan="2"|Fureur Sanglante
+!colspan="2"|Furie Sanglante
 |-
 |Type
 |NPC
