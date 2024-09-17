@@ -7,7 +7,7 @@
 !colspan="2"|Informations
 |-
 | Autres noms 
-| Le Régent
+| L'ancien régent
 |-
 |Ascendance
 |Humain
@@ -31,7 +31,7 @@
 | [[Oeil des Abysses | Culte de l'Oeil de Pydemian]] · [[Princes Marchands]]
 |-
 |Position
-| Régent de Pydemian en l'absence de Flavian de Pydemian.
+| Conseiller de [[Flavian de Pydemian]].
 |-
 |Religion
 |[[Oeil des Abysses]] (officieuse) · Non mentionnée (officielle)
