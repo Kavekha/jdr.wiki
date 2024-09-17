@@ -22,7 +22,7 @@
 | La trentaine
 |-
 |Lieu
-| [[Region de Pydemian|Pydemian]].
+| [[Pydemian]].
 |-
 |Connexions
 |
@@ -39,7 +39,7 @@
 !colspan="2"|Statut
 |-
 |statut
-|Vivant (Captif par [[Oriastr]])
+|Vivant
 |-
 !colspan="2"|Apparitions
 |-
@@ -69,25 +69,29 @@ Par le passé, Flavian s'est opposé à [[Jager]] qui soutenait contre lui une r
 == Première rencontre ==
 Lors d'une visite de la Basse Ville pour encourager les gueux, il a été pris dans une altercation verbale avec [[Jager]].  
 
-Il a envoyé ses hommes à la recherche de [[Draky]] et d'autres Drakeides. Il s'agirait d'une monnaie d'échange pour avoir le soutien du [[Orryn Pilwiken|Roi Sorcier]]. 
+Il a envoyé ses hommes à la recherche de [[Draky]] et d'autres Drakeides. Il s'agirait d'une monnaie d'échange pour avoir le soutien du [[Roi Sorcier]]. 
 
 Les aventuriers l'ont retrouvé plus tard lors du rituel du Sacrifice de la Basse Ville à l'Oeil des abysses afin d'avoir son intervention contre les armées du [[Dévoreur]] menée par [[Vashnu]], qu'ils ont interrompu. Ils l'ont capturés et livrés à [[Oriastr]].
+
+== Captivité ==
+Le Prince Marchand aurait été tenu enfermé dans une petite maison abandonnée du quartier de la Carrière de la Basse-Ville, où il a été régulièrement interrogé par [[Oriastr]] pour obtenir de quoi faire chanter les différents membres du culte de l' [[Oeil des Abysses]] et en particulier ceux de l'aristocratie. Cela a permis à la [[guilde des voleurs]] de prendre beaucoup d'influence rapidement.
 
 == Après le Siège == 
 Au cours de l'assaut pendant [[le Signe du Ver]], des rochers jetés par l'armée du [[Dévoreur]] ont endommagés la maison qui lui servait de prison. Il a pu s'évader peu de temps avant l'arrivée d' [[Akebhé]] et [[Presage]] en [[Pydemian]].  
 
-On ne sait pas encore s'il a été récupéré par les hommes de [[Jeffrey]] ou s'il a pu rejoindre le palais.  
+On ne sait pas encore s'il a été récupéré par les hommes de [[Jeffrey]] ou s'il a pu rejoindre le palais, mais [[Oriastr]] n'a pas beaucoup de doutes et prépare son départ pour [[BriseWyrm]].  
 
 = Influence =
-En tant que Prince Marchand, son influence était quasi totale sur la cité de Pydemian et sa région. 
+En tant que Prince Marchand, son influence était quasi totale sur la cité de Pydemian et sa région jusqu'à sa capture. 
 
-Il est lié à un culte d'une entité monstrueuse, l'Oeil des Abysses. D'autres membres de la Haute Ville y semble rattachés.
+Avec son enlèvement, l'aristocratie de la cité discutait son remplacement jusqu'à ce qu'il soit assuré par [[Cedoric Jangar]] qui le disputa à [[Isolde]]. Le même [[Cedoric Jangar]] l'a aussi remplacé à la tête du culte de l' [[Oeil des Abysses]].  
 
-Avec son enlèvement, l'aristocratie de la cité comme les autres [[Princes Marchands]] discutent déjà de son remplacement. [[Isolde]] elle-même pourrait être tentée si elle n'avait une guerre à gérer et si l'aristocratie ne faisait pas peser le soupçon à son encontre.  
+La venue de [[Akebhé]] a certainement conduit à une rencontre avec un [[Flavian de Pydemian]] sur le retour, mais ce qui en a résulté n'est pas connu de nos héros à ce stade.
 
 = Objectifs & Motivations =
 * <strike>S'évader des prisons de [[Oriastr]].</strike> (Succès)
-* Retrouver sa place à la tête de Pydemian.  
+* <strike>Briser le siège de Vashnu contre Pydemian.</strike> (Succès)
+* <strike>Retrouver sa place à la tête de Pydemian.</strike> (Succès)
 * Obtenir le pardon et le soutien de l' [[Oeil des Abysses]].
 * Se venger des aventuriers qu'il a identifié.  
-* <strike>Briser le siège de Vashnu contre Pydemian.</strike> (Succès)
+
