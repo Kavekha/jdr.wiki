@@ -25,7 +25,7 @@
 | [[Region de Pydemian|Pydemian]].
 |-
 |Connexions
-|[[Draky]] (élève)
+|[[Draky]] (élève) · [[Saark]]
 |-
 |Affiliations connues
 |
@@ -56,13 +56,14 @@
 |
 |}
 
-
-
 = Apparence=
 
-= Histoire=
-Monique est celle qui a fait découvrir à un Draky abandonné de Mitsuha le druidisme.  
-Elle finit par quitter la cité pour vivre dans la foret comme glouton sanguinaire.  
+= Histoire avec Draky =
+Monique est celle qui a fait découvrir à un [[Draky]] abandonné de [[Mitsuha]] le druidisme. Elle finit par quitter la cité pour vivre dans la foret comme glouton sanguinaire.  
+
+= Travail avec Saark =
+De ce que [[Saark]] a expliqué à [[Draky]], [[Monique]] va se rendre à [[Norbrande]] pour enquêter sur le liquide vert des expériences subits par les Drakeides.
 
 = Objectifs=
-* Vivre en glouton sanguinaire.   
+* Vivre en glouton sanguinaire.
+* Se renseigner à [[Norbrande]] au sujet du liquide vert.
