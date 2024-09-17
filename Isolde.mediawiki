@@ -62,21 +62,22 @@
 = Apparence =
 Une humaine de grande taille aux cheveux blancs coupés courts. Elle porte le bouclier au symbole de sa déesse [[Alidane]].
 
-= Première rencontre =
-Elle était aux cotés de [[Flavian de Pydemian]] lors de son altercation avec [[Jager]] et [[Draky]].
-
-= Siège de Pydemian =
-Elle affronte le Grand Ver de Pydemian au Palais lors de [[Le Signe du Ver| L'assaut de l'Armée du Dévoreur]], et en sort triomphante. Elle perds une partie de ses troupes dans la bataille.  
-  Elle passe niveau 7 suite à cette bataille.
-
-= Influence =
+= Aventures en Pydemian = 
+== Première rencontre ==
 Connue de Pydemian comme le bras armé et protecteur de la ville, chacun sait qu'elle est celle qui fait échec aux armées du Seigneur de [[Vashnu]].
 
-Avec la disparition du Prince Marchand Flavian de Pydemian, sa réputation s'est effondrée au sein de la Haute Ville. Les aristocrates la tiennent pour responsable de cet échec de la sécurité.  
+Elle était aux cotés de [[Flavian de Pydemian]] lors de son altercation avec [[Jager]] et [[Draky]].
+
+== Dans la politique ==
+Avec la disparition du Prince Marchand [[Flavian de Pydemian]], sa réputation s'est effondrée au sein de la Haute Ville. Les aristocrates la tiennent pour responsable de cet échec de la sécurité.  
 
 Elle se préoccupe peu de la basse ville.  
 
 Avec le nouveau Régent [[Cedoric Jangar]], elle tente d'obtenir une cérémonie en l'honneur de sa déesse [[Alidane]] avant l'assaut du [[Dévoreur]] mais essuie un refus.  
+
+== Siège de Pydemian ==
+Elle affronte le Grand Ver de Pydemian au Palais lors de [[Le Signe du Ver| L'assaut de l'Armée du Dévoreur]], et en sort triomphante. Elle perds une partie de ses troupes dans la bataille.  
+  Elle passe niveau 7 suite à cette bataille.
 
 = Motivations & objectifs =
 * <strike>Briser le siège de Pydemian.</Strike>(Succès)
