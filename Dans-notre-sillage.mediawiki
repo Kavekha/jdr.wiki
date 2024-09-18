@@ -1,0 +1,38 @@
+{| class="wikitable"
+!colspan="2"|Dans notre sillage
+|-
+|Campagne
+|[[Sous le regard des Abysses]]
+|-
+|Arc
+|?
+|-
+|Episode
+|1x7
+|-
+|Date
+|?
+|-
+| Avec
+| [[Draky]] · [[Namikigama]] · [[Jethro]]
+|-
+| Lieu
+| Mer de Pydemian.
+|-
+| Antagoniste(s)
+| 
+|-
+| Allié(es)
+|[[Mitsuha]] · [[Medelmerick]]
+|-
+| Autre(s)
+| 
+|-
+!colspan="2"| Ordre
+|-
+|Précédent
+|Suivant
+|-
+|[[Le Signe du Ver]]
+|
+|}
