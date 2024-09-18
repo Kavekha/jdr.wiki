@@ -30,7 +30,8 @@
 |-
 | +1j
 |
-| Avec [[Jethro]], [[Namikigama]] et [[Draky]] empêchent l'assaut surprise des forces du [[Dévoreur]] en interceptant le convoi du [[Docteur Boum-Boum]]. Le Siège de Pydemian commence.
+| * Avec [[Jethro]], [[Namikigama]] et [[Draky]] empêchent l'assaut surprise des forces du [[Dévoreur]] en interceptant le convoi du [[Docteur Boum-Boum]]. 
+* Le Siège de Pydemian commence.
 | [[La Traversée du retour|1x2]]
 |-
 | +8j
@@ -50,7 +51,8 @@
 |-
 | +21j
 |
-| * Arrivée de [[Akebhé]] et [[Presage]] à [[Pydemian]]. <br/> * Réapparition de [[Flavian de Pydemian]] au Palais. <br/> [[Jethro]], [[Namikigama]] et [[Draky]] quittent la cité.
+| * Arrivée de [[Akebhé]] et [[Presage]] à [[Pydemian]].
+* Réapparition de [[Flavian de Pydemian]] au Palais. <br/> [[Jethro]], [[Namikigama]] et [[Draky]] quittent la cité.
 | [[Ou vous portera le vent|1x6]]
 |-
 |}
