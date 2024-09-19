@@ -46,11 +46,46 @@
 = Histoire =
 
 == Fondation ==
+=== Officiellement ==
+Une expédition humaine venue du sud mené par [[Venerable|Pyralan]] a posé les bases de la cité. Sa présence a rapidement attirés des bandes de gnolls, gobelins, orcs fidèles du [[Dévoreur]] qu'ils ont du affronter.
+
+Ces groupes ont finis par être repoussés et Pydemian a pu prospérer et grandir. La lignée de [[Venerable|Pyralan]] s'est poursuivit sous forme de principauté jusqu'à [[Flavian de Pydemian]].
+
+=== Le secret de la première cité ===
+Comme découvert lors de l’ [[Les Choses d'en dessous | expédition]] organisée par [[Eimrich]] en compagnie des Héros, les humains n’étaient pas seuls à fonder la cité: des nains menés par [[Devonroar]] les accompagnaient. 
+
+Le conflit avec le [[Dévoreur]] fut bien plus brutal et l’expédition hésita presque à faire demi-tour. C'est là que l' [[Oeil des Abysses]] a pris contact, possiblement via ses Sahuagins, avec [[Venerable|Pyralan]] pour lui offrir son aide en échange de son adoration.
+
+On ne sait combien de temps [[Venerable|Pyralan]] résista, mais il finit par se lier à la [[Créature-Dieu]] ainsi que ses lieutenants. Les Nains s'y opposèrent et un conflit interne mena à un rituel de malédiction contre eux les transformant en zombis. Il semblerait que des rebelles Nains aient eu malgré tout le temps de faire s'effondrer une partie de la montagne sur la première cité, écrasant un kraken et possiblement le grand ver. 
+
+La nouvelle Pydemian se serait ensuite construite sur les débris, avec le culte de l'Oeil construisant des tunnels et galléries pour s'y rendre et voir l'immensité du Kraken. 
 
 == Siège de Pydemian ==
-La région est dirigée depuis la cité de Pydemian, par [[Flavian de Pydemian]], membre des Princes Marchands.  
+=== L'attaque du Dévoreur ===
+Les Armées du [[Dévoreur]] sont reconstruites par le Seigneur Troll [[Vashnu]] depuis [[Shurborog]]. La conquête de Pydemian reste une volonté forte de leur divinité, aussi tentent-elles une nouvelle prise de contrôle.
+
+Après un premier assaut direct interrompu par l' [[la traversée du retour|intervention des héros]], les armées du [[Dévoreur]] décident d’assiéger la cité. Un plan est mis en place par [[Shaeleg]] pour réveiller le Grand Ver sous Pydemian et pénétrer dans la ville par la création de tunnels grâce à des vers de roche.
+
+=== Négociations pour briser le siège ===
+La région est dirigée depuis la cité de Pydemian, par [[Flavian de Pydemian]], membre des [[Princes Marchands]]. Pour briser le siège, toutes les options sont sur la table, ou presque. 
+
+Des négociations ont lieu avec les [[Chasseurs d'Ecume]] de [[Marigold]] et leurs demandes sont acceptées bien qu'inconnues du public. 
+
+Avec le [[Roi Sorcier]], il est prêt à capturer et livrer les Drakeides noirs présents sur ses terres: c'est ainsi que [[Mitsuha]] et [[Skaltus]] finissent dans ses geoles.
+
+Les négociations avec l'ambassadeur [[Iggriston]] de [[BriseWyrm]] ne se concluent pas. Les Nains veulent monter une expédition dans la Première cité, et le [[Oeil des Abysses| culte de l'Oeil]] ne veut pas prendre le risque de voir les secrets ressurgir. Les Nains passeront finalement par [[Oriastr]] pour l' [[les choses d'en dessous|organiser secrètement]]. 
+
+=== La disparition du Prince Marchand ===
+Mais ces efforts ne suffisent pas et [[Flavian de Pydemian]] décide alors de demander l'aide de l' [[Oeil des Abysses]]. Un Grand Prêtre Sahuagin conduit le rituel : il est offert à la [[Creature-Dieu]] l'ensemble des habitants de la Basse Ville. Les héros, accompagnés de [[Jager]], interviennent à temps et capturent le [[Prince Marchand]] et libèrent l'offrande [[Shizumi]] par la même occasion. 
 
 L'enlèvement de ce dernier a provoqué un vide politique que les aristocrates tentent de contrôler par la mise en place d'une régence tenue par [[Cedoric Jangar|Cedoric]] de la Maison Jangar, comptant sur l'enlèvement pour nuire aux possibles prétentions d’hégémonie de [[Isolde]] et au delà des [[Porteurs de Civilisation]].
+
+A la suggestion de [[Jethro]], le Prince Marchand est livré à la [[Guilde des Voleurs]] menée par [[Oriastr]], qui l'utilisera pour obtenir les informations nécessaires pour faire chanter l'aristocratie et gagner en influence dans toute la cité.
+
+=== Le choix de la Régence ===
+Sans Prince Marchand, l'aristocratie demande qu'un régent soit choisi. [[Cedoric Jangar]] est le choix du Culte de l'Oeil, mais [[Isolde]] la cheffe des armées y prêtant, espérant ainsi faire progresser son culte des [[Porteurs de Civilisation]]. Ses adversaires politiques l’écartent en lui faisant porter la responsabilité de la disparition de [[Flavian de Pydemian]].
+
+[[Cedoric Jangar]] n'est pas vraiment à la hauteur. Il reçoit les conseils du [[Venerable]] mais lorsque les héros le tuent, le voila désemparé. Il hésite même à faire disparaitre le culte de la haute société Pydemianne. L'apparition du Grand Ver et l'assaut final mené par le [[Dévoreur]] l’empêchent de réaliser cela. La cité est libérée par [[Isolde]] et les évènements qui vont suivre le libèrent de la pression de son titre de régent.
 
 == Vassal du Prince Marchand Akebhé ==
 
