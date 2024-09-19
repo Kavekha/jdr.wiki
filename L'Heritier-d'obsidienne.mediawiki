@@ -1,0 +1,40 @@
+Second arc de la campagne [[Sous le regard des abysses]].
+
+=== Héros === 
+* [[Draky]]
+* [[Namikigama]]  
+* [[Jethro]]  
+
+== Aventures ==
+
+{| class="wikitable"
+!No
+|Titre
+|Date 
+|-
+|1x7
+|[[Dans notre sillage]]
+|
+|-
+| Résumé
+|
+|}
+
+== Infos ==
+
+{| class="wikitable"
+!colspan="3"|Arc 2 : L’Héritier d'obsidienne
+|-
+!rowspan="3"|Personnes
+|Alliés
+|[[Mitsuha]]
+|-
+|Opposants
+|
+|-
+| Autres
+| 
+|-
+!Lieux
+|colspan="2"|
+|}
