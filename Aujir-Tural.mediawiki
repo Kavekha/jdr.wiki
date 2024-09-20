@@ -1,0 +1,45 @@
+{| class="wikitable"
+!colspan="2"|Aujir Tural
+|-
+|Autres noms
+|Enclos des Esclaves · Domaine des Maitres
+|-
+|Type
+| Territoire
+|-
+|Dirigeant
+|[[Akebhé]]
+|-
+|Membres importants
+|[[Presage]]
+|-
+|Cultes
+|Inconnu
+|-
+!colspan="2"|Relations diplomatiques
+|-
+|Alliés
+|[[Pydemian]]
+|-
+|Ennemis
+|
+|-
+|Neutres
+|
+|-
+!colspan="2"|Géographie
+|-
+|Plan d'existence
+|Monde
+|-
+|Région
+|Bassin
+|-
+|Cité
+|
+|-
+!colspan="2"|Histoire
+|-
+|Date de création
+|
+|}
