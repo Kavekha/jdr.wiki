@@ -46,18 +46,24 @@
 
 = Population =
 
-== Figures historiques ==
-
-== Dirigeant ==
-* [[Vashnu]]
-
-== Membres de l'Armée du Dévoreur ==
-* [[Vaarl]]
-* [[Hagren]]
-* [[Shaeleg]]
-
-== Deserteurs ==
-* [[Snog]]
+{| class="wikitable"
+!colspan="2"|Population
+|-
+| Figures historiques
+|
+|-
+| Elus du [[Dévoreur]]
+|[[Vashnu]]
+|-
+| Chefs
+| [[Vaarl]] · [[Hagren]] · [[Shaeleg]]
+|-
+| Membres
+|
+|-
+| Déserteurs
+| [[Snog]]
+|}
 
 = Histoire =
 
