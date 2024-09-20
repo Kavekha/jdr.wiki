@@ -1,0 +1,45 @@
+{| class="wikitable"
+!colspan="2"|Drakmaer
+|-
+|Autres noms
+|
+|-
+|Type
+| Territoire
+|-
+|Dirigeants
+|Haut Conseil du Panthéon des [[Porteurs de Civilisation]]
+|-
+|Membres importants
+|
+|-
+|Cultes
+|
+|-
+!colspan="2"|Relations diplomatiques
+|-
+|Alliés
+|
+|-
+|Ennemis
+|
+|-
+|Neutres
+|
+|-
+!colspan="2"|Géographie
+|-
+|Plan d'existence
+|Monde
+|-
+|Région
+|Bassin
+|-
+|Cité
+|
+|-
+!colspan="2"|Histoire
+|-
+|Date de création
+|
+|}
