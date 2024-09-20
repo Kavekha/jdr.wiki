@@ -43,25 +43,29 @@
 
 = Population =
 
-== Figures historiques ==
 
-== Dirigeant ==
-* [[Roi Sorcier]]
+{| class="wikitable"
+!colspan="2"|Population
+|-
+| Figures historiques
+|
+|-
+| Souverrain
+| [[Roi Sorcier]]
+|-
+| Associés
+| [[Fresrek]] · [[Carrel Heyder]]
+|-
+| Vouivres Déchainées
+|[[Kaz et Kin]] · [[Xaes]]
+|-
+| Habitants
+| [[Fordring]]
+|-
+| Anciens habitants
+|[[Skaltus]] · [[Draky]] · [[Mitsuha]]
+|}
 
-== Conseil  ==
-* [[Fresrek]], alchimiste du Roi Sorcier.
-* [[Carrel Heyder]], chef des armées du royaume.
-
-== Armée ==
-* [[Kaz et Kin]]
-* [[Xaes]]
-
-== Habitants ==
-
-== Anciens habitants ==
-* [[Skaltus]]
-* [[Draky]]
-* [[Mitsuha]]
 
 
 
