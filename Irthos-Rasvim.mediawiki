@@ -1,0 +1,45 @@
+{| class="wikitable"
+!colspan="2"|Irthos Rasvim, Cité du Savoir
+|-
+|Autres noms
+|Cité du Savoir · Ile de l'Académie
+|-
+|Type
+| Territoire
+|-
+|Haut conseil
+|
+|-
+|Membres importants
+|
+|-
+|Cultes
+|[[Dieux Independants]]
+|-
+!colspan="2"|Relations diplomatiques
+|-
+|Alliés
+|[[BriseWyrm]]
+|-
+|Ennemis
+|
+|-
+|Neutres
+|
+|-
+!colspan="2"|Géographie
+|-
+|Plan d'existence
+|Monde
+|-
+|Région
+|Bassin
+|-
+|Cité
+|
+|-
+!colspan="2"|Histoire
+|-
+|Date de création
+|
+|}
