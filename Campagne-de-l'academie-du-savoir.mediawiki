@@ -9,20 +9,28 @@ L'Académie du Savoir envoie ses plus jeunes membres à la recherche d'objets, c
 |Classe
 |Race 
 |-
-| M. 
+| rowspan="2"| M. 
 | [[Barbara]]
 | Barbare 
 | Drakeide femelle
+|-
+| [[Grumble]]
+| Rôdeuse (Maitre des bêtes)
+| Gobeline
 |-
 | N.
 | [[Acabadabra]]  
 | Sorcière
 | Humaine 
 |-
-| G.
+| rowspan="2"|G.
 | [[Le Nain]]
 | Roublard (Assassin)
 | Nain
+|-
+| [[Nei]]
+| Ocultiste
+| Gobeline?
 |}
 
 = Invité.e.s =
@@ -51,6 +59,13 @@ L'Académie du Savoir envoie ses plus jeunes membres à la recherche d'objets, c
 |-
 | Résumé
 |colspan="2"| Kalepo, camarade de la compagnie, demande aux aventuriers de déposer ses cendres dans la gloriette des Illustres magiciens, sur son île natale.
+|-
+|2x2
+|[[Suivre le fil]]
+|21 Septembre 2024
+|-
+| Résumé
+|colspan="2"| Deux gobelins de la Compagnie sont chargés de récupérer le venin d'une araignée errante pour accomplir un rituel.
 |}
 
 = Infos =
@@ -66,7 +81,7 @@ L'Académie du Savoir envoie ses plus jeunes membres à la recherche d'objets, c
 |[[Zakin]] · [[Pavi]]
 |-
 | Autres
-| [[Onegia]] · [[Augal]]
+| [[Onegia]] · [[Augal]] · [[Oshran]]
 |-
 !Lieux
 |colspan="2"|[[Ilzagal]] · [[Irthos Rasvim]]
