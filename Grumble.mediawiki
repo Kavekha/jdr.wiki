@@ -1,0 +1,60 @@
+{| class="wikitable"
+!colspan="2"|Grumble
+|-
+|Joueur
+|M.
+|-
+!colspan="2"|Informations
+|-
+| Autres noms 
+| 
+|-
+|Ascendance
+|Gobeline
+|-
+|Age
+|Non connu
+|-
+| Historique
+| Criminel
+|-
+| Classe
+| Rôdeur (Maitre des Bêtes)
+|-
+| Niveau
+| 3
+|-
+|Lieu
+| [[Irthos Rasvim]]
+|-
+| Famille
+| Inconnue
+|-
+|Connexions
+|[[Nei]]
+|-
+|Affiliations connues
+| [[Académie du Savoir]]
+|-
+|Religion
+|Inconnue
+|-
+!colspan="2"|Statut
+|-
+|statut
+|Vivante
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+|[[Campagne de l'academie du savoir|Académie du Savoir]]
+|-
+|Mentionné dans
+|[[Sur le Fil]]
+|-
+|Première rencontre
+|[[Sur le Fil]]
+|-
+|Dernière rencontre
+|[[Sur le Fil]]
+|}
