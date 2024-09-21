@@ -1,5 +1,5 @@
 {| class="wikitable"
-!colspan="2"|Les ruines de la vieille tour
+!colspan="2"|La traversée du retour
 |-
 |Campagne
 |[[Sous le regard des Abysses]]
