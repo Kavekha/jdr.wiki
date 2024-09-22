@@ -1,5 +1,5 @@
 {| class="wikitable"
-!colspan="2"|Ochran
+!colspan="2"|Oshran
 |-
 |Type
 |NPC
@@ -62,7 +62,7 @@
 = Apparence =
 Un humain d'une trentaine d'années, en toge, avec une longue barbiche et de longs cheveux gris. Il se comporte de façon hautaine et méprisante à l’égard des petites gens. 
 
-Il est accompagné de son familier un pseudodragon du nom de [[Nababubon]]. Certains pensent que les rôles sont inversés et qu'Orchan est le familier de [[Nababubon]].
+Il est accompagné de son familier un pseudodragon du nom de [[Nababubon]]. Certains pensent que les rôles sont inversés et qu'Oshran est le familier de [[Nababubon]].
 
 = Service de l'académie =
 
