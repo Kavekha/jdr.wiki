@@ -48,22 +48,19 @@
 |
 |-
 | Grands Maitres
-|
+| [[Oshran]]
 |-
-| Maitres
-|
-|-
-| Professeurs
+| Maitres / Professeurs
 | [[Eimrich]]
 |-
 | Hauts membres
-| [[Kalepo]] · [[Pavi]] · [[Acabadabra]]
+| [[Pavi]] · [[Acabadabra]] · [[Nei]]
 |-
 | Membres
-| [[Celestio]] · [[Barbara]] · [[Lenain]]
+| [[Celestio]] · [[Barbara]] · [[Lenain]] · [[Grumble]]
 |-
 | Anciens membres
-|
+|[[Kalepo]] 
 |}
 
 
