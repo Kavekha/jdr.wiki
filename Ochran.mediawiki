@@ -1,0 +1,68 @@
+{| class="wikitable"
+!colspan="2"|Ochran
+|-
+|Type
+|NPC
+|-
+!colspan="2"|Informations
+|-
+| Autres noms 
+| 
+|-
+|Ascendance
+|Humain
+|-
+|Classe
+| Magicien
+|-
+|Niveau
+|10
+|-
+|Age
+| La trentaine
+|-
+|Lieu
+| Morteforêt des Terres Naines 
+|-
+|Connexions
+|Nababubon (Familier)
+|-
+|Affiliations connues
+|[[Académie du Savoir]]
+|-
+|Position
+|Archimage
+|-
+|Religion
+| Inconnue
+|-
+!colspan="2"|Statut
+|-
+|statut
+|Vivant
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+|[[Campagne de l'academie du savoir]]
+|-
+|Mentionné dans
+|[[Suivre le fil]]
+|-
+|Première rencontre
+|[[Suivre le fil]]
+|-
+|Dernière rencontre / mention
+|[[Suivre le fil]]
+|-
+|Nombre de sessions
+|1
+|}
+
+= Apparence =
+Un humain d'une trentaine d'années, en toge, avec une longue barbiche et de longs cheveux gris. Il se comporte de façon hautaine et méprisante à l’égard des petites gens. 
+
+= Service de l'académie =
+
+== Morteforêt ==
+Officiellement, il se trouve à un village nain de Morteforêt pour trouver la cause du mal dévastant les lieux. Pour cela, il a réclamé que l'Académie lui envoie deux personnes pour obtenir des poches de venin nécessaires pour un rituel. Ce sera le travail de [[Grumble]] et [[Nei]].  
