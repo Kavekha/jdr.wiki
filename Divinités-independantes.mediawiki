@@ -1,0 +1,57 @@
+Les Divinités indépendantes sont présentes dans la plupart des régions humaines ou affiliées. Contrairement aux [[Porteurs de Civilisation]], leurs cultes ne sont pas liés bien qu'elles puissent collaborer ou même s'associer pour des raisons d'influence ou de survie.
+
+= Liste des divinités =
+* Artedar
+* Yrtuir
+* Tyroga
+* Sulimo
+* Lunepale
+* Sylph
+* Kalynr
+
+
+= Organisation =
+{| class="wikitable"
+!territoire
+!Divinités
+!rôle
+!statut
+!représentant
+|-
+|rowspan="7"| Bassin de Rog Laï
+|[[Artedar]]
+| Conflits, Chevalerie, Diplomatie
+| Majeure
+| 
+|-
+|[[Yrtuir]]
+| Hasard, Destin, Jeu
+| Mineure
+|
+|-
+| [[Tyroga]]
+| Forge, Foyer, Esclavage
+| Majeure
+|
+|-
+|[[Sulimo]]
+| Alchimie, Sciences.
+| Majeure
+|
+|-
+|[[Lunepale]]
+| Rebellion, Enfance, Vice
+| Mineure
+|
+|-
+|[[Sylph]]
+| Voyageurs, Ether, Diplomatie, Poesie, Faerie
+| Majeure
+|
+|-
+|[[Kalynr]]
+| Savoir, Recherches, Expérimentation, interdits
+| Majeure
+|
+|}
+
