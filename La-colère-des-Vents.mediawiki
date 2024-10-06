@@ -14,10 +14,10 @@ Second arc de la campagne [[Sous le regard des abysses]]. Il succède à [[Le Ve
 |-
 |1x7
 |[[Dans notre sillage]]
-|
+| 6 Octobre 2024
 |-
 | Résumé
-|colspan="2"| 
+|colspan="2"| En route vers Norbrande pour leur premier périple maritime, nos héros reçoivent la conséquence d'actions passées contre le Culte de l' [[Oeil des Abysses | Oeil]].
 |}
 
 == Infos ==
@@ -27,13 +27,13 @@ Second arc de la campagne [[Sous le regard des abysses]]. Il succède à [[Le Ve
 |-
 !rowspan="3"|Personnes
 |Alliés
-|[[Mitsuha]]
+|[[Mitsuha]] · [[Medelmerick]] · [[Ethia]] · [[Flano]]
 |-
 |Opposants
-|
+| [[Kagato]] · [[Morelm]] · [[Oeil des Abysses]]
 |-
 | Autres
-| 
+| [[Tsunagi]]
 |-
 !Lieux
 |colspan="2"|
