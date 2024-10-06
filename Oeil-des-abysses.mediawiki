@@ -45,7 +45,7 @@
 |Inconnu
 |-
 |Cultes connues
-|Culte secret de l'Oeil (Pydemian)
+|Culte secret de l'Oeil (Pydemian) · [[Empire Sahuagin]]
 |-
 |Objets légendaires
 |
@@ -67,7 +67,7 @@
 |[[De l'Abime il vous regarde]]
 |-
 |Dernière rencontre
-|[[Le signe du Ver]]
+|[[Dans notre Sillage]]
 |}
 
 
@@ -83,11 +83,27 @@ Il est même probable que plusieurs membres de l'aristocratie lui soit associé.
 * Namikigama et [[Draky]] ont été liés avec la destruction du [[Venerable]] lors de [[Les Choses d'en dessous|l'exploration de la Première Cité de Pydemian]]. 
 * Namikigama a été remarqué plus particulièrement lors du vol du [[Disque Flottant]].  
 * [[Jethro]] a été aperçu par [[Cedoric Jangar]] lorsque la conversation avec [[Venerable|Pyralan]] a été interrompu.  
-
+* En fuite de Pydemian, les héros ont été confrontés au Baron [[Kagato]] venu récupérer le [[Disque Flottant]] volé au [[Venerable]]. 
 
 = Le Culte dans l'Aristocratie de Pydemian. =
-Une Créature-Dieu appelée par  [[Venerable | Pyralan]] contre la horde du [[Dévoreur]], et dont l'influence a grandit avec la ville.  
+Une Créature-Dieu appelée par [[Venerable | Pyralan]] contre la horde du [[Dévoreur]], et dont l'influence a grandit avec la ville.  
 
+== Influence ==
+Une partie de l'Aristocratie est en lien avec ce culte.  
+
+L'enlèvement du Prince Marchand a mis en péril cette influence, mais le nouveau Régent en reprends peut-être le flambeau.  
+
+= Le Culte dans l'Empire Sahuagin =
+Le Baron [[Kagato]], entre [[Pydemian]] et [[Ilzagal]], est un fidèle de l'Oeil des Abysses. 
+
+Des Sahuagins avaient participés au rituel avorté de [[Flavian de Pydemian]], lorsqu'il a souhaité donner la Basse Ville à l'Oeil en échange de son soutien contre les armées du [[Dévoreur]].
+
+= Motivations & objectifs =
+* Renforcer le Culte à [[Region de Pydemian |Pydemian]] après son affaiblissement.  
+* Retrouver le Prince Marchand [[Flavian de Pydemian]].  
+* Récupérer le Disque Flottant volé par [[Namikigama]].  
+* Vaincre son ancien ennemi le [[Dévoreur]].  
+* Réduire l'influence des [[Porteurs de Civilisation]] représentés notamment par [[Isolde]].
 
 = Hiérarchie =
 
@@ -102,21 +118,21 @@ Une Créature-Dieu appelée par  [[Venerable | Pyralan]] contre la horde du [[D�
 | [[Flavian de Pydemian]] · [[Cedoric Jangar]]
 |-
 | Pretres
-| [[Pretre Sahuaguin]]
+| Pretre Sahuaguin (Tué)
 |-
 | Membres connus
 | [[Morelm]]
+|-
+|rowspan="4"| Empire Sahuagin
+| Grand-Maitre
+| ?
+|-
+| Maitre
+| ?
+|-
+| Pretres
+| ?
+|-
+| Membres connus
+| [[Kagato]]
 |}
-
-
-= Influence =
-Une partie de l'Aristocratie est en lien avec ce culte.  
-
-L'enlèvement du Prince Marchand a mis en péril cette influence, mais le nouveau Régent en reprends peut-être le flambeau.  
-
-= Motivations & objectifs =
-* Renforcer le Culte à [[Region de Pydemian |Pydemian]] après son affaiblissement.  
-* Retrouver le Prince Marchand [[Flavian de Pydemian]].  
-* Récupérer le Disque Flottant volé par Namikigama.  
-* Vaincre son ancien ennemi le [[Dévoreur]].  
-* Réduire l'influence des [[Porteurs de Civilisation]] représentés notamment par [[Isolde]].
