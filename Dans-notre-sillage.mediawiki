@@ -5,13 +5,13 @@
 |[[Sous le regard des Abysses]]
 |-
 |Arc
-|?
+|[[La colère des Vents]]
 |-
 |Episode
 |1x7
 |-
 |Date
-|?
+|6 Octobre 2024
 |-
 | Avec
 | [[Draky]] · [[Namikigama]] · [[Jethro]]
@@ -20,13 +20,13 @@
 | Mer de Pydemian.
 |-
 | Antagoniste(s)
-| 
+| [[Kagato]] · [[Morelm]] · [[Oeil des Abysses | Culte de l'Oeil]]
 |-
 | Allié(es)
-|[[Mitsuha]] · [[Medelmerick]]
+|[[Mitsuha]] · [[Medelmerick]] · [[Ethia]] · [[Flano]]
 |-
 | Autre(s)
-| 
+| [[Tsunagi]]
 |-
 !colspan="2"| Ordre
 |-
