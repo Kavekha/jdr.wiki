@@ -1,0 +1,57 @@
+{| class="wikitable"
+!colspan="2"|Tsunagi
+|-
+|Type
+|NPC
+|-
+!colspan="2"|Informations
+|-
+| Autres noms 
+| 
+|-
+|Ascendance
+|Sahuagin
+|-
+|Classe
+|Barde
+|-
+|Niveau de danger
+|3
+|-
+|Age
+| La vingtaine
+|-
+|Lieu
+| [[Pydemian]]
+|-
+|Connexions
+|[[Kagato]]
+|-
+| Anciennes affiliations connues
+| [[Oeil des Abysses]] · [[Empire Sahuagin]]
+|-
+|Religion
+|Inconnue
+|-
+!colspan="2"|Statut
+|-
+|statut
+|Vivant
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+|[[Sous le regard des Abysses]]
+|-
+|Mentionné dans
+|[[Dans notre sillage]]
+|-
+|Première rencontre
+|[[Dans notre sillage]]
+|-
+|Dernière rencontre / mention
+|[[Dans notre sillage]]
+|-
+|Nombre de sessions
+|1
+|}
