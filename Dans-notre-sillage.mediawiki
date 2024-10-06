@@ -39,30 +39,34 @@
 
 Fuyant une Pydemian devenue trop dangereuse pour eux, nos héros vont à bord de la Libellule en direction de [[Norbrande]]. Sous les eaux, une menace discrète se présente.
 
-# A bord de la Libellule
+= A bord de la Libellule =
 Rencontre avec Ethia et Flano.
 Présentation du bateau et de la Pierre des Vents.
 Ethia la magicienne cuisinière, Nami prends des cours et soupconne Ethia.
 Flano le voleur? Repas Flano / Ethia.
-# Cauchemars
+
+= Cauchemars =
 Reves
 Discussion sur l'armure et l'épée maudite
 Avis de Medelmerick & Ethia: épée maudite, originaire de Akebhé
 Epée jetée dans l'eau, Nami plonge aussitot. Repère les Sahuagins.
-# Surveillance
+
+= Surveillance =
 Partage du quart de surveillance.
 Draky se reveille toutes les 5 minutes car pense à une attaque.
 Nami surveille Ethia
 Fini par reperer un Sahuagin fouillant ses affaires.
 Combat contre le Sahuagin rogue.
-# Les Sahuagins
+
+= Les Sahuagins =
 Baron se devoile avec pretresse et chapeau.
 Traductions: Veulent récuperer l'assiette / Disque, volé au Venerable.
 Namikigama donne le Disque.
 Baron s'apprete à partir. Marche sur le corps du Sahuagin.
 Decide de faire couler le bateau pour venger l'Oeil.
 Tanagi n'arrive pas à traduire.
-# Combat
+
+= Combat =
 Jethro attaque la pretresse.
 Nami attaque le baron.
 Sahuagins apparaient.
@@ -78,7 +82,8 @@ Bateau tangue à cause de la Pierre, Jethro tient le gouvernail.
 Draky,Medelmerick et Ethia tombent à l'eau.
 Mitsuha s'evanouie.
 Flano arrive surarmé pour la soigner.
-# Interrogatoire & decisions
+
+= Interrogatoire & decisions =
 Namikigama vole le chapeau, tambour, conque et argent de Tanagi.
 Decision de se rendre à Ilzagal car sans pierre, trajet trop long.
 Jethro a le Disque. On ne le jette pas, on le garde.
@@ -89,7 +94,8 @@ Namikigama lui rends son chapeau en echange d'observer son épée et son parchem
 Draky donne 3 pieces d'argent.
 Tanagi, qui en fait collection, les accepte et range dans son chapeau mais découvre qu'on les lui a voler celles qu'il avait déjà.
 Il part.
-# En route pour Ilzagal
+
+= En route pour Ilzagal =
 Mitsuha dans la soute, se repose, grievement blessée.
 On sort les rames pour Ilzagal.
 
