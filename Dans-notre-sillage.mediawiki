@@ -109,7 +109,7 @@ Le bateau fait une nouvelle embardée, [[Draky]] et [[Ethia]] sont projetés dan
 
 Et soudain débarque [[Flano]], armé jusqu'aux dents, et totalement inutile. Il lâche son arsenal à la vue de [[Mitsuha]] évanouie et se précipite à la recherche d'une trousse de soins.
 
-= Interrogatoire & decisions =
+= Interrogatoire & décisions =
 Alors qu'il est à terre, [[Tsunagi]] se fait tout dérober par [[Namikigama]]: chapeau & pièces d'argent cachées dedans, instruments de musique, etc. 
 
 [[Jethro]] demande au groupe ce qu'ils doivent faire du [[Disque Flottant]] qu'il a pu récupérer : le jeter, ou le garder? [[Namikigama]] n'hésite pas, il faut le garder.
@@ -135,5 +135,7 @@ La destination la plus proche est [[Ilzagal]], à une dizaine d'heures d'ici. Se
 
 = Conséquences =
 * Le Baron [[Kagato]] pense avoir conservé le [[Disque Flottant]] en emportant le corps de la prêtresse, mais va bien vite s’apercevoir qu'il n'a rien. L'as-t-il fait tomber? Ou a-t-il été trompé?
-* [[Tsunagi]] a été libéré, et va certainement partir explorer le monde. A-t-il un peu de rancoeur envers [[Namikigama]]?
-* 
+* [[Tsunagi]] a été libéré, et va certainement partir explorer le monde. A-t-il un peu de rancœur envers [[Namikigama]]?
+* [[Namikigama]] est toujours sous l'effet de la malédiction de l'épée, et la vengeance de l'arme semble l'habiter. Contre qui? L'armure?
+* Sans pierre des vents, le voyage va devenir plus compliqué. Cet objet vaut une somme importante, arriveront-ils à se procurer un remplacement à [[Ilzagal]]?
+* [[Mitsuha]] est inconsciente et semble avoir subit une transformation, va-t-elle se réveiller? Comment va-t-elle s'en sortir?
