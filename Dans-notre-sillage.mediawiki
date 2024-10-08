@@ -39,7 +39,8 @@
 
 Fuyant une Pydemian devenue trop dangereuse pour eux, nos héros vont à bord de la Libellule en direction de [[Norbrande]]. Sous les eaux, une menace discrète se présente.
 
-= A bord de la Libellule =
+= Déroulement =
+== A bord de la Libellule ==
 [[Medelmerick]] conduit nos héros jusqu'à son bateau, la Libellule. Ici, la gnome [[Ethia]] leur lance une échelle de corde pour qu'ils puissent monter. Elle est très impressionnée par la présence de [[Draky]] et [[Mitsuha]]. [[Medelmerick]] leur montre le gouvernail et la Pierre de Vent, qui permets de déplacer rapidement le bateau. Cette pierre magique a été construite à [[BriseWyrm]] et vaut très chère.
 
 Elle fait visiter le bateau aux nouveaux passagers, et les conduit à leur quartier pour y dormir tandis qu'elle part préparer le repas.
@@ -48,7 +49,7 @@ Celui-ci se passe avec [[Flano]], un grand gaillard maladroit et peu bavard. [[N
 
 Elle leur pose beaucoup de questions sur leurs aventures, et dit être heureuse de se rendre à [[Norbrande]]: la Libellule fait d'habitude [[BriseWyrm]] - [[Pydemian]], et cela la changera. La communauté gnome de Pydemian semblait penser l'endroit amusant.
 
-= Journée de voyage =
+== Journée de voyage ==
 Le voyage se déroule tranquillement, sans évènement notable. [[Jethro]], prudent, prends le soin d'examiner le bateau dans tous ses recoins ne trouvant que quelques armes cachées par principe. De son coté, [[Draky]] observe la mer dés fois que des pirates ou des créatures marines se dévoileraient à lui. [[Namikigama]] prends le temps de discuter avec le jeune [[Flano]] pour en apprendre plus sur lui.
 
 Celui-ci révèle être né à [[Pydemian]], avoir vécu avec sa mère jusqu'à ce qu'elle soit emportée par la maladie. N'ayant pu rejoindre les prêtres, il a dû se résoudre à prendre la mer avec son père [[Medelmerick]] mais il n'est vraiment pas fait pour cela. Il espère pouvoir rejoindre l'Ile des Guérisseurs et tenter des études là-bas.
@@ -57,7 +58,7 @@ Un temps est pris aussi par [[Namikigama]] et [[Draky]] pour faire la cuisine av
 
 La journée se passe ainsi, avant que chacun aille se coucher laissant [[Flano]] et [[Medelmerick]] ensemble pour tenir le quart. 
 
-= Cauchemars =
+== Cauchemars ==
 Allongés dans leur hamac dans la soute, un froid les touche. Grelottant, ils finissent malgré tout par s'endormir péniblement. 
 
 [[Draky]] nage dans le liquide vert, voyant à travers une vitre des cylindres peuplés de Drakeides. Soudain, un gant métallique bleuté dont les articulations sont des fils liquides, frappe brutalement la vitre.
@@ -68,28 +69,28 @@ Allongés dans leur hamac dans la soute, un froid les touche. Grelottant, ils fi
 
 Elle se réveille soudainement et l'espace d'un instant pense qu' [[Ethia]] et sa nourriture sont responsables, avant de constater que son épée est la source du froid. Elle recouvre ses camarades d'une couverture et s'endort.
 
-= L’Épée maudite =
+== L’Épée maudite ==
 Au réveil, les aventuriers échangent leurs rêves et constatent le point commun: cette armure bleutée dont les articulations sont reliées par des fils liquides. [Namikigama]] dévoile que le froid est venu de son épée.  
 
 [[Jethro]] et [[Draky]] regardent l'arme, mais rien d'évident pour eux. L'arme est présentée à [[Medelmerick]], qui blanchit immédiatement en reconnaissant le symbole de [[Akebhé]] et leur explique. [[Ethia]] touche la lame et sent la malédiction. Il faut trouver un magicien pour s'en liberer, [[Namikigama]] en trouvera certainement à [[Ilzagal]]!
 
 Mais [[Namikigama]] veut se séparer de l'épée et puisant dans sa pleine volonté, la jette aussi loin qu'elle le peut à la mer avant d'y sauter aussitôt à son tour pour la récupérer. Sous l'eau, au loin et en profondeur, elle aperçoit un bref instant des formes curieuses. Cela inquiète [[Jethro]] qui propose de partager la surveillance entre une équipe de jour et une équipe de nuit qui serait constituée de celles capables de voir la nuit: [[Namikigama]] et [[Ethia]].
 
-= Surveillance =
+== Surveillance ==
 La surveillance de jour se passe sans encombre mais la nuit est une autre histoire. [[Draky]] est particulièrement sur le qui-vive, et le moindre son lui fait sonner l'alerte au point de nuire au sommeil de ses camarades et leur vigilance. 
 
 Sur le ponton, [[Namikigama]] partage son attention entre [[Ethia]] dont elle craint un mauvais coup et la mer. Alors qu'elle fait le tour du bateau, elle distingue une silhouette courbée au dessus de ses affaires, dévoilant nageoires et dents acérées et tenant dans ses griffes palmées des arrêtes géantes. La Moine donne l'alerte en criant et fonce sur la créature. En un coup d'épée et un coup de poing, elle le mets à terre.
 
 [[Jethro]] et [[Draky]], réveillés par le cri de [[Namikigama]], foncent vers l'escalier de la soute pour se rendre au pont supérieur. [[Draky]] entends contre la paroi de la coque des coups venant de l’extérieur, comme si quelqu'un tentait de la percer.
 
-= Les Sahuagins =
+== Les Sahuagins ==
 A [[Jethro]], [[Namikigama]] et [[Ethia]] se dévoilent le Baron [[Kagato]], une Prêtresse et un sahuagin à chapeau. 
 
 Le Baron s'adresse à eux d'une voix roque dans une langue qu'ils ne peuvent comprendre, et que la Prêtresse tente de traduire de ses quelques pauvres connaissances: "Rendre Assiette! Rendre Assiette!". Le Sahuagin à Chapeau, dont ils découvriront plus tard qu'il a pour nom [[Tsunagi]], leur explique avec un désintérêt évident que le Baron [[Kagato]] souhaite récupérer le [[Disque flottant]] récupéré dans la tour du [[Venerable]].
 
 La jeune [[Namikigama]] accepte de le rendre et le tends à la Prêtresse qui le lui prends des mains. Le Baron et la Prêtresse s’éloignent, marchant sur le cadavre du sahuagin tué par la moine. Mais alors qu'ils s'apprêtent à se retirer, le Baron prends la parole, la prêtresse traduit pauvrement, mais chacun a compris sans que [[Tsunagi]] n'ait besoin d'expliquer: le bateau va être coulé. Le Sahuagin à chapeau prends sa conque et souffle, et le combat commence.
 
-= Combat =
+== Combat ==
 [[Jethro]] se précipite sur la prêtresse, qu'il plante salement au niveau du ventre, tandis que [[Namikigama]] fonce sur le baron alors que sortent de l'eau deux Sahuagins l'une armée d'une fronde l'autre d'un trident au moment même où [[Mitsuha]] et [[Draky]] sortent de la soute.  
 
 [[Mitsuha]] s'interpose et griffe la porteuse du trident, et [[Medelmerick]] s'attaque au cimeterre à celle à la fronde, avec le soutien magique de [[Ethia]] et ses traits de feu.  
@@ -113,7 +114,9 @@ Alors qu'il est à terre, [[Tsunagi]] se fait tout dérober par [[Namikigama]]: 
 
 [[Jethro]] demande au groupe ce qu'ils doivent faire du [[Disque Flottant]] qu'il a pu récupérer : le jeter, ou le garder? [[Namikigama]] n'hésite pas, il faut le garder.
 
-[[Tsunagi]] se réveille, et voila [[Jethro]] qui l'interroge: il est clair pour le roublard que le Sahuagin n'a pas d'estime pour le Baron [[Kagato]] et ne le rejoindra probablement pas si libéré. Peut-être toutefois accepterait-il de les prétendre morts si l'opportunité se présentait?
+[[Tsunagi]] se réveille, et voila [[Jethro]] qui l'interroge: il est clair pour le roublard que le Sahuagin n'a pas d'estime pour le Baron [[Kagato]] et ne le rejoindra probablement pas si libéré. Que sait-il de ce [[Disque Flottant]]? Qu'il était en possession du Culte de l' [[Oeil des Abysses | Oeil]] de Pydemian et qu'il a été volé. Comment les ont-ils trouvé? Un mage aux cheveux rouges a contacté le baron [[Kagato]] après les avoir repéré grâce à un rituel. Pour [[Jethro]], c'est certainement [[Morelm]]. 
+
+Reste à décider comment se conclut l'affaire avec [[Tsunagi]] : peut-être accepterait-il de les prétendre morts si l'opportunité se présentait?
 
 Le Sahuagin accepte. On le détache, il sert la main à chacun pour signer cet accord. [[Namikigama]] lui demande d'examiner parchemin et épée vengeresse, ce qu'il accepte dés que sa tête n'aura plus froid. La moine lui rends le chapeau et [[Tsunagi]] raconte ce qu'il sait: que ce genre d'épées coulent parfois d'un bateau. Quand au parchemin, probablement un sort magique mais il ne saurait pas l'identifier sans le lire à haute voix ce qui le déclencherait et le détruirait. 
 
@@ -121,9 +124,16 @@ Le Sahuagin accepte. On le détache, il sert la main à chacun pour signer cet a
 
 Sans un mot, il se retire et plonge dans la mer.
 
-= En route pour Ilzagal =
+== En route pour Ilzagal ==
 [[Mitsuha]] est conduite dans la soute, toujours évanouie et pesant extrêmement lourd. [[Medelmerick]] sort les rames, désormais seul moyen de naviguer désormais que la pierre des vents a été brisée. Il semble épuisé, sans énergie. 
 
 La destination la plus proche est [[Ilzagal]], à une dizaine d'heures d'ici. Se rendre à [[Norbrande]] prendrait bien plus de temps que prévu, et les vivres n'y suffiraient pas.
 
+= Récompenses =
+* 1110 points d'expérience.
+* Un trident en argent, récupéré par [[Draky]].
 
+= Conséquences =
+* Le Baron [[Kagato]] pense avoir conservé le [[Disque Flottant]] en emportant le corps de la prêtresse, mais va bien vite s’apercevoir qu'il n'a rien. L'as-t-il fait tomber? Ou a-t-il été trompé?
+* [[Tsunagi]] a été libéré, et va certainement partir explorer le monde. A-t-il un peu de rancoeur envers [[Namikigama]]?
+* 
