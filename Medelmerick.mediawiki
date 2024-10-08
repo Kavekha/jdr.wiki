@@ -65,12 +65,19 @@
 == Relations passées ==
 Medelmerick a déjà eu l'occasion de travailler avec [[Jethro]] dans des opérations de contrebande pour [[Oriastr]], notamment pour fournir des armes aux révoltes paysannes soutenues par [[Jager]].
 
-== Départ de Pydemian ==
+== Quitter Pydemian ==
 Avec l'arrivée de [[Akebhé]] en Pydemian, Medelmerick décide de quitter au plus vite la cité en raison de sa haine du Prince Marchand. [[Jeffrey]] le recrute toutefois pour aider [[Jethro]] et ses camarades à partir de la même façon. 
 
 L'homme les attends au port lorsque le groupe de héros est attaqué par [[Xaes]] et [[Kaz et Kin|Kin]]. Il les fait embarquer aussitôt alors que des soldats d' [[Akebhé]] se précipitent pour les arrêter.  
 
+== La Libellule en difficulté ==
+Alors qu'ils arrivent au col entre [[Ilzagal]] et [[Pydemian]], des Sahuagins menés par le Baron [[Kagato]] abordent son bateau, la Libellule. Dans la confusion du combat, l'un d'entre eux - [[Tsunagi]] - détruit la Pierre des Vents nécessaire pour naviguer à haute vitesse sur les mers. 
+
+Cette situation le désespère: la pierre des vents est non seulement très chère, mais difficile à remplacer. Sans elle, ses affaires entre [[Pydemian]] et [[BriseWyrm]] sont finies et il se retrouvera bloqué à [[Ilzagal]] avec [[Akebhé]] a deux jours de navigation de là.
+
 = Objectifs & Motivations =
 * <strike>Quitter [[Pydemian]] au plus vite.</strike> (Réussite)
-* Conduire le groupe de [[Jethro]] là où ils le souhaitent, à une distance raisonnable.
+* <strike>Conduire le groupe de [[Jethro]] là où ils le souhaitent, à une distance raisonnable.</strike> (Echec)
+* Trouver une nouvelle Pierre des Vents pour reprendre la mer.
+* Protéger son fils [[Flano]] et le conserver proche de lui.
 * Revenir à [[BriseWyrm]] travailler pour [[Oriastr]].
