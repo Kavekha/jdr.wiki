@@ -44,18 +44,23 @@
 {| class="wikitable"
 !Niveau
 !Atteint pendant / à la fin de l'épisode
+!Session n°
 |-
 |1
 |[[Les Ruines de la Vieille Tour]]
+|1
 |-
 |2
 |[[La traversée du retour]]
+|2
 |-
 |3
 |[[De l'Abime il vous regarde]]
+|3
 |-
 |4
 |[[Le Signe du Ver]]
+|7
 |}
 
 
