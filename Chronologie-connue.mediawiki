@@ -1,4 +1,6 @@
-= Chronologie des héros =
+La date de réference est celle de l'exploration des ruines de la vieille tour de [[Pydemian]].
+
+== Chronologie des héros ==
 {| class="wikitable"
 !colspan="4"|Chronologie des Héros.
 |-
@@ -41,7 +43,7 @@
 
 
 
-= Chronologie de Pydemian =
+== Chronologie de Pydemian ==
 
 {| class="wikitable"
 !colspan="4"|Chronologie de Pydemian.
@@ -82,7 +84,7 @@
 |}
 
 
-= Chronologie de Norbrande =
+== Chronologie de Norbrande ==
 
 {| class="wikitable"
 !colspan="4"|Chronologie de Norbrande .
