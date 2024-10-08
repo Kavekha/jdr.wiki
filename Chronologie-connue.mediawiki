@@ -36,7 +36,7 @@ La date de réference est celle de l'exploration des ruines de la vieille tour d
 | [[Le Signe du Ver | 1x5]]
 |-
 | +21j
-|* [[Jethro]], [[Namikigama]] et [[Draky]] quittent la cité avec [[Mitsuha]], transportés par [[Medelmerick]].
+|[[Jethro]], [[Namikigama]] et [[Draky]] quittent la cité avec [[Mitsuha]], transportés par [[Medelmerick]].
 | [[Ou vous portera le vent|1x6]]
 |-
 |}
@@ -61,7 +61,7 @@ La date de réference est celle de l'exploration des ruines de la vieille tour d
 | [[Ou vous portera le vent|1x6]]
 |-
 | +1j
-|* Le Siège de Pydemian commence.
+| Le Siège de Pydemian commence.
 | [[La Traversée du retour|1x2]]
 |-
 | +8j
