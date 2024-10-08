@@ -90,6 +90,7 @@
 |Date relative
 |Évènement 
 |Chapitre lié 
+|-
 | -8 ans
 | Le [[Roi Sorcier]] s'empare de [[Norbrande]].
 | [[Ou vous portera le vent|1x6]]
