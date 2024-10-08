@@ -50,7 +50,9 @@ Celui-ci se passe avec [[Flano]], un grand gaillard maladroit et peu bavard. [[N
 Elle leur pose beaucoup de questions sur leurs aventures, et dit être heureuse de se rendre à [[Norbrande]]: la Libellule fait d'habitude [[BriseWyrm]] - [[Pydemian]], et cela la changera. La communauté gnome de Pydemian semblait penser l'endroit amusant.
 
 == Journée de voyage ==
-Le voyage se déroule tranquillement, sans évènement notable. [[Jethro]], prudent, prends le soin d'examiner le bateau dans tous ses recoins ne trouvant que quelques armes cachées par principe. De son coté, [[Draky]] observe la mer dés fois que des pirates ou des créatures marines se dévoileraient à lui. [[Namikigama]] prends le temps de discuter avec le jeune [[Flano]] pour en apprendre plus sur lui.
+Le voyage se déroule tranquillement, sans évènement notable. La Libellule part d'abord vers le nord en direction de [[BriseWyrm]] pour tromper d'éventuels poursuivants puis fait demi-tour vers le sud par les voies de traverse connues des contrebandiers.
+
+[[Jethro]], prudent, prends le soin d'examiner le bateau dans tous ses recoins ne trouvant que quelques armes cachées par principe. De son coté, [[Draky]] observe la mer dés fois que des pirates ou des créatures marines se dévoileraient à lui. [[Namikigama]] prends le temps de discuter avec le jeune [[Flano]] pour en apprendre plus sur lui.
 
 Celui-ci révèle être né à [[Pydemian]], avoir vécu avec sa mère jusqu'à ce qu'elle soit emportée par la maladie. N'ayant pu rejoindre les prêtres, il a dû se résoudre à prendre la mer avec son père [[Medelmerick]] mais il n'est vraiment pas fait pour cela. Il espère pouvoir rejoindre l'Ile des Guérisseurs et tenter des études là-bas.
 
@@ -139,3 +141,4 @@ La destination la plus proche est [[Ilzagal]], à une dizaine d'heures d'ici. Se
 * [[Namikigama]] est toujours sous l'effet de la malédiction de l'épée, et la vengeance de l'arme semble l'habiter. Contre qui? L'armure?
 * Sans pierre des vents, le voyage va devenir plus compliqué. Cet objet vaut une somme importante, arriveront-ils à se procurer un remplacement à [[Ilzagal]]?
 * [[Mitsuha]] est inconsciente et semble avoir subit une transformation, va-t-elle se réveiller? Comment va-t-elle s'en sortir?
+* Leurs poursuivants, s'il y en a, pensent qu'ils ont pris la direction de [[BriseWyrm]].
