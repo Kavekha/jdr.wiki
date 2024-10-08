@@ -1,5 +1,6 @@
 La date de réference est celle de l'exploration des ruines de la vieille tour de [[Pydemian]].
 
+= Les Héros =
 == Chronologie des héros ==
 {| class="wikitable"
 !colspan="4"|Chronologie des Héros.
@@ -41,7 +42,7 @@ La date de réference est celle de l'exploration des ruines de la vieille tour d
 |-
 |}
 
-
+= Les Territoires =
 
 == Chronologie de Pydemian ==
 
