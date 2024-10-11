@@ -1,5 +1,5 @@
 {| class="wikitable"
-!colspan="2"|Kelvan
+!colspan="2"|Kolvir
 |-
 |Type
 |NPC
