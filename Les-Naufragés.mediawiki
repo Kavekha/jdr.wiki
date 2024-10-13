@@ -55,11 +55,9 @@ Leur bateau sans moyen de propulsion après la destruction de la pierre des vent
 
 = Conséquences =
 * Le [[Disque Flottant]] a été vendu à [[Muliguth]]. 
-* [[Draky]] a été vu à la taverne, entre autres actions pouvant attirer l'attention. [4/8]
-* Les Naufrageurs pourraient s’intéresser à eux [1/8]
-* Des agents de Norbrande pourraient entendre parler de Drakeides [1/8]
 
-= Actions Temps morts =
+= Notes =
+== Actions Temps morts ==
 * [[Jethro]]
 ** Enquête sur l'onde de choc
 ** Aider [[Medelmerick]] à vendre sa cargaison
@@ -70,4 +68,7 @@ Leur bateau sans moyen de propulsion après la destruction de la pierre des vent
 ** Apprendre la cuisine.
 ** Faire du jeu de bonneteau.
 
-= Horloges = 
+== Horloges ==
+* [[Draky]] a été vu à la taverne, entre autres actions pouvant attirer l'attention. [4/8]
+* Les Naufrageurs pourraient s’intéresser à eux [1/8]
+* Des agents de Norbrande pourraient entendre parler de Drakeides [1/8]
