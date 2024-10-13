@@ -41,12 +41,64 @@ Leur bateau sans moyen de propulsion après la destruction de la pierre des vent
 
 = Déroulement =
 == En mauvaise posture ==
+L’état de [[Mitsuha]] ne s'arrange pas. Sa transformation lors de la blessure infligée par le Sahuagin au trident semble être permanente mais surtout elle grelotte, son regard est vitreux et elle murmure encore et encore le nom de [[Annaphira]].
+
+[[Medelmerick]] est démoralisé par la destruction de la Pierre des Vents. Un tel objet vaut une fortune! La sienne lui vient de [[BriseWyrm]], où il s'est endetté auprès d' [[Oriastr]]. Il craint de rester bloquer à [[Ilzagal]].
+
+Pour se rendre à l'Ile des Gnomes, il faut ramer. Chacun se donne à fond, avec un groupe de jour et un groupe de nuit composé une nouvelle fois de [[Namikigama]] et [[Ethia]]. Cette dernière se plaint du froid propagé par l'épée maudite de la moine, et préfère dormir en tête de la soute. 
+
+== Bateau pirate ==
+Bateau pirate à eviter de Khuran
+
 == Onde de choc ==
+Lumière sur la montagne
+onde visible devaste foret & ville puis grosse vague
+s'attachent au mat
+bateau se retourne a moitié
+Jeth regarde si bateau pirate touché
+
 == Mauvaises nouvelles ==
+Bateau recu au chantier
+Maitre d'ouvrage & pierre de vent, le commerce des mages
+Mention de la fete du grand pommier
+Recuperer un poney et un chariot pour Mitsuha
+Draky avec son drap sur la tête
+
 == Enquêtes à la taverne ==
+traversé quartier épaves
+chanson des gnomes
+Negociation du dortoir pour Mitsuha
+Nami danse avec Ethia et parle de mage
+Draky tente de poser questions sur les mages, se fait embetter par enfants et moqués avant de hurler pour les calmer
+Jethro interroge sur où trouver une pierre des vents: on lui parle naufrageur et Muliguth.
+Nami & Ethia partent à la recherche de mages.
+
 == Une voix aigue ==
+Lors de la traversée des Epaves, Nami entends une voix aigue "Chatouilleuse!" mais ne parvient pas à trouver d'où elle vient.
+Voit le Grand Pommier et decide d'y aller.
+Traverse le pont, passant les questions des Bonhommes
+ 
 == Le Grand Pommier ==
+Le temple et ses marches
+Rencontre avec Galli, mangeage de pomme
+Entends parler de Daphini la Rebouteuse pour le parchemin et l'épée, au quartier du Poisson
+
 == Au Bidule Magique ==
+Decouverte de l'Echoppe de Muliguth.
+Plein d'objets, dont les vetements raccommodants que Draky achete. Cape séduit Jethro.
+Discussion pour une Pierre des Vents
+Appelle souvent une Vorokia qui n'est pas là.
+En acheter une volée pour 300 po dans 3 jours (pas forcement bonne) ou une pierre magique qui parle qu'il a vendu à un bourgeois. Pour 200 po, il organise le transport pour la reprendre.
+
+== Decisions ==
+Discussion ensemble pour choisir.
+Argument de Jethro
+Medelmerick veut vendre sa cargaison pour acheter la pierre.
+Jethro veut echanger le Disque Flottant pour réduire le prix.
+Tout le monde accepte.
+Muliguth accepte, mais il faut payer les 50 po de taxe des Naufrageurs.
+Rendez vous pris pour la nuit suivante.
+D'ici là, on compte voir la Rebouteuse pour le rituel de Nami.
 
 = Récompenses =
 * 520 xp (Passage au niveau 5)
