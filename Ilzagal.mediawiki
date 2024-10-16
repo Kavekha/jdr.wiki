@@ -8,24 +8,24 @@
 | Territoire
 |-
 |Dirigeant(e)
-|[[Onegia]]
+|[[Muttbuckle]]
 |-
 |Membres importants
-|[[Kalepo]] · [[Pavi]]
+|[[Panaben]] · [[Mekkadil]] · [[Galli Tidymix]]
 |-
 |Cultes
-|Ancètres
+|Ancètres · [[divinités independantes]] · Grand Pommier
 |-
 !colspan="2"|Relations diplomatiques
 |-
 |Alliés
-|[[Norbrande]] · [[BriseWyrm]]
+|
 |-
 |Ennemis
 |
 |-
 |Neutres
-|[[BriseWyrm]] · [[Pydemian]] 
+|[[BriseWyrm]] · [[Pydemian]] · [[Norbrande]] · [[BriseWyrm]]  
 |-
 !colspan="2"|Géographie
 |-
@@ -35,8 +35,8 @@
 |Région
 |Bassin
 |-
-|Cité
-|Gildrit 
+|Cités
+|[[Gildrit]] · Ilzagal (Capitale)
 |-
 |population
 |Majoritairement Gnome
@@ -44,7 +44,7 @@
 !colspan="2"|Histoire
 |-
 |Date de création
-|
+| An 0 du grand Pommier (Il y a 140 ans)
 |}
 
 = Population =
@@ -53,16 +53,22 @@
 !colspan="2"|Population
 |-
 | Figures historiques
-|
+| [[Horybar]] · [[Yoscorin]]
 |-
-| Dirigeante
-| [[Onegia]]
+| Meneurs
+||[[Panaben]] · [[Mekkadil]] · [[Galli Tidymix]]
 |-
-| Conseil des sages
-| [[Kalepo]] · [[Pavi]] · Autres fantomes & mages.
+| Maire de la Capitale
+| [[Muttbuckle]]
+|-
+| Les Bonhommes (Milice)
+| [[Theavie]] · [[Arinak]]
+|-
+|Membres célèbres
+|[[Khuran]] · [[Orryn Pylwiken]] · [[Anatheo Ipscen]]
 |-
 | Habitants
-| [[Augal]] · [[Zakin]]
+| [[Daphili]] · [[Boran]] · [[Pogu]] · [[Vorokia]] · [[Muliguth]] · [[Boran]]
 |-
 | Anciens habitants
 | [[Kaz et Kin]] · [[Orryn Pilwiken]]
