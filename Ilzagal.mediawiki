@@ -2,7 +2,7 @@
 !colspan="2"|Ilzagal
 |-
 |Autres noms
-|L'île des gnomes
+|Nation Gnome, île des gnomes
 |-
 |Type
 | Territoire
@@ -75,7 +75,15 @@
 |}
 
 = Histoire =
+Guidés par le moine [[Yoscorin]] et l'archimage [[Horybar]], les gnomes se sont installés sur cette île après une longue fuite de leur esclavagiste le grand dragon [[Faellorn]].
+
+Ils y ont plantés la graine du Grand Pommier et lui-même donna par la suite des graines que des familles gnomes emportèrent aux quatre coins du monde. 
+
+Le peuple gnome d'Ilzagal a développé la maitrise de la construction des bateaux et des Pierres de Vent nécessaires à une rapide circulation dans le Bassin. Cela leur a permit de développer le commerce, la magie mais aussi la piraterie dont [[Khuran]] est l'un des représentants les plus célèbres.
 
 = Gouvernement =
+Chaque ville dispose d'un maire et parfois d'une forme de conseil mais ultimement la nation gnome se tourne vers les successeurs de l'Archimage et du Maitre Moine à l'origine de leur fuite des griffes du grand dragon [[Faellorn]], ainsi que du druide ou la druidesse en charge de la bonne santé du Grand Pommier. 
+
+A la capitale, la protection de la cité est assurée par les Bonhommes.
 
 = Société =
