@@ -44,7 +44,7 @@
 !colspan="2"|Histoire
 |-
 |Date de création
-| An 3 du Grand Pommier (-140 ans)
+| An 3 du Grand Pommier
 |}
 
 = Population =
@@ -64,8 +64,6 @@
 | Habitants
 | [[Augal]] · [[Zakin]]
 |-
-| Anciens habitants
-| [[Kaz et Kin]] · [[Orryn Pilwiken]]
 |}
 
 = Histoire =
