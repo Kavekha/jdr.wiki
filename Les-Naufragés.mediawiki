@@ -95,21 +95,20 @@ Au pied de l'arbre, une gnomette semble méditer. [[Ethia]] et [[Namikigama]] es
 L’échange est rapide, et la Druidesse leur parle de [[Daphini]] la Rebouteuse qui pourra révéler le contenu de ce vieux parchemin que la moine se traine depuis le début et "régler le problème de froid que son épée diffuse". Elle se trouve à l'entrée du Quartier du Poisson.
 
 == Au Bidule Magique ==
-Decouverte de l'Echoppe de Muliguth.
-Plein d'objets, dont les vetements raccommodants que Draky achete. Cape séduit Jethro.
-Discussion pour une Pierre des Vents
-Appelle souvent une Vorokia qui n'est pas là.
-En acheter une volée pour 300 po dans 3 jours (pas forcement bonne) ou une pierre magique qui parle qu'il a vendu à un bourgeois. Pour 200 po, il organise le transport pour la reprendre.
+Tandis que la Tiefelin et la Gnome explorent les autres quartiers, [[Jethro]] et [[Draky]] se rendent au Bidule Magique pour y trouver peut-être une Pierre des Vents. Un vieux gnome se dévoile à eux et leur présente de nombreux objets magiques plus inutiles les uns que les autres. Il ne cesse de hurler le nom d'une "[[Vorokia]]" entre deux propositions à ces clients potentiels. Les vêtements raccommodeurs séduisent le Drakeide et la cape virevoltante fait de l'oeil à notre roublard. 
 
-== Decisions ==
-Discussion ensemble pour choisir.
-Argument de Jethro
-Medelmerick veut vendre sa cargaison pour acheter la pierre.
-Jethro veut echanger le Disque Flottant pour réduire le prix.
-Tout le monde accepte.
-Muliguth accepte, mais il faut payer les 50 po de taxe des Naufrageurs.
-Rendez vous pris pour la nuit suivante.
-D'ici là, on compte voir la Rebouteuse pour le rituel de Nami.
+Le gnome, du nom de [[Muliguth]], n'est pas opposé à l'idée de fournir une Pierre des Vents d'occasion, mais il lui faudra quelques jours pour l'obtenir. Une autre possibilité est d'aller voler un bourgeois qui vient de lui en acheter une très particulière: une pierre des vents douée de voix, un fait unique! Pour 200 pièces d'or, il fourni l'adresse et le transport pour la récupérer. 
+
+[[Jethro]] annonce qu'il reviendra avec une décision, après consultation de ses camarades.
+
+== Décisions ==
+Chacun se retrouve à la taverne, et [[Jethro]] expose ses arguments: voler la pierre des vents particulière est un risque mais on peut être certain qu'elle sera fonctionnelle, ce qu'une pierre d'occasion ne garanti pas du tout. Chacun est d'accord avec cela d'autant plus que pour [[Namikigama]] et [[Draky]], c'est clairement cet élémentaire rencontré il y a plusieurs semaines désormais. 
+
+[[Medelmerick]] souhaite participer à l'achat de la pierre et dés qu'il aura pu vendre sa cargaison il leur rachètera volontiers leur part. Il retrouve de l’énergie et de la motivation, et annonce qu'il commencera d'intensives recherches dés le lendemain. 
+
+Mais [[Jethro]] a une autre proposition: donner le [[Disque flottant]] pour réduire le prix et s'épargner des poursuivants. Cette fois-ci, chacun est d'accord avec cela. 
+
+Quelques heures plus tard, un accord est passé avec [[Muliguth]] : le [[Disque flottant]] et 50 pièces d'or de commission pour Papa [[Boran]] le chef des Naufrageurs, en échange de l'accès à la maison du bourgeois demain soir. 
 
 = Récompenses =
 * 520 xp (Passage au niveau 5)
