@@ -1,5 +1,5 @@
 {| class="wikitable"
-!colspan="2"|Daphini
+!colspan="2"|Daphili
 |-
 |Type
 |NPC
