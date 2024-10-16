@@ -1,0 +1,75 @@
+{| class="wikitable"
+!colspan="2"|Gildrit
+|-
+|Autres noms
+|
+|-
+|Type
+| Ville
+|-
+|Dirigeant(e)
+|[[Onegia]]
+|-
+|Membres importants
+|[[Kalepo]] · [[Pavi]]
+|-
+|Cultes
+|Ancètres
+|-
+!colspan="2"|Relations diplomatiques
+|-
+|Alliés
+|[[Académie du Savoir]]
+|-
+|Ennemis
+|
+|-
+|Neutres
+|[[BriseWyrm]] · [[Pydemian]] 
+|-
+!colspan="2"|Géographie
+|-
+|Plan d'existence
+|Monde
+|-
+|Région
+|Bassin
+|-
+|Nation
+|[[Ilzagal]]
+|-
+|population
+|Majoritairement Gnome
+|-
+!colspan="2"|Histoire
+|-
+|Date de création
+| An 3 du Grand Pommier (-140 ans)
+|}
+
+= Population =
+
+{| class="wikitable"
+!colspan="2"|Population
+|-
+| Figures historiques
+|
+|-
+| Dirigeante
+| [[Onegia]]
+|-
+| Conseil des sages
+| [[Kalepo]] · [[Pavi]] · Autres fantomes & mages.
+|-
+| Habitants
+| [[Augal]] · [[Zakin]]
+|-
+| Anciens habitants
+| [[Kaz et Kin]] · [[Orryn Pilwiken]]
+|}
+
+= Histoire =
+
+= Gouvernement =
+
+= Société =
