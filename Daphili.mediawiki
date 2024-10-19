@@ -47,11 +47,14 @@
 |[[Les Naufragés]]
 |-
 |Première rencontre
-|
+| [[Visite nocturne]]
 |-
 |Dernière rencontre
-|
+| [[Visite nocturne]]
 |-
 |Nombre de sessions
-|
+| 1
 |}
+
+= Apparence =
+Une gnome avec une jolie robe, un gros nez et des petits yeux noirs.
