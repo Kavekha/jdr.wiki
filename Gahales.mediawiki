@@ -16,7 +16,7 @@
 | Prêtre
 |-
 |Niveau
-| ?
+| 0
 |-
 |Age
 | La vingtaine
