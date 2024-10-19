@@ -38,14 +38,13 @@
 |}
 
 = Déroulement =
-== Session 1 ==
-=== Nuit de repos ===
+== Nuit de repos ==
 Pas de cauchemar.
 Epee maudite et son froid, toujours.
 Mitsuha gemit, mention Annaphira
 Vision de Draky : vol au milieu des dragons. Attaque d'une ville. Se reveille avec des ailes.
 
-=== Rituel de Delivrance de la Malediction ===
+== Rituel de Delivrance de la Malediction ==
 Rencontre avec Daphili.
 Negociation et partage du cout.
 Rituel : appel des collines.
@@ -53,26 +52,26 @@ Venue de l'Armure Vivante.
 Combat difficile & baguette projectile.
 Illusion & dissipation de la magie.
 
-=== parchemin & ethia ===
+== parchemin & ethia ==
 Ethia devient apprentie.
 Annalyse du parchemin : sort de marche de vent.
 Séparation avec Ethia.
 
-=== Temps mort ===
+== Temps mort ==
 Medelmerick triste pour Ethia, doit trouver un nouveau membre.
 Flano content pour Ethia.
 Enfants à la recherche d'un dragon.
 Namikigama & Pauthak pour la cuisine.
 Renseignements sur les vents & Moine Mekkadil.
 
-=== Aide Mitsuha ===
+== Aide Mitsuha ==
 Flavo & Draky au Temple de Sulimo.
 Inviter Gahales à venir voir Mitsuha.
 Revelation du dragon & evanouissement.
 Etude de Mitsuha par Gahales.
 Invitation à venir le voir si ca empire.
 
-=== Objectifs ===
+== Objectifs ==
 Voir le grand maitre Mekkadil au Mont Baneheru
 Enquêter sur les vents au Mont Baneheru 
 Cambriolage pour récuperer Pierre des Vents spéciale.
