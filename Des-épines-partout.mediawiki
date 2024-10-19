@@ -20,13 +20,13 @@
 | [[Pydemian | Basse Ville (Pydemian)]]
 |-
 | Antagoniste(s)
-| [[Carrel Heyder]] · [[Cedoric Jangar]] · [[Kaz et Kin]] · [[Xaes]] · [[Hagren]] · [[Shaeleg]] · [[Morelm]]
+| [[Kaz et Kin]] · [[Xaes]] · [[Hagren]] · [[Shaeleg]]
 |-
 | Allié(s)
-| [[Eimrich]] · [[Jeffrey]] · [[Sindri Garrick]] · [[Saark]] · [[Mowan Mudbrand]]
+| [[Jeffrey]] · [[Sindri Garrick]] · [[Saark]]
 |-
 | Autre(s)
-| [[Isolde]] · [[Iggriston]] · [[Furie Sanglante]]
+| [[Furie Sanglante]]
 |-
 !colspan="2"| Ordre
 |-
@@ -56,7 +56,7 @@ En quelques mots, Jeffrey explique que tout le monde est en alerte et que la fam
 Jeffrey raconte que le monde de demain sera différent, et que si chacun survit il y aura une place pour Jethro dans ce nouveau monde. Il lui donne un gage d'estime avec un bracelet mécanique.  
 
 == Échanges avec Sindri Garrick==
-Namikigama rejoint dans la cuisine son maitre le gnome Sindri Garrick, a qui elle raconte l'ensemble de ses aventures et notamment son rêve de la femme au tatouage rouge feu. Le gnome explique qu'il s'agit de la légendaire [[Fureur Sanglante]], une vision que tous les moines finissent par avoir et que lui-même il cherche en parcourant le monde de monastère en monastère, ne s’arrêtant qu'en quelques occasions pour partager son savoir.  
+Namikigama rejoint dans la cuisine son maitre le gnome Sindri Garrick, a qui elle raconte l'ensemble de ses aventures et notamment son rêve de la femme au tatouage rouge feu. Le gnome explique qu'il s'agit de la légendaire [[Furie Sanglante]], une vision que tous les moines finissent par avoir et que lui-même il cherche en parcourant le monde de monastère en monastère, ne s’arrêtant qu'en quelques occasions pour partager son savoir.  
 Il propose à Namikigama de lui faire un tatouage: cela représente des griffes occultes.  
 
 == Révélations de Mitsuha==
@@ -108,11 +108,7 @@ Dans les jours qui viendront, les rumeurs apporteront au groupe différentes nou
 * Il se raconte que le héros [[Jager]], accompagné de [[Shizumi]], ont repoussés un assaut Gnoll dans la Basse Ville.  
 
 = Récompenses & trésors =
-* Une broche magique, donnée par [[Eimrich]] à [[Jethro]].
-* 420 xp (Session 1. Passage au Niveau 4).
-* 540 xp (Session 2)
-* 1120 xp (Session 3)
-* Potions d'escalade et de guérison majeure. Les potions sont bues pour pénétrer dans le bateau étrange de [[Carrel Heyder]].  
+* 1120 xp
 * Gantelets de Puissance, offert par [[Mitsuha]] à [[Draky]].
 * Tatouage de griffes occultes, tatoué par [[Sindri Garrick]] aux bras de [[Namikigama]].
 * Bracelet mécanique, donné par [[Jeffrey]] à [[Jethro]].
@@ -122,19 +118,9 @@ Dans les jours qui viendront, les rumeurs apporteront au groupe différentes nou
 * Une baguette de projectiles magiques, récupérée sur le corps de [[Shaeleg]] par [[Draky]].
 
 = Conséquences=
-* Le [[Morelm|mage rouquin au tatouage de kraken]] a survécu à la confrontation avec les héros, mais aussi à la bataille du palais où il aurait accompli un acte de bravoure.  
-* Le Culte de l' [[Oeil des abysses]] a désormais la confirmation de la destruction du [[Venerable]] par les héros!  
-* [[Namikigama]] a partagé avec [[Jethro]] la vision reçue lorsqu'elle a touché le Disque Flottant, qui s'avère semble-t-il être une clé magique.   
-* [[Namikigama]] a été confrontée au souvenir de [[Hessorn]] emprisonné et la pauvre [[Chloé]] abandonnée. La jeune fille se trouve en Haute Ville, pour quelle raison?
-* [[Isolde]] et [[Cedoric Jangar]] semblent en conflit autour d'une cérémonie en l'honneur d'[[Alidane]] et la disparition du [[Flavian de Pydemian|Prince Marchand]]. 
 * [[Carrel Heyder]] a envoyé [[Kaz et Kin|Kin]] et [[Xaes]] pour traquer dans Pydemian [[Draky]] et [[Mitsuha]]. L'intervention des hommes de [[Jeffrey]] à la demande [[Jethro]] ont permis de les écarter, mais ils sont restés en Basse Ville où ils ont protégés la population lors d'attaques gnolls. Ils comptent certainement poursuivre leur mission.  
-* [[Jethro]] a rencontré un Nain de sa guilde, [[Mowan Mudbrand]], qui lui a rendu une faveur. Il a été blessé pendant la bataille, et a perdu plusieurs camarades. [[Jethro]] a laissé un message pour [[Oriastr]] dans son repère.  
-* [[Eimrich]] et [[Iggriston]] sont retournés à [[BriseWyrm]], avec l'aide des [[Chevaucheurs d'Ecume]].  
-* [[Mitsuha]] est libérée et réunie avec [[Draky]]!  
-* Il y a au moins encore un Drakeide prisonnier et destiné au Roi Sorcier.  
-* Le directeur de la prison fait face à une évasion alors qu'il est en effectif réduit.  
-* Un groupe s’apprête à les poursuivre.
+* [[Mowan Mudbrand]] a été blessé pendant la bataille, et a perdu plusieurs camarades. 
 * L'Armée du [[Dévoreur]] a été repoussée, mais continue d'errer dans la campagne de Pydemian. La région demeure peu sûre.  
 * [[Snog]] est de nouveau libre et attends caché de pouvoir quitter la ville.  
-* [[Namikigama]] a eu une nouvelle vision de la [[Fureur Sanglante]], qu'elle a décidé de rechercher à son tour, comme le fait son maitre [[Sindri Garrick]].  
+* [[Namikigama]] a eu une nouvelle vision de la [[Furie Sanglante]], qu'elle a décidé de rechercher à son tour, comme le fait son maitre [[Sindri Garrick]].  
 * [[Draky]] a pris contact avec [[Saark]], pour parler du liquide vert et des marais putrides.  
