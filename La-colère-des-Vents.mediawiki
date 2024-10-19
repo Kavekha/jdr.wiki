@@ -12,26 +12,26 @@ Second arc de la campagne [[Sous le regard des abysses]]. Il succède à [[Le Ve
 |Titre
 |Date 
 |-
-|1x7
+|1x11
 |[[Dans notre sillage]]
 | 6 Octobre 2024
 |-
 | Résumé
 |colspan="2"| En route vers Norbrande pour leur premier périple maritime, nos héros reçoivent la conséquence d'actions passées contre le Culte de l' [[Oeil des Abysses | Oeil]].
 |-
-|1x8
+|1x12
 |[[Les Naufragés]]
 | 13 Octobre 2024
 |-
 | Résumé
 |colspan="2"| Obligés de retrouver une Pierre des Vents, nos héros arrivent à Ilzagal quand soudain une étrange lumière apparait autour de la grande montagne et une onde de choc se propage violemment dans la ville et au delà.
 |-
-|1x9
-|[[Visite nocturne]]
+|1x13
+|[[Un désir de vengeance]]
 | 19 Octobre 2024
 |-
 | Résumé
-|colspan="2"| [[Namikigama]] et [[Draky]] profitent de leur journée pour lever la malédiction de l'épée vengeresse, en attendant que la soirée commence pour mettre en place leur cambriolage et récupérer la Pierre des Vents particulière. 
+|colspan="2"| [[Namikigama]] et [[Draky]] profitent de leur journée pour lever la malédiction de l'épée vengeresse.
 |}
 
 == Infos ==
