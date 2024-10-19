@@ -1,5 +1,5 @@
 {| class="wikitable"
-!colspan="2"|Les Choses d'en dessous
+!colspan="2"|Expedition dans les profondeurs
 |-
 |Campagne
 |[[Sous le regard des Abysses]]
@@ -11,7 +11,7 @@
 |1x4
 |-
 |Date
-|15 Juillet 2024 · 03 Aout 2024 · 10 Aout 2024
+|15 Juillet 2024
 |-
 | Avec
 | [[Draky]] · [[Namikigama]] · [[Jethro]]
@@ -23,13 +23,13 @@
 | [[Pydemian | Première cité de Pydemian]]
 |-
 | Antagoniste(s)
-| [[Venerable|Pyralan]] · [[Oeil des Abysses]] · [[Kraken de Pyralan]]
+| 
 |-
 | Allié(s)
 | [[Eimrich]] · [[Boggard]] · [[Jeffrey]]
 |-
 | Autre(s)
-| [[Devonroar]]
+| 
 |-
 !colspan="2"| Ordre
 |-
@@ -37,7 +37,7 @@
 |Suivant
 |-
 |[[De l'Abime il vous regarde]]
-|[[Le Signe du Ver]]
+|[[Les Choses d'en dessous]]
 |}
 
 Les aventuriers escortent le savant Nain [[Eimrich]] dans une expédition sous la cité de Pyralan à la demande de [[Jeffrey]]. Ils vont y découvrir l'origine du culte de l' [[Oeil des Abysses]] et bien d'autres secrets.  
