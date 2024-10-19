@@ -53,19 +53,33 @@
 |[[Dans notre sillage]]
 |-
 |Dernière rencontre
-|[[Les Naufragés]]
+|[[Un désir de vengeance]]
 |-
 |Nombre de sessions
-|2
+|3
 |}
 
 = Apparence =
 Un petit nez rose, des yeux malicieux, les cheveux bruns avec un chignon au dessus de la tête.
+Son tempérament est joyeux et optimiste, avec un brin de naïveté et manque de tact.
 
-= Première rencontre =
+= Aventures à Ilzagal =
+== Première rencontre ==
 Elle est mousse à la Libellule, dont le capitaine est [[Medelmerick]]. Cuisinière de l'équipage, elle partage son savoir avec [[Namikigama]] et [[Draky]]. Elle maitrise quelques petits tours de magie, comme la Main du Mage, mais son trop grand enthousiasme rends [[Namikigama]] inconfortable qui la soupçonne de jouer double jeu.
 
+== Confrontation avec les Sahuagins ==
 Au cours du combat contre le Baron [[Kagato]] et ses Sahuagins, elle lance quelques sorts un peu offensifs et finie à l'eau lorsque le bateau tangue sous l'effet de la Pierre des Vents détruite par [[Tsunagi]]. 
+
+== Apprentie Magicienne ==
+Le malheureux destin de la Libellule est une aubaine pour Etia en la conduisant à [[Ilzagal]]. Dans la cité gnome, elle se rends en compagnie de [[Namikigama]] au [[Grand Pommier]] où elles entendent le nom de [[Daphili]] la Rebouteuse.
+
+Elle assiste au rituel de délivrance de la Malédiction de [[Namikigama]], et ose demander à la Gnome de la prendre pour apprentie. Elle prends dans ses bras [[Namikigama]] et [[Draky]], leur demande de remercier [[Medelmerick]] et de saluer [[Flano]] pour elle. 
+
+Qu'ils n’hésitent pas à venir la voir s'ils en ont besoin!
+
+= Relations avec les personnages =
+* Bien que [[Namikigama]] semble méfiante à son égard, Etia développe une relation avec elle: elles dansent ensemble à l'auberge du dernier naufrage le jour de leur arrivée à [[Ilzagal]], elles visitent la cité jusqu'au [[Grand Pommier]] et la gnome accompagnera la Moine chez [[Daphili]] pour mettre fin à sa malédiction.
+* Sans qu'aucun lien évident ne soit visible, [[Draky]] est celui qui l'encourage à demander à [[Daphili]] de la prendre pour apprentie.
 
 = Motivations =
 * Devenir l'apprentie d'un magicien.
