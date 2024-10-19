@@ -38,11 +38,25 @@ Des héros en devenir se trouvent mêlés à un ancien conflit entre le Dévoreu
 |colspan="2"| Des disparitions dans la Basse-Ville conduisent nos héros jusqu'à une secte ancienne infiltrée dans la cité de [[Pydemian]].
 |-
 |1x4
-|[[Les Choses d'en dessous]]
-|15 Juillet 2024, 3 Aout 2024, 10 Aout 2024
+|[[Expedition dans les profondeurs]]
+|15 Juillet 2024
 |-
 | Résumé
-|colspan="2"| En expédition avec le nain [[Eimrich]] de l’[[Académie du Savoir]], nos héros découvrent le secret de la première cité de [[Pydemian]].
+|colspan="2"| [[Oriastr]] et [[Jeffrey]] mettent en place une expédition pour le nain  [[Eimrich]] de l’[[Académie du Savoir]] pour découvrir les secrets de la première cité de [[Pydemian]].
+|-
+|1x5
+|[[Les Choses d'en dessous]]
+|3 Aout 2024
+|-
+| Résumé
+|colspan="2"| L'expédition organisée pour [[Eimrich]] découvre la relation entre les humains et les nains au temps de la première cité de [[Pydemian]].
+|-
+|1x6
+|[[Entre Ver et Kraken]]
+|10 Aout 2024
+|-
+| Résumé
+|colspan="2"| Le groupe pénètre dans la tour entourée du tentacule, alors que le Grand Ver s'élance à l'assaut du Kraken au son des tambours.
 |-
 |1x5
 |[[Le Signe du Ver]]
