@@ -67,12 +67,19 @@ Des héros en devenir se trouvent mêlés à un ancien conflit entre le Dévoreu
 |-
 |1x8
 |[[Le Signe du Ver]]
-|1 Septembre 2024, 8 Septembre 2024
+|1 Septembre 2024
 |-
 | Résumé
 |colspan="2"| L'assaut de l'Armée du [[Dévoreur]] a commencé, et nos héros profitent de l'occasion pour régler leurs comptes avec le [[Roi Sorcier]].
 |-
-|1x6
+|1x9
+|[[Des epines partout]]
+|8 Septembre 2024
+|-
+| Résumé
+|colspan="2"| Poursuivis par [[Kaz et Kin|Kin]] et [[Xaes]], nos héros rejoignent la Basse Ville alors que des épines commencent à sortir du sol et emprisonner les lieux.
+|-
+|1x10
 |[[Ou vous portera le vent]]
 | 15 Septembre 2024
 |-
