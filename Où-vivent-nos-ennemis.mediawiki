@@ -95,7 +95,7 @@ Les aventuriers vont se reposer. Demain, ils décideront ce qu'ils feront. La Ba
 
 = Conséquences=
 * Le [[Morelm|mage rouquin au tatouage de kraken]] a survécu à la confrontation avec les héros, mais aussi à la bataille du palais où il aurait accompli un acte de bravoure.  
-* Le Culte de l' [[Oeil des abysses]] a désormais la confirmation de la destruction du [Venerable](https://github.com/Kavekha/jdr/wiki/Venerable) par les héros!  
+* Le Culte de l' [[Oeil des abysses]] a désormais la confirmation de la destruction du [[Venerable]] par les héros!  
 * [[Namikigama]] a partagé avec [[Jethro]] la vision reçue lorsqu'elle a touché le Disque Flottant, qui s'avère semble-t-il être une clé magique.   
 * [[Namikigama]] a été confrontée au souvenir de [[Hessorn]] emprisonné et la pauvre [[Chloé]] abandonnée. La jeune fille se trouve en Haute Ville, pour quelle raison?
 * [[Isolde]] et [[Cedoric Jangar]] semblent en conflit autour d'une cérémonie en l'honneur d'[[Alidane]] et la disparition du [[Flavian de Pydemian|Prince Marchand]]. 
