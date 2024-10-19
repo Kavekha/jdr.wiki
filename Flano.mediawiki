@@ -53,7 +53,7 @@
 |[[Dans notre sillage]]
 |-
 |Dernière rencontre
-|[[Visite nocturne]]
+|[[Un désir de vengeance]]
 |-
 |Nombre de sessions
 |3
@@ -62,7 +62,8 @@
 = Apparence =
 Un jeune homme bien bâti, mais maladroit comme s'il ne maîtrisait pas son corps. Le regard un peu triste.
 
-= Première rencontre: au bord de la Libellule =
+= Aventures à Ilzagal =
+== Première rencontre: au bord de la Libellule ==
 Jeune mousse maladroit et silencieux de l'équipage, Flano raconte faire le trajet de Pydemian et BriseWyrm depuis deux ans maintenant. 
 
 Alors qu'ils ne sont que tous les deux, [[Namikigama]] l'encourage à se confier. Il lui explique être né à Pydemian où il a perdu sa mère. Il a rejoint l'équipage quand son père qu'il ne le connaissait pas l'a retrouvé après son évasion de [[Aujir Tural]], où il était esclave de [[Akebhé]]. Son vrai désir est de se rendre à l' [Kudha Ghud|Ile des Guerisseurs]] pour y devenir médecin, bien qu'il ait déjà été refusé par les prêtres à Pydemian.
