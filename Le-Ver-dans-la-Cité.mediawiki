@@ -58,9 +58,16 @@ Des héros en devenir se trouvent mêlés à un ancien conflit entre le Dévoreu
 | Résumé
 |colspan="2"| Le groupe pénètre dans la tour entourée du tentacule, alors que le Grand Ver s'élance à l'assaut du Kraken au son des tambours.
 |-
-|1x5
+|1x7
+|[[Où vivent nos ennemis]]
+|15 Aout 2024
+|-
+| Résumé
+|colspan="2"| Le portail du [[Venerable]] conduit nos héros dans un sanctuaire dédié à l' [[Oeil des Abysses]], au coeur du Palais de Pydemian.
+|-
+|1x8
 |[[Le Signe du Ver]]
-|15 Aout 2024, 1 Septembre 2024, 8 Septembre 2024
+|1 Septembre 2024, 8 Septembre 2024
 |-
 | Résumé
 |colspan="2"| L'assaut de l'Armée du [[Dévoreur]] a commencé, et nos héros profitent de l'occasion pour régler leurs comptes avec le [[Roi Sorcier]].
