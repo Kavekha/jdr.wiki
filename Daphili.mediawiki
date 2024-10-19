@@ -13,13 +13,13 @@
 | Gnome
 |-
 |Classe
-| Magicienne?
+| Magicienne
 |-
 |Niveau
 | ?
 |-
 |Age
-| ?
+| La quarantaine
 |-
 |Lieu
 | [[Ilzagal]]
@@ -31,12 +31,12 @@
 |Aucune
 |-
 |Religion
-|Non mentionnée
+|Roi Nibelung
 |-
 !colspan="2"|Statut
 |-
 |statut
-|Vivant
+|Vivante
 |-
 !colspan="2"|Apparitions
 |-
