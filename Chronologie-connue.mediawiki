@@ -79,16 +79,16 @@ L'An 0 de [[Pydemian]] est la date de la fondation de la Première Cité par [[V
 |-
 | 247 (17)
 | Éveil du Ver du [[Dévoreur]] et du Kraken de l' [[Oeil des Abysses]] sous la cité de [[Pydemian]].
-| [[Les Choses d'en dessous | 1x4]]
+| [[Les Choses d'en dessous | 1x5]]
 |-
 | 247 (18)
 | Assaut de la Cité de [[Pydemian]] par les forces du [[Dévoreur]].
-| [[Le Signe du Ver | 1x5]]
+| [[Le Signe du Ver | 1x8]]
 |-
 | 247 (21)
 | * Arrivée de [[Akebhé]] et [[Presage]] à [[Pydemian]].
 * Réapparition de [[Flavian de Pydemian]] au Palais.
-| [[Ou vous portera le vent|1x6]]
+| [[Ou vous portera le vent|1x10]]
 |-
 |}
 
@@ -106,15 +106,15 @@ L'An 0 de [[Ilzagal]] est la date où la graine du Grand Pommier a été planté
 |-
 | 0
 | La graine du Grand Pommier est plantée en [[Ilzagal]] après la fuite des gnomes.
-| [[Les Naufragés|1x8]]
+| [[Les Naufragés|1x12]]
 |-
 | 28
 | Douze familles gnomes quittent [[Ilzagal]] avec une graine du Grand Pommier.
-| [[Les Naufragés|1x8]]
+| [[Les Naufragés|1x12]]
 |-
 | 141
 | Le Mont [[Baneheru]] se colore d'une lumière étrange et des vents violents bouleversent l'ensemble de l'île.
-| [[Les Naufragés|1x8]]
+| [[Les Naufragés|1x12]]
 |}
 
 
@@ -129,5 +129,5 @@ L'An 0 de [[Ilzagal]] est la date où la graine du Grand Pommier a été planté
 |-
 | -8 ans
 | Le [[Roi Sorcier]] s'empare de [[Norbrande]].
-| [[Ou vous portera le vent|1x6]]
+| [[Ou vous portera le vent|1x10]]
 |}
