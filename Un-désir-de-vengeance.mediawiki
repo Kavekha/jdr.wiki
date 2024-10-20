@@ -39,16 +39,32 @@
 
 = Déroulement =
 == Nuit de repos ==
-Pas de cauchemar.
-Epee maudite et son froid, toujours.
-Mitsuha gemit, mention Annaphira
-Vision de Draky : vol au milieu des dragons. Attaque d'une ville. Se reveille avec des ailes.
+Le froid de l'épée maudite force [[Namikigama]] à dormir au fond du dortoir: "faut vraiment que tu ailles voir la rebouteuse pour régler ton problème de pieds froids!" lui lance [[Ethia]].
 
-== Rituel de Delivrance de la Malediction ==
-Rencontre avec Daphili.
-Negociation et partage du cout.
-Rituel : appel des collines.
-Venue de l'Armure Vivante.
+Pour la première fois depuis quelques temps, la nuit ne leur apporte aucun cauchemar. [[Jethro]] réalisant cela comprends que ces rêves provenaient du [[Disque flottant]].
+
+Ce n'est pas vrai cependant pour [[Draky]]. Dans les bras de sa sœur gémissante, murmurant toujours le nom de [[Annaphira]], [[Draky]] sent le noir du sommeil tirer au blanc. 
+
+Il se sent flotter, voler même! Il est au milieu de dragons, en sécurité mais déterminé, et perce les nuages. Sous lui se trouve une cité aux tours gigantesques en train de s'effondrer dans la mer. Des boules d'une flamme bleue sont projetées vers lui et les autres dragons. L'une finie par le toucher et [[Draky]] se réveille en hurlant, des ailes spectrales lui apparaissent dans le dos soudainement.
+
+== Rituel de Délivrance de la Malédiction ==
+[[Namikigama]], [[Draky]] et [[Ethia]] décident de se rendre chez la Rebouteuse dont la druidesse leur a parlé. Elles quittent le quartier des épaves pour traverser le quartier des invités avant d'arriver au quartier du Poisson où [[Daphili]] vit. Les vents sont extrêmement violents, et la petite maison de la rebouteuse tremble à chacun de leur passage.
+
+Une phase de négociation commence avec [[Daphili]], où [[Namikigama]] espère ne pas payer une somme de 100 pièces d'or mais doit s'y résoudre. Elle échange avec [[Draky]] une potion de guérison pour qu'il participe, et le Drakeide vide sa bourse pour elle.
+
+La gnome use de magie: ses yeux deviennent dorés puis d'un gris lumineux. Elle observe l'épée maudite. Cette lame porte en elle le désir de vengeance d'un homme, un homme qui n'avait que cette arme en main lorsqu'il a été gravement traumatisé par un terrible évènement. 
+
+[[Daphili]] trace au sol un pentacle, à chaque branche sont placées des bougies. Il est demandé à [[Namikigama]] de se mettre au centre avec l'épée, et la Rebouteuse commence son invocation. 
+
+ J'en appelle aux Collines de l'Est,
+ Où règne le Premier Nibelung,
+ Retire la Malédiction!
+
+Un grand froid s'empare des lieux. L'obscurité semble s'installer, absorbant jusqu'à la lumière même des flammes des bougies. Des grincements métalliques résonnent dans le silence. 
+
+Une silhouette se dessine alors que la lumière se diffuse de nouveau. Une silhouette d' [[Kolvier|Armure Vivante]]. "[[Sabelad]]!! Je suis là pour appliquer la sentence du Prince [[Akebhé]] !!", affirme-t-elle avant d'attaquer [[Namikigama]].
+
+== Combat ==
 Combat difficile & baguette projectile.
 Illusion & dissipation de la magie.
 
