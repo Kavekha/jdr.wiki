@@ -29,24 +29,28 @@ La date de réference est celle de l'exploration des ruines de la vieille tour d
 | Jour 17
 | * Les héros tuent le [[Venerable]] et quittent la Première Cité de [[Pydemian]] par un portail magique.
 * [[Namikigama]] vole le [[Disque Flottant]]. 
-| [[Les Choses d'en dessous | 1x4]]
+| [[Entre Ver et Kraken | 1x6]]
 |-
 | Jour 18
 | * Evasion de [[Mitsuha]].
 * Les héros tuent [[Shaeleg]], mettant fin aux murs d'épines isolant les quartiers de Pydemian.
-| [[Le Signe du Ver | 1x5]]
+| [[Le Signe du Ver | 1x8]]
 |-
 | Jour 21
 |[[Jethro]], [[Namikigama]] et [[Draky]] quittent la cité avec [[Mitsuha]], transportés par [[Medelmerick]] au bord de la Libellule.
-| [[Ou vous portera le vent|1x6]]
+| [[Ou vous portera le vent|1x10]]
 |-
 | Jour 23
 |La Libellule est attaquée par les Sahuagins du Baron [[Kagato]] et leur pierre des Vents brisée pendant le combat.
-|[[Dans notre sillage|1x7]]
+|[[Dans notre sillage|1x11]]
 |-
 | Jour 24
 |La Libellule arrive à [[Ilzagal]] au moment où l'île subit soudainement des vents d'une terrible violence.
-|[[Les Naufragés|1x8]]
+|[[Les Naufragés|1x12]]
+|-
+| Jour 25
+|[[Namikigama]] est libérée de sa malédiction après un affrontement contre l' [[Kolvir|Armure Vivante]]. 
+|[[Un désir de vengeance|1x13]]
 |}
 
 = Les Territoires =
