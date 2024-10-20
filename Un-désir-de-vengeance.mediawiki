@@ -26,7 +26,7 @@
 |[[Mitsuha]] · [[Ethia]] · [[Flano]]
 |-
 | Autre(s)
-| [[Daphili]] · [[Gahales]] · [[Pauthak]]
+| [[Daphili]] · [[Gahales]] · [[Pauthak]] · [[Sabelad]]
 |-
 !colspan="2"| Ordre
 |-
@@ -62,7 +62,7 @@ La gnome use de magie: ses yeux deviennent dorés puis d'un gris lumineux. Elle 
 
 Un grand froid s'empare des lieux. L'obscurité semble s'installer, absorbant jusqu'à la lumière même des flammes des bougies. Des grincements métalliques résonnent dans le silence. 
 
-Une silhouette se dessine alors que la lumière se diffuse de nouveau. Une silhouette d' [[Kolvier|Armure Vivante]]. "[[Sabelad]]!! Je suis là pour appliquer la sentence du Prince [[Akebhé]] !!", affirme-t-elle avant d'attaquer [[Namikigama]].
+Une silhouette se dessine alors que la lumière se diffuse de nouveau. Une silhouette d' [[Kolvir|Armure Vivante]]. "[[Sabelad]]!! Je suis là pour appliquer la sentence du Prince [[Akebhé]] !!", affirme-t-elle avant d'attaquer [[Namikigama]].
 
 == Combat ==
 Combat difficile & baguette projectile.
