@@ -19,8 +19,8 @@
 |Non
 |-
 |Propriétés connues
-|Rêves de souvenirs enfouis
-|Rêves d'angoisses à venir
+|* Rêves de souvenirs enfouis
+* Rêves d'angoisses à venir
 |-
 !colspan="2"|Historique
 |-
