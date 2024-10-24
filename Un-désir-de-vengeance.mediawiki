@@ -74,40 +74,45 @@ Les poings de l' [[Kolvir|Armure Vivante]] se transforment soudainement en épé
 [[Draky]] a le même avis, et incante son sort de Dissipation de la Magie sur l'Armure. Elle s'évapore sur le coup, et la lumière du jour se repends à nouveau dans la cabane de la Rebouteuse.
 
 == Ce que contient le sort du parchemin ==
-Ethia devient apprentie.
-Annalyse du parchemin : sort de marche de vent.
-Séparation avec Ethia.
+A la fin de l'affrontement, [[Draky]] encourage [[Ethia]] à demander de devenir l'apprentie de la Rebouteuse. Elle le remercie et fait sa demande, que [[Daphili]] accepte. La jeune gnome, ravie de sa nouvelle position, leur demande de remercier [[Medelmerick]] et d'embrasser [[Flano]] de sa part. Elle les invite à venir la voir si un jour ils ont besoin de son aide, quand elle aura appris suffisamment de choses.
 
-== Temps mort ==
-Medelmerick triste pour Ethia, doit trouver un nouveau membre.
-Flano content pour Ethia.
-Enfants à la recherche d'un dragon.
-Namikigama & Pauthak pour la cuisine.
-Renseignements sur les vents & Moine Mekkadil.
+[[Namikigama]], après que [[Draky]] le lui rappelle, demande si [[Daphili]] peut identifier le parchemin qu'elle balade depuis des semaines maintenant. Grâce à sa magie, la Rebouteuse est en mesure de lui révéler enfin de quoi il s'agit: un sortilège druidique de Marche sur les Vents, permettant à plusieurs personnes de prendre une forme gazeuse et voler pendant des heures. Ce sort est extrêmement puissant et son usage par parchemin est unique et peut échouer. [[Namikigama]] décide de le garder pour elle pour le moment, estimant qu'il peut être vendu.
 
-== Aide Mitsuha ==
-Flavo & Draky au Temple de Sulimo.
-Inviter Gahales à venir voir Mitsuha.
-Revelation du dragon & evanouissement.
-Etude de Mitsuha par Gahales.
-Invitation à venir le voir si ca empire.
+== Temps mort & la meilleure cuisinière du quartier des épaves ==
+Le duo revient à l'auberge du dernier naufrage pour y passer le reste de sa journée avant que ne vienne l'heure du cambriolage en vue de récupérer la Pierre des Vents particulière qu'ils pensent être l'esprit des vents rencontrés sous [[les ruines de la vieille tour]].
 
-== Objectifs ==
-Voir le grand maitre Mekkadil au Mont Baneheru
-Enquêter sur les vents au Mont Baneheru 
-Cambriolage pour récuperer Pierre des Vents spéciale.
+[[Medelmerick]] est désolé du départ de [[Ethia]]: il va devoir recruter désormais un nouveau membre pour son équipage. [[Flano]] est partagé entre tristesse de perdre son amie, et content qu'elle puisse poursuivre ses rêves. Il continue de garder un oeil sur [[Mitsuha]].
+
+Les enfants tournent toujours autour d'eux, à la recherche du drakeide qu'ils ont vu et la mystérieuse créature cachée dans le dortoir, mais sans aucune réussite si bien que leur enthousiasme commence à s’éteindre. 
+
+[[Namikigama]] propose ses services à [[Pauthak]] pour la cuisine. Le Gnome accepte de la prendre à l'essai et elle leur fait un magnifique repas que l'ensemble des voyageurs présents ne cessent de réclamer au point que les deux servants se plaignent à la cuisinière du trop grand nombre de clients.
+
+Elle entends les discussions entre les habitués de la taverne: on y raconte que l'archimage [[Panaben]] et le maitre [[Mekkadil]] s'occupent de la création des Pierres de Vent, mais qu'il est possible qu'un rituel ait mal tourné et soit responsable de ce trou dans le ciel au dessus du mont [[Baneheru]]. Chacun espère que le maitre va se rendre au sommet de la montagne pour résoudre le problème car Ilzagal ne pourra pas survivre commercialement à ses conséquences. 
+
+== Aider Mitsuha ==
+[[Draky]] profite de ce temps pour se rendre avec [[Flano]] à la recherche d'un prêtre de [[Sulimo]] aux temples du quartier du Grand Pommier. Là bas, ils y rencontrent [[Gahales]], un humain, intrigué par les symptomes que lui décrit un [[Draky]] déguisé en humain / simili-[[Jethro]] sans préciser que la victime est une drakeide / demi-dragonne. Une donnation de 5 pièces d'or est faites pour le culte de [[Sulimo]] et [[Gahales]] accepte de les accompagner à l'auberge du Dernier Naufrage.
+
+Lorsque [[Gahales]] découvre la nature de [[Mitsuha]], il s'évanouit. Il se relève et s'évanouit une seconde fois lorsqu'il tente d'examiner la demi-dragonne. Finalement, prenant son courage à deux mains, il examine [[Mitsuha]] et fait par de ses conclusions: Ce qu'elle subit est le résultat d'une magie très ancienne et maléfique à laquelle les Divinités - dont [[Sulimo]] - se sont opposés et s'opposent encore. Il n'existe pas de remède à sa connaissance mais il fera des recherches.
+
+Beaucoup de questions sont posées auxquelles [[Draky]] réponds comme il peut, mentionnant notamment [[Norbrande]] et les bassines cylindriques de liquide vert. Avant de retourner au temple, il invite [[Draky]] à le contacter si la situation change et empire.
+
+== Explorer la Montagne? ==
+Ayant appris que le monastère du maitre [[Mekkadil]] se trouve au Mont [[Baneheru]] et que celui-ci à des élèves, [[Namikigama]] est très intéressée à lui rendre visite. Cela rejoint la curiosité de plus en plus prononcée de [[Draky]] à percer le mystère de ce trou dans le ciel.
+
+Mais cela devra attendre, car la nuit approche: il sera bientôt temps de réaliser le cambriolage et récupérer la Pierre des Vents, assurant ainsi leur possibilité de quitter les lieux et surtout, espèrent-ils, retrouver leur ami Esprit des Vents.
 
 = Récompenses =
 * 400 xp.
 * [[Namikigama]] est libérée de sa malédiction.
+* [[Namikigama]] a désormais identifié le parchemin de Marche sur les Vents.
 
 = Conséquences =
 * [[Ethia]] quitte l'équipage de la Libellule pour devenir l'apprentie de [[Daphili]].
 * [[Gahales]] le Prêtre de [[Sulimo]] a la connaissance de l'existence de [[Mitsuha]] et de la magie qui la transforme.
 
 = Horloges =
-* Des actions pourraient attirer l'attention sur eux [5/6].
+* Des actions pourraient attirer l'attention sur eux [5/6] (La cuisinière de génie!)
 * Les Naufrageurs pourraient s’intéresser à eux [1/4].
 * Des agents de Norbrande pourraient entendre parler de Drakeides [1/8].
 * La présence de [[Mitsuha]] pourrait être découverte [1/4].
-* Il y aurait un dragon en ville [1/4]
+* Il y aurait un dragon en ville [2/4] (Gahales se renseigne).
