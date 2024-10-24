@@ -20,7 +20,7 @@
 | [[Pydemian | Première cité de Pydemian]]
 |-
 | Antagoniste(s)
-| [[Venerable|Pyralan]] · [[Oeil des Abysses]] · [[Kraken de Pyralan]]
+| [[Venerable|Pyralan]] · Kraken de Pyralan
 |-
 | Allié(s)
 | [[Eimrich]]
@@ -77,10 +77,24 @@ Le combat se poursuit seul avec Draky qui parvient, malgré les tentacules magiq
 Namikigama ne peut s’empêcher de profiter de l'absence de Eimrich pour récupérer le Disque Flottant et se trouve brutalement prise d'une vision.  
 Jethro, essoufflé par sa fuite, rejoint le groupe pendant l'effondrement.  
 
-Les voici désormais de l'autre coté du Portail, sans retour possible désormais que la tour s'est effondrée, dans un lieu obscur fait de pierres froides. Le portail est au dessus d'une chaire, et des bancs en bois lui font face. Pour Jethro, ils sont désormais dans la Haute Ville de [[Region de Pydemian|Pydemian]], dans la gueule du loup.  
+Les voici désormais de l'autre coté du Portail, sans retour possible désormais que la tour s'est effondrée, dans un lieu obscur fait de pierres froides. Le portail est au dessus d'une chaire, et des bancs en bois lui font face. Pour Jethro, ils sont désormais dans la Haute Ville de [[Pydemian]], dans la gueule du loup.  
 
 == La vision provoquée par le Disque Flottant.==
 Quand [[Namikigama]] a pris le [[Disque Flottant]], elle s'est senti extirpée de son corps et emportée au dessus de l'océan. En vue, un archipel d'iles. Au centre, un œil apparait. Ses tentacules provoquent un tourbillon gigantesque, et d’énormes vagues partent de toutes les directions, la renvoyant dans son corps. Un froid terrible la glace.    
+
+= Personnages =
+== Nouveaux ==
+* [[Venerable]]
+* [[Cedoric Jangar]] (Nom inconnu)
+
+== Déjà connus ==
+* [[Eimrich]]
+
+== Mentionnés ==
+* [[Roi Sorcier]]
+* [[Flavian de Pydemian]]
+* [[Isolde]]
+
 
 = Récompenses=
 * 530 xp 
