@@ -20,6 +20,7 @@
 |-
 |Propriétés connues
 |Rêves de souvenirs enfouis
+|Rêves d'angoisses à venir
 |-
 !colspan="2"|Historique
 |-
@@ -29,10 +30,32 @@
 |Propriétaires
 |* ? 
 * [[Venerable]]
-* [[Namikigama]] (Volé)
-* Prêtresse Sahuagin (Donné)
+* [[Namikigama]] (Récupéré)
+* Prêtresse Sahuagin ("Donné")
 * [[Jethro]] (Récupéré)
+* [[Muliguth]] (Acheté)
 |-
 |Destin
 |?
 |}
+
+= Propriétaires =
+Le Disque est vu pour la première fois lors de l’expédition de [[Eimrich]], quand le groupe explore la [[Entre Ver et Kraken|Tour du Venerable]]. C’était l'un des objets protégés par le [[Venerable]]. [[Namikigama]] l'a récupéré après la mort de ce dernier, sans que [[Eimrich]] ne le sache. Elle a reçu une vision de l'Archipel oublié à ce moment-là.
+
+Lors de l' [[Dans notre sillage|attaque de la Libellule]] par les Sahuagins du baron [[Kagato]], [[Namikigama]] a donné le disque à la Prêtresse quand cela lui a été réclammé. Au cours du combat qui suivit, [[Jethro]] le lui a volé à l'insu des autres Sahuagins.
+
+Le disque a été échangé à [[Muliguth]] par [[Jethro]], avec l'accord du groupe, afin de réduire le prix de la mise en place d'un cambriolage pour récupérer une Pierre des Vents particulière que [[Namikigama]] et [[Draky]] pensent être l'Esprit des Vents des [[Les Ruines de la Vieille Tour |Ruines de la Vieille Tour]]. Il s'agissait de pouvoir quitter [[Ilzagal]] après les évènements de l' [[Les Naufragés|onde de choc]].
+
+= Rêves provoqués par le Disque =
+Le seul pouvoir connu du Disque, découvert a posteriori, est de provoquer des rêves ou des visions.
+
+[[Namikigama]] a eu la vision d'un archipel oublié, menacé par l'apparition de l' [[Oeil des Abysses]]. Ce rêve est revenu par la suite en révélant l'existence de la [[Furie Sanglante]] et de son combat contre la créature.
+
+[[Jethro]] a été confronté à la corruption de [[Pydemian]] par le [[Oeil des Abysses|Culte de l'Oeil]] puis s'est vu piégé à la table des [[Princes Marchands]] comme s'il était leur diner.
+
+Pour [[Draky]] et [[Mitsuha]], leurs visions concernaient leur séjour à [[Norbrande]] comme sujets d'experimentation aux mains de [[Carrel Heyder]].
+
+= Interference de l'Epée maudite =
+Après l'aquisition de l'épée maudite de [[Sabelad]] par [[Namikigama]], leurs rêves ont été perturbés par la présence de l' [[Kolvir|Armure Vivante]]. [[Namikigama]] en particulier s'est vu l'affronter par les yeux de [[Sabelad]].
+
+
