@@ -60,5 +60,21 @@ Les aventuriers pénètrent dans la grotte de nouveau, camouflés par la guilde 
 Les aventuriers découvrent au delà de ce boyau une énorme surface sous la terre, sous la cité: des tentacules immenses se propagent au milieu de ruines et d’énormes roches rependus partout. L'une de ces tentacules s'accroche à une tour, vers laquelle les aventuriers décident de se rendre. 
 Des cliquetis autour d'eux se révèlent être des crabes géants qui les attaquent. Une première vague est repoussée, mais lorsque la seconde vague frappe les aventuriers sont séparés : [[Shizumi]], [[Jager]] et [[Boggard]], le garde du corps de [[Eimrich]] sont perdus de vue.  
 
+= Personnages =
+== Nouveaux ==
+* [[Eimrich]]
+* [[Boggard]]
+
+== Déjà connus ==
+* [[Jager]]
+* [[Shizumi]]
+* [[Jeffrey]]
+
+== Mentionnés ==
+* [[Vashnu]]
+* [[Oriastr]]
+* [[Flavian de Pydemian]]
+
+
 = Récompenses=
 * 100 xp 
