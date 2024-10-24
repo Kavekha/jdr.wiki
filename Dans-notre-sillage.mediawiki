@@ -20,7 +20,7 @@
 | Mer de Pydemian.
 |-
 | Antagoniste(s)
-| [[Kagato]] · [[Morelm]] · [[Oeil des Abysses | Culte de l'Oeil]]
+| [[Kagato]]
 |-
 | Allié(es)
 |[[Mitsuha]] · [[Medelmerick]] · [[Ethia]] · [[Flano]]
@@ -130,6 +130,27 @@ Sans un mot, il se retire et plonge dans la mer.
 [[Mitsuha]] est conduite dans la soute, toujours évanouie et pesant extrêmement lourd. [[Medelmerick]] sort les rames, désormais seul moyen de naviguer désormais que la pierre des vents a été brisée. Il semble épuisé, sans énergie. 
 
 La destination la plus proche est [[Ilzagal]], à une dizaine d'heures d'ici. Se rendre à [[Norbrande]] prendrait bien plus de temps que prévu, et les vivres n'y suffiraient pas.
+
+= Personnages =
+== Nouveaux ==
+* [[Flano]]
+* [[Ethia]]
+* [[Kagato]]
+* [[Tsunagi]]
+* [[Sabelad]]
+
+== Déjà connus ==
+* [[Medelmerick]]
+* [[Mitsuha]]
+
+== Mentionnés ==
+* [[Kolvir|Armure Vivante]]
+* [[Annaphira]]
+* [[Morelm]]
+* [[Flavian de Pydemian]]
+* [[Akebhé]]
+* [[Furie Sanglante]]
+* [[Venerable]]
 
 = Récompenses =
 * 1110 points d'expérience.
