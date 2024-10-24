@@ -1,0 +1,50 @@
+{| class="wikitable"
+!colspan="2"|La Libellule
+|-
+|Type
+| Péniche alimentée par Pierre des Vents.
+|-
+|Vitesse
+|[[Pydemian]] - [[Norbrande]] en 5 jours.
+|-
+|Objectifs
+|Contrebande, transport de personnes.
+|-
+!colspan="2"|Membres
+|-
+|Capitaine
+|[[Medelmerick]]
+|-
+|Equipage
+|* [[Flano]]
+|Anciens membres
+|* [[Ethia]] 
+|-
+|Passagers
+|* [[Namikigama]]
+* [[Draky]]
+* [[Jethro]]
+* [[Mitsuha]]
+|-
+|Campagne
+|[[Sous le regard des Abysses]]
+|-
+|Mentionné dans
+|[[Dans notre sillage]]
+|-
+|Première rencontre
+|[[Dans notre sillage]]
+|-
+|Dernière rencontre
+|[[Un désir de vengeance]]
+|-
+|Nombre de sessions
+|3
+|}
+
+= De Pydemian à Ilzagal =
+
+La Libellule est le bateau de [[Medelmerick]]. Originellement destiné à de la contrebande entre [[Pydemian]] et [[BriseWyrm]], il doit transporté à [[Norbrande]] dans la plus grande discrétion le groupe de [[Jethro]] à la demande de [[Oriastr]] lors de leur [[Ou vous portera le vent| départ précipité]].
+
+L' [[Dans notre sillage|attaque des Sahuagins]] aux abords d' [[Ilzagal]] ont conduits à la déstruction de la Pierre des Vents, les obligeant à se diriger vers [[Ilzagal]] pour en obtenir une nouvelle. L' [[Les Naufragés|Onde de choc]] qui frappa l'île lui infligea d'importants dégâts, bloquant l'équipage en terre gnome.
+
