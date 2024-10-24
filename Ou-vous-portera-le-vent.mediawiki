@@ -20,13 +20,13 @@
 | [[Pydemian]] 
 |-
 | Antagoniste(s)
-| [[Kaz et Kin|Kin]] · [[Xaes]] · [[Presage]] · [[Akebhé]]
+| [[Kaz et Kin|Kin]] · [[Xaes]]
 |-
 | Allié(es)
 |[[Oriastr]] · [[Jeffrey]] · [[Saark]] · [[Mitsuha]] · [[Medelmerick]]
 |-
 | Autre(s)
-| [[Vision]] · [[Chloé]] · [[Flavian de Pydemian]] · [[Morelm]]
+| [[Vision]] · [[Chloé]] · [[Flavian de Pydemian]] · [[Presage]] · [[Akebhé]]
 |-
 !colspan="2"| Ordre
 |-
@@ -160,6 +160,36 @@ Ce que ne savent pas nos héros, c'est que d'autres bateaux quitteront ce jour-l
 * Un autre bateau transporte un [[Mesveri|homme blond]] avec une mèche bleue vers une destination inconnue.
 * Un autre encore a sur son pont un [[Hessorn|père]] et sa [[Chloé|fille]] en route pour trouver la guérison. 
 * Plus proche de la cité qu'ils viennent de quitter, c'est un jeune homme roux avec un tatouage de kraken au cou qui se fait emmener vers un îlot plein de statues étranges. 
+
+
+= Personnages =
+== Nouveaux ==
+* [[Medelmerick]]
+* [[Akebhé]]
+* [[Presage]]
+* [[Vision]]
+
+== Déjà connus ==
+* [[Mitsuha]]
+* [[Jeffrey]]
+* [[Oriastr]]
+* [[Kaz et Kin|Kin]]
+* [[Xaes]]
+* [[Sindri Garrick]]
+* [[Saark]]
+
+== Mentionnés ==
+* [[Flavian de Pydemian]]
+* [[Cedoric Jangar]]
+* [[Marigold]]
+* [[Jager]]
+* [[Shizumi]]
+* [[Monique]]
+* [[Fordring]]
+* [[Chloé]]
+
+== Tués ==
+* [[Xaes]]
 
 = Récompenses =
 * 580 xp
