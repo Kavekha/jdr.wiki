@@ -1,18 +1,6 @@
 {| class="wikitable"
 !colspan="2"|Disque flottant
 |-
-|Campagne
-|[[Sous le regard des Abysses]]
-|- 
-|Première apparition
-|[[Entre Ver et Kraken]]
-|-
-|Dernière apparition
-|[[Les Naufragés]]
-|-
-|Nombre de sessions
-|5
-|-
 !colspan="2"|informations
 |-
 |Type
@@ -46,6 +34,20 @@
 |-
 |Destin
 |?
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+|[[Sous le regard des Abysses]]
+|- 
+|Première apparition
+|[[Entre Ver et Kraken]]
+|-
+|Dernière apparition
+|[[Les Naufragés]]
+|-
+|Nombre de sessions
+|5
 |}
 
 = Propriétaires =
