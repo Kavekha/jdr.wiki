@@ -23,7 +23,7 @@
 | [[Kolvir | Armure Vivante]]
 |-
 | Allié(es)
-|[[Mitsuha]] · [[Ethia]] · [[Flano]]
+|[[Mitsuha]] · [[Ethia]] · [[Flano]] · [[Medelmerick]]
 |-
 | Autre(s)
 | [[Daphili]] · [[Gahales]] · [[Pauthak]] · [[Sabelad]]
@@ -100,6 +100,26 @@ Beaucoup de questions sont posées auxquelles [[Draky]] réponds comme il peut, 
 Ayant appris que le monastère du maitre [[Mekkadil]] se trouve au Mont [[Baneheru]] et que celui-ci à des élèves, [[Namikigama]] est très intéressée à lui rendre visite. Cela rejoint la curiosité de plus en plus prononcée de [[Draky]] à percer le mystère de ce trou dans le ciel.
 
 Mais cela devra attendre, car la nuit approche: il sera bientôt temps de réaliser le cambriolage et récupérer la Pierre des Vents, assurant ainsi leur possibilité de quitter les lieux et surtout, espèrent-ils, retrouver leur ami Esprit des Vents.
+
+= Personnages =
+== Nouveaux ==
+* [[Daphili]]
+* [[Gahales]]
+
+== déjà connus ==
+* [[Kolvir|Armure Vivante]]
+* [[Pauthak]]
+* [[Ethia]]
+* [[Medelmerick]]
+* [[Flano]]
+
+== Mentionnés ==
+* [[Sabelad]]
+* [[Akebhé]]
+* [[Panaben]]
+* [[Mekkadil]]
+* [[Khuran]]
+* [[Sulimo]]
 
 = Récompenses =
 * 400 xp.
