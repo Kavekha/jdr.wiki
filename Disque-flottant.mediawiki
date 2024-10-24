@@ -1,0 +1,38 @@
+{| class="wikitable"
+!colspan="2"|Disque flottant
+|-
+|Campagne
+|[[Sous le regard des Abysses]]
+|-
+!colspan="2"|informations
+|-
+|Type
+|Objet
+|-
+|Rareté
+|Légendaire
+|-
+|Materiaux
+|Or
+|-
+|Lien
+|Non
+|-
+|Propriétés connues
+|Rêves de souvenirs enfouis
+|-
+!colspan="2"|Historique
+|-
+|Créé par
+|Inconnu
+|-
+|Propriétaires
+|* ? 
+* [[Venerable]]
+* [[Namikigama]] (Volé)
+* Prêtresse Sahuagin (Donné)
+* [[Jethro]] (Récupéré)
+|-
+|Destin
+|?
+|}
