@@ -3,6 +3,15 @@
 |-
 |Campagne
 |[[Sous le regard des Abysses]]
+|- 
+|Première apparition
+|[[Entre Ver et Kraken]]
+|-
+|Dernière apparition
+|[[Les Naufragés]]
+|-
+|Nombre de sessions
+|5
 |-
 !colspan="2"|informations
 |-
@@ -57,5 +66,12 @@ Pour [[Draky]] et [[Mitsuha]], leurs visions concernaient leur séjour à [[Norb
 
 = Interference de l'Epée maudite =
 Après l'aquisition de l'épée maudite de [[Sabelad]] par [[Namikigama]], leurs rêves ont été perturbés par la présence de l' [[Kolvir|Armure Vivante]]. [[Namikigama]] en particulier s'est vu l'affronter par les yeux de [[Sabelad]].
+
+= Sessions où les visions ont eu lieu =
+* [[Entre Ver et Kraken]]
+* [[Où vivent nos ennemis]]
+* [[Ou vous portera le vent]]
+* [[Dans notre sillage]]
+* [[Les Naufragés]]
 
 
