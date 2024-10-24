@@ -1,18 +1,18 @@
 = Organisations =
 * [[Académie du Savoir]]
-* [[Princes Marchands]]
-* [[Guilde des Voleurs]]
+* [[Princes Marchands]] -1
+* [[Guilde des Voleurs]] +2
 * [[Chasseurs d'Ecumes]]
-* [[Empire Sahuagin]]
+* [[Empire Sahuagin]] -2
 
 = Cultes religieux = 
-* [[Oeil des Abysses | Culte de l'Oeil]]
-* [[Dévoreur | Elus du Dévoreur]]
+* [[Oeil des Abysses | Culte de l'Oeil]] -3
+* [[Dévoreur | Elus du Dévoreur]] -1
 * [[Porteurs de Civilisation]]
 * [[Divinités independantes]]
 
 = Familles =
-* Clan [[Flekkraken]]
+* Clan [[Flekkraken]] +1
 * [[Tribu Xithack]]
 * [[Tribu hesjissin]]
 
@@ -20,5 +20,5 @@
 * [[Armée du Dévoreur]]
 
 = Equipages =
-* La [[Libellule]]
+* La [[Libellule]] +2
 
