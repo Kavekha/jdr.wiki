@@ -22,7 +22,7 @@
 | Occultiste
 |-
 | Niveau
-| 3
+| 4
 |-
 |Lieu
 | [[Irthos Rasvim]]
