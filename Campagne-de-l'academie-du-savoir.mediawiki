@@ -47,6 +47,18 @@ L'Académie du Savoir envoie ses plus jeunes membres à la recherche d'objets, c
 |Felys
 |}
 
+= Progression =
+{| class="wikitable"
+!Niveau
+!Atteint
+!Session
+|-
+|4
+|[[Pleine Lune]]
+|3
+|}
+
+
 = Aventures =
 {| class="wikitable"
 !No
@@ -66,6 +78,13 @@ L'Académie du Savoir envoie ses plus jeunes membres à la recherche d'objets, c
 |-
 | Résumé
 |colspan="2"| Deux gobelins de la Compagnie sont chargés de récupérer le venin d'une araignée errante pour accomplir un rituel.
+|-
+|2x3
+|[[Pleine lune]]
+|29 Octobre 2024
+|-
+| Résumé
+|colspan="2"| Attaquées par des loups en route pour Verbois, nos deux gobelines se trouvent mêlées à une histoire d'enlèvements d'enfants et de monstres.
 |}
 
 = Infos =
