@@ -94,14 +94,14 @@ L'Académie du Savoir envoie ses plus jeunes membres à la recherche d'objets, c
 |-
 !rowspan="3"|Personnes
 |Alliés
-|[[Kalepo]]
+|[[Kalepo]] · [[Lucienne]] · [[Kodan]] · [[Kargut]]
 |-
 |Opposants
-|[[Zakin]] · [[Pavi]]
+|[[Zakin]] · [[Graine Malefique]] · [[Turian]] · [[Berth]] · [[Norag]]
 |-
 | Autres
-| [[Onegia]] · [[Augal]] · [[Oshran]]
+| [[Onegia]] · [[Augal]] · [[Oshran]] · [[Forel]]
 |-
 !Lieux
-|colspan="2"|[[Ilzagal]] · [[Irthos Rasvim]] · Morteforet (Clans Nains)
+|colspan="2"|[[Ilzagal]] · [[Irthos Rasvim]] · Morteforet (Clans Nains) · [[Verbois]]
 |}
