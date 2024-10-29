@@ -22,7 +22,7 @@
 | Rôdeur (Maitre des Bêtes)
 |-
 | Niveau
-| 3
+| 4
 |-
 |Lieu
 | [[Irthos Rasvim]]
