@@ -18,6 +18,17 @@
 |-
 | Antagoniste(s)
 | Araignées géantes
+|-
+| Autres
+| [[Oshran]]
+|-
+!colspan="2"| Ordre
+|-
+|Précédent
+|Suivant
+|-
+|[[La gloriette des Illustres Magiciens]]
+|[[Pleine lune]]
 |}
 
 = Evenements notables =
