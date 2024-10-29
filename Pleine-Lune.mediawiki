@@ -143,7 +143,7 @@
 * Que veulent-ils?
 * Items.
 
-== Action! =
+== Action! ==
 * Le plan d'action.
 * Arrivée au village.
 * L'Arbre des pendus.
