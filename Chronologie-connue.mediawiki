@@ -53,6 +53,35 @@ La date de réference est celle de l'exploration des ruines de la vieille tour d
 |[[Un désir de vengeance|1x13]]
 |}
 
+== Chronologie des héros ==
+{| class="wikitable"
+!colspan="4"|Chronologie des Héros.
+|-
+|Date relative
+|Évènement 
+|Chapitre lié 
+|-
+| Deux jours avant.
+| Enterrement de Kalepo. Son fantôme demande à ses amis de le conduire à la Gloriette.
+|[[La gloriette des Illustres Magiciens|2x1]]
+|-
+| Un jour avant.
+| [[Nei]] et [[Grumble]] sont envoyés au village nain de Morteforêt auprès de l'archimage [[Oshran]].
+|[[Suivre le fil|2x2]]
+|-
+| Jour 1
+| Les aventuriers mettent fin à la graine maléfique prenant le contrôle de la Gloriette.
+| [[La gloriette des Illustres Magiciens|2x1]]
+|-
+| Jour 15
+| [[Nei]] et [[Grumble]] récupèrent le sac de venin réclamé par [[Oshran]].
+|[[Suivre le fil|2x2]]
+|-
+| Jour 18
+| [[Nei]] et [[Grumble]] sauvent le village de Verbois des mains du Guenaude [[Turian]] des Fils de [[Norag]].
+|[[Pleine Lune|2x3]]
+|}
+
 = Les Territoires =
 
 == Chronologie de Pydemian ==
