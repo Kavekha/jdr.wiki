@@ -10,10 +10,10 @@
 | Loup Garou Blanc
 |-
 |Dangerosité
-|3
+|1
 |-
 |Age
-| La trentaine
+|8 ans
 |-
 |Lieu
 | [[Verbois]]
