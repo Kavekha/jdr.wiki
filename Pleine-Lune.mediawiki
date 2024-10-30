@@ -117,6 +117,7 @@
 * Le Loup-Garou continue de remonter la corde, les piégeant en bas.
 * [[Nei]] a une soudaine idée, et interpelle le loup-garou en utilisant le nom de [[Sul]] mais elle ne lui voit aucune réaction. [[Grumble]] quand à elle a l'impression qu'elle réagit, comme si elle reconnaissait ce nom. S'agit-il de [[Sul]]?
 * Le Loup-Garou se retire soudainement: les voila seules.
+* Un loup-garou en plein jour? Peut-être s'agit-il d'homme-garous?
 
 == Exploration du temple ==
 * Les gobelines décident de pénétrer elles-mêmes dans les ruines.
@@ -137,25 +138,38 @@
 * [[Grumble]] accepte aussitôt et les rejoint. [[Nei]], d'avantage méfiante, fini par céder. 
 
 == Le Plan ==
+* Le compagnon de [[Lucienne]] dévoile sa forme humaine et se présente sous le nom de [[Kodan]].
+* Il donne à [[Grumble]] des bracelets d'archer et à [[Nei]] un diadème de destruction. 
+* [[Lucienne]] explique qu'elle craint que [[Turian]] n'attendra pas la capture de [[Sul]] pour débuter son rituel. 
+* En quoi consiste-t-il? A baigner dans le sang des villageois le jeune [[Jolen]], l’éveillant au pouvoir du dieu [[Norag]] et le transformant en loup-garou rouge.
+* [[Nei]] propose de se rendre au village avec [[Grumble]] et prétendre avoir capturé [[Sul]] pour attirer [[Turian]] et [[Berth]] hors du village et les attaquer par surprise.
+* Il est décidé que [[Lucienne]] et [[Kodan]] se rendraient au lieu du piège pour les y attendre. [[Sul]] restera à la tour renversée.
+* [[Grumble]] et [[Nei]] se mettent en direction du village, alors que la nuit tombe et la lune s'élève.
 
-* Que veulent-ils?
-* Items.
+== Au pied du grand Chêne ==
+* Alors qu'elles entrent dans le village, elles constatent qu'aucune lumière ne vient des maisons.
+* La seule source de lumière provient d'autour le grand chêne, et des formes semblent pendues aux branches.
+* Vision d'horreur pour [[Grumble]] et [[Nei]]: les villageois sont pendus par les pieds au grand chêne. Sous eux se trouvent un petit bassin où attends le jeune [[Jolen]] le regard dans le vide. En face, une créature gigantesque monstrueuse à la peau verdâtre: le gueunaude [[Turian]]. A coté, une louve-garou rousse avec une grande hache appuyée sur son épaule: [[Berth]] certainement. Deux loups sont à leurs côtés.
+* Parmi les prisonniers, elles peuvent voir [[Kargut]] et le druide [[Forel]]. Tous semble se laisser faire.
+* Le monstrueux [[Turian]] est en train de psalmodier un chant incantatoire. Le rituel a commencé!
+* Voyant son plan compromis, [[Nei]] envoie son familier rejoindre [[Kodan]] et [[Lucienne]] pour les prévenir.
 
-== Action! ==
-* Le plan d'action.
-* Arrivée au village.
-* L'Arbre des pendus.
-* Envoi du familier appeler les renforts.
-* Rituel du Gueunaude.
-* A l'attaque!
+== Combat sous la lune ==
+* [[Grumble]] encoche une flèche et tire sur [[Turian]], [[Nei]] projette trois rayons de flammes. Le Gueunaude est interrompu dans son invocation mais la reprends aussitôt. [[Grumble]] invoque sa marque du chasseur et enchaine d'une autre flèche.
+* [[Berth]] s'élance sur [[Nei]] pour la frapper violemment, les loups sur [[Grumble]] la gênant désormais dans ses tirs et lui faisant perdre son arc.
+* [[Nei]] disparait dans une fumée verte, récupère l'arc et le lance à [[Grumble]] avant de lancer un rayon d’électricité sur [[Berth]].
+* Les loups mordent et griffent [[Grumble]], l'obligeant à boire autant de potions qu'elle le peut.
+* [[Berth]] se jette sur [[Nei]]. [[Grumble]] en profite pour lui infliger une entaille dans le dos. Cela n'empèche pas [[Berth]] de mordre [[Nei]] brutalement. 
+* Une froideur magique part des crocs de [[Berth]] pour se rependre dans le corps de sa victime. La vision de [[Nei]] est désormais attirée par la pleine lune qui couvre le village.
+* En colère, [[Nei]] renvoi son trait ensorcelé sur [[Berth]] et l’électricité la parcourt avec une terrible violence, la grillant sur place.
+* [[Grumble]] reste gênée par les loups: elle en achève un.
 
-== Le combat! ==
-* Grumble tire à l'arc pour interrompre Gueunaude.
-* Loups sur Grumble.
-* Berth blesse Nei, la mord. 
-* Nei est contaminée: regard de lune.
-* Grumble l'attaque dans le dos.
-* Nei fait exploser Berth.
+== combat ==
+* [[Turian]] cesse son incantation, se tourne vers [[Nei]] et fonce sur elle toutes griffes sorties mais la gobeline l'évite une première fois.
+* [[Kargut]] parvient de se libérer de son entrave, et jette vers le groupe une hachette qui passe sous le nez de [[Grumble]].
+* Celle-ci se débarrasse du dernier loup collé à ses basques.
+
+
 * Gueunaude fonce sur Nei pour se venger.
 * Nei esquive les coups, la lune commence à la prendre.
 * Grumble se déchaine sur les loups.
