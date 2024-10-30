@@ -1,13 +1,22 @@
 = Bassin de Rog-laï =
-
+== Côte de l'Est ==
 * [[Norbrande | Royaume de Norbrande]]
 * [[BriseWyrm | Cité de BriseWyrm]]
 * [[Pydemian| Principauté de Pydemian]]
 * [[Shurborog|Territoires de Shurborog]]
-* [[Ilzagal|Ile gnome d'Ilzagal]]
 * [[Domaine du Corbeau]]
-* [[Irthos Rasvim|Irthos Rasvim, l'ile de l'Academie du Savoir]]
 * [[Aujir Tural|Aujir Tural, domaine du Prince Marchand Akebhé]]
+
+== Côte Septentrionale ==
 * [[Drakmaer|Drakmaer, cité conquise drakeide]]
-* [[virlym-Noach|virlym-Noach, domaine des Princes Marchands]]
+
+== Bord de la Côte Orientale ==
+* [[Ilzagal|Ile gnome d'Ilzagal]]
 * [[Kudha Ghud|Kudha Ghud, l'Ile des Guerisseurs]]
+
+== Haute Mer ==
+* [[Irthos Rasvim|Irthos Rasvim, l'ile de l'Academie du Savoir]]
+* [[virlym-Noach|virlym-Noach, domaine des Princes Marchands]]
+
+
+
