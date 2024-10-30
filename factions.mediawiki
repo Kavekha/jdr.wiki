@@ -7,11 +7,12 @@
 
 = Cultes religieux = 
 * [[Créatures‐Dieux]]
-* [[Oeil des Abysses | Culte de l'Oeil]]
-* [[Dévoreur | Elus du Dévoreur]]
+** [[Oeil des Abysses | Culte de l'Oeil]]
+** [[Dévoreur | Elus du Dévoreur]]
+** [[Norag|Fils de Norag]]
 * [[Porteurs de Civilisation]]
 * [[Divinités independantes]]
-* [[Norag|Fils de Norag]]
+
 
 = Familles =
 * Clan [[Flekkraken]]
