@@ -9,12 +9,22 @@ Les Créatures-Dieux sont issues du Plan de [[Thangor]] et tentent de se dévelo
 = Organisation =
 {| class="wikitable"
 !Créature-Dieu
+!Puissance
 !Influence
 !Fidèles
-!représentant
 |-
 |[[Dévoreur]]
+|Majeure
 |Terre
 |Gobelinoides · Trolls · Autres monstres 
-|Vashnu
+|-
+|[[Oeil des abysses]]
+|Majeure
+|Eau · Obscurité · Gravité 
+|Humanoides · Sahuaguins · Kuo-Toa · Batraciens · Slaag · Kraken · Leviathan · autres monstres marins 
+|-
+|[[Norag]]
+|Mineure
+|Lune · Animal
+|Loup Garous
 |}
