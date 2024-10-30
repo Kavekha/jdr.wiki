@@ -41,6 +41,9 @@
 |statut
 |Morte
 |-
+|Tuée par
+|Morsures de [[Draky]]
+|-
 !colspan="2"|Apparitions
 |-
 |Campagne
