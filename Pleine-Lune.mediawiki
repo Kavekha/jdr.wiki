@@ -77,26 +77,27 @@
 * [[Grumble]] la rejoint, et ensemble elles frappent à la porte de nouveau. Le druide apparait, tente de donner un coup de canne qui rebondit au dessus de la porte et l'assomme!
 * [[Nei]] le réveille à grandes claques. 
 * [[Grumble]] lui hurle dans les oreilles, [[Nei]] fini par pouvoir le convaincre: [[Forel]] leur confie la figurine d'obsidienne. 
-* Le duo se rends dans la montagne.
+* Le duo se sépare : [[Nei]] passe par la montagne directement, [[Grumble]] traverse le village.
 
 == Une silhouette dans la brume des montagnes ==
+* En traversant le village, [[Grumble]] constate que les soldats sont absents. Selon [[Turian]], ils se sont répartis dans la région pour retrouver le petit [[Sul]].
+* [[Grumble]] et [[Nei]] se retrouvent dans la montagne.
 * Au cours de leur exploration des montagnes, [[Nei]] et [[Grumble]] s'arrêtent soudainement en voyant une silhouette monstrueuse au loin dans le brouillard.
 * En bas, [[Grumble]] constate un bâtiment effondré 20 mètres plus bas. Des traces de pas en sortent ou s'y rendent. Elles doivent être récentes car il n'a plus neigé depuis hier soir à leur connaissance.
 * Elles portent leur regard sur la silhouette de nouveau: elle a disparue.
 * Elles décident de rentrer au village.
 
-== Questionnements ==
-* Questionne Turian et son fils.
-* Jolen refuse, Turian baricade sur conseil Grumble.
-* Nei interroge son protecteur.
-* Décident d'interroger le druide.
-* Ca se passe mal, le druide a peur.
-* Lecture des pensées.
-* Grumble continue de terrifier le druide qui balance des flammes.
-* Maisonnette commence à bruler, Nei sauve le druide.
-* Druide fuit, feu eteint.
-* Retour à la montagne pour Nei.
-* Grumble passe par le village, les soldats la menacent et la chasse.
+== Plus de problèmes que de réponses ==
+* Les soldats ne sont toujours pas revenus dans le village.
+* [[Grumble]] et [[Nei]] discutent avec [[Turian]], posent des questions au jeune [[Jolen]] sans obtenir réellement de réponses.
+* Finalement, sur suggestion de [[Grumble]], [[Turian]] mets [[Jolen]] dans sa maisonnée et la barricade. 
+* [[Nei]] et [[Grumble]] décident de voir le druide [[Forel]] pour l'interroger.
+* La conversation avec [[Forel]] se passe mal, [[Grumble]] le terrifie, la lecture dans ses pensées par [[Nei]] semblent bloquées.
+* Le druide commence à lancer des flammes sur [[Grumble]], l'une d'elles frappe un petit tas de bois qui prends feu et commence à se propager.
+* [[Nei]] sert [[Forel]] et le tire à l’extérieur. Le druide se débat et fuit vers le village. [[Grumble]] et [[Nei]] éteignent les flammes avant qu'elles ne se propagent trop loin.
+* Les gobelines décident de retourner dans la montagne mais si [[Nei]] s'y rend directement, [[Grumble]] souhaite passer par le village.
+* Quelques soldats sont revenus à [[Verbois]], et le druide affolé est avec eux sous le grand chêne. L'un des soldats commence à menacer [[Grumble]] alors que [[Forel]] la pointe du doigt. Elle et [[Nei]] ne devraient pas revenir.
+
 
 == Découvrir le temple ==
 * Descente difficile vers le temple.
