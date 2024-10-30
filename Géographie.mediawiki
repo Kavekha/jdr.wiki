@@ -3,12 +3,12 @@
 {| class="wikitable"
 !colspan="4"|Bassin de Rog-laï.
 |-
-!Lieu
 !Position
+!Lieu
 !Factions
 |-
+!rowspan="4"|Côte de l'Est
 |[[Pydemian| Principauté de Pydemian]]
-|Côte de l'Est
 |*[[Princes Marchands]]
 * [[Guilde des Voleurs]]
 * [[Oeil des Abysses | Culte de l'Oeil]]
@@ -16,59 +16,53 @@
 * [[Divinités independantes]]
 |-
 |[[BriseWyrm | Cité de BriseWyrm]]
-|Côte de l'Est
 |*[[Princes Marchands]]
 * [[Guilde des Voleurs]]
 * [[Divinités independantes]]
 * [[Norag|Fils de Norag]]
 |-
 |[[Norbrande | Royaume de Norbrande]]
-|Côte de l'Est
 |* [[Dévoreur | Elus du Dévoreur]]
 * [[Porteurs de Civilisation]]
 * [[Tribu Xithack]]
 |-
 |[[Aujir Tural|Aujir Tural, domaine du Prince Marchand Akebhé]]
-|Côte de l'Est
 |*[[Princes Marchands]]
 |-
+!rowspan="2"|Territoire oriental
 |[[Shurborog|Territoires de Shurborog]]
-|Territoire oriental
 |* [[Dévoreur | Elus du Dévoreur]]
 |-
 |[[Domaine du Corbeau]]
-|Territoire oriental
 |* [[Dévoreur | Elus du Dévoreur]]
 * [[Divinités independantes]]
 |-
+!rowspan="1"|Côte Septentrionale
 |[[Drakmaer|Drakmaer, cité conquise drakeide]]
-|Côte Septentrionale
 |* [[Porteurs de Civilisation]]
 * [[Divinités independantes]]
 |-
+!rowspan="2"|Bord de la Côte Orientale
 |[[Ilzagal|Ile gnome d'Ilzagal]]
-|Bord de la Côte Orientale
 |* [[Chasseurs d'Ecumes]]
 * [[Oeil des Abysses | Culte de l'Oeil]]
 * [[Porteurs de Civilisation]]
 * [[Divinités independantes]]
 |-
 |[[Kudha Ghud|Kudha Ghud, l'Ile des Guerisseurs]]
-|Bord de la Côte Orientale
 |* [[Chasseurs d'Ecumes]]
 * [[Oeil des Abysses | Culte de l'Oeil]]
 * [[Porteurs de Civilisation]]
 * [[Divinités independantes]]
 |-
+!rowspan="2"|Haute Mer
 |[[Irthos Rasvim|Irthos Rasvim, l'ile de l'Academie du Savoir]]
-|Haute Mer
 |*[[Académie du Savoir]]
 * [[Oeil des Abysses | Culte de l'Oeil]]
 * [[Porteurs de Civilisation]]
 * [[Divinités independantes]]
 |-
 |[[virlym-Noach|virlym-Noach, domaine des Princes Marchands]]
-|Haute Mer
 |*[[Princes Marchands]]
 |}
 
