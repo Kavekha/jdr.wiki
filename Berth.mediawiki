@@ -1,0 +1,51 @@
+{| class="wikitable"
+!colspan="2"|Berth
+|-
+|Type
+|NPC
+|-
+!colspan="2"|Informations
+|-
+|Ascendance
+|Loup-Garou
+|-
+|Dangerosité
+|3
+|-
+|Age
+| Inconnu
+|-
+|Lieu
+| [[Verbois]]
+|-
+|Connexions
+| [[Turian]]
+|-
+|Affiliations connues
+|Loup-Garous Rouges de [[Norag]]
+|-
+|Position
+| Garde-Loup de [[Turian]]
+|-
+!colspan="2"|Statut
+|-
+|statut
+| Grillée par les éclairs de [[Nei]] sous la [[Pleine Lune]].
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+|[[Campagne de l'academie du savoir]]
+|-
+|Mentionné dans
+|[[Pleine Lune]]
+|-
+|Première rencontre
+|[[Pleine Lune]]
+|-
+|Dernière rencontre
+|[[Pleine Lune]]
+|-
+|Nombre de sessions
+|1
+|}
