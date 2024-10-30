@@ -1,0 +1,20 @@
+Les Créatures-Dieux sont issues du Plan de [[Thangor]] et tentent de se développer dans le Monde où elles ont échouées. Elles sont tout aussi en conflit entre elles que contre les autochtones. 
+
+= Liste des Créatures-Dieux =
+* [[Dévoreur]]
+
+= Répartition =
+
+
+= Organisation =
+{| class="wikitable"
+!Créature-Dieu
+!Influence
+!Fidèles
+!représentant
+|-
+|[[Dévoreur]]
+|Terre
+|Gobelinoides · Trolls · Autres monstres 
+|Vashnu
+|}
