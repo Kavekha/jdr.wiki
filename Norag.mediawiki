@@ -33,7 +33,7 @@
 !colspan="2"|Cultes
 |-
 |Fidèles
-|Loups-garous Rouges
+|Loups-garous Rouges · Gueunaudes · Faes
 |-
 |Héros
 |
@@ -58,7 +58,7 @@
 !colspan="2"|Apparitions
 |-
 |Campagne
-|[[Campagne de l'academie du savoir |Academie du Savoir]]
+|[[Campagne de l'academie du savoir|Academie du Savoir]]
 |-
 |Mentionné dans
 |[[Pleine lune]]
@@ -68,4 +68,32 @@
 |-
 |Dernière rencontre
 |[[Pleine lune]]
+|}
+
+= Description = 
+Cette divinité mineure, symbolisée par la lune rouge, semble opposée à une créature similaire associée à la lune blanche.
+
+= Groupes & Cultes =
+== Les Fils de Norag ==
+Ce groupe semble agir au Nord-Est des territoires des Clans Nains, notamment autour de [[Verbois]] où un temple en ruines mentionne les loups-garous et évoque Norag et son adversaire de la Lune Blanche.
+
+Un membre important connu était le Gueunaude [[Turian]], en charge de la constitution d'une armée de loup-garous rouges. Son action a été interrompu à [[Verbois]] dans une confrontation avec [[Nei]] et [[Grumble]] assistés de loup-garous blancs de [[Lucienne]].
+
+= Hiérarchie =
+
+{| class="wikitable"
+!colspan="4"|Cultes de Norag
+|-
+|rowspan="4"| Fils de Norag
+| Chef de la Tribu
+| Inconnu
+|-
+| Conseil de la Tribu
+| Inconnu
+|-
+| Sorciers
+| [[Turian]] (Tué)
+|-
+| Membres connus
+| [[Berth]] (Tuée)
 |}
