@@ -12,9 +12,6 @@
 |Panthéon(s)
 |[[Créatures‐Dieux]]
 |-
-| Autres noms 
-| 
-|-
 |Spheres d'influence 
 | Terre · Obscurité · Sang
 |-
@@ -24,8 +21,8 @@
 |Alignement
 |Chaotique Mauvais
 |-
-| Plan d'existence
-| [[Thangor]]
+|Plan d'existence
+|[[Thangor]]
 |-
 |Royaume
 |[[Le Grand Charnier]]
@@ -36,13 +33,13 @@
 |Gobelinoides · Trolls · Autres monstres
 |-
 |Héros
-|[[Grand Ver de Pydemian]] · [[Vashnu]]
+|[[Vashnu]]
 |-
 |Domaine(s)
 |Guerre
 |-
 |Temples majeurs
-|Inconnu
+|[[Shurborog]]
 |-
 |Cultes connues
 |[[Armée du Dévoreur]] · [[Elus du Dévoreur]]
@@ -71,7 +68,7 @@
 |}
 
 = Origine & Histoire =
-Une [[Créature-Dieu]] vénérée par Orcs, Trolls, Hobgobelins, Gnolls et Gobelins depuis des siècles en guerre avec la cité de Pydémian et son protecteur l'[[oeil des abysses]].  
+Une [[Créature-Dieu]] vénérée par Orcs, Trolls, Hobgobelins, Gnolls et Gobelins depuis des siècles en guerre avec la cité de Pydémian et son protecteur l' [[oeil des abysses]].  
 
 = Première confrontation =
 Les aventuriers ont empêchés la troupe du [[Docteur Boum-Boum]] d'ouvrir une brèche dans la Basse-ville qui aurait permis aux armées de [[Vashnu]] de s'emparer de la Cité.   
