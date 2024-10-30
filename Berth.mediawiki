@@ -30,7 +30,10 @@
 !colspan="2"|Statut
 |-
 |statut
-| Tuée - Grillée par les éclairs de [[Nei]] sous la [[Pleine Lune]].
+| Morte
+|-
+| Tuée par
+|  Grillée par les éclairs de [[Nei]] sous la [[Pleine Lune]].
 |-
 !colspan="2"|Apparitions
 |-
