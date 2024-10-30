@@ -33,7 +33,10 @@
 !colspan="2"|Statut
 |-
 |statut
-| Tué - Tranché en deux par les épées de [[Grumble]] sous la [[Pleine Lune]].
+| Mort
+|-
+| Tué par
+| Tranché en deux par les épées de [[Grumble]] sous la [[Pleine Lune]].
 |-
 !colspan="2"|Apparitions
 |-
