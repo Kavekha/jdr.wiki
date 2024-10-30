@@ -34,7 +34,7 @@
 |
 |}
 
-= Evenements notables =
+= Partie I =
 == Une carriole a pleine vitesse dans la nuit ==
 * [[Nei]] et [[Grumble]] sont envoyés à [[Verbois]] récupérer une Figurine d'Araignée auprès du druide [[Forel]].
 * Ils sont transportés en carriole par le Nain [[Kargut]].
@@ -90,32 +90,34 @@
 == Plus de problèmes que de réponses ==
 * Les soldats ne sont toujours pas revenus dans le village.
 * [[Grumble]] et [[Nei]] discutent avec [[Turian]], posent des questions au jeune [[Jolen]] sans obtenir réellement de réponses.
+* [[Turian]] ne connait aucune ruine. 
 * Finalement, sur suggestion de [[Grumble]], [[Turian]] mets [[Jolen]] dans sa maisonnée et la barricade. 
 * [[Nei]] et [[Grumble]] décident de voir le druide [[Forel]] pour l'interroger.
+* [[Nei]] prends le temps de faire un repas pour interroger son Protecteur, qui une nouvelle fois l'informe que "la porte ne doit pas être ouverte".
 * La conversation avec [[Forel]] se passe mal, [[Grumble]] le terrifie, la lecture dans ses pensées par [[Nei]] semblent bloquées.
 * Le druide commence à lancer des flammes sur [[Grumble]], l'une d'elles frappe un petit tas de bois qui prends feu et commence à se propager.
 * [[Nei]] sert [[Forel]] et le tire à l’extérieur. Le druide se débat et fuit vers le village. [[Grumble]] et [[Nei]] éteignent les flammes avant qu'elles ne se propagent trop loin.
 * Les gobelines décident de retourner dans la montagne mais si [[Nei]] s'y rend directement, [[Grumble]] souhaite passer par le village.
 * Quelques soldats sont revenus à [[Verbois]], et le druide affolé est avec eux sous le grand chêne. L'un des soldats commence à menacer [[Grumble]] alors que [[Forel]] la pointe du doigt. Elle et [[Nei]] ne devraient pas revenir.
 
+== Jeter un familier aux ruines ==
+* De retour à la montagne, [[Nei]] et [[Grumble]] attachent une corde et commencent à descendre les 20 mètres vers le bâtiment. C'est une descente compliquée.
+* [[Nei]] envoi son familier pénétrer dans les ruines pour observer ce qui s'y passe.
+* Son familier lui rapporte la présence de squelettes, d'un escalier, d'un trou dans le plafond.
+* Le trou du plafond conduit de l'autre coté de la montagne, où se trouve une tour renversée couverte de neige.
+* Soudainement, le familier semble voir quelque chose et fait "pouf".
 
-== Découvrir le temple ==
-* Descente difficile vers le temple.
-* Nei prépare nourriture pour interroger son protecteur.
-* Envoit son familier pour explorer.
-* Details du temple
-* Découverte de la tour renversée.
-* Familier fait plouf.
+= Partie II =
+== Nez à Museau ==
+* Les gobelines décident de remonter par la corde pour quitter les ruines.
+* Alors qu'elles montent, la silhouette se dévoile à eux au dessus du promontoire: une créature monstrueuse de plus de 2,20m, musculature imposante, poils blancs, un visage de loup menaçant.
+* Le Loup-Garou commence à tirer la corde pour les monter jusqu'à lui !
+* [[Nei]] saute sur la paroi, s'accroche d'un piton.
+* [[Grumble]] bascule et tombe à la renverse sur une pierre pointue qui manque de la transpercer.
+* Le Loup-Garou continue de remonter la corde, les piégeant en bas.
+* [[Nei]] a une soudaine idée, et interpelle le loup-garou en utilisant le nom de [[Sul]] mais elle ne lui voit aucune réaction. [[Grumble]] quand à elle a l'impression qu'elle réagit, comme si elle reconnaissait ce nom.
+* Le Loup-Garou se retire soudainement: les voila seules.
 
-== Loup Garou ==
-* Les heros remontent.
-* Le Loup Garou se dévoile.
-* Grumble tombe de la corde.
-* Nei s'accroche à la paroi.
-* Le Loup Garou prends la corde.
-* Nei parle de Sul au Loup Garou.
-* Grumble voit une réaction.
-* Le Loup Garou se retire, les laissant en bas.
 
 == Exploration du temple ==
 * Les squelettes
