@@ -142,11 +142,11 @@ Cité État, portuaire, vivant du commerce avec les cités voisines.
 = Lieux notables =
 
 == La Basse Ville ==
-=== Taverne de la Sirène à Deux Queues. ===
-=== Quartier de la carrière ===
-=== Quartier des pêcheurs ===
-=== Quartier des artisans ===
+* La [[Sirène à Deux Queues]]
+* Quartier de la carrière
+* Quartier des pêcheurs 
+* Quartier des artisans 
 == La Haute Ville ==
-=== Quartier des guildes ===
-=== Prison des invités ===
+* Quartier des guildes
+* Prison des invités
 == Palais du Prince Marchand. ==
