@@ -22,7 +22,7 @@
 | Druide (Cercle de la Lune)
 |-
 | Niveau
-| 4
+| 5
 |-
 |Lieu
 | [[Pydemian]] · [[Norbrande]] (Origine)
@@ -34,7 +34,7 @@
 |[[Monique]] · [[Namikigama]] · [[Jethro]]
 |-
 |Affiliations connues
-| [[Guilde des Voleurs|La Guilde (Pydemian)]]
+| [[Guilde des Voleurs|La Guilde (Pydemian)]] · La [[Libellule]]
 |-
 |Religion
 |Inconnue
@@ -56,7 +56,7 @@
 ||[[Les Ruines de la Vieille Tour]]
 |-
 |Dernière rencontre
-||[[Le Signe du Ver]]
+||[[Un désir de vengeance]]
 |}
 
 Draky est un enfant Drakeide noir au corps d'adulte. Enfant perdu dans les rues de [[Pydemian]], il suit la voie des druides du Cercle de la Lune. Son étrange existence semble liée à des expérimentations commises par l'alchimiste [[Fresrek]] sur plusieurs drakeides noirs, pour le compte du [[Roi Sorcier]].
@@ -115,5 +115,9 @@ Il est en possession d'une Perle qui permets de servir de boussole vers toute ch
 |-
 |Libération de sa soeur [[Mitsuha]]
 |[[Le Signe du Ver]]
-|1x5
+|1x8
+|-
+|[[Mitsuha]] est grièvement blessée lors de l'attaque du Baron [[Kagato]]
+|[[Dans notre sillage]]
+|1x11
 |}
