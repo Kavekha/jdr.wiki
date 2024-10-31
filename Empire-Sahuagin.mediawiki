@@ -1,0 +1,74 @@
+{| class="wikitable"
+!colspan="2"|Empire Sahuagin
+|-
+|Autres noms
+|L'Empire Sous les Eaux
+|-
+|Type
+| Domination · Theocratie · Mers
+|-
+|Base
+|Capitale de l'Empire
+|-
+|Objectifs
+|Ouvrir le Plan Elementaire d'Eau · Servir [[Oeil des Abysses]]
+|-
+!colspan="2"|Membres
+|-
+|Individus
+|25 000
+|-
+|Ascendances
+|Multiples (Sahuagin, créatures marines).
+|-
+!colspan="2"|Relations diplomatiques
+|-
+|Allégeance
+|[[Oeil des Abysses]]
+|-
+|Alliés
+|[[Pydemian]]
+|-
+|Ennemis
+|[[Pallagorn]] · [[Chasseurs d'Ecumes]]
+|-
+!colspan="2"|Histoire
+|-
+|Date de création
+|
+|}
+
+= Organisation =
+
+
+{| class="wikitable"
+!colspan="4"|Grand Empire Sahuagin
+|-
+! Empereur
+|colspan="2" | Inconnu
+|-
+| Chancelier
+|colspan="2" | Inconnu
+|-
+| Oracle de l'Oeil
+|colspan="2" | Inconnu
+|-
+| Prêtres
+|colspan="2" | Inconnu
+|-
+|rowspan="5"| Baronnie Issado
+| Baron
+| [[Kagato]]
+|-
+| Conseiller
+| Inconnu
+|-
+| Grand Prêtre
+| Inconnu
+|-
+| Habitants
+| Inconnu
+|-
+| Anciens habitants
+| [[Tsunagi]]
+|}
