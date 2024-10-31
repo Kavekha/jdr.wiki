@@ -22,13 +22,13 @@
 | Moine (Voie de l'Ombre)
 |-
 | Niveau
-| 4
+| 5
 |-
 |Lieu
 | [[Pydemian]]
 |-
 | Famille
-| Mère · Père
+| Mère · Père ([[Vision]] ?)
 |-
 |Connexions
 |[[Draky]] · [[Jethro]] · [[Sindri Garrick]]
@@ -56,10 +56,10 @@
 ||[[Les Ruines de la Vieille Tour]]
 |-
 |Dernière rencontre
-||[[Le Signe du Ver]]
+||[[Un désir de vengeance]]
 |}
 
-Namikigama est une jeune moine Tieffelin suivant la Voie de l'Ombre. A la recherche de son père au travers le monde, elle est désormais à la recherche de réponses sur la [[Fureur Sanglante]], une vision qui lui est apparue.  
+Namikigama est une jeune moine Tieffelin suivant la Voie de l'Ombre. A la recherche de son père au travers le monde, elle est désormais à la recherche de réponses sur la [[Furie Sanglante]], une vision qui lui est apparue.  
 
 = Histoire =
 == Enfance ==
@@ -88,31 +88,38 @@ Elle se sent emporté au dessus des mers, jusqu'à un archipel au centre duquel 
 A la veille de l'assaut du [[Dévoreur]] contre la ville lors du [[Le Signe du Ver|Signe du Ver]], Namikigama fait un rêve similaire à la vision provoquée par le [[disque flottant]], mais où une silhouette sombre aux tatouages rouge flamme frappe de toute sa puissance l' [[oeil des abysses]].  
 
 === La Fureur Sanglante ===
-Lorsqu'elle retrouve son maitre [[Sindri Garrick]], elle lui raconte sa vision. Celui-ci lui parle de la légendaire moine "Fureur Sanglante", une vision qui apparait à certains moines. Lui-même la recherche en allant de monastère en monastère. Namikigama décide aussitot de faire de même et de la retrouver.  
+Lorsqu'elle retrouve son maitre [[Sindri Garrick]], elle lui raconte sa vision. Celui-ci lui parle de la légendaire moine "Fureur Sanglante", une vision qui apparait à certains moines. Lui-même la recherche en allant de monastère en monastère. Namikigama décide aussitôt de faire de même et de la retrouver.  
 
 = Informations = 
 == Affiliations ==
-Elle est l'élève de [[Sindri Garrick]], un moine gnome de la Voie de l'Ombre à la recherche de la [[Fureur Sanglante]].
+Elle est l'élève de [[Sindri Garrick]], un moine gnome de la Voie de l'Ombre à la recherche de la [[Furie Sanglante]].
 
 Elle est impliquée dans la [[Guilde des Voleurs]] de [[Pydemian]], avec ses camarades [[Jethro]] et [[Draky]].
 
 ==  Objectifs & Motivations ==
 * Acquérir de l'or.
 * Retrouver son père.  
-* Rencontrer "la [[fureur sanglante]]", la femme couverte de tatouages rouge feu dont elle a eu des visions.
+* Rencontrer "la [[Furie Sanglante]]", la femme couverte de tatouages rouge feu dont elle a eu des visions.
+* Récupérer l'Esprit du Vent.
+
+=== Accomplis ===
+* Se libérer de la malédiction de l'épée de [[Sabelad]].
 
 == Evenements importants ==
 {| class="wikitable"
-!Evenements importants
-!Episode
+!Évènements importants
+!Épisode
 !No
 |-
 |Récupération du [[Disque Flottant]] et vision de l'archipel et de l' [[Oeil des Abysses]]  
 |[[Les Choses d'en dessous]]
 |1x4
 |-
-|Vision de la [[Fureur Sanglante]] et révelation de son existence par [[Sindri Garrick]].
+|Vision de la [[Furie Sanglante]] et révélation de son existence par [[Sindri Garrick]].
 |[[Le Signe du Ver]]
-|1x5
+|1x8
 |-
+|Libérée de la malédiction de l'épée de [[Sabelad]] à [[Ilzagal]].
+|[[Un désir de vengeance]]
+|1x13
 |}
