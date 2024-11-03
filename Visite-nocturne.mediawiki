@@ -41,6 +41,20 @@ Afin de récupérer une Pierre des Vents pour quitter la ville, nos héros pén�
 
 = Déroulement =
 
+= Personnages =
+== Nouveaux ==
+* [[Cadrich]] 
+* [[Antheo Ipscen]]
+== Déjà connus ==
+* [[Medelmerick]] 
+* [[Muliguth]]
+* [[Pauthak]]
+== Mentionnés ==
+* [[Akebhé]]
+* [[Boran]]
+* [[Flano]]
+* [[Ethia]]
+
 = Récompense =
 * 650 xp
 
