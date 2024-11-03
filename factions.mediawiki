@@ -1,9 +1,11 @@
-= Organisations =
+= Organisations politiques=
 * [[Académie du Savoir]]
 * [[Princes Marchands]]
+* [[Empire Sahuagin]]
+
+= Organisations criminelles =
 * [[Guilde des Voleurs]]
 * [[Chasseurs d'Ecumes]]
-* [[Empire Sahuagin]]
 
 = Cultes religieux = 
 * [[Créatures‐Dieux]]
