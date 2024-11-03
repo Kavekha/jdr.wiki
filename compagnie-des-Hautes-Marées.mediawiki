@@ -1,0 +1,57 @@
+{| class="wikitable"
+!colspan="2"|Compagnie des Hautes Marées
+|-
+|Type
+| Organisation marchande
+|-
+| Propriétaire
+| [[Sa'adar Assifi]]
+|-
+|Base
+|[[BriseWyrm]]
+|-
+|Objectifs
+|Contrôle total de la cote Ouest.
+|-
+!colspan="2"|Membres
+|-
+|Ascendances
+|Naine principalement.
+|-
+!colspan="2"|Relations diplomatiques
+|-
+|Allégeance
+|[[BriseWyrm]]
+|-
+|Alliés
+|[[Ilzagal]]
+|-
+| Neutres
+| [[Princes Marchands]]
+|-
+|Ennemis
+|[[Aujir Tural]]
+|-
+!colspan="2"|Histoire
+|-
+|Date de création
+|
+|}
+
+
+= Membres =
+
+{| class="wikitable"
+!colspan="3"|compagnie des Hautes Marées
+|-
+!rowspan="4"|[[Ilzagal]]
+| Représentant
+| [[Zarduraken]]
+|-
+| Membres
+| 
+|}
+
+
+
+= Histoire =
