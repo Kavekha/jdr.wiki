@@ -1,0 +1,57 @@
+{| class="wikitable"
+!colspan="2"|Cadrich
+|-
+|Type
+|NPC
+|-
+!colspan="2"|Informations
+|-
+|Ascendance
+| Halfelin
+|-
+|Classe
+| Voleur
+|-
+|Niveau
+| 1
+|-
+|Age
+| La quinzaine
+|-
+|Lieu
+| [[Ilzagal]]
+|-
+|Connexions
+| [[Muliguth]]
+|-
+|Affiliations connues
+| Inconnue
+|-
+|Position
+| Sbire
+|-
+|Religion
+|Non mentionnée
+|-
+!colspan="2"|Statut
+|-
+|statut
+|Vivant
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+|[[Sous le regard des Abysses]]
+|-
+|Mentionné dans
+|[[Visite nocturne]]
+|-
+|Première rencontre
+|[[Visite nocturne]]
+|-
+|Dernière rencontre
+|[[Visite nocturne]]
+|-
+|Nombre de sessions
+|1
+|}
