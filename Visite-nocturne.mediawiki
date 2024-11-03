@@ -83,7 +83,13 @@ Pendant que ses compagnons s'occupent de la malédiction de [[Namikigama]], [[Je
 = Récompense =
 * 650 xp
 
-= Notes =
+= Conséquences =
 * Un rat a été vu plusieurs fois mais ça vient probablement de la bicoque et il est temps de la supprimer.
 * L'alarme a été déclenché quand les gardes ont entendus la présence d'individus dans l’entrepôt, et qu'après vérification la poupée mécanique s’était fait arrachée les yeux.
 * [[Antheo Ipscen]] se sent particulièrement humilié d'avoir été volé alors qu'il accueillait un invité. Il fera tout pour retrouver le ou les voleurs et les faire punir.
+
+= Horloges =
+* Des visiteurs particuliers [5/6] - Quand nos héros se distinguent.
+* Un Dragon dans la ville [2/4] - Rumeurs de la présence de dragon.
+* Des criminels audacieux [2/4] - Des criminels ont commis un crime incroyable.
+* Voleurs recherchés [1/4] - [[Antheo Ipscen]] veut retrouver les voleurs par tous les moyens.
