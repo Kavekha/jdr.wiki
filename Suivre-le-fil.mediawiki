@@ -32,17 +32,22 @@
 |}
 
 = Evenements notables =
+== En voyage ==
 * Les gobelines [[Grumble]] et [[Nei]] sont envoyés par l'Academie retrouver l'Archimage [[Oshran]] dans un village nain à l'Est des territoires nains.
 * Le voyage a duré une quinzaine de jours.
 * [[Nei]] est une cuisinière hors paire, mais son repas attire trois hobgobelins que [[Grumble]] repèrent. Ils leur tendent un piège et parviennent à en vaincre deux. Le troisième s'enfuit.
 * Pendant la préparation du repas, le repas de [[Nei]] la prévient de "Ne pas ouvrir la porte".
 * Ils poursuivent leur chemin à travers les bois, mais au fur et à mesure les arbres paraissent mourrants. [[Nei]] suppose que leur énergie est volée par un rituel ou une créature magique puissante.
+
+== Village nain ==
 * Arrivées au village Naine le soir, ils sont vus avec méfiance par ses gardes. [[Nei]] parvient à les convaincre en leur présentant la missive de l'Académie les indiquant en mission pour l'archimage [[Oshran]].
 * L'Archimage [[Oshran]] a un familier pseudodragon du nom de [[Nababubon]]. Il est très hautain et méprisant.
 * Il leur donne pour mission de récupérer des poches de venin sur une araignée géante aperçue dans la foret. Cet ingrédient servira à un rituel pour découvrir la source du mal atteignant la forêt. 
 * [[Oshran]] est très vexé qu'on lui ai envoyé des membres de la Compagnie des Maladroits et a beaucoup de doutes sur leurs chances de réussite. [[Nababubon]] le pseudodragon semble se moquer d'eux. 
 * [[Nei]] se demande si [[Oshran]] n'est pas le familier de [[Nababubon]].
 * Les gobelines veulent dormir à l'auberge, mais les Nains bucherons refusent leur présence. Sous la menace, elles décident de dormir dans l'étable à la place.
+
+== Chasse à l'araignée ==
 * Au petit matin, elles se rendent dans la foret où [[Grumble]] trouve la trace de l'araignée. Elle semble tourner en rond, car elles apparaissent plusieurs fois sur le même trajet.
 * [[Nei]] prépare un bon repas pendant que [[Grumble]] prépare un piège.
 * Après de longues heures d'attente, l'Araignée arrive et tombe dans le piège.
@@ -54,6 +59,8 @@
 * [[Nei]] est en difficulté, mais [[Grumble]] intervient en tirant une flèche qui transperce l'araignée. Mais les deux survivantes se mèlent au combat.
 * Leur fuite est difficile, mais [[Nei]] parvient à prendre de la distance. [[Grumble]] tente de poursuivre le combat pour récupérer d'avantage de poches de venin mais se retrouve gravement blessée.
 * [[Nei]] revient pour lui porter assistance, et commence à le transporter. Malheureusement une araignée lui inflige une morsure et son poison se répend dans son corps, la paralysant.
+
+== Conclusion ==
 * [[Grumble]] à son tour la soulève et la traine comme il peut. Pris d'un sursaut d'adrénaline, il parvient à la porter jusqu'au village des nains.
 * Les arbalétriers nains interviennent et tuent l'une des araignées géantes à leurs trousses. L'autre fait demi-tour et s'enfuit.
 * Les Nains hésitent à achever les gobelines très mal en point, mais [[Grumble]] parvient à les convaincre de l'importance qu'elles rapportent les poches de venin à [[Oshran]].
