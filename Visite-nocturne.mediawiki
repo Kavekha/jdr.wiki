@@ -108,7 +108,9 @@ Le vieux gnome à la dent en or conclut l'échange en leur annonçant le point d
 * [[Antheo Ipscen]] se sent particulièrement humilié d'avoir été volé alors qu'il accueillait un invité. Il fera tout pour retrouver le ou les voleurs et les faire punir.
 
 = Horloges =
-* Des visiteurs particuliers [5/6] - Quand nos héros se distinguent.
-* Un Dragon dans la ville [2/4] - Rumeurs de la présence de dragon.
+* Des visiteurs particuliers [6/6] - Quand nos héros se distinguent: ils sont la Compagnie du Dragon.
+** La Compagnie du Dragon [0/6] - Nos héros se sont distingués.
+* Un Dragon dans la ville [1/4] - Rumeurs de la présence de dragon.
+** (-1) en fait, c'est le nom d'une Compagnie.
 * Des criminels audacieux [2/4] - Des criminels ont commis un crime incroyable.
 * Voleurs recherchés [1/4] - [[Antheo Ipscen]] veut retrouver les voleurs par tous les moyens.
