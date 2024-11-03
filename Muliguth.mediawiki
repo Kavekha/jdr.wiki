@@ -1,5 +1,5 @@
 {| class="wikitable"
-!colspan="2"|Muliguth
+!colspan="2"|Muliguth Mutvort
 |-
 |Type
 |NPC
@@ -7,7 +7,7 @@
 !colspan="2"|Informations
 |-
 | Autres noms 
-| 
+| Dent d'or.
 |-
 |Ascendance
 | Gnome
@@ -25,10 +25,10 @@
 | [[Ilzagal]]
 |-
 |Connexions
-|[[Khuran]]
+|[[Khuran]] · [[Vorokia]]
 |-
 |Affiliations connues
-|Les Naufrageurs
+|Les [[Naufrageurs]]
 |-
 |Position
 | Propriétaire de l'Echoppe du Bidule Magique
@@ -58,3 +58,8 @@
 |Nombre de sessions
 |2
 |}
+
+= Apparence =
+Un vieux gnome ridé avec une incisive en or. Des petites cicatrices peuvent être aperçues cachées sous ses vêtements.
+
+= Aventures à Ilzagal =
