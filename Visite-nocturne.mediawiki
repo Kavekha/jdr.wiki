@@ -56,6 +56,17 @@ Difficile de trouver un acheteur: personne ne peut venir ou quitter [[Ilzagal]],
 Il y a bien un receleur qui montre un peu d’intérêt à ce que lui propose [[Medelmerick]], mais l'affaire tombe à l'eau quand il s'inquiète d'une taxe que pourrait vouloir imposer [[Boran]] pour sortir la cargaison du quartier des épaves.
 
 == La proposition de Muliguth ==
+Un enfant vient à leur rencontre à l'auberge du Dernier Naufrage. Il veut voir "le dragon", mais on l'en décourage et [[Jethro]] lui dit que c'est le nom de leur compagnie : "la Compagnie du Dragon". L'enfant est déçu, il aurait aimé en voir un pour lui botter les fesses.
+
+Le message qui leur est apporté est une invitation à rencontrer [[Muliguth]] au Bidule Magique, pour une proposition du vieux gnome.
+
+Quand le groupe s'y rends, [[Muliguth]] se précipite à la porte mais déchante en les reconnaissant: il semblait attendre quelqu'un d'autre, peut-être la [[Vorokia]] qu'il appelait déjà lors de leur première rencontre. 
+
+Il se remets rapidement à ses affaires et leur propose une coquette somme de 200 pièces d'or en échange d'un échiquier d'ébène qui se trouve dans la collection de leur cible, ce que le groupe accepte volontiers.
+
+Le vieux gnome à la dent en or conclut l'échange en leur annonçant le point de rendez-vous de ce soir - la statue du Moine fondateur [[Yoscorin]] - et comment contacter leur guide : en sifflant la chanson du Dragon et de la Pomme. Une chanson que [[Jethro]] est le seul à parvenir à maitriser, mais qui fait penser à [[Draky]] le symbole du dragon mangeant une pomme de [[Carrel Heyder]] et du [[Roi Sorcier]].
+
+
 
 == Rendez-vous nocturne ==
 
@@ -84,6 +95,8 @@ Il y a bien un receleur qui montre un peu d’intérêt à ce que lui propose [[
 * [[Boran]]
 * [[Flano]]
 * [[Ethia]]
+* [[Carrel Heyder]] (évoqué)
+* [[Roi Sorcier]] (évoqué)
 
 = Récompense =
 * 650 xp
