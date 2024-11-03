@@ -1,7 +1,10 @@
 = Organisations politiques=
 * [[Académie du Savoir]]
-* [[Princes Marchands]]
 * [[Empire Sahuagin]]
+
+= Organisations commerciales =
+* [[Princes Marchands]]
+* [[compagnie des Hautes Marées]]
 
 = Organisations criminelles =
 * [[Guilde des Voleurs|Souffre-Douleurs]]
@@ -23,6 +26,7 @@
 
 = Forces militaires =
 * [[Armée du Dévoreur]]
+* Les [[Bonhommes]] d' [[Ilzagal]].
 
 = Equipages =
 * La [[Libellule]]
