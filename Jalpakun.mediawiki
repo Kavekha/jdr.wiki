@@ -1,0 +1,67 @@
+{| class="wikitable"
+!colspan="2"|Jalpakun
+|-
+|Type
+|NPC
+|-
+!colspan="2"|Informations
+|-
+|Ascendance
+| Humain ([[Aujir Tural]])
+|-
+|Classe
+| Inconnu
+|-
+|Niveau
+| 0
+|-
+|Age
+| La petite quarantaine
+|-
+|Lieu
+| [[Ilzagal]]
+|-
+|Connexions
+| [[Antheo Ipscen]]
+|-
+|Affiliations connues
+| [[Aujir Tural]]
+|-
+|Position
+| Ambassadeur
+|-
+|Religion
+|Non mentionnée
+|-
+!colspan="2"|Statut
+|-
+|statut
+|Vivant
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+|[[Sous le regard des Abysses]]
+|-
+|Mentionné dans
+|[[Visite nocturne]]
+|-
+|Première rencontre
+|[[Visite nocturne]]
+|-
+|Dernière rencontre
+|[[Visite nocturne]]
+|-
+|Nombre de sessions
+|1
+|}
+
+= Apparence =
+Un homme à la peau sombre avec une belle barbe blanche. Des yeux bleus. Un collier de perles.
+
+= Interactions =
+== [[Visite nocturne| 1x14 Visite nocturne]] ==
+Le nom de Jalpakun n'est pas connu de nos héros et seul [[Draky]], sous forme de rat, a eu l'occasion de l’apercevoir. Il est l'invité de [[Antheo Ipscen]] lors du cambriolage pour retrouver l'Esprit de Vent. 
+
+= Objectifs =
+* Inconnus
