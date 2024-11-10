@@ -7,10 +7,10 @@
 !colspan="2"|Informations
 |-
 | Autres noms 
-| 
+| "Papa Boran"
 |-
 |Ascendance
-| ?
+| Goliath
 |-
 |Classe
 | ?
@@ -25,10 +25,10 @@
 | [[Ilzagal]]
 |-
 |Connexions
-|
+|[[Alimi]] · [[Nalkor]]
 |-
 |Affiliations connues
-|Les Naufrageurs
+|Les [[Naufrageurs]] · [[aujir tural]]
 |-
 |Position
 | Chef
@@ -50,11 +50,11 @@
 |[[Les Naufragés]]
 |-
 |Première rencontre
-|
+|[[Contrecoup]]
 |-
 |Dernière rencontre
-|
+|[[Contrecoup]]
 |-
 |Nombre de sessions
-|0
+|1
 |}
