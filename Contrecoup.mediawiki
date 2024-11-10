@@ -20,13 +20,13 @@
 | [[Ilzagal]]
 |-
 | Antagoniste(s)
-| [[Boran]]
+| [[Boran]] · [[Alimi]] · [[Nalkor]] · [[Arinak]]
 |-
 | Allié(es)
-|[[Mitsuha]] · [[Flano]] · [[Medelmerick]] 
+|[[Mitsuha]] · [[Flano]] · [[Medelmerick]] · [[Chatouille]]
 |-
 | Autre(s)
-| [[Pauthak]] · [[Cadrich]]
+| [[Pauthak]] · [[Cadrich]] · [[Pogu]] · [[Baneheru]]
 |-
 !colspan="2"| Ordre
 |-
@@ -42,21 +42,25 @@
 
 = Personnages =
 == Nouveaux ==
-* [[Cadrich]] 
-* [[Antheo Ipscen]]
-* [[Jalpakun]] (Apperçu, nom inconnu)
+* [[Boran]]
+* [[Alimi]] 
+* [[Nalkor]]
+
 == Déjà connus ==
 * [[Medelmerick]] 
-* [[Muliguth]]
+* [[Flano]]
+* [[Mitsuha]]
 * [[Pauthak]]
+* [[Cadrich]]
+* [[Chatouille]]
+ 
 == Mentionnés ==
 * [[Arinak]]
 * [[Akebhé]]
-* [[Boran]]
-* [[Flano]]
 * [[Ethia]]
-* [[Carrel Heyder]] (évoqué)
-* [[Roi Sorcier]] (évoqué)
+* [[Antheo Ipscen]]
+* [[Pogu]] 
+* [[Baneheru]]
 
 = Notes =
 * 750 xp
@@ -64,9 +68,6 @@
 = Conséquences =
 
 = Horloges =
-* Des visiteurs particuliers [6/6] - Quand nos héros se distinguent: ils sont la Compagnie du Dragon.
-** La Compagnie du Dragon [0/6] - Nos héros se sont distingués.
-* Un Dragon dans la ville [1/4] - Rumeurs de la présence de dragon.
-** (-1) en fait, c'est le nom d'une Compagnie.
-* Des criminels audacieux [2/4] - Des criminels ont commis un crime incroyable.
-* Voleurs recherchés [1/4] - [[Antheo Ipscen]] veut retrouver les voleurs par tous les moyens.
+* La Compagnie du Dragon [1/6] - Nos héros se sont distingués.
+* Un Dragon dans la ville [2/4] - Rumeurs de la présence de dragon.
+* Une dette à payer [0/8] - [[Boran]] attends des résultats.
