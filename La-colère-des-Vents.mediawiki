@@ -39,6 +39,13 @@ Second arc de la campagne [[Sous le regard des abysses]]. Il succède à [[Le Ve
 |-
 | Résumé
 |colspan="2"| Nos héros s'introduisent dans la demeure du plus riche gnome de la ville pour s'approprier sa pierre des vents particulière qu'ils soupçonnent d'être un Esprit.
+|-
+|1x15
+|[[Contrecoup]]
+| 10 Novembre 2024
+|-
+| Résumé
+|colspan="2"| Les Bonhommes d' [[Ilzagal]] commencent à fermer la ville pour retrouver les voleurs du gnome le plus riche de la ville, tandis que la tempête prends en puissance. La vie de nos héros va se compliquer.
 |}
 
 == Infos ==
