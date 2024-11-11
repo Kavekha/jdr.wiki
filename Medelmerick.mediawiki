@@ -28,10 +28,10 @@
 |[[Jethro]] · [[Jeffrey]] · [[Flano]] (fils) · [[Ethia]]
 |-
 |Affiliations connues
-| [[Guilde des Voleurs]] · La Libellule
+| [[Guilde des Voleurs]] · La [[Libellule]]
 |-
 |Position
-| Contrebandier · Capitaine de la Libellule
+| Contrebandier · Capitaine de la [[Libellule]]
 |-
 |Religion
 |Non mentionnée
@@ -53,10 +53,10 @@
 |[[Ou vous portera le vent]]
 |-
 |Dernière rencontre
-|[[Visite nocturne]]
+|[[Contrecoup]]
 |-
 |Nombre de sessions
-|5
+|6
 |}
 
 = Apparence =
