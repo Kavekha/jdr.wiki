@@ -1,0 +1,51 @@
+{| class="wikitable"
+!colspan="2"|Baneheru
+|-
+|Type
+|NPC
+|-
+!colspan="2"|Informations
+|-
+|Ascendance
+| Esprit des Vents
+|-
+|Dangerosité
+| 7
+|-
+|Age
+| Inconnu 
+|-
+|Lieu
+| [[Ilzagal]]
+|-
+|Connexions
+|[[Chatouille]]
+|-
+|Affiliations connues
+|
+|-
+|Religion
+|Non mentionnée
+|-
+!colspan="2"|Statut
+|-
+|statut
+|Vivant
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+|[[Sous le regard des Abysses]]
+|-
+|Mentionné dans
+|[[Contrecoup]]
+|-
+|Première rencontre
+|
+|-
+|Dernière rencontre
+|
+|-
+|Nombre de sessions
+|0
+|}
