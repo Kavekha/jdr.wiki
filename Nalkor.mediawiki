@@ -1,0 +1,57 @@
+{| class="wikitable"
+!colspan="2"|Nalkor
+|-
+|Type
+|NPC
+|-
+!colspan="2"|Informations
+|-
+|Ascendance
+| Goliath
+|-
+|Classe
+| ?
+|-
+|Niveau
+| 0
+|-
+|Age
+| La vingtaine.
+|-
+|Lieu
+| [[Ilzagal]]
+|-
+|Connexions
+|[[Boran]] · [[Nalkor]]
+|-
+|Affiliations connues
+|Les [[Naufrageurs]] · [[aujir tural]]
+|-
+|Position
+| Bras armé
+|-
+|Religion
+|Non mentionnée
+|-
+!colspan="2"|Statut
+|-
+|statut
+|Vivant
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+|[[Sous le regard des Abysses]]
+|-
+|Mentionné dans
+|[[Contrecoup]]
+|-
+|Première rencontre
+|[[Contrecoup]]
+|-
+|Dernière rencontre
+|[[Contrecoup]]
+|-
+|Nombre de sessions
+|1
+|}
