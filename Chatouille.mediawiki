@@ -1,0 +1,54 @@
+{| class="wikitable"
+!colspan="2"|Chatouille
+|-
+|Type
+|NPC
+|-
+!colspan="2"|Informations
+|-
+|Ascendance
+| Esprit des Vents
+|-
+|Dangerosité
+| 3
+|-
+|Age
+| Inconnu
+|-
+|Lieu
+| [[Pydemian]] · [[Ilzagal]]
+|-
+|Connexions
+|[[Draky]] · [[Namikigama]] · [[Baneheru]]
+|-
+|Affiliations connues
+| Aucune
+|-
+|Religion
+|Non mentionnée
+|-
+!colspan="2"|Statut
+|-
+|statut
+|Vivant
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+|[[Sous le regard des Abysses]]
+|-
+|Mentionné dans
+|[[Les ruines de la vieille tour]]
+|-
+|Première rencontre
+|[[Les ruines de la vieille tour]]
+|-
+|Dernière rencontre
+|[[Contrecoup]]
+|-
+|Nombre de sessions
+|2
+|}
+
+= Apparence =
+Il ressemble à un petit nuage doux.
