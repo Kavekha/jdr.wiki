@@ -1,0 +1,60 @@
+{| class="wikitable"
+!colspan="2"|Pogu
+|-
+|Type
+|NPC
+|-
+!colspan="2"|Informations
+|-
+| Autres noms 
+| 
+|-
+|Ascendance
+| Gnome
+|-
+|Classe
+| ?
+|-
+|Niveau
+| 0
+|-
+|Age
+| Inconnu 
+|-
+|Lieu
+| [[Ilzagal]]
+|-
+|Connexions
+|
+|-
+|Affiliations connues
+|
+|-
+|Position
+| Chef
+|-
+|Religion
+|Non mentionnée
+|-
+!colspan="2"|Statut
+|-
+|statut
+|Vivant
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+|[[Sous le regard des Abysses]]
+|-
+|Mentionné dans
+|[[Contrecoup]]
+|-
+|Première rencontre
+|
+|-
+|Dernière rencontre
+|
+|-
+|Nombre de sessions
+|0
+|}
