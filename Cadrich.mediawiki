@@ -50,10 +50,10 @@
 |[[Visite nocturne]]
 |-
 |Dernière rencontre
-|[[Visite nocturne]]
+|[[Contrecoup]]
 |-
 |Nombre de sessions
-|1
+|2
 |}
 
 = Apparence =
