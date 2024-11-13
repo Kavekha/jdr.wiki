@@ -54,7 +54,7 @@ Il est minuit quand les Héros arrivent à l'auberge. [[Namikigama]] passe par [
 == Une invitation qu'on aurait aimé éviter ==
 Décidés à demander des comptes à [[Muliguth]] qui ne leur a pas précisé qui était la cible, le groupe se rends au Bidule Magique. [[Jethro]] espère aussi négocier une faveur en échange de l'échiquier plutôt qu'un paiement brut. 
 
-Cependant, le magasin est fermé. Il est très tard dans la nuit certes, mais il ne semble y avoir personne à l’intérieur. Les Héros remarquent du mouvement derrière eux et se dépêchent de se cacher dans une alcôve. Ils voient venir un goliath et un gnome s'avancer dans la ruelle, à la recherche des gens qu'ils ont vu se rendre prêt du Bidule Magique. [[Jethro]] suppose qu'ils sont là pour garder le bien de [[Muliguth]] et il semble compliqué de sortir d'ici sans se faire repérer: il décide alors de se dévoiler, et [[Namikigama]] fait de même. [[Draky]] reste dans l'ombre pour le moment, gardant le regard via son familier sur ce qui se passe autour. 
+Cependant, le magasin est fermé. Il est très tard dans la nuit certes, mais il ne semble y avoir personne à l’intérieur, même en appelant [[Vorokia]]. Les Héros remarquent du mouvement derrière eux et se dépêchent de se cacher dans une alcôve. Ils voient venir un goliath et un gnome s'avancer dans la ruelle, à la recherche des gens qu'ils ont vu se rendre prêt du Bidule Magique. [[Jethro]] suppose qu'ils sont là pour garder le bien de [[Muliguth]] et il semble compliqué de sortir d'ici sans se faire repérer: il décide alors de se dévoiler, et [[Namikigama]] fait de même. [[Draky]] reste dans l'ombre pour le moment, gardant le regard via son familier sur ce qui se passe autour. 
 
 Le Gnome et le Goliath se dévoilent assez rapidement comme des gens de "papa [[Boran]]" le chef des Naufrageurs, le groupe criminel contrôlant le quartier des Épaves. Ils ne sont pas là que pour protéger les biens de [[Muliguth]] mais aussi pour les conduire, eux, à [[Boran]]. Cela mets d'avance en colère [[Jethro]] qui estime que [[Muliguth]] avait la charge de gérer le paiement des taxes auprès du maitre des lieux, mais il accepte de les suivre et de s'expliquer. [[Draky]] se révèle à eux alors. Le familier les suit.
 
@@ -67,11 +67,23 @@ L’échange va principalement se passer entre [[Boran]] et [[Jethro]] d'abord p
 
 [[Boran]] révèlera aussi savoir où ils logent bien sûr, ainsi que la présence de [[Mitsuha]] qui devient bien sûr une monnaie d’échange tout comme la [[Libellule]] que [[Boran]] menace de faire brûler si l'affaire tourne mal. Il sait aussi que quelque chose a été mis en coffre à l'auberge du Dernier Naufrage, et n'est pas motivé pour abandonner l'échiquier - dont il est le commanditaire du vol et que [[Muliguth]] lui a promis sans problème - alors qu'il pourrait fournir cette pierre des vents.
 
+On apprends par la même occasion que [[Muliguth]] serait le père de [[Khuran]], le grand pirate, et c'est pourquoi [[Boran]] le tolère.
+
 Il est finalement convenu de travailler en sous-main pour [[Boran]] en se faisant passer pour un groupe tiers venu marcher sur ses plates bandes mais aussi celles de son rival [[Pogu]], le gnome à la tête du quartier du Poisson. [[Boran]] s’attend à des résultats dans les quatre jours. 
 
 Afin de mettre fin aux recherches des Bonhommes, [[Boran]] envoi des hommes de paille se livrer à la place de nos héros, avec l'échiquier en preuve de leur culpabilité. [[Cadrich]] le jeune halfelin en fait parti. 
 
 == Questions à la pierre des Vents dans la nuit ==
+
+Nos héros reviennent au Dernier Naufrage, pour s'y coucher alors que la tempête s'intensifie encore au point que fenêtres et portes doivent être barricadées. C'est là que [[Namikigama]] décide d'aller chercher la Pierre des Vents dans son coffre, et discuter avec son Esprit en compagnie de [[Draky]]. Le nom de [[Chatouille]] lui est donné.
+
+Les questions ne manquent pas, et [[Chatouille]] leur explique volontiers sa situation. Après qu'ils l'aient libéré des [Les Ruines de la Vieille tour|Ruines de la Vieille tour]], il s'est baladé dans la région jusqu'à découvrir cette montagne au dessus de [[Ilzagal]], où il y a rencontré le Grand Esprit [[Baneheru]]. Ce dernier a plein de questions pour lui, mais aussi plein de réponses pour eux s'ils le souhaitent. 
+
+Alors qu'il explorait l'île, raconte-t-il, il a été capturé par une petite gnome aux canines en or et enfermé dans cette Pierre. La Gnome l'a montré à une créature ailée et de haute taille monstrueuse, puis elle l'a conduit à un gnome avec une incisive en or qu'elle appelait grand-père en lui disant qu'elle était sur un gros coup. Cette description corresponds à [[Muliguth]].
+
+Aux questions de [[Draky]], [[Chatouille]] prétends être très fort. Il le démontre d'un grand souffle. Le Drakeide lui parle aussi de [[Annaphira]], mais il n'a aucune réponse. Peut-être [[Baneheru]] en aura-t-il une pour lui?
+
+
 == La tempête se poursuit, plan de bataille & info sur Pogu ==
 == La tempête se calme, départ pour la montagne et combat ==
 
@@ -97,6 +109,8 @@ Afin de mettre fin aux recherches des Bonhommes, [[Boran]] envoi des hommes de p
 * [[Pogu]] 
 * [[Baneheru]]
 * [[Annaphira]] (Question posée par [[Draky]] à [[Chatouille]]).
+* [[Vorokia]]
+* [[Khuran]]
 
 = Notes =
 * 750 xp
