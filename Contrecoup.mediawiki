@@ -83,9 +83,17 @@ Alors qu'il explorait l'île, raconte-t-il, il a été capturé par une petite g
 
 Aux questions de [[Draky]], [[Chatouille]] prétends être très fort. Il le démontre d'un grand souffle. Le Drakeide lui parle aussi de [[Annaphira]], mais il n'a aucune réponse. Peut-être [[Baneheru]] en aura-t-il une pour lui?
 
+== Avis de tempête ==
+La tempête se poursuit dehors, et durera jusqu'à la fin de la journée. Coincés à l’intérieur, [[Namikigama]] se concentre sur la cuisine, [[Draky]] sur [[Mitsuha]] et [[Jethro]] se renseigne comme il peut sur [[Pogu]], le rival de [[Boran]]. 
 
-== La tempête se poursuit, plan de bataille & info sur Pogu ==
-== La tempête se calme, départ pour la montagne et combat ==
+Des informations qu'il obtient, [[Pogu]] dominait le monde criminel d' [[Ilzagal]] avant que [[Boran]] et une naine - [[Oriastr]] semble-t-il - se sont opposés à lui et on pris sa place. [[Boran]] a ensuite trahi [[Oriastr]] et est devenu le nouveau maitre des lieux. 
+
+[[Pogu]] est un Gnome vivant dans le Quartier du Poisson, et il marche sur les plate-bandes de [[Boran]] principalement par la contrebande de minerai qu'il vendrait à la compagnie des Hautes Marées, une société naine dont la rumeur la dit responsable de la catastrophe commerciale que provoque cette déchirure au dessus de la montagne. 
+
+== Vers le Monastère ==
+Quand la tempête s'affaiblit pour n'être plus que les vents violents habituels en fin de soirée, le groupe décide de partir pour le Monastère de [[Mekkadil]]. [[Namikigama]] espère y apprendre des choses et [[Draky]] souhaite découvrir la cause de la colère des Vents. [[Jethro]] partage son hypothèse que [[Baneheru]] est utilisé par les exploitants de la mine et c'est la cause de la colère des vents. 
+
+En une petite heure de marche à pied, le groupe arrive au pied de la montagne, baignant dans la lumière perçant la Déchirure du ciel. C'est une impression étrange de quitter la nuit pour la journée. Les vents puissants sortant du trou donnent l'impression de tomber au travers les nuages que l'on peut apercevoir. Les nuages d'un autre monde. 
 
 = Personnages =
 == Nouveaux ==
@@ -111,6 +119,7 @@ Aux questions de [[Draky]], [[Chatouille]] prétends être très fort. Il le dé
 * [[Annaphira]] (Question posée par [[Draky]] à [[Chatouille]]).
 * [[Vorokia]]
 * [[Khuran]]
+* [[Oriastr]]
 
 = Notes =
 * 750 xp
