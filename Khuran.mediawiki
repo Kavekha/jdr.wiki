@@ -25,7 +25,7 @@
 | [[Ilzagal]]
 |-
 |Connexions
-|[[Marigold]] · [[Muliguth]]
+|[[Marigold]] · [[Muliguth]] · [[Vorokia]]
 |-
 |Affiliations connues
 | [[Chasseurs d'Ecumes]]
@@ -58,3 +58,8 @@
 |Nombre de sessions
 |0
 |}
+
+= Relations =
+
+== Famille ==
+[[Muliguth]] est son père, [[Vorokia]] serait sa fille. 
