@@ -25,7 +25,7 @@
 | [[Ilzagal]]
 |-
 |Connexions
-|[[Muliguth]]
+|[[Muliguth]] · [[Khuran]]
 |-
 |Affiliations connues
 | Le Bidule Magique
@@ -39,7 +39,7 @@
 !colspan="2"|Statut
 |-
 |statut
-|Vivant
+|Vivante
 |-
 !colspan="2"|Apparitions
 |-
@@ -58,3 +58,11 @@
 |Nombre de sessions
 |0
 |}
+
+= Apparence =
+Une jeune gnome aux cheveux noirs jais et deux canines en or. Très enthousiaste et casse-cou. Parée à l'aventure!
+
+= Objectifs =
+* Impressionner son père [[Khuran]]. 
+* Quitter [[Ilzagal]] pour partir à l'aventure loin de son grand-père [[Muliguth]]. 
+* Devenir la Reine des Pirates.
