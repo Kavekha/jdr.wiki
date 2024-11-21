@@ -56,7 +56,7 @@
 ||[[Les Ruines de la Vieille Tour]]
 |-
 |Dernière rencontre
-||[[Un désir de vengeance]]
+||[[Contrecoup]]
 |}
 
 Draky est un enfant Drakeide noir au corps d'adulte. Enfant perdu dans les rues de [[Pydemian]], il suit la voie des druides du Cercle de la Lune. Son étrange existence semble liée à des expérimentations commises par l'alchimiste [[Fresrek]] sur plusieurs drakeides noirs, pour le compte du [[Roi Sorcier]].
@@ -100,6 +100,7 @@ Il est en possession d'une Perle qui permets de servir de boussole vers toute ch
 === actuels===
 * Retrouver les marécages recherchés par [[Saark]], qu'il pense lié au liquide verdâtre dans lequel il fut enfermé.
 * Retrouver [[Monique]].
+* Percer le secret de la Brèche au dessus de la Montagne d' [[Ilzagal]]
 === accomplis ===
 * Libérer [[Mitsuha]] avant qu'elle ne soit livrée au [[Roi Sorcier]].
 
