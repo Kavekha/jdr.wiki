@@ -1,0 +1,78 @@
+{| class="wikitable"
+!colspan="2"|Sophie
+|-
+|Joueur
+|G.
+|-
+!colspan="2"|Informations
+|-
+| Autres noms 
+| 
+|-
+|Ascendance
+|Demi-Orc
+|-
+|Age
+|20 ans
+|-
+| Historique
+| Ermite
+|-
+| Classe
+| Occultiste (Archifée)
+|-
+| Niveau
+| 5
+|-
+|Lieu
+| [[Norbrande]]
+|-
+| Famille
+| 
+|-
+|Connexions
+|
+|-
+|Affiliations connues
+|
+|-
+|Religion
+|Inconnue
+|-
+!colspan="2"|Statut
+|-
+|statut
+|Vivante
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+|[[Sous le regard des Abysses]]
+|-
+|Mentionné dans
+|
+|-
+|Première rencontre
+||
+|-
+|Dernière rencontre
+||
+|}
+
+= Histoire =
+
+= Informations = 
+
+==  Objectifs & Motivations ==
+
+
+== Evenements importants ==
+{| class="wikitable"
+!Évènements importants
+!Épisode
+!No
+|-
+| 
+|
+|
+|}
