@@ -62,6 +62,20 @@
 Une Demi-Orc aux cheveux blonds lisses avec des couettes et des barrettes. Une fleur rose y est accrochée. Elle porte des lunettes rondes sur ses oreilles pointues. Un crayon passe derrière l'une d'elles. Elle a de grandes narines et des canines qui dépassent. Son corps est maigre.
 
 = Histoire =
+* Née dans le Royaume de Norbrande.
+** Capturée par les forces du Roi-Sorcier quand ils ont eu connaissance de son intelligence et sa culture.
+** A dû étudier et faire des recherches sur les dragons et les drakeides pour le Roi-Sorcier.
+** Ses recherches l'ont conduites dans diverses régions du monde.
+* A senti une odeur de fleur, crayon qui vibre, bruit de plume sur le papier: une écriture incompréhensible de gauche à droite sur les pages de son carnet.
+** A fait des recherches en secret sur cette écriture. 
+** Ce message t'as invité à te rendre dans un lieu particulier de la forêt à une date particulière (Un peu comme Stonehenge). 
+** Loulou a su que tu savais beaucoup de choses et t'as demandé de l'aide pour déchiffrer son propre message.
+* S'est rendu au rendez-vous avec Loulou.
+** Archifée a donné des tâches: voler des objets pour elle un peu partout dans le monde lors de ses voyages.
+*** Soit elle a une liste, soit elle pense que l'objet peut intéresser l'archifée, soit elle ressent que l'Archifée veut l'objet.
+** A dû gagner sa confiance en apportant divers objets, notamment volés au Roi Sorcier.
+** A perdu la trâce de Loulou par la suite : elle a tout simplement disparue.
+
 == Lien avec l'Archifée ==
 * Pourquoi ce lien avec une Archifée? -> Obtenir du savoir.
 * Quelle est la grande question posée à l'Archifée? -> ?
@@ -79,12 +93,13 @@ Une Demi-Orc aux cheveux blonds lisses avec des couettes et des barrettes. Une f
 * Qu'est-il advenu de sa famille?
 * Comment a-t-elle rencontré Loulou?
 
-
 == Lien avec Ilzagal ==
 * Pourquoi est-elle partie pour Ilzagal?
 * Pourquoi revient-elle à Norbrande?
 
 = Informations = 
+== Objets ==
+* Babiole: Une pipe qui fait des bulles. Cette babiole lui vient de Loulou, comme signe d'amitié. Que lui a-t-elle donné en retour?
 
 ==  Objectifs & Motivations ==
 * A définir
