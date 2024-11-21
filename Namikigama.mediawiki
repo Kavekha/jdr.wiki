@@ -56,7 +56,7 @@
 ||[[Les Ruines de la Vieille Tour]]
 |-
 |Dernière rencontre
-||[[Un désir de vengeance]]
+||[[Contrecoup]]
 |}
 
 Namikigama est une jeune moine Tieffelin suivant la Voie de l'Ombre. A la recherche de son père au travers le monde, elle est désormais à la recherche de réponses sur la [[Furie Sanglante]], une vision qui lui est apparue.  
@@ -100,10 +100,10 @@ Elle est impliquée dans la [[Guilde des Voleurs]] de [[Pydemian]], avec ses cam
 * Acquérir de l'or.
 * Retrouver son père.  
 * Rencontrer "la [[Furie Sanglante]]", la femme couverte de tatouages rouge feu dont elle a eu des visions.
-* Récupérer l'Esprit du Vent.
 
 === Accomplis ===
 * Se libérer de la malédiction de l'épée de [[Sabelad]].
+* Récupérer l'Esprit du Vent, [[Chatouille]]. 
 
 == Evenements importants ==
 {| class="wikitable"
@@ -122,4 +122,8 @@ Elle est impliquée dans la [[Guilde des Voleurs]] de [[Pydemian]], avec ses cam
 |Libérée de la malédiction de l'épée de [[Sabelad]] à [[Ilzagal]].
 |[[Un désir de vengeance]]
 |1x13
+|-
+|Retrouver [[Chatouille]] en le libérant de la collection de [[Antheo Ipscen]].
+|[[Visite Nocturne]]
+|1x14
 |}
