@@ -94,7 +94,9 @@ Par l’intermédiaire de [[Jethro]] et en tant qu'habitant de la Basse Ville, i
 == Pouvoirs ==
 Il suit la voie de la Lune, ce qui lui permets d'adopter un grand nombre de transformations animales.  
 
-Il est en possession d'une Perle qui permets de servir de boussole vers toute chose ou être auquel il pense.  
+== Objets ==
+* Une Perle qui permets de servir de boussole vers toute chose ou être auquel il pense.  
+* Babiole: Un canari mécanique dans une lampe de gnome.
 
 ==  Objectifs & Motivations ==
 === actuels===
