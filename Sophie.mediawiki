@@ -74,7 +74,8 @@ Une Demi-Orc aux cheveux blonds lisses avec des couettes et des barrettes. Une f
 ** Archifée a donné des tâches: voler des objets pour elle un peu partout dans le monde lors de ses voyages.
 *** Soit elle a une liste, soit elle pense que l'objet peut intéresser l'archifée, soit elle ressent que l'Archifée veut l'objet.
 ** A dû gagner sa confiance en apportant divers objets, notamment volés au Roi Sorcier.
-** A perdu la trâce de Loulou par la suite : elle a tout simplement disparue.
+** A perdu la trace de Loulou par la suite : elle a tout simplement disparue.
+* 
 
 == Lien avec l'Archifée ==
 * Pourquoi ce lien avec une Archifée? -> Obtenir du savoir.
