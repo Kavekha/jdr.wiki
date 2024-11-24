@@ -63,36 +63,46 @@ Une Demi-Orc aux cheveux blonds lisses avec des couettes et des barrettes. Une f
 
 = Histoire =
 * Née dans le Royaume de Norbrande.
-** Capturée par les forces du Roi-Sorcier quand ils ont eu connaissance de son intelligence et sa culture.
-** A dû étudier et faire des recherches sur les dragons et les drakeides pour le Roi-Sorcier.
+* Capturée par les forces du Roi-Sorcier quand ils ont eu connaissance de son intelligence et sa culture (A 10 ans).
+** A dû étudier et faire des recherches sur les dragons et les drakeides pour le Roi-Sorcier. 
 ** Ses recherches l'ont conduites dans diverses régions du monde.
+** Dirigé par [[Fresrek]] l'Alchimiste.
 * A senti une odeur de fleur, crayon qui vibre, bruit de plume sur le papier: une écriture incompréhensible de gauche à droite sur les pages de son carnet.
 ** A fait des recherches en secret sur cette écriture. 
-** Ce message t'as invité à te rendre dans un lieu particulier de la forêt à une date particulière (Un peu comme Stonehenge). 
-** Loulou a su que tu savais beaucoup de choses et t'as demandé de l'aide pour déchiffrer son propre message.
+** Ce message l'a invité à se rendre dans un lieu particulier de la forêt à une date particulière (Un peu comme Stonehenge). 
+** Loulou a su qu'elle savait beaucoup de choses et lui a demandé de l'aide pour déchiffrer son propre message.
 * S'est rendu au rendez-vous avec Loulou.
 ** Archifée a donné des tâches: voler des objets pour elle un peu partout dans le monde lors de ses voyages.
 *** Soit elle a une liste, soit elle pense que l'objet peut intéresser l'archifée, soit elle ressent que l'Archifée veut l'objet.
 ** A dû gagner sa confiance en apportant divers objets, notamment volés au Roi Sorcier.
 ** A perdu la trace de Loulou par la suite : elle a tout simplement disparue.
-* 
+* Ses parents ont été reçus à la Cour du Roi-Sorcier et bien traités.
+** Quand Sophie avait 15 ans, ses parents ont disparus. La rumeur veut qu'ils aient été assassinés après s'être opposés au Roi-Sorcier.
+** A échangé sa servitude éternelle contre la réponse à la question: qu'est-il advenu de ses parents?
+** Cette réponse est...
+** La réponse a conduit Sophie à quitter Norbrande loin du Roi-Sorcier et [[Fresrek]].
+* ?
+* A 17 ans, de retour à Norbrande, elle tente de s'opposer à la capture des Fées par les agents du Roi-Sorcier mais échoue et doit fuir de nouveau.
+* Se rends à [[Pydemian]], rejoint un groupe aidant les réfugiés venus de [[Norbrande]].
+** C'est comme ça qu'elle aide [[Draky]] et [[Mitsuha]] ainsi que d'autres [[Drakeides]] en fuite.
+** Quand les agents du Roi-Sorcier ont traqués les drakeides jusqu'à Pydemian, ils ont attaqués le groupe. 
+*** C'est dans cette situation que [[Jethro]] a sauvé la vie de [[Sophie]].
+* Arrivée récemment à Ilzagal.
+** A récupéré pour son Archifée la Graine volée par [[Pavi]].
+** Son sujet d'étude: les Pierres de Vent. Elle travaille à l'Institut de la Magie pour cela.
+** Désormais bloquée à [[Ilzagal]].
+* Veut revenir à Norbrande.
+
+
 
 == Lien avec l'Archifée ==
 * Pourquoi ce lien avec une Archifée? -> Obtenir du savoir.
 * Quelle est la grande question posée à l'Archifée? -> ?
-* Comment a-t-elle rencontré l'Archifée? -> ?
 * Quelle est la nature de sa relation avec l'Archifée? -> Souffrance
 * Que pense l'Archifée d'elle? -> Elle s'en moque.
 * Quel est son rôle dans les plans de l'Archifée? -> Liberer les fées des mains du Roi Sorcier.
-* Connait-elle d'autres serviteurs de l'Archifée? -> Loulou, sa meilleure amie.
-* Comment communique-t-elle avec l'Archifée? -> Elle écrit directement dans son carnet.
 * Pour quelle raison l'Archifée lui a-t-elle donné des objets magiques?
 
-== Lien avec Norbrande ==
-* Où vit-elle à Norbrande?
-* Pourquoi s'oppose-t-elle au Roi Sorcier?
-* Qu'est-il advenu de sa famille?
-* Comment a-t-elle rencontré Loulou?
 
 == Lien avec Ilzagal ==
 * Pourquoi est-elle partie pour Ilzagal?
@@ -103,7 +113,10 @@ Une Demi-Orc aux cheveux blonds lisses avec des couettes et des barrettes. Une f
 * Babiole: Une pipe qui fait des bulles. Cette babiole lui vient de Loulou, comme signe d'amitié. Que lui a-t-elle donné en retour?
 
 ==  Objectifs & Motivations ==
-* A définir
+* Libérer les fées des mains du Roi Sorcier.
+* Quitter Ilzagal.
+* Rapporter la Graine à l'Archifée.
+
 
 
 == Evenements importants ==
