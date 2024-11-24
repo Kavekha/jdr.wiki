@@ -1,0 +1,58 @@
+{| class="wikitable"
+!colspan="2"|Grande Nuée
+|-
+|Type
+| Horde · Voyageurs planaires · Conquête
+|-
+|Base
+| Plan Elementaire Air
+|-
+|Objectifs
+|conquête
+|-
+!colspan="2"|Membres
+|-
+|Individus
+|500
+|-
+|Ascendances
+| Harpies et Vrocks
+|-
+!colspan="2"|Relations diplomatiques
+|-
+|Allégeance
+|Aucune connue
+|-
+|Alliés
+|[[Zalis]]
+|-
+|Ennemis
+|[[Ilzagal]]
+|-
+|Neutres
+|
+|-
+!colspan="2"|Histoire
+|-
+|Date de création
+|Inconnue
+|}
+
+
+= Membres =
+
+{| class="wikitable"
+!colspan="2"|Grande Nuée
+|-
+| Chef de Meute
+| Inconnu
+|-
+| Agents majeurs
+| Reine [[Zalis]]
+|-
+| Agents Mineurs 
+| Ambros · Kalyanti
+|}
+
+
+= Histoire =
