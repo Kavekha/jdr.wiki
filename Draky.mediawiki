@@ -103,6 +103,10 @@ Il suit la voie de la Lune, ce qui lui permets d'adopter un grand nombre de tran
 * Retrouver les marécages recherchés par [[Saark]], qu'il pense lié au liquide verdâtre dans lequel il fut enfermé.
 * Retrouver [[Monique]].
 * Percer le secret de la Brèche au dessus de la Montagne d' [[Ilzagal]]
+* Retrouver ses parents.
+* Soigner [[Mitsuha]].
+* Faire des recherches sur [[Annaphira]].
+
 === accomplis ===
 * Libérer [[Mitsuha]] avant qu'elle ne soit livrée au [[Roi Sorcier]].
 
