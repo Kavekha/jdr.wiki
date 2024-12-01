@@ -26,7 +26,7 @@
 |[[Mitsuha]] · [[Flano]] · [[Medelmerick]] · [[Cadrich]] 
 |-
 | Autre(s)
-| [[Muliguth]] · [[Pauthak]] · [[Jalpakun]]
+| [[Muliguth]] · [[Pauthak]] · [[Japalka]]
 |-
 !colspan="2"| Ordre
 |-
@@ -67,7 +67,7 @@ Il se remets rapidement à ses affaires et leur propose une coquette somme de 20
 Le vieux gnome à la dent en or conclut l'échange en leur annonçant le point de rendez-vous de ce soir - la statue du Moine fondateur [[Yoscorin]] - et comment contacter leur guide : en sifflant la chanson du Dragon et de la Pomme. Une chanson que [[Jethro]] est le seul à parvenir à maitriser, mais qui fait penser à [[Draky]] le symbole du dragon mangeant une pomme de [[Carrel Heyder]] et du [[Roi Sorcier]].
 
 == Rendez-vous nocturne ==
-Nos héros attendent à la berge occidentale du quartier des Epaves au pied de la statue de [[Yoscorin]] - une statue mal taillée et cubique - et sifflotent l'air du dragon et de la pomme. Dans l'obscurité se dévoile une barque propulsée par une petite pierre des vents menée par un jeune halfelin avec un bandana bleu et deux dagues à la ceinture. Il se nomme [[Cadrich]] et les conduira à la maison de leur cible.
+Nos héros attendent à la berge occidentale du quartier des Épaves au pied de la statue de [[Yoscorin]] - une statue mal taillée et cubique - et sifflotent l'air du dragon et de la pomme. Dans l'obscurité se dévoile une barque propulsée par une petite pierre des vents menée par un jeune halfelin avec un bandana bleu et deux dagues à la ceinture. Il se nomme [[Cadrich]] et les conduira à la maison de leur cible.
 
 Les vents forts rendent la traversée difficile, mais le groupe s'est attaché à la baque et cela se passe sans encombre. Ils arrivent à la digue qui protège le quartier des gens biens. Il est convenu avec l'Halfelin de se retrouver plus au sud en cas de problème, et qu'il partirait au petit matin dans le pire des cas.
 
@@ -83,7 +83,7 @@ Si [[Namikigama]] et [[Jethro]] pourront entrer dans la villa, la taille imposan
 
 A cette hauteur, il peut voir que le balcon d’intérieur offre une pleine vue sur le hall dont le sol est fait de verre et offre au regard la collection du propriétaire. 
 
-Au bout du balcon se trouve aussi des chaines, et celles-ci se mettent en action pour faire descendre un large disque de bois sur lequel se dresse un gnome aux vêtements colorés, les mains plein de bagues et bijoux. Il a une magnifique chevelure blonde et un grand sourire. Il vient pour accueillir une autre personne: un [[Jalpakun|homme]] à la peau sombre avec une belle barbe blanche et les yeux bleus, dont la tenue vestimentaire lui fait penser à [[Akebhé]]. 
+Au bout du balcon se trouve aussi des chaines, et celles-ci se mettent en action pour faire descendre un large disque de bois sur lequel se dresse un gnome aux vêtements colorés, les mains plein de bagues et bijoux. Il a une magnifique chevelure blonde et un grand sourire. Il vient pour accueillir une autre personne: un [[Japalka|homme]] à la peau sombre avec une belle barbe blanche et les yeux bleus, dont la tenue vestimentaire lui fait penser à [[Akebhé]]. 
 
 == Cachés dans l’entrepôt ==
 Dans l’entrepôt où [[Namikigama]] et [[Jethro]] se sont cachés, des serviteurs gnomes passent à toute allure, sous les ordres du chef de service qui s'inquiète: est-ce que tout le monde est prêt? Est-ce que l'invité de Maitre [[Antheo Ipscen]] est arrivé? Est-ce que la Collection a bien été nettoyée?
@@ -118,7 +118,7 @@ Heureusement, [[Cadrich]] les attends sur sa barque. Dés que le groupe saute de
 == Nouveaux ==
 * [[Cadrich]] 
 * [[Antheo Ipscen]]
-* [[Jalpakun]] (Apperçu, nom inconnu)
+* [[Japalka]] (Apperçu, nom inconnu)
 == Déjà connus ==
 * [[Medelmerick]] 
 * [[Muliguth]]
