@@ -1,7 +1,7 @@
 {| class="wikitable"
 !colspan="2"|Namikigama
 |-
-|Joueur
+|Joueuse 
 |G.
 |-
 !colspan="2"|Informations
@@ -56,7 +56,7 @@
 ||[[Les Ruines de la Vieille Tour]]
 |-
 |Dernière rencontre
-||[[Contrecoup]]
+||[[Le Procès de Panaben]]
 |}
 
 Namikigama est une jeune moine Tieffelin suivant la Voie de l'Ombre. A la recherche de son père au travers le monde, elle est désormais à la recherche de réponses sur la [[Furie Sanglante]], une vision qui lui est apparue.  
