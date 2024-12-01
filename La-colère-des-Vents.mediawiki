@@ -69,13 +69,13 @@ Second arc de la campagne [[Sous le regard des abysses]]. Il succède à [[Le Ve
 |-
 !rowspan="3"|Personnes
 |Alliés
-|[[Mitsuha]] · [[Medelmerick]] · [[Ethia]] · [[Flano]]
+|[[Mitsuha]] · [[Medelmerick]] · [[Ethia]] · [[Flano]] · [[Chatouille]] · [[Medelmerick]] · [[Sophie]] · [[Généreuse Dame]]
 |-
 |Opposants
-| [[Kagato]] · [[Kolvir|Armure Vivante]] · [[Antheo Ipscen]]
+| [[Kagato]] · [[Kolvir|Armure Vivante]] · [[Antheo Ipscen]] · [[Zalis]] · [[Grande Nuée]] · [[Panaben]]
 |-
 | Autres
-| [[Tsunagi]] · [[Muliguth]] · [[Daphili]] · [[Gahales]] · [[Pauthak]] · [[Cadrich]]
+| [[Tsunagi]] · [[Muliguth]] · [[Daphili]] · [[Gahales]] · [[Pauthak]] · [[Cadrich]] · [[Baneheru]] · [[Vorokia]] · [[Annaphira]] · [[Theavie]] · [[Kane]]
 |-
 !Lieux
 |colspan="2"| Mer de Pydemian · [[Ilzagal]]
