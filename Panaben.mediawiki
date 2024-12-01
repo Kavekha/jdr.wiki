@@ -1,0 +1,60 @@
+{| class="wikitable"
+!colspan="2"|Panaben
+|-
+|Type
+|NPC
+|-
+!colspan="2"|Informations
+|-
+|Ascendance
+| Gnome
+|-
+|Classe
+| Mage
+|-
+| Dangerosité
+| 6
+|-
+|Age
+| 45 ans
+|-
+|Lieu
+|[[Ilzagal]]
+|-
+|Connexions
+|[[Mekadil]] · [[Kane]] · [[Kumagun]]
+|-
+|Affiliations connues
+| Tour Circulaire de l'Institut de la Magie.
+|-
+|Religion
+|Non mentionnée
+|-
+!colspan="2"|Statut
+|-
+|statut
+|Vivant
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+|[[Sous le regard des Abysses]]
+|-
+|Mentionné dans
+|[[Un désir de vengeance]]
+|-
+|Première rencontre
+|[[Éparpillés aux quatre vents]]
+|-
+|Dernière rencontre
+|[[Le Procès de Panaben]]
+|-
+|Nombre de sessions
+|2
+|}
+
+= Apparence =
+
+= Aventures en Ilzagal =
+
+= Objectifs =
