@@ -1,7 +1,7 @@
 {| class="wikitable"
 !colspan="2"|Sophie
 |-
-|Joueur
+|Joueuse
 |G.
 |-
 !colspan="2"|Informations
