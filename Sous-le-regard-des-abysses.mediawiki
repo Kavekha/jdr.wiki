@@ -16,10 +16,14 @@
 | Roublard (Assassin)
 | Humain
 |-
-| G.
+|rowspan="2"| G.
 | [[Namikigama]]
 | Moine (Voie de l'Ombre)
 | Tieffelin
+|-
+|[[Sophie]]
+|Occultiste (Archifée)
+|Demi-Orquette
 |}
 
 = Invités =
