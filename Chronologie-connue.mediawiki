@@ -51,6 +51,14 @@ La date de réference est celle de l'exploration des ruines de la vieille tour d
 | Jour 25
 |[[Namikigama]] est libérée de sa malédiction après un affrontement contre l' [[Kolvir|Armure Vivante]]. 
 |[[Un désir de vengeance|1x13]]
+|-
+| Jour 26
+|Le groupe organise un cambriolage pour récupérer [[Chatouille]] à [[Antheo Ipscen]], et se retrouve endettés auprès de [[Boran]] des Naufrageurs. 
+|[[Visite Nocturne|1x14]]
+|-
+| Jour 27
+|[[Sophie]] rejoint le groupe pour s'introduire dans une fête privée dédiée aux bonnes gens de [[Ilzagal]], révèlent les dangers du projet de [[Panaben]] et libèrent le grand esprit [[Baneheru]].
+|[[Le Procès de Panaben|1x17]]
 |}
 
 == Chronologie de la compagnie des Maladroits ==
@@ -144,6 +152,10 @@ L'An 0 de [[Ilzagal]] est la date où la graine du Grand Pommier a été planté
 | 141
 | Le Mont [[Baneheru]] se colore d'une lumière étrange et des vents violents bouleversent l'ensemble de l'île.
 | [[Les Naufragés|1x12]]
+|-
+| 141
+| La déchirure se referme après la libération de [[Baneheru]] d'une pierre magique utilisée par une étrange machine de l'Archimage [[Panaben]].
+| [[Le Procès de Panaben|1x17]]
 |}
 
 
