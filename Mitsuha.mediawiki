@@ -41,6 +41,9 @@
 |statut
 |Vivante
 |-
+| Relation avec Héros 
+| Alliée
+|-
 !colspan="2"|Apparitions
 |-
 |Campagne
