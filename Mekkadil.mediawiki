@@ -35,6 +35,9 @@
 |statut
 |Vivant
 |-
+| Relation avec Héros 
+| Allié
+|-
 !colspan="2"|Apparitions
 |-
 |Campagne
@@ -47,14 +50,25 @@
 |[[Éparpillés aux quatre vents]]
 |-
 |Dernière rencontre
-|[[Éparpillés aux quatre vents]]
+|[[Sang de dragon]]
 |-
 |Nombre de sessions
-|1
+|3
 |}
 
 = Apparence =
+Il a une tenue bleue foncée, une longue natte partant du sommet de son crâne.
 
 = Aventures en Ilzagal =
+* Les Héros le rencontrent au Monastère, sous influence du chant des Harpies.
+* Quand le groupe de harpies est repoussé, il retrouve ses esprits et leur demande de l'aide pour protéger [[Baneheru]].
+* Lorsque le rôle de [[Panaben]] dans la destruction de [[Baneheru]] est clarifié, Mekkadil prends le parti des héros et leur fourni les papiers nécessaires pour s'introduire à l'institut de la Magie afin de s'opposer à l'Archimage.
+* Il reste au Monastère avec [[Namikigama]] pour apaiser [[Baneheru]] le temps que soit libéré le Grand Esprit.
+* Il sera présent avec [[Namikigama]], son invitée, à la fête du Grand Pommier.
 
 = Objectifs =
+* Protéger le Grand Esprit [[Baneheru]].
+* Convertir [[Namikigama]] à la Voie des Éléments. 
+
+== Terminés ==
+* <strike>Fermer la Déchirure.</strike> (Réussite)
