@@ -87,7 +87,14 @@
 |-
 |[[La colère des Vents]]
 |[[Dans notre sillage]]
-|En cours
+|[[Sang de Dragon]]
+|-
+| Résumé
+|colspan="2"| Une attaque de Sahuagins fidèles de l'Oeil des Abysses obligent nos héros à faire escale à Ilzagal, l'île des Gnomes, au moment où une terrible déchirure se produit dans le ciel et provoque une tempête terrible. Nos héros vont devoir trouver un moyen de quitter les lieux, alors qu'une menace inconnue s'apprête à tomber sur le monde.
+|-
+|(Norbrande)
+|
+|
 |-
 | Résumé
 |colspan="2"| 
