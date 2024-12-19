@@ -53,10 +53,10 @@
 |[[Le Signe du Ver]]
 |-
 |Dernière rencontre
-|[[Contrecoup]]
+|[[Sang de Dragon]]
 |-
 |Nombre de sessions
-|7
+|8
 |}
 
 = Apparence =
@@ -64,13 +64,14 @@ Elle est gigantesque, pratiquement 4 mètres si elle se mets debout.
 
 La plupart du temps, elle est obligée de se déplacer à quatre pattes comme un animal. Elle fait penser un peu à un dragon.  
 
-= Histoire commune avec Draky =
+= Aventures =
+== Histoire commune avec Draky ==
 Elle a fuit [[Norbrande]] avec son frère [[Draky]] peu de temps après les expérimentations de [[Fresrek]] sur eux. Elle l'a aidé à faire ses premiers pas comme enfant des rues dans Pydemian avant qu'ils ne soient séparés.  
 
 Lorsqu'il a vu [[Carrel Heyder|l'agent du Roi Sorcier]] lors de [[Le Signe du Ver|la fuite du palais]], Draky a ressenti la terrible envie d'être consolée par elle de nouveau.   
 
-= Aventures en Pydemian =
-== Premières mentions ==
+== Aventures en Pydemian ==
+=== Premières mentions ===
 Draky parle d'elle à [[Namikigama]] lors de leurs premières aventures.  
 
 La Drakeide géante est aussi mentionnée comme rumeur quand il est question de disparitions de Drakeide pour le compte du [[Flavian de Pydemian|Prince Marchand]].  
@@ -79,24 +80,25 @@ Elle était captive dans les geôles de Pydemian pour être livrée au [[Orryn P
 
 Draky rêve d'elle dans la haute ville, après [[Le Signe du Ver| leur fuite du palais]].  
 
-== Evasion ==
+=== Evasion ===
 Les aventuriers la libèrent lors de son transfert de la prison au bateau de [[Carrel Heyder]], sans se faire repérer. Ils fuient avec elle vers la Basse-Ville alors que l'assaut de l'Armée des Trolls est sur le point d'avoir lieu. 
 
 Elle raconte aux héros son histoire: son enfance en [[Norbrande]] avant d'être capturés par les mercenaires de [[Carrel Heyder]] et les expérimentations de [[Fresrek]] sur elle et [[Draky]], provoquant leurs transformations. Grâce à sa force, elle a pu s'évader avec Draky, [[Skaltus]] et d'autres Drakeides jusqu'à Pydemian où hélas ils ont été capturés de nouveau. 
 
-== La fuite de Pydemian ==
+=== La fuite de Pydemian ===
 Les héros quittent la cité à l'arrivée du Prince Marchand [[Akebhé]] et sa devineresse [[Presage]]. [[Mitsuha]] les accompagne, cachée dans un chariot pendant la traversée de la basse ville. Elle est inquiète du retour à [[Norbrande]] mais elle souhaite la libération de ses frères drakeides, dont [[Skaltus]] qui n'a pu être sauvé lors de l'évasion de la prison.
 
 Elle mentionne à [[Jethro]] l'existence de [[Fordring]], un humain de [[Norbrande]] qui lui a permis, à elle, [[draky]] et d'autres, de quitter le royaume et rejoindre [[Pydemian]].  
 
-= Aventures en Ilzagal =
+== Aventures en Ilzagal ==
 
-== Transformation! ==
+=== Transformation! ===
 
 Lors du voyage en mer vers [[Norbrande]], le groupe subit une attaque des Sahuagins menés par le baron [[Kagato]]. Pendant le combat, elle subit un terrible coup de trident. Dans un cri de douleur elle se transforme: sa musculature se gonfle, son corps grandit, ses cornes s'allongent et des lambeaux d'ailes sortent de son dos avant qu'elle ne s'évanouisse. 
 
 = Objectifs & Motivations =
-* <strike>Quitter Pydemian où [[Draky]] et elle sont recherchées.</strike> (Succès)
 * Mettre Draky et elle-même à l'abri du danger du Roi Sorcier.
 * Retrouver [[Skaltus]] et le libérer.
 * Mettre [[Fresrek]] hors d’état de nuire.
+== Achevés ==
+* <strike>Quitter Pydemian où [[Draky]] et elle sont recherchées.</strike> (Succès)
