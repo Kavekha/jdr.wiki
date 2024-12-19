@@ -59,7 +59,14 @@ Second arc de la campagne [[Sous le regard des abysses]]. Il succède à [[Le Ve
 | 1 Décembre 2024
 |-
 | Résumé
-|colspan="2"| 
+|colspan="2"| L'exploitation de l'energie de [[Baneheru]] par l'Archimage [[Panaben]] peut être destructeur pour le monde! Nos héros décident d'intervenir lors de la cérémonie organisée à l'Institut de la Magie pour les puissants d'Ilzagal.
+|-
+|1x18
+|[[Sang de dragon]]
+| 15 Décembre 2024
+|-
+| Résumé
+|colspan="2"| Alors que la fête bats son plein en l'honneur de nos héros, le prêtre [[Gahales]] s'empare de [[Mitsuha]]. 
 |}
 
 == Infos ==
@@ -72,10 +79,10 @@ Second arc de la campagne [[Sous le regard des abysses]]. Il succède à [[Le Ve
 |[[Mitsuha]] · [[Medelmerick]] · [[Ethia]] · [[Flano]] · [[Chatouille]] · [[Medelmerick]] · [[Sophie]] · [[Généreuse Dame]]
 |-
 |Opposants
-| [[Kagato]] · [[Kolvir|Armure Vivante]] · [[Antheo Ipscen]] · [[Zalis]] · [[Grande Nuée]] · [[Panaben]]
+| [[Kagato]] · [[Kolvir|Armure Vivante]] · [[Antheo Ipscen]] · [[Zalis]] · [[Grande Nuée]] · [[Panaben]] · [[Gahales]]
 |-
 | Autres
-| [[Tsunagi]] · [[Muliguth]] · [[Daphili]] · [[Gahales]] · [[Pauthak]] · [[Cadrich]] · [[Baneheru]] · [[Vorokia]] · [[Annaphira]] · [[Theavie]] · [[Kane]]
+| [[Tsunagi]] · [[Muliguth]] · [[Daphili]] · [[Pauthak]] · [[Cadrich]] · [[Baneheru]] · [[Vorokia]] · [[Annaphira]] · [[Theavie]] · [[Kane]]
 |-
 !Lieux
 |colspan="2"| Mer de Pydemian · [[Ilzagal]]
