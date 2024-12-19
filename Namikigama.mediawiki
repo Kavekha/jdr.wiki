@@ -56,7 +56,7 @@
 ||[[Les Ruines de la Vieille Tour]]
 |-
 |Dernière rencontre
-||[[Le Procès de Panaben]]
+||[[Sang de dragon]]
 |}
 
 Namikigama est une jeune moine Tieffelin suivant la Voie de l'Ombre. A la recherche de son père au travers le monde, elle est désormais à la recherche de réponses sur la [[Furie Sanglante]], une vision qui lui est apparue.  
@@ -89,6 +89,18 @@ A la veille de l'assaut du [[Dévoreur]] contre la ville lors du [[Le Signe du V
 
 === La Fureur Sanglante ===
 Lorsqu'elle retrouve son maitre [[Sindri Garrick]], elle lui raconte sa vision. Celui-ci lui parle de la légendaire moine "Fureur Sanglante", une vision qui apparait à certains moines. Lui-même la recherche en allant de monastère en monastère. Namikigama décide aussitôt de faire de même et de la retrouver.  
+
+== Aventures à Ilzagal ==
+Dans l'île des Gnomes, Namikigama parvient à se libérer de la malédiction de l'épée de [[Sabelad]].
+Avec ses compagnons, elle libère [[Chatouille]] de l'emprisonnement de [[Antheo Ipscen]].
+Elle accompagne les héros au Monastère des Vents, où elle protège [[Baneheru]] contre les Harpies de la [[Grande Nuée]]. 
+
+=== Séparation ===
+Namikigama quitte ses camarades après avoir sauvé [[Baneheru]]. Elle décide d'explorer le Monastère à la recherche d'ombres étranges du passé. Celles-ci semblent raconter le passage de son maitre [[Sindri Garrick]] au Monastère et sa propre vision du Grand Maitre [[Yoscorin]] avec un autre moine Tieffelin.
+
+[[Chatouille]] restera avec elle.
+
+
 
 = Informations = 
 == Affiliations ==
