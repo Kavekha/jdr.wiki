@@ -38,6 +38,9 @@
 |statut
 |Vivant
 |-
+| Relation avec Héros 
+| Amical
+|-
 !colspan="2"|Apparitions
 |-
 |Campagne
@@ -50,10 +53,10 @@
 | [[Les Naufragés]]
 |-
 |Dernière rencontre
-| [[Contrecoup]]
+| [[Sang de dragon]]
 |-
 |Nombre de sessions
-| 4
+| 5
 |}
 
 = Apparence = 
@@ -63,3 +66,5 @@ Il est un peu bourru, mais vigilant. Une barbe le long de sa mâchoire se transf
 Pauthak reçoit les aventuriers dans son auberge du Dernier Naufrage. Il accepte [[Namikigama]] comme cuisinière, qui réussit avec les moyens du bord de faire des repas particulièrement bons. 
 
 Il a connaissance de la présence de [[Mitsuha]] et d'un drakeide - bien qu'il ne sache pas qu'un objet magique permets à [[Draky]] de changer d'apparence - mais accepte de le cacher tant que ça ne le mets pas en danger. Cela aurait pu être le cas avec [[Arinak]] et le cambriolage de [[Antheo Ipscen]]. 
+
+Lors de la fête du Grand Pommier, il fait face aux gnomes voulant en découdre avec [[Mitsuha]] après l'assaut de [[Gahales]] pour capturer la demi-dragonne. [[Jethro]] lui remboursera les dégâts.
