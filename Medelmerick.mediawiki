@@ -41,6 +41,9 @@
 |statut
 |Vivant
 |-
+|Relation avec les Héros
+|Allié
+|-
 !colspan="2"|Apparitions
 |-
 |Campagne
@@ -53,10 +56,10 @@
 |[[Ou vous portera le vent]]
 |-
 |Dernière rencontre
-|[[Contrecoup]]
+|[[Sang de Dragon]]
 |-
 |Nombre de sessions
-|6
+|7
 |}
 
 = Apparence =
@@ -76,8 +79,10 @@ Alors qu'ils arrivent au col entre [[Ilzagal]] et [[Pydemian]], des Sahuagins me
 Cette situation le désespère: la pierre des vents est non seulement très chère, mais difficile à remplacer. Sans elle, ses affaires entre [[Pydemian]] et [[BriseWyrm]] sont finies et il se retrouvera bloqué à [[Ilzagal]] avec [[Akebhé]] a deux jours de navigation de là.
 
 = Objectifs & Motivations =
-* <strike>Quitter [[Pydemian]] au plus vite.</strike> (Réussite)
-* <strike>Conduire le groupe de [[Jethro]] là où ils le souhaitent, à une distance raisonnable.</strike> (Echec)
-* Trouver une nouvelle Pierre des Vents pour reprendre la mer.
 * Protéger son fils [[Flano]] et le conserver proche de lui.
 * Revenir à [[BriseWyrm]] travailler pour [[Oriastr]].
+== Achevés ==
+* Quitter [[Pydemian]] au plus vite. (Réussite)
+* Conduire le groupe de [[Jethro]] là où ils le souhaitent, à une distance raisonnable.(Echec)
+* Trouver une nouvelle Pierre des Vents pour reprendre la mer. (Réussite)
+
