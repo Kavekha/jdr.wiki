@@ -1,0 +1,68 @@
+{| class="wikitable"
+!colspan="2"|Kane
+|-
+|Type
+|NPC
+|-
+!colspan="2"|Informations
+|-
+|Ascendance
+| Gnome
+|-
+|Classe
+| Aucune
+|-
+| Niveau
+| 0
+|-
+|Age
+| 35 ans
+|-
+|Lieu
+|[[Ilzagal]]
+|-
+|Connexions
+|[[Theavie]] · [[Muttbuckle]] · [[Panaben]]
+|-
+|Affiliations connues
+| [[Ilzagal]]
+|-
+|Religion
+|Grand Pommier
+|-
+!colspan="2"|Statut
+|-
+|statut
+|Vivante
+|-
+| Relation avec Héros 
+| Neutre
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+|[[Sous le regard des Abysses]]
+|-
+|Mentionné dans
+|[[Le Procès de Panaben]]
+|-
+|Première rencontre
+|[[Le Procès de Panaben]]
+|-
+|Dernière rencontre
+|[[Le Procès de Panaben]]
+|-
+|Nombre de sessions
+|1
+|}
+
+= Apparence =
+Une gnome au visage fermé, attentive à tous les détails. des vêtements propres de qualité mais choisi sans goût aucun. 
+
+= Aventures en Ilzagal =
+Présentée comme une indépendantiste par [[Mekkadil]], elle est une cible de choix pour [[Jethro]] qui veut la convaincre de s'opposer à [[Panaben]] et son projet de contrôle des vents grâce à la pierre enfermant [[Baneheru]]. 
+
+Elle prendra parti contre [[Panaben]] dés que son projet et les dangers qu'il porte seront dévoilés par nos héros. 
+
+= Objectifs =
+* Maintenir l'indépendance de Ilzagal, notamment contre [[Japalka]] et [[Aujir Tural]]. 
