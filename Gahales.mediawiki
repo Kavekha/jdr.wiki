@@ -16,7 +16,7 @@
 | Prêtre
 |-
 |Niveau
-| 0
+| 5
 |-
 |Age
 | La vingtaine
@@ -36,7 +36,10 @@
 !colspan="2"|Statut
 |-
 |statut
-|Vivant
+| Mort
+|-
+|tué par
+|les dagues de [[Jethro]].
 |-
 !colspan="2"|Apparitions
 |-
@@ -50,8 +53,25 @@
 | [[Un désir de vengeance]]
 |-
 |Dernière rencontre
-| [[Un désir de vengeance]]
+| [[Sang de dragon]]
 |-
 |Nombre de sessions
-| 1
+| 2
 |}
+
+= Apparence =
+Un homme roux, à la barbe coupée courte. Il est vétu d'une toge verte aux couleurs de [[Sulimo]] dont il est le prêtre à [[Ilzagal]]. 
+
+= Aventures en Ilzagal =
+Il est contacté par [[Draky]] et [[Flano]] dans le quartier des temples à [[Ilzagal]], afin de soigner leur amie [[Mitsuha]]. Conduit à l'auberge de [[Pauthak]] où elle est cachée, le prêtre découvre une abomination draconique. Ne pouvant rien sur place, il se cherche des alliés pour pouvoir agir contre ce qu'il perçoit être un ennemi. 
+
+Tandis que nos héros explorent le Monastère, Gahales entre en contact avec les ogres de [[Viadeskelh]] et leur promets son aide contre la maladie qui se repends dans leurs grottes en échange de leur support pour capturer [[Mitsuha]]. 
+
+La demi-dragonne [[Mitsuha]] est exploitée dans un laboratoire-bateau de [[Sulimo]] afin d'en prendre le précieux sang. Nos héros trouvent la piste du Prêtre et le tue après un grand combat.
+
+Il est possible que le Prêtre ait eu le temps d'envoyer un message à son culte au sujet de [[Mitsuha]] et la compagnie de héros. 
+
+= Objectifs =
+* Développer le culte de [[Sulimo]] à [[Ilzagal]].
+* S'emparer du sang de [[Mitsuha]] pour l'exploiter et l'étudier. 
+* Assister les Ogres de [[Viadeskelh]] contre la maladie souterraine. 
