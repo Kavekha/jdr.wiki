@@ -1,0 +1,69 @@
+{| class="wikitable"
+!colspan="2"|Zarduraken
+|-
+|Type
+|NPC
+|-
+!colspan="2"|Informations
+|-
+|Ascendance
+| Nain
+|-
+|Classe
+| Aucune
+|-
+| Niveau
+| 0
+|-
+|Age
+| 50 ans
+|-
+|Lieu
+|[[Ilzagal]]
+|-
+|Connexions
+|[[Panaben]] · [[Kumagun]] · [[Sa'adar Assifi]]
+|-
+|Affiliations connues
+| [[compagnie des Hautes Marées]] · [[BriseWyrm]]
+|-
+|Religion
+|Inconnue
+|-
+!colspan="2"|Statut
+|-
+|statut
+|Vivant
+|-
+| Relation avec Héros 
+| Neutre
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+|[[Sous le regard des Abysses]]
+|-
+|Mentionné dans
+|[[Le Procès de Panaben]]
+|-
+|Première rencontre
+|[[Le Procès de Panaben]]
+|-
+|Dernière rencontre
+|[[Le Procès de Panaben]]
+|-
+|Nombre de sessions
+|1
+|}
+
+= Apparence =
+Un Nain à la barbe blonde bien taillée. Des vêtements de qualité, aux couleurs rouges. Quelques bijoux. 
+
+= Aventures en Ilzagal =
+Lors de la soirée à la veille de la fête du Grand Pommier, [[Sophie]] l'entends tenter de convaincre [[Kumagun]] de rejoindre [[BriseWyrm]]. Il ne semble pouvoir cependant dépasser l'offre faites par [[Japalka]] pour [[Aujir Tural]] à son grand désarroi. 
+
+Il ne prendra pas parti pendant [[Le Procès de Panaben]]. 
+
+= Objectifs =
+* Convaincre [[Kumagun]] de travailler pour la [[compagnie des Hautes Marées]] à [[BriseWyrm]].
+* Défendre les interêts du Prince-Marchand [[Sa'adar Assifi]] à [[Ilzagal]]. 
