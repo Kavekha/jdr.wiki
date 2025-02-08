@@ -1,0 +1,75 @@
+{| class="wikitable"
+!colspan="2"|Kumagun
+|-
+|Type
+|NPC
+|-
+!colspan="2"|Informations
+|-
+|Ascendance
+| Gnome
+|-
+|Classe
+| Aucune
+|-
+| Niveau
+| 0
+|-
+|Age
+| 40 ans
+|-
+|Lieu
+|[[Ilzagal]]
+|-
+|Connexions
+|[[Zarduraken]] · [[Panaben]] · [[Theavie]] · [[Japalka]]
+|-
+|Affiliations connues
+| Ilzagal · compagnie des Hautes Marées
+|-
+|Religion
+|Aucune
+|-
+!colspan="2"|Statut
+|-
+|statut
+|Vivant
+|-
+| Relation avec Héros 
+| Neutre
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+|[[Sous le regard des Abysses]]
+|-
+|Mentionné dans
+|[[Le Procès de Panaben]]
+|-
+|Première rencontre
+|[[Le Procès de Panaben]]
+|-
+|Dernière rencontre
+|[[Sang de dragon]]
+|-
+|Nombre de sessions
+|2
+|}
+
+= Apparence =
+Un gnome usé par la captivité, bigleux mais sévère. Il parle en des termes technologiques, et aime peu l'arrogance. 
+
+= Aventures en Ilzagal =
+Capturé par les Harpies, il était contraint de travailler à la création d'une pierre des vents pour capturer l'essence de [[Baneheru]] et achever la déchirure vers le monde de la [[Grande Nuée]]. 
+
+Il a été libéré par un groupe d'élite des Bonhommes menés par [[Theavie]]. 
+
+A la fête privée lors de la veille du Grand Pommier, [[Sophie]] peut le voir en discussion avec [[Zarduraken]] qui tente de l'inviter à rejoindre la [[compagnie des Hautes Marées]] à [[BriseWyrm]]. L'offre semble moins interessante que celle d' [[Aujir Tural]] portée par [[Japalka]].
+
+Lors du [[Le Procès de Panaben|procès de Panaben]], il fini par prendre parti contre [[Panaben]] quand les dangers pour la civilisation sont exposés par nos héros. 
+
+On le voit en compagnie d'autres agents de [[Aujir Tural]] lors de la cérémonie du Grand Pommier, notamment lors de la venue de [[Présage]].
+
+= Objectifs =
+* Veut pouvoir librement faire ses recherches, sans contrainte.
+* Doit se décider entre [[Aujir Tural]] et [[BriseWyrm]]. 
