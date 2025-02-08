@@ -25,10 +25,10 @@
 | [[Ilzagal]]
 |-
 |Connexions
-| Inconnu ([[Akebhé]] ?)
+| [[Akebhé]] · [[Japalka]]
 |-
 |Affiliations connues
-| 
+| [[Aujir Tural]]
 |-
 |Position
 | Gnome d'influence
@@ -47,17 +47,31 @@
 |[[Sous le regard des Abysses]]
 |-
 |Mentionné dans
-|[[Visite nocturne]]
+|[[Les Naufragés]]
 |-
 |Première rencontre
 |[[Visite nocturne]]
 |-
 |Dernière rencontre
-|[[Visite nocturne]]
+|[[Le Procès de Panaben]]
 |-
 |Nombre de sessions
-|1
+|2
 |}
 
 = Apparence =
 Un gnome élégant de son point de vue : des vêtements en soie, coloré, des bagues et bijoux divers. Une magnifique chevelure blonde et un grand sourire.
+
+= Aventures en Ilzagal =
+Le plus riche gnome d'Ilzagal est collectionneur de biens étranges : la pierre des vents vivante - prison de [[Chatouille]] - en fait parti. Achetée à [[Muliguth]], elle interesse [[Jethro]], [[Namikigama]] et [[Draky]] naufragés à Ilzagal. 
+
+Alors que le gnome reçoit [[Japalka]] pour discuter de l'influence de [[Aujir Tural]], il reçoiut la [[Visite nocturne]] de nos héros qui lui volent la Pierre magique. 
+
+Le gnome ne se laisse pas faire et joue de son influence politique pour obliger l'ambitieux [[Arinak]] à traquer ses voleurs dans toute la cité.
+
+Les héros le rencontreront de nouveau lors de la soirée précédant la fête du Grand Pommier où il soutient [[Panaben]] et encourage ses alliés, notamment [[Muttbuckle]], à devenir vassaux du Prince-Marchand [[Akebhé]]. 
+
+= Objectifs =
+* Officialiser l'influence du Prince-Marchand [[Akebhé]] sur Ilzagal. 
+* Contrôler Ilzagal.
+* Développer son influence à [[BriseWyrm]].
