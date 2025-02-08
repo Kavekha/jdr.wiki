@@ -1,0 +1,70 @@
+{| class="wikitable"
+!colspan="2"|Viadeskelh
+|-
+|Type
+|NPC
+|-
+!colspan="2"|Informations
+|-
+|Ascendance
+| Ogre
+|-
+|Classe
+| Aucune
+|-
+| Niveau
+| 0
+|-
+|Age
+| 30 ans
+|-
+|Lieu
+|[[Ilzagal]]
+|-
+|Connexions
+|[[Panaben]] · [[Muttbuckle]] · [[Gahales]]
+|-
+|Affiliations connues
+| Ilzagal · Ogres
+|-
+|Religion
+|Inconnue
+|-
+!colspan="2"|Statut
+|-
+|statut
+|Vivant
+|-
+| Relation avec Héros 
+| Neutre
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+|[[Sous le regard des Abysses]]
+|-
+|Mentionné dans
+|[[Le Procès de Panaben]]
+|-
+|Première rencontre
+|[[Le Procès de Panaben]]
+|-
+|Dernière rencontre
+|[[Sang de dragon]]
+|-
+|Nombre de sessions
+|2
+|}
+
+= Apparence =
+Un ogre à la peau grise bleuté. Il lui manque un bras.
+
+= Aventures en Ilzagal =
+Les Héros découvrent les Ogres lors de leur participation à la soirée précédant la fête du Grand Pommier. Menés par Viadeskelh, ils se tiennent aux cotés de [[Panaben]] qui a négocié leur intégration à la surface avec [[Muttbuckle]] en échange de la Pierre emprisonnant [[Baneheru]]. 
+
+Quand les dangers de la Déchirure sont dévoilés, l'Ogre prends le parti des héros et intervient directement pour briser la machine de [[Panaben]]. 
+
+= Objectifs =
+* <strike> Assurer la présence Ogre à la surface de Ilzagal. </strike> (Réussite)
+* Défendre les intérêts des Ogres de la surface.
+* Récupérer leur Domaine, ou au moins ralentir la menace. 
