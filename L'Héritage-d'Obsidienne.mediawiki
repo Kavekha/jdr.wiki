@@ -1,0 +1,40 @@
+Troisième arc de la campagne [[Sous le regard des abysses]]. Il succède à [[La colère des vents]].
+
+=== Héros === 
+* [[Draky]]
+* [[Sophie]]  
+* [[Jethro]]  
+
+== Aventures ==
+
+{| class="wikitable"
+!No
+|Titre
+|Date 
+|-
+|1x19
+|[[Caché dans l'écume]]
+| 9 février 2025
+|-
+| Résumé
+|colspan="2"| 
+|}
+
+== Infos ==
+
+{| class="wikitable"
+!colspan="3"|Arc 3 : L'Héritage d'Obsidienne
+|-
+!rowspan="3"|Personnes
+|Alliés
+|[[Mitsuha]] · [[Medelmerick]] · [[Vargun]] · [[Flano]] · [[Généreuse Dame]]
+|-
+|Opposants
+| 
+|-
+| Autres
+| [[Annika]] 
+|-
+!Lieux
+|colspan="2"| Mer de Pydemian · 
+|}
