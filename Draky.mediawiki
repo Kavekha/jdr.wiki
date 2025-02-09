@@ -95,12 +95,17 @@ Le groupe trouve refuge dans l'Auberge du Dernier Naufrage tenu par [[Pauthak]].
 
 Ce dernier est surpris par la nature de [[Mitsuha]] qu'il considère comme une abomination, et planifie sa capture et la récupération de son sang pour le compte du culte de [[Sulimo]] pendant la fête du Grand Pommier. Le groupe interviendra et la sauvera.
 
+=== Qui est Annaphira? ===
+Alors que [[Mitsuha]] est prise dans ses délires fiévreux, [[Draky]] partage avec elle la vision de l'assaut d'une cité au bord de la mer, depuis les yeux mêmes de [[Annaphira]] et en compagnie d'autres dragons. Suite à cette vision, [[Draky]] développe le pouvoir de voler grâce à ses ailes spectrales. 
+
+Lorsque nos héros protègent [[Baneheru]] pendant l'attaque du Monastère de [[Mekkadil]], [[Draky]] demande s'il connait [[Annaphira]]. Cela mets l’élémentaire des vents dans une terrible rage : la dragonne [[Annaphira]] l'aurait capturé il y a 300 ans et livré au Grand Dragon [[Faellorn]]. 
+
 = Informations = 
 == Affiliations ==
 Par l’intermédiaire de [[Jethro]] et en tant qu'habitant de la Basse Ville, il se retrouve impliqué dans la [[Guilde des Voleurs]] de Pydemian mené par [[Oriastr]].
 
 == Pouvoirs ==
-Il suit la voie de la Lune, ce qui lui permets d'adopter un grand nombre de transformations animales.  
+Il suit la voie de la Lune, ce qui lui permets d'adopter un grand nombre de transformations animales.   
 
 == Objets ==
 * Une Perle qui permets de servir de boussole vers toute chose ou être auquel il pense.  
@@ -110,13 +115,13 @@ Il suit la voie de la Lune, ce qui lui permets d'adopter un grand nombre de tran
 === actuels===
 * Retrouver les marécages recherchés par [[Saark]], qu'il pense lié au liquide verdâtre dans lequel il fut enfermé.
 * Retrouver [[Monique]].
-* Percer le secret de la Brèche au dessus de la Montagne d' [[Ilzagal]]
 * Retrouver ses parents.
-* Soigner [[Mitsuha]].
 * Faire des recherches sur [[Annaphira]].
 
 === accomplis ===
 * Libérer [[Mitsuha]] avant qu'elle ne soit livrée au [[Roi Sorcier]].
+* Percer le secret de la Brèche au dessus de la Montagne d' [[Ilzagal]]
+* Soigner [[Mitsuha]].
 
 == Evenements importants ==
 {| class="wikitable"
@@ -135,4 +140,12 @@ Il suit la voie de la Lune, ce qui lui permets d'adopter un grand nombre de tran
 |[[Mitsuha]] est grièvement blessée lors de l'attaque du Baron [[Kagato]]
 |[[Dans notre sillage]]
 |1x11
+|-
+|Rencontre avec le Grand Esprit [[Baneheru]] et découverte d'une partie de l'histoire d' [[Annaphira]] : elle a capturé l'esprit et l'a livré au Grand Dragon [[Faellorn]] il y a 300 ans.
+|[[Éparpillés aux quatre vents]]
+|1x16
+|-
+|Guérison de [[Mitsuha]] lors d'un combat contre le Prêtre de [[Sulimo]] [[Gahales]]. Le sang de [[Mitsuha]] sert à la création d'une potion de transformation draconique. 
+|[[Sang de dragon]]
+|1x18
 |}
