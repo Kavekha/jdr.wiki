@@ -56,10 +56,10 @@
 |[[Ou vous portera le vent]]
 |-
 |Dernière rencontre
-|[[Sang de Dragon]]
+|[[Caché dans l'écume]]
 |-
 |Nombre de sessions
-|7
+|8
 |}
 
 = Apparence =
@@ -82,8 +82,8 @@ Cette situation le désespère: la pierre des vents est non seulement très chè
 = Objectifs & Motivations =
 * Protéger son fils [[Flano]] et le conserver proche de lui.
 * Revenir à [[BriseWyrm]] travailler pour [[Oriastr]].
-== Achevés ==
-* Quitter [[Pydemian]] au plus vite. (Réussite)
-* Conduire le groupe de [[Jethro]] là où ils le souhaitent, à une distance raisonnable.(Echec)
-* Trouver une nouvelle Pierre des Vents pour reprendre la mer. (Réussite)
-
+== Réussites ==
+* Quitter [[Pydemian]] au plus vite. 
+* Trouver une nouvelle Pierre des Vents pour reprendre la mer. 
+== Echecs ==
+* Conduire le groupe de [[Jethro]] là où ils le souhaitent, à une distance raisonnable.
