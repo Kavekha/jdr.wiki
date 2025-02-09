@@ -22,7 +22,7 @@
 | Roublard (assassin)
 |-
 | Niveau
-| 5
+| 6
 |-
 |Lieu
 | [[Pydemian]]
@@ -56,12 +56,12 @@
 |[[La Traversée du Retour]]
 |-
 |Dernière rencontre
-||[[Le Procès de Panaben]]
+||[[Caché dans l'écume]]
 |}
 
 Jethro "Neuf vies" dit Jet est un membre de la [[Guilde des Voleurs]] de [[Pydemian]] associé à [[Oriastr]] et [[Jeffrey]]. Homme au bon coeur, il s'attache à [[Draky]] et [[Namikigama]] et se retrouve embarqué dans un conflit contre la domination du culte de l' [[Oeil des Abysses]] et les intrigues du [[Roi Sorcier]] contre les drakeides.
 
-= Historique =
+= Histoire =
 == Avant l'aventure ==
 === Contrebandier ===
 Au sein de la [[guilde des voleurs]], il gagne la confiance de [[Oriastr]] et [[Jeffrey]] dans des opérations de contrebande.
@@ -90,6 +90,10 @@ Au cours de l'assaut du [[Dévoreur]] pendant [[Le signe du ver]], Jethro propos
 Alors que la situation devient délicate à [[Pydemian]], [[Jeffrey]] et [[Oriastr]] proposent à Jethro de les rejoindre à la tête de la [[guilde des voleurs]] dans son combat contre les [[Princes Marchands]].
 
 Il lui est fourni de l'or pour pouvoir mettre en place sa propre branche là où il le souhaite et de se retrouver dans quelques mois pour faire le point à [[BriseWyrm]] où [[Oriastr]] se retire en laissant le contrôle de la basse ville de [[Pydemian]] à [[Jeffrey]].
+
+== Aventures à Ilzagal ==
+=== Le plus riche gnome du monde ===
+=== Négociations avec Papa Boran ===
 
 = Informations =
 == Affiliations ==
@@ -124,4 +128,8 @@ Jethro est désormais du trio à la tête des [[guilde des voleurs|Souffre Doule
 |Rejoint la tête des [[guilde des voleurs|Souffre Douleurs]] avec [[Oriastr]] et [[Jeffrey]] et reçoit le financement de sa propre branche.
 |[[Ou vous portera le vent]]
 |1x10
+|-
+|Négocie avec [[Boran]] pour éviter les conséquences les plus directes du cambriolage de [[Antheo Ipscen]]. 
+|[[Contrecoup]]
+|1x15
 |}
