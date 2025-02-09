@@ -22,7 +22,7 @@
 | Druide (Cercle de la Lune)
 |-
 | Niveau
-| 5
+| 6
 |-
 |Lieu
 | [[Pydemian]] · [[Norbrande]] (Origine)
@@ -56,7 +56,7 @@
 ||[[Les Ruines de la Vieille Tour]]
 |-
 |Dernière rencontre
-||[[Le Procès de Panaben]]
+||[[Caché dans l'écume]]
 |}
 
 Draky est un enfant Drakeide noir au corps d'adulte. Enfant perdu dans les rues de [[Pydemian]], il suit la voie des druides du Cercle de la Lune. Son étrange existence semble liée à des expérimentations commises par l'alchimiste [[Fresrek]] sur plusieurs drakeides noirs, pour le compte du [[Roi Sorcier]].
@@ -85,7 +85,15 @@ C'est lors de l'exploration de la Vieille tour qu'il fera la rencontre de [[Jeth
 === Libération de Mitsuha et proie du Roi Sorcier. ===
 Draky et ses compagnons profitent de leur présence à la Haute Ville et de la panique lors du [[Le Signe du Ver|Signe du Ver]] pour intercepter la cage de [[Mitsuha]] alors qu'elle était embarquée sur le bateau-Vouivre de [[Carrel Heyder]] et prête à être conduite à [[Norbrande]] chez le [[Roi Sorcier]].  
 
-Il est désormais connu du gnome aux cheveux verts, [[Kaz et Kin|Kin], qui la traque avec [[Xaes]].
+Il est désormais connu du gnome aux cheveux verts, [[Kaz et Kin|Kin]], qui la traque avec [[Xaes]].
+
+== Aventures à Ilzagal ==
+=== La blessure de Mitsuha ===
+Sur le trajet vers [[Norbrande]], la [[Libellule]] est attaquée par les forces du baron [[Kagato]] et la soeur de Draky, [[Mitsuha]], est grièvement blessée et tombe dans une sorte de coma en murmurant le nom de [[Annaphira]]. 
+
+Le groupe trouve refuge dans l'Auberge du Dernier Naufrage tenu par [[Pauthak]]. [[Flano]] soignera [[Mitsuha]] autant que possible, mais [[Draky]] se résignera à se rendre au quartier du temple pour y trouver quelqu'un pour soigner sa sœur en la personne de [[Gahales]]. 
+
+Ce dernier est surpris par la nature de [[Mitsuha]] qu'il considère comme une abomination, et planifie sa capture et la récupération de son sang pour le compte du culte de [[Sulimo]] pendant la fête du Grand Pommier. Le groupe interviendra et la sauvera.
 
 = Informations = 
 == Affiliations ==
