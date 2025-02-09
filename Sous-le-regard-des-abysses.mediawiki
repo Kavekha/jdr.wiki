@@ -92,10 +92,10 @@
 | Résumé
 |colspan="2"| Une attaque de Sahuagins fidèles de l'Oeil des Abysses obligent nos héros à faire escale à Ilzagal, l'île des Gnomes, au moment où une terrible déchirure se produit dans le ciel et provoque une tempête terrible. Nos héros vont devoir trouver un moyen de quitter les lieux, alors qu'une menace inconnue s'apprête à tomber sur le monde.
 |-
-|(Norbrande)
-|
+|[[L'Héritage d'Obsidienne]]
+|[[Caché dans l'écume]]
 |
 |-
 | Résumé
-|colspan="2"| 
+|colspan="2"| Au bord de la [[Libellule]], nos héros se mettent en route vers [[Norbrande]]. En route, ils mettent la main sur un rapport déstiné à [[Akebhé]] dévoilant une cachette possible pour les drakeides noirs recherchés par le [[Roi Sorcier]]. 
 |}
