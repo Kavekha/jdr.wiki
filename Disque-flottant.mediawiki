@@ -31,6 +31,7 @@
 * Prêtresse Sahuagin ("Donné")
 * [[Jethro]] (Récupéré)
 * [[Muliguth]] (Acheté)
+* [[Kagato]] (Volé)
 |-
 |Destin
 |?
@@ -44,10 +45,10 @@
 |[[Entre Ver et Kraken]]
 |-
 |Dernière apparition
-|[[Les Naufragés]]
+|[[Caché dans l'écume]]
 |-
 |Nombre de sessions
-|5
+|6
 |}
 
 = Propriétaires =
@@ -56,6 +57,8 @@ Le Disque est vu pour la première fois lors de l’expédition de [[Eimrich]], 
 Lors de l' [[Dans notre sillage|attaque de la Libellule]] par les Sahuagins du baron [[Kagato]], [[Namikigama]] a donné le disque à la Prêtresse quand cela lui a été réclammé. Au cours du combat qui suivit, [[Jethro]] le lui a volé à l'insu des autres Sahuagins.
 
 Le disque a été échangé à [[Muliguth]] par [[Jethro]], avec l'accord du groupe, afin de réduire le prix de la mise en place d'un cambriolage pour récupérer une Pierre des Vents particulière que [[Namikigama]] et [[Draky]] pensent être l'Esprit des Vents des [[Les Ruines de la Vieille Tour |Ruines de la Vieille Tour]]. Il s'agissait de pouvoir quitter [[Ilzagal]] après les évènements de l' [[Les Naufragés|onde de choc]].
+
+Le Baron [[Kagato]], informé par le rituel magique de ses prêtres de la localisation du Disque, a envoyé un commando Sahuagin le récupérer des mains de [[Muliguth]], le blessant gravement dans l'entreprise. 
 
 = Rêves provoqués par le Disque =
 Le seul pouvoir connu du Disque, découvert a posteriori, est de provoquer des rêves ou des visions.
@@ -68,6 +71,21 @@ Pour [[Draky]] et [[Mitsuha]], leurs visions concernaient leur séjour à [[Norb
 
 = Interference de l'Epée maudite =
 Après l'aquisition de l'épée maudite de [[Sabelad]] par [[Namikigama]], leurs rêves ont été perturbés par la présence de l' [[Kolvir|Armure Vivante]]. [[Namikigama]] en particulier s'est vu l'affronter par les yeux de [[Sabelad]].
+
+= Ceux qui pourchassent le Disque =
+
+== Les Chasseurs d'écumes ==
+Pensant que le Disque était entre les mains du Prince [[Akebhé]] (qui l'aurait reçu d'une alliance avec [[Flavian de Pydemian]]), les pirates de [[Marigold]] et [[Khuran]] tendent une embuscade au Prince de [[Aujir Tural]] qui tourne mal. [[Annika]], avec l'aide de l'équipage de la [[Libellule]], découvrira que le Disque serait désormais en la possession des Souffre Douleurs de [[Oriastr]] lors d'un [[Caché dans l'écume|sauvetage]]. 
+
+Un message de [[Muliguth]] informera [[Khuran]] que le Disque est entre ses mains, à Ilzagal. Ce message arrivera trop tard et les Sahuagins de [[Kagato]] seront intervenus depuis. 
+
+== Le Prince Akebhé ==
+D'après les informations découvertes dans son coffre, le Prince suppose le Disque entre les mains de [[Oriastr]] ou l'un de ses agents. 
+
+== L'Oeil des Abysses ==
+Une créature Skum, au service d'un maitre Aboleth, sera envoyé pour suivre les [[Chasseurs d'écumes]]. La créature interviendra contre [[Annika]] et l'équipage de la [[Libellule]] pour fouiller la sphère du Prince [[Akebhé]] en pensant le disque y être présent. 
+
+Le Disque était supposé perdu dans la mer proche de [[Ilzagal]] après l'attaque menée par [[Kagato]] contre la [[Libellule]]. Le rituel de localisation dévoilera qu'il est en réalité aux mains du gnome [[Muliguth]], qu'un groupe de sahuagins viendra dévaliser. Cette information se propagera rapidement au sein des fidèles de l'Oeil. 
 
 = Sessions où les visions ont eu lieu =
 * [[Entre Ver et Kraken]]
