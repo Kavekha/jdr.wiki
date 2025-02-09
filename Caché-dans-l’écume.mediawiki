@@ -41,19 +41,19 @@
 
 = Personnages =
 == Nouveaux ==
-[[Vorgun]]
-[[Annika]]
+* [[Vorgun]]
+* [[Annika]]
 
 == Déjà connus ==
-[[Mitsuha]] 
-[[Flano]]
-[[Medelmerick]]
+* [[Mitsuha]] 
+* [[Flano]]
+* [[Medelmerick]]
 
 == Mentionnés ==
-[[Flavian de Pydemian]]
-[[Akebhé]]
-[[Presage]]
-[[Pallagorn]]
+* [[Flavian de Pydemian]]
+* [[Akebhé]]
+* [[Presage]]
+* [[Pallagorn]]
 
 = Notes =
 
