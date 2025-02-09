@@ -56,10 +56,10 @@
 |[[Le Signe du Ver]]
 |-
 |Dernière rencontre
-|[[Sang de Dragon]]
+|[[Caché dans l'écume]]
 |-
 |Nombre de sessions
-|8
+|9
 |}
 
 = Apparence =
@@ -83,7 +83,7 @@ Elle était captive dans les geôles de Pydemian pour être livrée au [[Orryn P
 
 Draky rêve d'elle dans la haute ville, après [[Le Signe du Ver| leur fuite du palais]].  
 
-=== Evasion ===
+=== Évasion ===
 Les aventuriers la libèrent lors de son transfert de la prison au bateau de [[Carrel Heyder]], sans se faire repérer. Ils fuient avec elle vers la Basse-Ville alors que l'assaut de l'Armée des Trolls est sur le point d'avoir lieu. 
 
 Elle raconte aux héros son histoire: son enfance en [[Norbrande]] avant d'être capturés par les mercenaires de [[Carrel Heyder]] et les expérimentations de [[Fresrek]] sur elle et [[Draky]], provoquant leurs transformations. Grâce à sa force, elle a pu s'évader avec Draky, [[Skaltus]] et d'autres Drakeides jusqu'à Pydemian où hélas ils ont été capturés de nouveau. 
@@ -103,5 +103,5 @@ Lors du voyage en mer vers [[Norbrande]], le groupe subit une attaque des Sahuag
 * Mettre Draky et elle-même à l'abri du danger du Roi Sorcier.
 * Retrouver [[Skaltus]] et le libérer.
 * Mettre [[Fresrek]] hors d’état de nuire.
-== Achevés ==
-* <strike>Quitter Pydemian où [[Draky]] et elle sont recherchées.</strike> (Succès)
+== Terminés ==
+* Quitter Pydemian où [[Draky]] et elle sont recherchées. (Succès)
