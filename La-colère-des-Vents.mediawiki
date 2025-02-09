@@ -4,6 +4,7 @@ Second arc de la campagne [[Sous le regard des abysses]]. Il succède à [[Le Ve
 * [[Draky]]
 * [[Namikigama]]  
 * [[Jethro]]  
+* [[Sophie]]
 
 == Aventures ==
 
@@ -76,7 +77,7 @@ Second arc de la campagne [[Sous le regard des abysses]]. Il succède à [[Le Ve
 |-
 !rowspan="3"|Personnes
 |Alliés
-|[[Mitsuha]] · [[Medelmerick]] · [[Ethia]] · [[Flano]] · [[Chatouille]] · [[Medelmerick]] · [[Sophie]] · [[Généreuse Dame]]
+|[[Mitsuha]] · [[Medelmerick]] · [[Ethia]] · [[Flano]] · [[Chatouille]] · [[Généreuse Dame]]
 |-
 |Opposants
 | [[Kagato]] · [[Kolvir|Armure Vivante]] · [[Antheo Ipscen]] · [[Zalis]] · [[Grande Nuée]] · [[Panaben]] · [[Gahales]]
