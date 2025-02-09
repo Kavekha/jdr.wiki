@@ -17,6 +17,7 @@
 |-
 |Equipage
 |* [[Flano]]
+|* [[Vargun]]
 |-
 |Anciens membres
 |* [[Ethia]] 
@@ -37,10 +38,10 @@
 |[[Dans notre sillage]]
 |-
 |Dernière rencontre
-|[[Un désir de vengeance]]
+|[[Caché dans l'écume]]
 |-
 |Nombre de sessions
-|3
+|4
 |}
 
 = De Pydemian à Ilzagal =
@@ -49,3 +50,4 @@ La Libellule est le bateau de [[Medelmerick]]. Originellement destiné à de la 
 
 L' [[Dans notre sillage|attaque des Sahuagins]] aux abords d' [[Ilzagal]] ont conduits à la déstruction de la Pierre des Vents, les obligeant à se diriger vers [[Ilzagal]] pour en obtenir une nouvelle. L' [[Les Naufragés|Onde de choc]] qui frappa l'île lui infligea d'importants dégâts, bloquant l'équipage en terre gnome.
 
+= De Ilzagal à Norbrande =
