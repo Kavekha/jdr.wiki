@@ -39,6 +39,12 @@
 
 = Déroulement =
 == Introduction ==
+== Cachettes ==
+== Où se trouve Kharad Drud ==
+== Séparation: le départ de la Libellule ==
+== Une menace en approche ==
+== Un temple et deux prêtres ==
+== Rencontre avec le Vieillard ==
 = Personnages =
 == Nouveaux ==
 
@@ -56,6 +62,7 @@
 * [[Pallagorn]]
 
 = Notes =
+* 1080 xp.
 
 == Conséquences == 
 
