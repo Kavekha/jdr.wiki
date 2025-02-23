@@ -93,6 +93,18 @@ Dans les eaux, [[Draky]] sous forme de requin constate que la chaine spectrale e
 Voyant que la chaine est accrochée à l'élémentaire, [[Jethro]] plonge à son tour pour la lui retirer. L'élémentaire libéré s'enfonce dans les profondeurs et disparait brutalement. Les brumes aussitôt cessent. La [[Libellule]] vient récupérer nos héros. 
 
 == De précieux papiers ==
+En ouvrant le coffre, nos héros découvrent plusieurs parchemins, de l'or et quelques objets magiques qu'ils se partagent. 
+
+Ces différents parchemins sont des rapports destinés au Prince [[Akebhé]]:
+* On lui signale la présence de [[Sabelad]] dans la région de [[Shurborog]]. 
+* Un traité d'alliance entre le Prince et [[Flavian de Pydemian]].
+Concernant le disque, deux rapports attirent leur attention et compense la déception de [[Annika]] de ne pas l'y avoir trouvé: 
+* un rapport consignant la récupération du disque par [[Flavian de Pydemian]] lors de la capture de [[Khuran]].
+* La mort du [[Venerable]] et la récupération du disque par un souffre-douleur de [[Oriastr]]. 
+
+Ici [[Jethro]] et ses compagnons réalisent que le disque était à l'origine entre les mains des pirates avant que [[Khuran]] ne soit capturé, et qu'il y a probablement eu une forme d'accord avec [[Marigold]] et [[Flavian de Pydemian]] pour protéger la cité en échange. Un accord qui s'est mal fini par ailleurs.
+
+Enfin un autre parchemin consigne une prédiction de [[Presage]] : l'emplacement des drakeides noirs fuyant le [[Roi Sorcier]] à [[Norbrande]]. Un endroit portant le nom de [[Kharad Drud]], un nom que [[Sophie]] reconnait, un nom qui se trouve dans ses recherches qu'elle a caché dans le village d'Estrio à [[Norbrande]]. 
 
 = Personnages =
 == Nouveaux ==
@@ -111,6 +123,9 @@ Voyant que la chaine est accrochée à l'élémentaire, [[Jethro]] plonge à son
 * [[Pallagorn]]
 
 = Notes =
+* 2350 xp (Passage au niveau 6). 
 
 == Conséquences == 
-
+* [[Annika]] a l'information selon laquelle un souffre-douleur de [[Oriastr]] a récupéré le [[disque flottant]]. 
+* Un élémentaire d'eau esclave de [[Akebhé]] a été libéré et a rejoint son plan élémentaire. 
+* Ils ont sauvés une disciple de [[Pallagorn]] et membre des [[Chasseurs d'ecumes]]. 
