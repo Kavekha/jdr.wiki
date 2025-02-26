@@ -22,7 +22,7 @@
 | Rôdeur (Chasseur)
 |-
 | Niveau
-| 3
+| 4
 |-
 |Lieu
 | [[Pydemian]]
@@ -31,10 +31,10 @@
 | 
 |-
 |Connexions
-|[[Draky]] · [[Namikigama]] · [[Jethro]] · [[Jeffrey]] · [[Oriastr]] · [[Shizumi]] · [[Flavian de Pydemian]] (Ennemi)
+|[[Draky]] · [[Namikigama]] · [[Jethro]] · [[Jeffrey]] · [[Oriastr]] · [[Shizumi]] · [[Flavian de Pydemian]] (Ennemi) · [[Barbara]] · [[Kimiko]] · [[Sass]] · [[Bartoloméo]]
 |-
 |Affiliations connues
-| [[Guilde des Voleurs|La Guilde (Pydemian)]]
+| [[Guilde des Voleurs|La Guilde (Pydemian)]] · [[Académie du savoir]]
 |-
 |Religion
 |Inconnue
@@ -47,7 +47,7 @@
 !colspan="2"|Apparitions
 |-
 |Campagne
-|[[Sous le regard des Abysses]]
+|[[Sous le regard des Abysses]] · [[Campagne de l'academie du savoir]]
 |-
 |Mentionné dans
 |[[De l'Abime il vous regarde]]
@@ -55,8 +55,8 @@
 |Première rencontre
 |[[De l'Abime il vous regarde]]
 |-
-|Dernière rencontre / mention
-||[[Ou vous portera le vent]]
+|Dernière rencontre
+||[[Ou vous portera le vent]] · [[Au centre du cratère]]
 |}
 
 = Historique =
@@ -84,7 +84,10 @@ Il protège la Basse Ville avec [[Shizumi]], où il se montre à la hauteur de s
 
 = Informations =
 == Affiliations ==
-Il travaille souvent en solitaire, mais s'est attaché à [[Jethro]] et ses aventuriers lors de ses quelques missions pour [[Oriastr]].
+Il travaille souvent en solitaire, mais s'est attaché à [[Jethro]] et ses aventuriers lors de ses quelques missions pour [[Oriastr]]. Par la suite, il rejoint l' [[Académie du savoir]]. 
+
+== Objets ==
+* Éventail enchanté.  
 
 == Motivations ==
 * Traque les monstruosités des littoraux depuis des années sans n'avoir jamais découvert l'origine de ce mal. 
