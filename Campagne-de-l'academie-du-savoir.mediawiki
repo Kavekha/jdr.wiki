@@ -12,18 +12,22 @@ L'Académie du Savoir envoie ses plus jeunes membres à la recherche d'objets, c
 | rowspan="2"| M. 
 | [[Barbara]]
 | Barbare 
-| Drakeide femelle
+| Humaine
 |-
 | [[Grumble]]
 | Rôdeuse (Maitre des bêtes)
 | Gobeline
 |-
-| N.
+| rowspan="2"| N.
 | [[Acabadabra]]  
 | Sorcière
 | Humaine 
 |-
-| rowspan="2"|G.
+| [[Bartoloméo]]  
+| Prêtre de la Guerre
+| Humain
+|-
+| rowspan="3"|G.
 | [[Le Nain]]
 | Roublard (Assassin)
 | Nain
@@ -31,6 +35,10 @@ L'Académie du Savoir envoie ses plus jeunes membres à la recherche d'objets, c
 | [[Nei]]
 | Ocultiste
 | Gobeline?
+|-
+| [[Sass]]
+| Roublarde (assassin)
+| Humaine
 |}
 
 = Invité.e.s =
@@ -45,6 +53,16 @@ L'Académie du Savoir envoie ses plus jeunes membres à la recherche d'objets, c
 |[[Celestio]] 
 |Rôdeur (Chasseur)
 |Felys
+|-
+|J.
+|[[Jager]] 
+|Rôdeur (Chasseur)
+|Halfelin
+|-
+|B.
+|[[Kimiko]] 
+|Moine
+|Tieffeline
 |}
 
 = Progression =
@@ -85,6 +103,13 @@ L'Académie du Savoir envoie ses plus jeunes membres à la recherche d'objets, c
 |-
 | Résumé
 |colspan="2"| Attaquées par des loups en route pour Verbois, nos deux gobelines se trouvent mêlées à une histoire d'enlèvements d'enfants et de monstres.
+|-
+|2x4
+|[[Au centre du cratère]]
+|26 Février 2025
+|-
+| Résumé
+|colspan="2"| Nos aventuriers se rendent dans la forêt où s'est écrasé une météore venue d'une déchirure dans le ciel pour en percer les secrets. 
 |}
 
 = Infos =
