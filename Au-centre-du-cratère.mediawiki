@@ -1,0 +1,32 @@
+{| class="wikitable"
+!colspan="2"|Pleine Lune
+|-
+|Campagne
+|[[Campagne de l'academie du savoir |Academie du Savoir]]
+|-
+|Episode
+|2x4
+|-
+|Date
+| 26 Février 2025
+|-
+| Avec
+| [[Barbara]] · [[Jager]] · [[Sass]] · [[Kimiko]] · [[Bartoloméo]]
+|-
+| Lieu
+| Forêt du Météore
+|-
+| Antagoniste(s)
+| L'Esprit Crystal. 
+|-
+| Autres
+| [[Torvaine]] · [[Iskavol]]
+|-
+!colspan="2"| Ordre
+|-
+|Précédent
+|Suivant
+|-
+|[[Pleine lune]]
+|
+|}
