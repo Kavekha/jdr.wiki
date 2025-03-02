@@ -25,6 +25,13 @@ Troisième arc de la campagne [[Sous le regard des abysses]]. Il succède à [[L
 |-
 | Résumé
 |colspan="2"| Nos héros débarquent discrètement à Norbrande dans le village d'Estio afin d'accéder aux recherches de [[Sophie]] et découvrir où se réfugient les drakeides noirs.
+|-
+|1x21
+|[[Le triste sort de l'Esprit Foyer]]
+|2 Mars 2025
+|-
+| Résumé
+|colspan="2"| Au cours de leur trajet, nos héros font un détour par le village d'Oxvin en espérant y retrouver [[Monique]], dont [[Draky]] est l'élève. Mais la situation semble bien plus compliquée que cela en a l'air.
 |}
 
 == Infos ==
@@ -37,10 +44,10 @@ Troisième arc de la campagne [[Sous le regard des abysses]]. Il succède à [[L
 |[[Mitsuha]] · [[Medelmerick]] · [[Vargun]] · [[Flano]] · [[Généreuse Dame]]
 |-
 |Opposants
-| 
+| [[Esprit-Foyer]]
 |-
 | Autres
-| [[Annika]] 
+| [[Annika]] · [[Vieillard]] · [[Auread]]
 |-
 !Lieux
 |colspan="2"| Mer de Pydemian · [[Norbrande]]
