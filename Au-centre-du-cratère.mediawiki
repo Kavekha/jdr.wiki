@@ -100,6 +100,7 @@
 * Lui et [[Torvaine]] réalisent quelques objets magiques en remerciement pour nos héros.
 
 = Notes =
+* Les personnages sont niveau 4. 
 * 900 xp.
 * Anneau de Saut pour [[Barbara]].
 * Cape de Protection +1 pour [[Kimiko]].
