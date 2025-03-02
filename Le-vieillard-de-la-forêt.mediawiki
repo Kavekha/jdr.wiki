@@ -44,6 +44,7 @@
 * La [[Libellule]] débarque à Estio, village de pécheurs avec peu d'habitants, où [[Sophie]] a caché ses recherches avant de quitter [[Norbrande]].
 * Il est décidé que seul le trio s'y rendra. 
 * [[Sophie]] croise un garde: elle lui dit qu'elle est en visite. Le garde l'invite à dormir chez l'habitant : une vieille dame accepte de l’accueillir et la loger. 
+* [[Sophie]] reçoit un message de la [[Généreuse dame]] : apporter la graine de [[Pavi]] au [[Vieillard]]. Elle ne sait pas de qui il s'agit.
 * [[Draky]] est repéré à son tour. Il conduit le garde à la [[Libellule]]. [[Jethro]] et lui y dorment. 
 * Le trio se retrouve le matin et décide d'aller ensemble chez [[Gus]], l'ami de [[Sophie]] chez qui elle a caché ses recherches. 
 
@@ -70,6 +71,7 @@
 
 == Une menace en approche ==
 * [[Sophie]] se renseigne auprès des habitants du sort de [[Gus]] : il a été arrêté il y a quelques temps par l'armée du [[Roi-Sorcier]].
+* Elle pose aussi des questions au sujet du [[Vieillard]] : ce serait un esprit fée oublié qui aurait régné sur les bois par le passé. 
 * [[Draky]] va voir les animaux du village. Il entends une troupe approcher. Cela lui semble être des hommes-lezards. 
 * Il rejoint ses camarades et ensemble ils fuient vers la maisonnette de [[Gus]] pour s'y cacher.
 * Ils activent les pièges avant d'aller dans la cachette des recherches de [[Sophie]].
@@ -79,14 +81,27 @@
 
 == Un temple et deux prêtres ==
 * La traversée de la forêt se passe bien mais le voyage est lent.
-* Aux abords du chemin, ils distinguent une bâtisse ressemblant à un temple.
+* Aux abords du chemin, ils distinguent une bâtisse ressemblant à un temple perdu dans un grand arbre.
 * Alors qu'ils en approchent, ils rencontrent un homme qui leur parle du temple, leur dit qu'il est sien, qu'il y a un usurpateur dedans, qu'il peut leur donner la bénédiction des dieux s'ils le veulent. 
 * Le groupe entre dans le temple et rencontre un autre homme qui se dit être le prêtre des Esprits Dragons et leur propose la bénédiction. 
 * Des statues dans le temple sont brisées et remplacées par quatre visages de dragons. [[Sophie]] reconnait [[Faellorn]] et [[Vesinermus]], mais pas les deux autres.
 * Quand [[Draky]] voit la statue de [[Vesinermus]], il se sent envahi par une terrible tristesse et la colère l'emporte quand il voit [[Jethro]] et le prêtre humain. 
 * [[Draky]] et [[Sophie]] acceptent la bénédiction des Esprits Dragons, et dorment au temple.
- 
+* Quand [[Sophie]] mentionne le [[Vieillard]], le prêtre s'agace : c'est du passé tout ça. 
+
 == Rencontre avec le Vieillard ==
+* Au matin du 34° jour, les héros reprennent la route vers le lac de Braise.
+* Leur voyage se fait à travers la forêt mais le rythme est plus rapide de jour que de nuit.
+* Ils se sentent surveiller pendant leur voyage. 
+* [[Draky]] se rends compte qu'il y a des symboles druidiques.
+* En suivant les symboles, le groupe arrive à un campement abandonné depuis quelques jours.
+* Mais surtout, [[Draky]] repère des traces de glouton sanguinaire, une forme que [[Monique]] qui lui a tout appris aime à utiliser. Hors, [[Saark]] avait prévu de l'envoyer à [[Norbrande]] enquêter sur les marécages. 
+* [[Sophie]] repère des petites créatures dans les bois.
+* Elle et [[Draky]] les poursuivent, perdant [[Jethro]] derrière eux dans les racines des arbres.
+* Le duo arrivent face à un arbre gigantesque, dont un visage parait : il s'agit du [[Vieillard]] et il demande à ce qu'un présent lui soit offert pour droit de passage dans son domaine.
+* [[Sophie]] lui offre la Graine, et le [[Vieillard]] la remercie. 
+* Le duo précise que [[Jethro]] fait parti de leur groupe : le roublard est conduit à eux. 
+
 = Personnages =
 == Nouveaux ==
 * [[Vieillard]]
@@ -106,9 +121,13 @@
 * [[Gus]]
 * [[Vesinermus]]
 * [[Muliguth]]
+* [[Saark]]
 
 = Notes =
 * 1080 xp.
 
 == Conséquences == 
-
+* La [[Libellule]] est en route vers [[Ilzagal]]. Elle arrivera dans la journée du 36° jour. 
+* [[Annika]] sait que nos héros ont eu accès au [[Disque flottant]] et sait où il se trouve : chez [[Mulliguth]]. 
+* Les Hommes-Lezards ont pu récupérer le tribut du village de Estio sans problème. 
+* Le [[Vieillard]] a récupéré sa Graine. 
