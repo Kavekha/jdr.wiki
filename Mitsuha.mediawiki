@@ -56,10 +56,10 @@
 |[[Le Signe du Ver]]
 |-
 |Dernière rencontre
-|[[Caché dans l'écume]]
+|[[Le triste sort de l'Esprit Foyer]]
 |-
 |Nombre de sessions
-|9
+|11
 |}
 
 = Apparence =
@@ -98,6 +98,13 @@ Elle mentionne à [[Jethro]] l'existence de [[Fordring]], un humain de [[Norbran
 === Transformation! ===
 
 Lors du voyage en mer vers [[Norbrande]], le groupe subit une attaque des Sahuagins menés par le baron [[Kagato]]. Pendant le combat, elle subit un terrible coup de trident. Dans un cri de douleur elle se transforme: sa musculature se gonfle, son corps grandit, ses cornes s'allongent et des lambeaux d'ailes sortent de son dos avant qu'elle ne s'évanouisse. 
+
+=== Retour à Norbrande et séparation ===
+
+Mitsuha accompagne son frère [[Draky]] jusqu'à [[Norbrande]] mais il est finalement décidé que sa présence mets tout le monde en danger. Elle revient au bord de la [[Libellule]] à [[Ilzagal]] pour y rejoindre [[Namikigama]]. 
+
+Au cours du voyage, elle sent son frère mourir et la colère monte en elle. Heureusement [[Sophie]] le stabilise à temps. 
+ 
 
 = Objectifs & Motivations =
 * Mettre Draky et elle-même à l'abri du danger du Roi Sorcier.
