@@ -1,0 +1,57 @@
+{| class="wikitable"
+!colspan="2"|Auread
+|-
+|Type
+|NPC
+|-
+!colspan="2"|Informations
+|-
+| Autres noms 
+| 
+|-
+|Ascendance
+| Eladrin
+|-
+| Classe
+| Paladin
+|-
+|Niveau
+|7
+|-
+|Age
+| ?
+|-
+|Lieu
+| Les Bois Fumants en [[Norbrande]]
+|-
+|Connexions
+|[[Généreuse dame]] · [[Monique]] · [[Doras]]
+|-
+|Affiliations connues
+| ?
+|-
+|Religion
+|Non mentionnée
+|-
+!colspan="2"|Statut
+|-
+|statut
+| Vivant
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+|[[Sous le regard des Abysses]]
+|-
+|Mentionné dans
+|[[Le triste sort de l'Esprit Foyer]]
+|-
+|Première rencontre
+|[[Le triste sort de l'Esprit Foyer]]
+|-
+|Dernière rencontre
+|[[Le triste sort de l'Esprit Foyer]]
+|-
+|Nombre de sessions
+|1
+|}
