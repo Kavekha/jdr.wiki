@@ -39,9 +39,29 @@
 
 = Déroulement =
 == Introduction ==
+* Nous sommes le 32° jour.
+* Le groupe décide de se rendre à Estio de nuit pour y récupérer les recherches de [[Sophie]] et découvrir où se trouve Kharad Drud, la cachette des drakeides noirs.
+* La [[Libellule]] débarque à Estio, village de pécheurs avec peu d'habitants, où [[Sophie]] a caché ses recherches avant de quitter [[Norbrande]].
+* Il est décidé que seul le trio s'y rendra. 
+* [[Sophie]] croise un garde: elle lui dit qu'elle est en visite. Le garde l'invite à dormir chez l'habitant : une vieille dame accepte de l’accueillir et la loger. 
+* [[Draky]] est repéré à son tour. Il conduit le garde à la [[Libellule]]. [[Jethro]] et lui y dorment. 
+* Le trio se retrouve le matin et décide d'aller ensemble chez [[Gus]], l'ami de [[Sophie]] chez qui elle a caché ses recherches. 
+
 == Cachettes ==
+* La maisonnette de [[Gus]] se trouve à l’extérieur du village, le long de la mer. 
+* Sur le chemin, [[Jethro]] repère des signes de voleur. En les suivant, il découvre une cache dans la falaise.
+* Cette cache semble être celle de passeurs comme ceux qui ont fait partir [[Mitsuha]] et [[Draky]]. Il y a des traces de sang : les choses s'y sont peut être mal passé. [[Jethro]] trouve un peu d'or mais décide de le laisser.
+* En ouvrant brutalement la porte de la maisonnette de [[Gus]], [[Draky]] déclenche un piège qu'il esquive de peu. 
+* [[Jethro]] dévoile les pièges et les désamorce pour leur permettre de rentrer.
+
 == Où se trouve Kharad Drud ==
+* [[Sophie]] fouille dans ses recherches pour trouver l'origine de Kharad Drud : un ancien domaine nain dans les montagnes de Drandreg-Ler, protégé par le dragon [[Vesinermus]].
+* Le nom du dragon provoque une vision à [[Draky]] : celle d'un petit dragonnet. Une terrible tristesse l'envahi, ainsi qu'une grande colère à l'égard de [[Jethro]].
+* Selon les recherches de [[Sophie]], Kharad Drud serait accessible par un passage secret caché dans un faux tombeau d'un héros nain, prêt du lac de braise. Ce voyage leur prendrait au moins 3 jours. 
+* Le groupe revient au village d'Estio rejoindre l'équipage de la [[Libellule]].
+
 == Séparation: le départ de la Libellule ==
+* 
 == Une menace en approche ==
 == Un temple et deux prêtres ==
 == Rencontre avec le Vieillard ==
@@ -61,6 +81,7 @@
 * [[Faellorn]]
 * [[Pallagorn]]
 * [[Monique]]
+* [[Gus]]
 
 = Notes =
 * 1080 xp.
