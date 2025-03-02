@@ -1,0 +1,59 @@
+{| class="wikitable"
+!colspan="2"|Vesinermus
+|-
+|Type
+|NPC
+|-
+!colspan="2"|Informations
+|-
+| Autres noms 
+| 
+|-
+|Ascendance
+| Dragon noir
+|-
+| Dangerosité
+| ?
+|-
+|Age
+| ?
+|-
+|Lieu
+| Kharad Drud ?
+|-
+|Connexions
+|[[Draky]] ?
+|-
+|Affiliations connues
+| [[Faellorn]] ?
+|-
+|Religion
+|Non mentionnée
+|-
+!colspan="2"|Statut
+|-
+|statut
+| ?
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+|[[Sous le regard des Abysses]]
+|-
+|Mentionné dans
+|[[Le vieillard de la forêt]]
+|-
+|Première rencontre
+|
+|-
+|Dernière rencontre
+|
+|-
+|Nombre de sessions
+|0
+|}
+
+= Premières mentions =
+Vesinermus est mentionné pour la première fois dans les recherches de [[Sophie]] en tant que protecteur de l'ancien domaine nain de Kharad Drud, désormais utilisé parait-il comme refuge des drakeides noirs de [[Norbrande]]. 
+
+En entendant son nom, [[Draky]] a la vision d'un petit dragonnet et de sentiment d'une terrible tristesse et d'une colère effroyable à l'encontre des humains. 
