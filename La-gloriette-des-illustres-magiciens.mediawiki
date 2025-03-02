@@ -56,8 +56,10 @@ C'est la cérémonie funéraire de Kalepo, membre fraichement décédé du group
 * [[Augal]], jeune gnome ami de Pavi.  
 * [[Zakin]], vieux gnome jardien en charge de l'entretien de la Gloriette. Désormais à la retraite.  
 
+= Notes =
+* 600 xp.
 
-= Trésors =
+== Trésors ==
 * Pierre Porte-bonheur, trouvée par [[Lenain]] à la Gloriette.  
 * Yeux Grossissants, récupéré par [[Acabadabra]].  
 * Pot d'Eveil, récupéré par [[Celestio]].
