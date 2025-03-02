@@ -56,15 +56,19 @@
 |[[Caché dans l'écume]]
 |-
 |Dernière rencontre
-|[[Caché dans l'écume]]
+|[[Le vieillard de la forêt]]
 |-
 |Nombre de sessions
-|1
+|2
 |}
 
 = Apparence =
+Un nain de petite taille (1,2m) très souple. Il a plusieurs tatouages au bras, principalement des noms rayés à l'exception de celui d'une [[Brunehilde]]. Il porte de nombreux outils à sa ceinture. 
 
 = Voyages =
 == Voyage entre Ilzagal et Norbrande ==
+Il rejoint l'équipage de la [[Libellule]] après le départ d' [[Ethia]], et accompagne nos héros jusqu'au village de Estio, à [[Norbrande]]. 
 
 = Objectifs & Motivations =
+* Revenir un jour à [[BriseWyrm]].
+* Vivre quelques aventures. 
