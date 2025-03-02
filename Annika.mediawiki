@@ -13,10 +13,10 @@
 | Humaine
 |-
 |Classe
-| Aucune
+| Prêtresse
 |-
 |Niveau
-| 0
+| 4
 |-
 |Age
 | La vingtaine
@@ -56,14 +56,23 @@
 |[[Caché dans l'écume]]
 |-
 |Dernière rencontre
-|[[Caché dans l'écume]]
+|[[Le vieillard de la forêt]]
 |-
 |Nombre de sessions
-|1
+|2
 |}
 
 = Apparence =
+Une jeune femme à la peau bronzée et aux yeux bleus. Elle porte un voile cachant ses cheveux sombres.
 
+= A la recherche du Disque =
 
+Nos héros la rencontrent en lui venant en aide au milieu des épaves du combat entre les [[Chasseurs d'ecumes]] et le Prince Marchand [[Akebhé]]. Elle leur expliquera être à la recherche du [[Disque Flottant]], qu'elle pensait être en la possession de [[Akebhé]] mais selon les documents découverts, pourrait être entre les mains de [[Oriastr]]. 
+
+A [[Norbrande]], [[Jethro]] lui vend l'information pour 300 pièces d'or de l'endroit où se trouve réellement le [[disque flottant]] : chez le gnome [[Muliguth]] qui s'avère être le père de [[Khuran]]. Elle lui donne aussi une pièce de cuivre pour demander une faveur à ses alliés pirates. 
+
+Elle repart avec la [[Libellule]] pour [[ilzagal]]. 
 
 = Objectifs & Motivations =
+* Retrouver le [[Disque Flottant]] auprès de [[Muliguth]]. 
+* Rejoindre les [[Chasseurs d'ecumes]] au plus vite. 
