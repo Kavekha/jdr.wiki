@@ -39,7 +39,7 @@
 
 = Déroulement =
 == Introduction ==
-* Nous sommes le 32° jour.
+* Nous sommes le 32° jour au soir.
 * Le groupe décide de se rendre à Estio de nuit pour y récupérer les recherches de [[Sophie]] et découvrir où se trouve Kharad Drud, la cachette des drakeides noirs.
 * La [[Libellule]] débarque à Estio, village de pécheurs avec peu d'habitants, où [[Sophie]] a caché ses recherches avant de quitter [[Norbrande]].
 * Il est décidé que seul le trio s'y rendra. 
@@ -61,7 +61,12 @@
 * Le groupe revient au village d'Estio rejoindre l'équipage de la [[Libellule]].
 
 == Séparation: le départ de la Libellule ==
-* 
+* [[Jethro]] négocie avec [[Annika]]. Il lui explique avoir été en possession du disque par le passé et en échange de la promesse de 300 pièces d'or auprès des [[Chasseurs d'écumes]], lui dit l'avoir vendu à [[Muliguth]] à [[Ilzagal]]. 
+* [[Annika]] leur donne aussi une pièce de cuivre symbole des [[Chasseurs d'écumes]], ce qui leur donne une faveur avec les pirates. 
+* Il est décidé avec [[Medelmerick]] de retourner à [[ilzagal]] avec [[Mitsuha]], qui ne peut venir avec eux car ils n'ont aucun moyen de la cacher. Elle se sépare de [[Draky]] avec peine mais accepte. 
+* Il est décidé que [[Medelmerick]] leur enverra aussi vite que possible des gens de confiance à Nara-Baer, la capitale de [[Norbrande]]. 
+* La [[libellule]] part en ce matin du 33° jour. 
+
 == Une menace en approche ==
 == Un temple et deux prêtres ==
 == Rencontre avec le Vieillard ==
@@ -82,6 +87,8 @@
 * [[Pallagorn]]
 * [[Monique]]
 * [[Gus]]
+* [[Vesinermus]]
+* [[Muliguth]]
 
 = Notes =
 * 1080 xp.
