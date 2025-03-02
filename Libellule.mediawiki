@@ -38,10 +38,10 @@
 |[[Dans notre sillage]]
 |-
 |Dernière rencontre
-|[[Caché dans l'écume]]
+|[[Le vieillard de la forêt]]
 |-
 |Nombre de sessions
-|4
+|5
 |}
 
 = De Pydemian à Ilzagal =
@@ -55,3 +55,5 @@ L' [[Dans notre sillage|attaque des Sahuagins]] aux abords d' [[Ilzagal]] ont co
 La Libellule quitte Ilzagal pour [[Norbrande]] avec son nouveau matelot [[Vargun]]. Au troisième jour, l'équipage découvre une brume étrange d'où proviennent des appels à l'aide. 
 
 On y découvre les épaves d'une bataille entre les pirates des [[Chasseurs d'Ecumes]] et le Prince-Marchand [[Akebhé]], et nos héros sauvent la prêtresse [[Annika]] d'une horde de goules desséchées.  
+
+Une fois nos héros déposés à Estio en [[Norbrande]], elle repart pour [[Ilzagal]] y déposer [[Annika]] et [[Mitsuha]]. 
