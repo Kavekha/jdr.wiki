@@ -1,0 +1,57 @@
+{| class="wikitable"
+!colspan="2"|Doras
+|-
+|Type
+|NPC
+|-
+!colspan="2"|Informations
+|-
+| Autres noms 
+| 
+|-
+|Ascendance
+| Créature féerique
+|-
+| Dangerosité
+| 2
+|-
+|Age
+| ?
+|-
+|Lieu
+| Les Bois Fumants en [[Norbrande]]
+|-
+|Connexions
+|[[Auread]]
+|-
+|Affiliations connues
+| ?
+|-
+|Religion
+|Non mentionnée
+|-
+!colspan="2"|Statut
+|-
+|statut
+| Vivant
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+|[[Sous le regard des Abysses]]
+|-
+|Mentionné dans
+|[[Le triste sort de l'Esprit Foyer]]
+|-
+|Première rencontre
+|[[Le triste sort de l'Esprit Foyer]]
+|-
+|Dernière rencontre
+|[[Le triste sort de l'Esprit Foyer]]
+|-
+|Nombre de sessions
+|1
+|}
+
+= Apparence = 
+Un cheval de guerre bleu, avec un caparaçon d'un blanc lumineux. 
