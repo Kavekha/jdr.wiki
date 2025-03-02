@@ -56,10 +56,10 @@
 |[[Dans notre sillage]]
 |-
 |Dernière rencontre
-|[[Caché dans l'écume]]
+|[[Le triste sort de l'Esprit Foyer]]
 |-
 |Nombre de sessions
-|6
+|8
 |}
 
 = Apparence =
@@ -72,6 +72,11 @@ Jeune mousse maladroit et silencieux de l'équipage, Flano raconte faire le traj
 Alors qu'ils ne sont que tous les deux, [[Namikigama]] l'encourage à se confier. Il lui explique être né à Pydemian où il a perdu sa mère. Il a rejoint l'équipage quand son père qu'il ne le connaissait pas l'a retrouvé après son évasion de [[Aujir Tural]], où il était esclave de [[Akebhé]]. Son vrai désir est de se rendre à l' [Kudha Ghud|Ile des Guérisseurs]] pour y devenir médecin, bien qu'il ait déjà été refusé par les prêtres à Pydemian.
 
 Il arrive à la fin de l'attaque des Sahuagins de [[Kagato]] armé jusqu'aux dents mais en retard. Il se dépêche de prendre une trousse de secours pour soigner la pauvre [[Mitsuha]], évanouie après avoir subit une blessure au trident et sa transformation brutale. 
+
+== Retour de Norbrande ==
+La [[Libellule]] dépose nos héros à [[Norbrande]] et à la demande du groupe retourne à [[Ilzagal]] pour y mettre [[Mitsuha]] a l'abri. 
+
+Au cours du voyage, il s'inquiète de la colère montante de [[Mitsuha]] quand celle-ci sent son frère mourir lors de la confrontation avec l' [[Esprit Foyer]]. 
 
 = Objectifs & Motivations =
 * Devenir un guérisseur.
