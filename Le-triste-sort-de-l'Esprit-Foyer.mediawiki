@@ -20,7 +20,7 @@
 | [[Norbrande]]
 |-
 | Antagoniste(s)
-| [Esprit-Foyer]]
+| [[Esprit Foyer]]
 |-
 | Allié(es)
 |[[Monique]] · [[Auread]] · [[Doras]]
@@ -51,9 +51,10 @@
 * [[Monique]]
 * [[Auread]]
 * [[Doras]]
-* [[Vieillard]]
+* [[Esprit Foyer]]
 
 == Déjà connus ==
+* [[Vieillard]]
 * [[Mitsuha]] 
 * [[Flano]]
 * [[Saark]]
