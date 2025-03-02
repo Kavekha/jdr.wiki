@@ -186,6 +186,7 @@
 
 
 = Notes =
+* 1200 xp.
 * [[Nei]] et [[Grumble]] augmentent d'un niveau.
 * [[Nei]] reçoit la malédiction de la lycanthropie.
 * [[Kargut]] a acquis une arme et a combattu à leurs cotés.
