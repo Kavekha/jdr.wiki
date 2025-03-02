@@ -56,10 +56,10 @@
 |[[Ou vous portera le vent]]
 |-
 |Dernière rencontre
-|[[Caché dans l'écume]]
+|[[Le vieillard de la forêt]]
 |-
 |Nombre de sessions
-|8
+|9
 |}
 
 = Apparence =
@@ -77,7 +77,10 @@ L'homme les attends au port lorsque le groupe de héros est attaqué par [[Xaes]
 == La Libellule en difficulté ==
 Alors qu'ils arrivent au col entre [[Ilzagal]] et [[Pydemian]], des Sahuagins menés par le Baron [[Kagato]] abordent son bateau, la Libellule. Dans la confusion du combat, l'un d'entre eux - [[Tsunagi]] - détruit la Pierre des Vents nécessaire pour naviguer à haute vitesse sur les mers. 
 
-Cette situation le désespère: la pierre des vents est non seulement très chère, mais difficile à remplacer. Sans elle, ses affaires entre [[Pydemian]] et [[BriseWyrm]] sont finies et il se retrouvera bloqué à [[Ilzagal]] avec [[Akebhé]] a deux jours de navigation de là.
+Cette situation le désespère: la pierre des vents est non seulement très chère, mais difficile à remplacer. Sans elle, ses affaires entre [[Pydemian]] et [[BriseWyrm]] sont finies et il se retrouvera bloqué à [[Ilzagal]] avec [[Norbrande]] a trois jours de navigation de là.
+
+== Réparation et voyage à Norbrande ==
+Grace aux interventions héroïques du groupe dont il doit assurer le transport, Medelmerick voit son bateau réparé et une nouvelle pierre des vents lui est fourni par le peuple gnome. Il peut ainsi assurer le voyage à [[Norbrande]], recrutant [[Vargun]] et accueillant [[Annika]] par la même occasion. Il revient ensuite à [[Ilzagal]] avec [[Mitsuha]] et la mission de fournir un nouveau moyen de transport à [[Jethro]] à la capitale de [[Norbrande]]. 
 
 = Objectifs & Motivations =
 * Protéger son fils [[Flano]] et le conserver proche de lui.
