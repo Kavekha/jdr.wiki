@@ -39,12 +39,13 @@
 
 = Déroulement =
 == Introduction ==
-== Cachettes ==
-== Où se trouve Kharad Drud ==
-== Séparation: le départ de la Libellule ==
-== Une menace en approche ==
-== Un temple et deux prêtres ==
-== Rencontre avec le Vieillard ==
+== Sur le chemin d'Oxvin ==
+== Une ferme abandonnée ==
+== Un village en mauvais état ==
+== Le cheval bleu ==
+== L'Esprit Foyer ==
+== L'apparition d'un marécage ==
+
 = Personnages =
 == Nouveaux ==
 * [[Monique]]
@@ -55,6 +56,7 @@
 == Déjà connus ==
 * [[Mitsuha]] 
 * [[Flano]]
+* [[Saark]]
 
 == Mentionnés ==
 
