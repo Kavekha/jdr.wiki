@@ -100,6 +100,10 @@ La date de réference est celle de l'exploration des ruines de la vieille tour d
 | Jour 18
 | [[Nei]] et [[Grumble]] sauvent le village de Verbois des mains du Guenaude [[Turian]] des Fils de [[Norag]].
 |[[Pleine Lune|2x3]]
+|-
+| Jour 22
+| Un groupe de l'académie explore un météore écrasé dans un nid d'Ankhegs et découvre la menace d'un cristal s'en parvenir à y mettre fin. 
+|[[Au centre du cratère|2x4]]
 |}
 
 = Les Territoires =
