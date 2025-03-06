@@ -67,6 +67,10 @@ La date de réference est celle de l'exploration des ruines de la vieille tour d
 | Jour 32
 |Nos héros fouillent les épaves de la confrontation entre [[Chasseurs d'ecumes]] et le Prince [[Akebhé]]. Ils y sauvent [[Annika]] et trouvent des informations sur les réfugiés drakeides noirs. 
 |[[Caché dans l'écume|1x19]]
+|-
+| Jour 34
+|A Oxvin en [[Norbrande]], nos héros sauvent [[Monique]] de l'emprise de l' [[Esprit Foyer]] et découvre une partie du secret des marécages.
+|[[Le triste sort de l'Esprit Foyer|1x21]]
 |}
 
 == Chronologie de la compagnie des Maladroits ==
