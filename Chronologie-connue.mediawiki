@@ -161,11 +161,11 @@ L'An 0 de [[Ilzagal]] est la date où la graine du Grand Pommier a été planté
 | Douze familles gnomes quittent [[Ilzagal]] avec une graine du Grand Pommier.
 | [[Les Naufragés|1x12]]
 |-
-| 141
+| 141 (24)
 | Le Mont [[Baneheru]] se colore d'une lumière étrange et des vents violents bouleversent l'ensemble de l'île.
 | [[Les Naufragés|1x12]]
 |-
-| 141
+| 141 (27)
 | La déchirure se referme après la libération de [[Baneheru]] d'une pierre magique utilisée par une étrange machine de l'Archimage [[Panaben]].
 | [[Le Procès de Panaben|1x17]]
 |}
