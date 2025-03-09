@@ -39,17 +39,24 @@
 
 = Déroulement =
 == Introduction ==
+== Sous la terre ==
+== Alerte au Kobold ==
+== Entre deux mondes ==
+== Un palais de toile ==
 
 = Personnages =
 == Nouveaux ==
-
-
+* [[Dame Tisseuse]]
+* Femme Mystérieuse
+* [[Draxis]]
+* [[Annaphira]]
 
 == Déjà connus ==
 * [[Monique]]
 
 == Mentionnés ==
 * [[Généreuse dame]]
+
 
 
 = Notes =
