@@ -102,6 +102,8 @@
 * Le groupe se réfugie au sommet d'une colline, et chacun reprends conscience.
 * Selon le chevalier, les bêtes éclipsantes sont à l'origine du vol de l'Essence des créatures féeriques et du vol de l'Essence de l' [[Esprit Foyer]] en particulier.
 * [[Doras]], la monture bleue du chevalier, vient le chercher : il va se rendre auprès du [[Vieillard]] pour s'assurer qu'il va bien. 
+* Le groupe ne sait pas s'il a fait le bon choix en éliminant l' [[Esprit Foyer]]. 
+* [[Draky]] prends contact avec [[Saark]] via la pierre verte, et l'informe de la situation. 
 
 
 = Personnages =
@@ -127,4 +129,6 @@
 * Un jet de sauvegarde contre la mort de [[Draky]], avec un échec. 
 
 == Conséquences == 
-
+* Un nouveau marécage est apparu. 
+* Un esprit féerique a été détruit définitivement.
+* On ne sait pas d'où viennent les Bêtes Eclipsantes, ni pourquoi elles sont là vraiment.
