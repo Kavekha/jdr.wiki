@@ -54,4 +54,12 @@
 |}
 
 = Apparence = 
-Un cheval de guerre bleu, avec un caparaçon d'un blanc lumineux. 
+Un cheval de guerre bleu, avec un caparaçon d'un blanc lumineux. Il accompagne le chevalier [[Auread]] dans sa quête contre les voleurs d'Essence.
+
+= Les Voleurs d'Essence =
+== Rencontre au village d'Oxvin ==
+Nos héros rencontreront [[Doras]] au village d'Oxvin, alors qu'il affrontait les Feux Follets de l' [[Esprit Foyer]]. Il attirera leur attention en leur demandant de venir à l'aide de "son gars [[Auread]] contre l' [[Esprit Foyer]]". 
+
+= Objectifs =
+* Protéger [[Auread]].
+* L'accompagner dans ses quêtes chevaleresques. 
