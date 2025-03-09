@@ -32,6 +32,13 @@ Troisième arc de la campagne [[Sous le regard des abysses]]. Il succède à [[L
 |-
 | Résumé
 |colspan="2"| Au cours de leur trajet, nos héros font un détour par le village d'Oxvin en espérant y retrouver [[Monique]], dont [[Draky]] est l'élève. Mais la situation semble bien plus compliquée que cela en a l'air.
+|-
+|1x22
+|[[Les cavernes du rêve]]
+|9 Mars 2025
+|-
+| Résumé
+|colspan="2"| Nos héros arrivent au Lac de Braise et découvrent le passage secret du faux tombeau. Bientôt, ils devraient découvrir Kharad Drud et les Drakeides Noirs qui s'y sont réfugiés. 
 |}
 
 == Infos ==
@@ -44,10 +51,10 @@ Troisième arc de la campagne [[Sous le regard des abysses]]. Il succède à [[L
 |[[Mitsuha]] · [[Medelmerick]] · [[Vargun]] · [[Flano]] · [[Généreuse Dame]]
 |-
 |Opposants
-| [[Esprit Foyer]]
+| [[Esprit Foyer]] · [[Dame Tisseuse]]
 |-
 | Autres
-| [[Annika]] · [[Vieillard]] · [[Auread]]
+| [[Annika]] · [[Vieillard]] · [[Auread]] · [[Draxis]] · [[Annaphira]]
 |-
 !Lieux
 |colspan="2"| Mer de Pydemian · [[Norbrande]]
