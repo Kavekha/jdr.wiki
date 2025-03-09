@@ -22,7 +22,7 @@
 | La vingtaine
 |-
 |Lieu
-| [[Region de Pydemian|Pydemian]].
+| [[Pydemian|Region de Pydemian]].
 |-
 |Connexions
 |[[Draky]] (élève) · [[Saark]]
@@ -53,10 +53,10 @@
 |[[Le triste sort de l'Esprit Foyer]]
 |-
 |Dernière rencontre
-|[[Le triste sort de l'Esprit Foyer]]
+|[[Les Cavernes du Rêve]]
 |-
 |Nombre de sessions
-|1
+|2
 |}
 
 = Apparence=
@@ -70,6 +70,8 @@ De ce que [[Saark]] a expliqué à [[Draky]], [[Monique]] va se rendre à [[Norb
 Là bas, Monique découvrira l' [[Esprit Foyer]] en grande difficulté après que son essence ait été volé par des bêtes éclipsantes menées par une femme mystérieuse. Elle souhaite lui venir en aide mais la créature féerique s'empare d'elle et se nourrit de son énergie vitale ainsi que de celle du village pour rester en vie. 
 
 Après [[Le triste sort de l'Esprit Foyer|intervention de nos héros]], l' [[Esprit Foyer]] est détruit et ses terres sont aussitôt transformés en un marécage verdâtre. [[Saark]] est informé par [[Draky]]. 
+
+Elle accompagne [[Draky]] et ses compagnons jusqu'au Lac de Braise avant de partir rejoindre [[Saark]]. Elle offre à son élève un présent : un anneau d'influence des animaux.
 
 = Objectifs =
 * Vivre en glouton sanguinaire.
