@@ -53,10 +53,10 @@
 |[[La traversée du retour]]
 |-
 |Dernière rencontre
-|[[Ou vous portera le vent]]
+|[[Le triste sort de l'Esprit Foyer]]
 |-
 |Nombre de sessions
-|2
+|3
 |}
 
 = Apparence =
@@ -71,6 +71,9 @@ La présence des armées du [[Vashnu | Seigneur Troll]] ne l'ont pas intéressé
 
 == Rencontre à Pydemian ==
 Contacté par [[Draky]] au sujet des marécages, le vieux druide se rends dans la ville au même moment qu' [[Akebhé]] se qui le mets de très mauvaise humeur. Il rejoint [[Draky]] à la taverne de [[la sirène à deux queues]] où après discussion, il déclare qu'il demandera à [[Monique]], qu'il affirme être un glouton sanguinaire capable de se transformer en humaine, de se rendre à [[Norbrande]] pour enquêter sur la présence de marécages en lien avec le liquide vert de la cuve cylindrique utilisé par le [[Roi Sorcier]] sur les drakeides noirs.
+
+== Les marécages de Norbrande ==
+Suite à l'information de [[Draky]], lui et [[Monique]] sont parti enquêter sur les marécages du coté de [[Norbrande]]. [[Draky]] prendra contact avec lui pour lui expliquer ce qu'il s'est produit au village d'Oxvin et [[Le triste sort de l'Esprit Foyer]]. 
 
 = Influence =
 Il semble lié aux meutes de loups, qui lui servent sans doute d'informateurs. 
