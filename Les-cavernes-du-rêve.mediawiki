@@ -48,7 +48,8 @@
 
 == Le faux tombeau ==
 * La bâtisse au pied de la montagne s'avère être un mausolée et les blocs de pierre des tombes. Tout est recouvert de lierre et semble particulièrement vieux. 
-* La première préoccupation de [[Jethro]] est de repérer les pièges et de les désamorcer. 
+* La première préoccupation de [[Jethro]] est de repérer les pièges et de les désamorcer.
+* [[Draky]] remarque une tentative de passage datant d'il y a probablement plusieurs semaines. 
 * [[Sophie]] décide de se transformer en Naine et commence à explorer l'endroit. Elle découvre des gravures sous le lierre racontant l'histoire d'un héros Nain en combat contre une sorte d'oeil tentaculaire que [[Draky]] identifie comme l' [[Oeil des Abysses]]. D'autres affrontements sont inscrits dans la pierre.
 * [[Draky]] ouvre le sarcophage au milieu, poussant la grosse plaque de pierre de toutes ses forces. Alors qu'il regarde à l’intérieur, il évite de peu une série de flèches. On ne trouve rien au fond.
 * [[Jethro]] fini par trouver un bouton, et le sarcophage bascule brutalement dans le sol pour dévoiler un escalier. 
@@ -80,4 +81,4 @@
 * [[Draky]] mis inconscient par une vague d'acide, mais reprends connaissance dans sa chute avec un 20 Naturel sur jet de sauvegarde contre la mort. 
 
 == Conséquences == 
-
+* Rendez-vous donné à [[Monique]] au tombeau.
