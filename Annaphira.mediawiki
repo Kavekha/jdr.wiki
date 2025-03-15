@@ -25,7 +25,7 @@
 |[[Mitsuha]] · [[Draky]] · [[Baneheru]]
 |-
 |Affiliations connues
-| [[Faellorn]]
+| [[Faellorn]] ·  [[Vesinermus]]
 |-
 |Religion
 |Non mentionnée
@@ -44,19 +44,26 @@
 |[[Les Naufragés]]
 |-
 |Première rencontre
-|
+|[[Les cavernes du rêve]]
 |-
 |Dernière rencontre
 |
 |-
 |Nombre de sessions
-|0
+|1
 |}
 
 = Premières mentions =
-
 Le nom d'Annaphira est entendu pour la première fois lorsque [[Mitsuha]], blessée par un Sahuagin lors de la [[Dans notre sillage|confrontation]] avec le Baron [[Kagato]], subissait les conséquences de sa transformation et se perdait dans des délires fiévreux. 
 
 Ce nom sera répété une nouvelle fois lors de l' [[Éparpillés aux quatre vents|exploration]] du monastère gnome attaqué par les harpies de [[Zalis]], quand [[Draky]] sera emporté par [[Baneheru]] dans un vieux temple habité par un chasseur de dragons : "Annaphira, ce chasseur de dragon assurera ma vengeance contre toi!".
 
 Quand ils rencontreront le Grand Esprit élémentaire, [[Draky]] lui posera la question: [[Baneheru]] lui répondra qu'il a l'odeur d'Annaphira, celle qui l'a livré au grand dragon [[Faellorn]] le dominateur des gnomes il y a 300 ans.
+
+= Aventures en Norbrande =
+== Les Cavernes du Rêve ==
+Perdus dans un rêve créé par la [[Dame Tisseuse]] ou produit d'une autre manière, nos héros rencontrent [[Draxis]] en sauvant un oeuf géant d'une attaque d'araignées. Ils apprennent de lui qu'il s'agit de l'oeuf de Annaphira elle-même. Cet œuf créé une émotion très forte en [[Draky]] ainsi qu'une profonde tristesse. 
+
+La vision s'efface par une vague soudaine d'acide qui l'emporte, manquant de bruler vif [[Draky]] de la même façon avant que [[Sophie]] et [[Jethro]] ne le sauvent avant sa chute.
+
+Lorsqu'ils se réveillent, nos héros constatent que les Rêveurs pris dans les cocons semblent produire un dragon, sans doute Annaphira elle-même. 
