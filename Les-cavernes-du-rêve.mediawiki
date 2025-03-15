@@ -39,6 +39,15 @@
 
 = Déroulement =
 == Introduction ==
+* Jour 36, milieu de journée, nos héros quittent la forêt: les monts Dandreg-Leg se présentent à eux, et à leurs pieds le lac de braise, leur destination. 
+* Draky aperçoit au loin une bâtisse et des petits blocs de pierre tout autour.
+* [[Monique]] achève sa discussion avec eux. Elle les informe qu'elle va rejoindre [[Saark]] et explorer avec lui les marécages découverts au Nord du Lac. 
+* Avant de partir, elle donne à [[Draky]] un anneau d'influence sur les animaux.
+* Elle se transforme en glouton géant et s'en va.
+* [[Draky]] prends son apparence de loup sanguinaire et prends [[Sophie]] sur son dos avant de foncer vers la bâtisse.
+
+== Le faux tombeau ==
+*
 == Sous la terre ==
 == Alerte au Kobold ==
 == Entre deux mondes ==
@@ -61,6 +70,7 @@
 
 = Notes =
 * 1840 xp.
+* Anneau d'influence sur les animaux offert à [[Draky]] par [[Monique]].
 * [[Draky]] mis inconscient par une vague d'acide, mais reprends connaissance dans sa chute avec un 20 Naturel sur jet de sauvegarde contre la mort. 
 
 == Conséquences == 
