@@ -53,10 +53,21 @@
 * [[Sophie]] décide de se transformer en Naine et commence à explorer l'endroit. Elle découvre des gravures sous le lierre racontant l'histoire d'un héros Nain en combat contre une sorte d'oeil tentaculaire que [[Draky]] identifie comme l' [[Oeil des Abysses]]. D'autres affrontements sont inscrits dans la pierre.
 * [[Draky]] ouvre le sarcophage au milieu, poussant la grosse plaque de pierre de toutes ses forces. Alors qu'il regarde à l’intérieur, il évite de peu une série de flèches. On ne trouve rien au fond.
 * [[Jethro]] fini par trouver un bouton, et le sarcophage bascule brutalement dans le sol pour dévoiler un escalier. 
-* Nos héros commencent à s'enfoncer sous la terre.
+* Nos héros commencent à s'enfoncer sous la terre, précédés par [[Jethro]] à la recherche d'autres pièges.
 
 == Sous la terre ==
+* [[Jethro]] arrête le groupe: il a trouvé une rune magique sur le passage. Selon [[Sophie]] et [[Draky]], cette rune semble exiger d'être un Nain. [[Draky]] lance sur la rune son sort de Dissipation. [[Sophie]], qui est transformée en Naine, décide de passer la première. 
+* [[Sophie]] ressent à son oreille son crayon vibrer. Elle ouvre son carnet et constate qu'il y a une tâche d'encre au lieu d'un message de la [[Généreuse Dame]] qu'elle attendait.
+* Pendant leur exploration, [[Draky]] a l'impression de sentir un appel vers le cœur de la montagne, une invitation à rejoindre quelque chose auquel il appartient.
+
 == Alerte au Kobold ==
+* [[Draky]] prends de l'avance sur le groupe, ne se préoccupant plus des pièges. Au loin, il lui semble entendre du mouvement. Il voit un couloir naturel en spiral venant d'en bas d'où le son semble provenir. Des silhouettes en mouvement peuvent être aperçues le long des parois.
+* Prenant un risque, il voit qu'il s'agit en réalité de Kobolds Noirs. En les interpelant, [[Draky]] leur demande se qu'il se passe : l'Oeuf est attaqué par des araignées lui répondent les Kobolds.
+* Le groupe suit les Kobolds malgré la réticence de [[Jethro]] et arrive jusqu'à un Oeuf de grande taille attaqué par des araignées géantes que les Kobolds tentent de repousser.
+* Le trio intervient et élimine sans trop de problèmes les araignées géantes, malgré de graves blessés parmi les Kobolds.
+* Les Kobolds fêtent leur victoire, clamant "gloire à [[Annaphira]]" et s'écartant sur le passage d'un vieux Drakeide, dont les os craquent à chaque mouvement.
+* Celui-ci se présente comme Maitre [[Draxis]]. Il les félicite car ils vont assister à la naissance du rejeton de [[Annaphira]]. Que lorsque l'oeuf éclora les Drakeides viendront en soutient, que les Nains viendront construire une forteresse conformément à l'accord qui les lit depuis la disparition du [[Dieu-Roi]].  
+
 == Entre deux mondes ==
 == Un palais de toile ==
 
@@ -72,6 +83,7 @@
 
 == Mentionnés ==
 * [[Généreuse dame]]
+* [[Dieu-Roi]]
 
 
 
