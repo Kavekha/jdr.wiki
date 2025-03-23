@@ -1,0 +1,59 @@
+{| class="wikitable"
+!colspan="2"|Loulou
+|-
+|Type
+|NPC
+|-
+!colspan="2"|Informations
+|-
+| Autres noms 
+| La Femme Mystérieuse 
+|-
+|Ascendance
+| Humaine
+|-
+| Classe
+| Occultiste?
+|-
+| Niveau
+| ?
+|-
+|Age
+| 20 ans
+|-
+|Lieu
+| [[Norbrande]]
+|-
+|Connexions
+|[[Sophie]]
+|-
+|Affiliations connues
+|[[Roi-Sorcier]] · [[Carrel Heyder]]
+|-
+|Religion
+|Non mentionnée
+|-
+!colspan="2"|Statut
+|-
+|statut
+| Vivante
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+|[[Sous le regard des Abysses]]
+|-
+|Mentionné dans
+|[[Le triste sort de l'Esprit Foyer]]
+|-
+|Première rencontre
+|[[Le triste sort de l'Esprit Foyer]]
+|-
+|Dernière rencontre
+|[[La convocation de la Généreuse Dame]]
+|-
+|Nombre de sessions
+|3
+|}
+
+= Premières mentions =
