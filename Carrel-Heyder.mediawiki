@@ -16,16 +16,16 @@
 |Guerrier occulte
 |-
 |Niveau
-|7
+|11
 |-
 |Age
-| La cinquantaine
+| La quarantaine
 |-
 |Lieu
 | [[Pydemian]] · [[Norbrande]].
 |-
 |Connexions
-|[[Kaz et Kin]] · [[Xaes]] · [[Roi Sorcier]] · [[Fresrek]]
+|[[Kaz et Kin]] · [[Xaes]] · [[Roi Sorcier]] · [[Fresrek]] · [[Loulou]]
 |-
 |Affiliations connues
 | [[Norbrande | Royaume de Norbrande]]
@@ -47,13 +47,13 @@
 |[[Sous le regard des Abysses]]
 |-
 |Mentionné dans
-|[[Le Signe du Ver]]
+|[[Où vivent nos ennemis]]
 |-
 |Première rencontre
-|[[Le Signe du Ver]]
+|[[Où vivent nos ennemis]]
 |-
 |Dernière rencontre
-|[[Le Signe du Ver]]
+|[[La convocation de la Généreuse Dame]]
 |-
 |Nombre de sessions
 |2
@@ -78,8 +78,16 @@ L'un de ses gnomes écuyers a repéré [[Draky]] pendant la fuite des aventurier
 Alors qu'il veille sur le transfert des prisonniers Drakeides vers son bateau, Carrel voit la plus importante de ses prises, [[Mitsuha]], s'évader avec trois individus dont un Drakeide.  
 Il confit à [[Kaz et Kin|Kin]] la tâche de le rapporter coûte que coûte au [[Roi Sorcier]].  
 
+= Aventures en Norbrande =
+== Le Roi Sorcier, Annaphira et la Dame Tisseuse ==
+Nos héros rencontrent une nouvelle fois Carrel Heyder dans Kharad Drud alors que lui et ses chevaliers-vouivres, accompagnés de [[Loulou|La femme mystérieuse]], viennent pour récupérer les Drakeides Noirs des cocons de la [[Dame Tisseuse]] et constatent qu'ils ont disparus.
+
+Les héros ne sont pas identifiés, mais il sait que [[Sophie]] a appelé [[Loulou]]. Il est probable qu'il l'interrogera sur le sujet. 
+
 = Motivations & Objectifs =
+* Récupérer le globe-coquille.
+* Identifier l’intruse, connaissance de [[Loulou]]. 
 * <strike>Ramener les prisonniers Drakeides au Roi-Sorcier.</strike> (Partiel)
-* Revenir à [[Norbrande]]
-* Capturer [[Draky]], repéré par l'un de ses écuyers Gnomes.
-* Récupérer [[Mitsuha]].  
+* <strike>Revenir à [[Norbrande]]</strike>
+* <strike>Capturer [[Draky]], repéré par l'un de ses écuyers Gnomes.</strike> (Échec).
+* <strike>Récupérer [[Mitsuha]]. </strike> (Échec).
