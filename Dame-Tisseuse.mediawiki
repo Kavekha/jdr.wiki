@@ -33,7 +33,7 @@
 !colspan="2"|Statut
 |-
 |statut
-|Détruite
+|Détruite, en attente de reconstitution dans son Domaine.
 |-
 |Tuée par
 |[[Draky]], grâce à son bâton de missiles magiques. 
@@ -59,14 +59,17 @@
 = Apparence =
 Une créature araignée gigantesque, dont la peau semble en cristal, surmontée d'un corps de femme.
 
-= Rencontre =
+= Aventures en Norbrande =
+== Les Cocons de Kharad Drud ==
 Nos héros découvrent que les cocons dans lesquels ils sont emprisonnés avec les drakeides noirs de Kharad Drud sont formés par l'archifée Dame Tisseuse. Cela semble avoir pour but de produire une représentation d'un dragon en "poussière de rêve", possiblement [[Annaphira]] elle-même.
 
-Ils l'aperçoivent en discussion avec une forme qu'ils n'identifient pas. La femme s'en va par un portail au moment où nos héros attaquent la Dame Tisseuse.
+Ils l'aperçoivent en discussion avec une forme qu'ils n'identifient pas. La [[Loulou|femme]] s'en va par un portail au moment où nos héros attaquent la Dame Tisseuse.
 
-Elle sera tuée par [[Draky]], et son palais de toile s'effondrera dévoilant un hall nain massif.
+Elle sera vaincue dans le Monde par [[Draky]], et son palais de toile s'effondrera dévoilant un hall nain massif. Selon la [[Généreuse Dame]], son Essence est retournée dans son domaine où la Dame Tisseuse se reconstituera et pourrait bien se venger. 
+
+On découvre aussi qu'elle utilisait ses Drakeides emprisonnés dans les cocons pour forger un globe contenant les rêves de [[Annaphira]], et que cela fut fait pour le [[Roi Sorcier]].
 
 = Objectifs =
-* Maintenir captifs ses proies?
-* Forcer le rêve de [[Annaphira]]?
-* Quelque chose avec la silhouette?
+* Se reconstruire dans son Palais de Toile.
+* <strike>Maintenir captifs ses proies?</strike> (échec)
+* <strike>Construire le Rêve de [[Annaphira]] /<strike> (Partiel?)
