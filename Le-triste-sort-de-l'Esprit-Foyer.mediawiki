@@ -26,7 +26,7 @@
 |[[Monique]] · [[Auread]] · [[Doras]]
 |-
 | Autre(s)
-| [[Vieillard]]
+| [[Vieillard]] · [[Loulou|Femme mystérieuse]]
 |-
 !colspan="2"| Ordre
 |-
@@ -112,6 +112,7 @@
 * [[Auread]]
 * [[Doras]]
 * [[Esprit Foyer]]
+* [[Loulou|Femme mystérieuse]]
 
 == Déjà connus ==
 * [[Vieillard]]
