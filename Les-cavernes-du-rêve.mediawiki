@@ -96,18 +96,16 @@
 = Personnages =
 == Nouveaux ==
 * [[Dame Tisseuse]]
-* [[Loulou|Femme Mystérieuse]]
 * [[Draxis]]
 * [[Annaphira]]
 
 == Déjà connus ==
 * [[Monique]]
+* [[Loulou|Femme Mystérieuse]]
 
 == Mentionnés ==
 * [[Généreuse dame]]
 * [[Dieu-Roi]]
-
-
 
 = Notes =
 * 1840 xp.
