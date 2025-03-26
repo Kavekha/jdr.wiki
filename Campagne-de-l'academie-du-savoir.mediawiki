@@ -36,18 +36,13 @@ L'Académie du Savoir envoie ses plus jeunes membres à la recherche d'objets, c
 | Ocultiste
 | Gobeline?
 |-
+| [[Soulélé]]
+| Barde
+| Humain
+|-
 | [[Sass]]
 | Roublarde (assassin)
 | Humaine
-|}
-
-= Invité.e.s =
-
-{| class="wikitable"
-!Joué par 
-|Nom
-|Classe
-|Race 
 |-
 |Am.
 |[[Celestio]] 
@@ -109,7 +104,14 @@ L'Académie du Savoir envoie ses plus jeunes membres à la recherche d'objets, c
 |26 Février 2025
 |-
 | Résumé
-|colspan="2"| Nos aventuriers se rendent dans la forêt où s'est écrasé une météore venue d'une déchirure dans le ciel pour en percer les secrets. 
+|colspan="2"| Nos aventuriers se rendent dans la forêt où s'est écrasé une météore venue d'une déchirure dans le ciel pour en percer les secrets.
+|-
+|2x5
+|[[Le chasseur nocturne]]
+|26 Mars 2025
+|-
+| Résumé
+|colspan="2"| En voyage au travers les plaines, nos aventuriers autour du feu entendent un cri horrible au loin, et il semble se rapprocher. 
 |}
 
 = Infos =
@@ -122,7 +124,7 @@ L'Académie du Savoir envoie ses plus jeunes membres à la recherche d'objets, c
 |[[Kalepo]] · [[Lucienne]] · [[Kodan]] · [[Kargut]]
 |-
 |Opposants
-|[[Graine Malefique]] · [[Turian]] · [[Berth]] · [[Norag]]
+|[[Graine Malefique]] · [[Turian]] · [[Berth]] · [[Norag]] · Chasseur Nocturne
 |-
 | Autres
 | [[Onegia]] · [[Augal]] · [[Zakin]] · [[Oshran]] · [[Forel]]
