@@ -1,5 +1,5 @@
 {| class="wikitable"
-!colspan="2"|Pleine Lune
+!colspan="2"|Au centre du cratère
 |-
 |Campagne
 |[[Campagne de l'academie du savoir |Academie du Savoir]]
@@ -28,7 +28,7 @@
 |Suivant
 |-
 |[[Pleine lune]]
-|
+|[[Le chasseur nocturne]]
 |}
 
 = Déroulement =
