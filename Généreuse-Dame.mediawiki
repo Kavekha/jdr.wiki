@@ -44,13 +44,13 @@
 |[[Le procès de Panaben]]
 |-
 |Première rencontre
-|
+|[[La convocation de la Généreuse Dame]]
 |-
 |Dernière rencontre
-|
+|[[La convocation de la Généreuse Dame]]
 |-
 |Nombre de sessions
-|0
+|1
 |}
 
 = Premières mentions =
@@ -58,3 +58,7 @@
 [[Sophie]] explique sa présence au monastère par la demande de la généreuse dame de prendre soin de son ami [[Baneheru]], ce qui est vu comme une étrange coïncidence par [[Jethro]]. 
 
 Elle demande à [[Sophie]] de remettre la Graine de [[Pavi]] au [[Vieillard]], ce qui permets au groupe d'avoir l'autorisation de traverser sa forêt en direction de Kharad Drud. 
+
+= Aventures en Norbrande =
+== La convocation ==
+Nos héros sont convoqués via le carnet de [[Sophie]] dans le monde miroir. Elle reçoit de [[Draky]] une offrande sous la forme du globe-rêve de [[Annaphira]]. Elle leur confie la tâche de trouver qui est responsable du vol de l'essence des Archifées, à quoi sert le globe-rêve de [[Annaphira]] produit par la [[Dame Tisseuse]] et les intentions du [[Roi Sorcier]] à l'égard du monde féerique.
