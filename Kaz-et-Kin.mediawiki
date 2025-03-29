@@ -16,7 +16,7 @@
 |Chevaliers occultes
 |-
 |Niveau
-|4
+|6
 |-
 |Age
 | La vingtaine
@@ -53,10 +53,10 @@
 |[[Le Signe du Ver]]
 |-
 |Dernière rencontre
-|[[Ou vous portera le vent]]
+|[[La convocation de la Généreuse Dame]]
 |-
 |Nombre de sessions
-|2
+|3
 |}
 
 
@@ -65,31 +65,35 @@
 Kin (L'archer) est un gnome aux cheveux verts.  
 Kaz (Bouclier) est un gnome aux cheveux roses.  
 
-= Première rencontre =
+= Aventures en Pydemian =
+== Première rencontre ==
 Ils ont été aperçus par les aventuriers fuyant le Palais alors qu'ils accompagnaient leur maitre attendant la livraison des drakeides pour le [[Roi Sorcier]]. Ils portaient son épée à deux mains.  
 
 Lorsque les aventuriers sont passés par les pièces souterraines du Palais pour s'évader via un chariot par l'entrée des fournitures, [[Draky]] s'est fait remarqué par l'un d'eux venu récupérer à manger pour son maitre. 
 
 Il a été soulevé de terre et menacé par [[Namikigama]], mais relâché au moment de la fuite finale.   
 
-= La traque de Draky et Mitsuha=
-== Poursuite lors de l'évasion ==
+== La traque de Draky et Mitsuha ==
+=== Poursuite lors de l'évasion ===
 Lorsque les héros libèrent [[Mitsuha]] pendant le Signe du Ver, [[Carrel Heyder]] part avec son dernier prisonnier Drakeide et confit à Kin et [[Xaes]] la tâche de récupérer Mitsuha.  
 La poursuite les a conduit à la Basse Ville, où ils ont pu apercevoir Draky et Namikigama.  
 
 Leur traque les mène à l'Auberge de la [[Sirène à Deux Queues]], où les hommes de [[Jeffrey]] à la demande de [[Jethro]] les éconduisent et les surveillent de très prêts.  
 Quand les gnolls attaquent, Kin et [[Xaes]] se mêlent au combat et protègent quelques familles alentours.  
 
-== Embuscade au port ==
+=== Embuscade au port ===
 Avec [[Xaes]], il suit [[Medelmerick]] jusqu'au port, en supposant que [[Draky]] et [[Mitsuha]] fuiront par ce moyen. Ils décident de monter une embuscade.
 
 Malgré une première série d'attaques efficaces manquants de mettre à terre [[Draky]] et [[Jethro]], ils se retrouvent en désavantage et tentent de fuir par l'eau. [[Namikigama]] achève [[Xaes]] d'un dard planté profondément dans son postérieur. Il disparait dans une écume d'eau et de sang. 
 
 Kin parvient à échapper de peu aux projectiles magiques de la baguette de [[Draky]], sans pouvoir sauver son camarade.  
 
- Il passe au niveau 4 suite à la traque.
+= Aventures en Norbrande =
+== Kharad Drud ==
+On retrouve Kaz à Kharad Drud, quand il accompagne [[Carrel Heyder]] et [[Loulou]] pour y récupérer le globe-rêve produit par la [[Dame Tisseuse]] avec les rêves des Drakeides Noirs. Il fouille avec ses Chevaliers Vouivres les lieux pour les retrouver. Il est celui qui repère [[Sophie]] lors de sa fuite, mais cela ne suffit pas à la capturer.
 
 = Motivations & Objectifs=
-* Retrouver [[Mitsuha]] et [[Draky]] pour leur Maitre.  
-* Revenir à [[Norbrande]].
+* Retrouver les Drakeides noirs de Kharad Drud.
+* <strike>Retrouver [[Mitsuha]] et [[Draky]] pour leur Maitre.</strike> (Echec)
+* <strike>Revenir à [[Norbrande]].</strike>
 
