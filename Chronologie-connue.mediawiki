@@ -71,6 +71,10 @@ La date de réference est celle de l'exploration des ruines de la vieille tour d
 | Jour 34
 |A Oxvin en [[Norbrande]], nos héros sauvent [[Monique]] de l'emprise de l' [[Esprit Foyer]] et découvre une partie du secret des marécages.
 |[[Le triste sort de l'Esprit Foyer|1x21]]
+|-
+| Jour 37
+|Nos héros libèrent les drakeides noirs des cocons de la [[Dame Tisseuse]] à Kharad Drud, un jour avant la venue de [[Carrel Heyder]] et ses chevaliers-vouivres. 
+|[[La convocation de la Généreuse Dame|1x23]]
 |}
 
 == Chronologie de la compagnie des Maladroits ==
@@ -102,8 +106,12 @@ La date de réference est celle de l'exploration des ruines de la vieille tour d
 |[[Pleine Lune|2x3]]
 |-
 | Jour 22
-| Un groupe de l'académie explore un météore écrasé dans un nid d'Ankhegs et découvre la menace d'un cristal s'en parvenir à y mettre fin. 
+| Un groupe de l'Académie explore un météore écrasé dans un nid d'Ankhegs et découvre la menace d'un cristal s'en parvenir à y mettre fin. 
 |[[Au centre du cratère|2x4]]
+|-
+| Jour 26
+| Lors de leur traversée des Longues Plaines, un groupe de l'Académie est harcelé par une terrible créature qui tente de les isoler et les tuer.
+|[[Le chasseur nocturne|2x5]]
 |}
 
 = Les Territoires =
