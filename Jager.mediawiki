@@ -56,10 +56,10 @@
 |[[De l'Abime il vous regarde]]
 |-
 |Dernière rencontre
-|| [[Au centre du cratère]]
+|| [[Le chasseur nocturne]]
 |-
 |Sessions
-| 3
+| 4
 |}
 
 = Historique =
@@ -91,6 +91,8 @@ Il travaille souvent en solitaire, mais s'est attaché à [[Jethro]] et ses aven
 
 == Objets ==
 * Éventail enchanté.  
+* Bottes de pattes d'araignée.
+* Bracelets d'Archer.
 
 == Motivations ==
 * Traque les monstruosités des littoraux depuis des années sans n'avoir jamais découvert l'origine de ce mal. 
