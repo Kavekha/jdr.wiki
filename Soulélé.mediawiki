@@ -1,0 +1,69 @@
+{| class="wikitable"
+!colspan="2"|Soulélé
+|-
+|Joueur
+|G.
+|-
+!colspan="2"|Informations
+|-
+| Autres noms 
+| 
+|-
+|Ascendance
+|Tieffelin
+|-
+|Age
+|22 ans
+|-
+| Historique
+| Artiste
+|-
+| Classe
+| Roublard (Voleur Arcanique) · Anciennement Barde.
+|-
+| Niveau
+| 4
+|-
+|Lieu
+| 
+|-
+| Famille
+| 
+|-
+|Connexions
+|[[Jager]] · [[Barbara]] · [[Sass]] · [[Bartoloméo]] · [[Kimiko]]
+|-
+|Affiliations connues
+| [[Académie du savoir]]
+|-
+|Religion
+|Inconnue
+|-
+!colspan="2"|Statut
+|-
+|statut
+|Vivante
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+|[[Campagne de l'academie du savoir]]
+|-
+|Mentionné dans
+|[[Le chasseur nocturne]]
+|-
+|Première rencontre
+|[[Le chasseur nocturne]]
+|-
+|Dernière rencontre
+|[[Le chasseur nocturne]]
+|-
+|Sessions
+|1
+|}
+
+== Objets ==
+* Gemme Elementaire.
+
+== Motivations ==
+*
