@@ -1,5 +1,5 @@
 {| class="wikitable"
-!colspan="2"|Dans la Gueule du Loup
+!colspan="2"|Dans la Gueule du Dragon
 |-
 |Campagne
 |[[Sous le regard des Abysses]]
