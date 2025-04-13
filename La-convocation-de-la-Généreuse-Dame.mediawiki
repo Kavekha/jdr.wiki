@@ -34,12 +34,30 @@
 |Suivant
 |-
 |[[Les cavernes du rêve]]
-|
+|[[Dans la gueule du Dragon]]
 |}
 
 = Déroulement =
 == Introduction ==
+* Il s'agit du 37° jour. 
+* [[Sophie]] sort les drakeides des cocons, et prend leur sang.
+* Il y a plusieurs spécimens : des drakeides, un jeune, un drakeide difforme et le vieux [[Draxis]] qu'ils ont découvert lors de leur rêve dans le cocon.
+* [[Jethro]] fouille le grand hall et tombe sur des squelettes de Drakeides qu'il montre à [[Draky]].
+* [[Draky]] se transforme en chauve-souris géante pour explorer l'endroit.
+* Il découvre que le plafond est un grand tunnel tordu conduisant à la surface en haut de la montagne.
+* Il aperçoit aussi, dans une toile d'araignée imposante au dessus des cocons et reliés à eux, un globe d'une luminosité violette recouvert d'une coquille. [[Draky]] s'en empare entre ses pattes.
+
 == Exploration des lieux ==
+* Pendant les recherches, [[Sophie]] sent son crayon vibrer. Elle consulte son carnet et voit qu'elle est invitée à trouver "le miroir offert au protecteur de ce lieu et de rencontrer la [[Généreuse dame]] avec ses compagnons". 
+* [[Sophie]] demande leur aide pour comprendre l'enigme.
+* La réponse est trouvée : au dessus du trône abandonné semble se trouver une salle imposante avec une gigantesque ouverture donnant sur la grande salle. Cela semble être l'antre d'un dragon.
+* Pour y accéder, [[Sophie]] et [[Jethro]], accompagnés de [[Draky]] en chauve-souris, trouvent un escalier de service. 
+* Celui-ci les conduit à une grande cuisine avec des monte-charges couverts de graisse. Ces cuisines ne donnent sur aucune salle de repas. 
+* Dans un dortoir à coté [[Sophie]] trouve des éclats de miroir mais rien d'utilisable. 
+* En utilisant le monte-charge dégoutant, le groupe atteint la grande salle du dragon. Il n'y a bien sûr aucun trésor mais il reste des tas de pièces et d'objets d'arts dans les coins.
+* [[Sophie]] découvre enfin un grand miroir tourné contre le mur. 
+* [[Jethro]] avec prudence le recouvre d'un drap. Il souhaite la prudence.
+
 == Derrière le miroir ==
 == Retour au Monde ==
 == Fuite et Révelation ==
@@ -48,6 +66,7 @@
 == Nouveaux ==
 * [[Généreuse Dame]]
 * [[Loulou]], la Femme Mystérieuse
+* Plusieurs drakeides dont ne connait pas le nom.
 
 == Déjà connus ==
 * [[Draxis]]
@@ -58,8 +77,9 @@
 * [[Dame Tisseuse]]
 * [[Annaphira]]
 
-
 = Notes =
-*  
+* 2780 xp
+* Montée au niveau 7.
 
 == Conséquences == 
+* L'appel à [[Loulou]] par [[Sophie]] peut avoir mis [[Carrel Heyder]] sur la défensive et augmenter sa méfiance. 
