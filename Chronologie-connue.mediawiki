@@ -75,6 +75,10 @@ La date de réference est celle de l'exploration des ruines de la vieille tour d
 | Jour 37
 |Nos héros libèrent les drakeides noirs des cocons de la [[Dame Tisseuse]] à Kharad Drud, un jour avant la venue de [[Carrel Heyder]] et ses chevaliers-vouivres. 
 |[[La convocation de la Généreuse Dame|1x23]]
+|-
+| Jour 44
+|Nos héros pénètrent dans Nara-Baer déguisés en troupe de spectacle avec leur ours et prennent contact avec [[Narbek]].
+|[[Dans la Gueule du Loup|1x24]]
 |}
 
 == Chronologie de la compagnie des Maladroits ==
