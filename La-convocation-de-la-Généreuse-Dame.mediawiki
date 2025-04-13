@@ -67,6 +67,7 @@
 * [[Généreuse Dame]]
 * [[Loulou]], la Femme Mystérieuse
 * Plusieurs drakeides dont ne connait pas le nom.
+* [[Nakko]], Forgeron des Possibles.
 
 == Déjà connus ==
 * [[Draxis]]
@@ -80,6 +81,10 @@
 = Notes =
 * 2780 xp
 * Montée au niveau 7.
+* Massue en Bois Impossible, offert par la [[Généreuse Dame]] à [[Sophie]] et conçue par [[Nakko]].
+* Armure d’Écailles de dragon pour [[Draky]]. L'armure se confonds avec ses écailles et lui permets de mieux résister à certains pouvoirs des dragons, ainsi que de les repérer. 
+* Armure forgée par les Fées pour [[Sophie]]. Cette armure permets de mieux résister aux sorts de charme et d'obtenir des points de vie temporaires.
+* Armure forgée par les Ombres pour [[Jethro]]. Cette armure permets de générer un effet de flou autour de son porteur et le rendre plus difficile à toucher.
 
 == Conséquences == 
 * L'appel à [[Loulou]] par [[Sophie]] peut avoir mis [[Carrel Heyder]] sur la défensive et augmenter sa méfiance. 
