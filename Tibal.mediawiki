@@ -1,0 +1,65 @@
+{| class="wikitable"
+!colspan="2"|Tibal
+|-
+|Type
+|NPC
+|-
+!colspan="2"|Informations
+|-
+| Autres noms 
+| 
+|-
+|Ascendance
+| Nain
+|-
+|Classe
+| Prêtre
+|-
+|Niveau
+| 3
+|-
+|Age
+| 20 ans.
+|-
+|Lieu
+| [[Azrem]]
+|-
+|Connexions
+|[[Regiban]] · [[Azaramine]]
+|-
+|Affiliations connues
+|Culte de [[Alidane]]
+|-
+|Position
+|Prêtre de la Sainte Teranev
+|-
+|Religion
+|[[Alidane]]
+|-
+!colspan="2"|Statut
+|-
+|statut
+|Vivant
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+||[[Campagne de l'academie du savoir |Academie du Savoir]]
+|-
+|Mentionné dans
+|[[Les Cryptes de Azaramin]]
+|-
+|Première rencontre
+|[[Les Cryptes de Azaramin]]
+|-
+|Dernière rencontre
+|[[Les Cryptes de Azaramin]]
+|-
+|Nombre de sessions
+|1
+|}
+
+= Apparence =
+
+= Le retour de la Reine-Liche =
+
