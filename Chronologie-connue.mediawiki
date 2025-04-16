@@ -116,6 +116,10 @@ La date de réference est celle de l'exploration des ruines de la vieille tour d
 | Jour 26
 | Lors de leur traversée des Longues Plaines, un groupe de l'Académie est harcelé par une terrible créature qui tente de les isoler et les tuer.
 |[[Le chasseur nocturne|2x5]]
+|-
+| Jour 27
+| Deux nouveaux aventuriers de l'Académie se rendent à Azrem récupérer une relique au temple de [[Alidane]]. Hélas, un groupe de goules sorties de nulle part attaquent et emportent une partie des acolytes.
+|[[Les Cryptes de Azaramin|2x6]]
 |}
 
 = Les Territoires =
