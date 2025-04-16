@@ -77,6 +77,10 @@ L'Académie du Savoir envoie ses plus jeunes membres à la recherche d'objets, c
 |4
 |[[Pleine Lune]]
 |3
+|-
+|5
+|[[Les Cryptes de Azaramin]]
+|6
 |}
 
 
