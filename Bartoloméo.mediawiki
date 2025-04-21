@@ -1,0 +1,69 @@
+{| class="wikitable"
+!colspan="2"|Bartoloméo
+|-
+|Joueur
+|N.
+|-
+!colspan="2"|Informations
+|-
+| Autres noms 
+| Bartolomé Poing Sacré.
+|-
+|Ascendance
+|Humain
+|-
+|Age
+|25 ans
+|-
+| Historique
+| Acolyte
+|-
+| Classe
+| Prêtre (Domaine de la Guerre)
+|-
+| Niveau
+| 4
+|-
+|Lieu
+| ?
+|-
+| Famille
+| ?
+|-
+|Connexions
+|[[Jager]] · [[Barbara]] · [[Sass]] · [[Kimiko]] · [[Soulélé]]
+|-
+|Affiliations connues
+| [[Académie du savoir]] · Culte de ?
+|-
+|Religion
+|?
+|-
+!colspan="2"|Statut
+|-
+|statut
+|Vivant
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+|[[Campagne de l'academie du savoir]]
+|-
+|Mentionné dans
+|[[Au centre du cratère]]
+|-
+|Première rencontre
+|[[Au centre du cratère]]
+|-
+|Dernière rencontre
+|| [[Au centre du cratère]]
+|-
+|Sessions
+|1
+|}
+
+== Objets ==
+*
+
+== Motivations ==
+*
