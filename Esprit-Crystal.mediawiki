@@ -1,0 +1,54 @@
+{| class="wikitable"
+!colspan="2"|Esprit Crystal
+|-
+|Type
+|NPC
+|-
+!colspan="2"|Informations
+|-
+| Autres noms 
+| La Créature dans la Météorite
+|-
+|Ascendance
+| Créature-Dieu
+|-
+|Dangerosité
+|6
+|-
+|Age
+| Inconnu
+|-
+|Lieu
+| Cratère aux Cristaux (Nord-Est de Pydemian)
+|-
+|Connexions
+| ?
+|-
+|Affiliations connues
+|?
+|-
+|Position
+|Maitre-Envahisseur de [[Thangor]]
+|-
+!colspan="2"|Statut
+|-
+|statut
+| Vivant
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+|[[Campagne de l'academie du savoir]]
+|-
+|Mentionné dans
+|[[Au centre du cratère]]
+|-
+|Première rencontre
+|[[Au centre du cratère]]
+|-
+|Dernière rencontre
+|[[Au centre du cratère]]
+|-
+|Nombre de sessions
+|1
+|}
