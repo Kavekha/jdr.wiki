@@ -140,14 +140,14 @@ L'Académie du Savoir envoie ses plus jeunes membres à la recherche d'objets, c
 |-
 !rowspan="3"|Personnes
 |Alliés
-|[[Kalepo]] · [[Lucienne]] · [[Kodan]] · [[Kargut]]
+|[[Kalepo]] · [[Lucienne]] · [[Kodan]] · [[Kargut]] · [[Tibal]]
 |-
 |Opposants
-|Graine Malefique · [[Turian]] · [[Berth]] · [[Norag]] · Chasseur Nocturne · Père [[Regiban]] · Crâne Murmurant (Reine-Liche [[Azaramine]])
+|Graine Malefique · [[Turian]] · [[Berth]] · [[Norag]]] · [[Esprit-Cristal]] · Chasseur Nocturne · Père [[Regiban]] · Crâne Murmurant (Reine-Liche [[Azaramine]])
 |-
 | Autres
-| [[Onegia]] · [[Augal]] · [[Zakin]] · [[Oshran]] · [[Forel]] · [[Tibal]]
+| [[Onegia]] · [[Augal]] · [[Zakin]] · [[Oshran]] · [[Forel]]
 |-
 !Lieux
-|colspan="2"|[[Ilzagal]] · [[Irthos Rasvim]] · Morteforet (Clans Nains) · [[Verbois]] · [[Azrem]]
+|colspan="2"|[[Ilzagal]] · [[Irthos Rasvim]] · Morteforet (Clans Nains) · [[Verbois]] · [[Azrem]] · Cratère des Cristaux · Longues Plaines
 |}
