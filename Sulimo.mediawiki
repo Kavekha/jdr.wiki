@@ -70,15 +70,20 @@
 |
 |}
 
-= La Loge de Sulimo à Ilzagal =
-== Influence  ==
+= Influence dans le Monde =
+== Ilzagal ==
 La loge de Sulimo est peu influente à Ilzagal, où il n'est qu'un temple parmi d'autres dans l'ombre du [[Grand Pommier]].  
 
-= Relations avec les Héros =
-== Première rencontre ==
+== Azrem ==
+La présence de la Loge à Azrem est connue. On peut supposer ses objectifs en opposition à ceux du culte de [[Azamine]] la Reine-Liche et peut-être même de [[Kalynr]] s'il leur est associé.
+
+= Relations avec la Compagnie du Dragon =
 Afin de trouver un moyen de guérir [[Mitsuha]] affaiblie par sa transformation suite à sa blessure, [[Draky]] et [[Flano]] se rendent au temple afin de trouver un soigneur pouvant lui porter assistance. 
 
 C'est le prêtre [[Gahales]] qui les accompagnera sans avoir été informé de la nature de sa patiente. Il y découvre une abomination draconique produite par une magie ancienne que son dieu a combattu, et mets [[Draky]] en garde.
+
+= Relations avec la Compagnie des Bras Cassés de l'Académie =
+Une Prêtresse de Sulimo à [[Azrem]] a accepté de ressusciter [[Gagonn]] après les évènements des [[Les Cryptes de Azaramin|Cryptes de Azaramin]] contre une forte somme, un serment de protéger les fidèles de Sulimo et la promesse d'un service en retour. 
 
 
 = Motivations & Objectifs =
