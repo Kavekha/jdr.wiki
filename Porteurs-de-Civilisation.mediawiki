@@ -9,6 +9,13 @@ Le panthéon des Porteurs de Civilisation sont présents dans la plupart des ré
 * Theodos
 * Kumynr
 
+= Relations =
+* Compagnie du Dragon
+** Inimité - Niveau 0 [3/4] : Le groupe a tué le prêtre de [[Sulimo]] [[Gahales]] lorsqu'il s'est emparé de [[Mitsuha]], et cela a attiré leur attention et la colère du Dieu. L'absence de prêtres et de croyances à l'égard des Porteurs de Civilisation aggrave leur situation. 
+** Amitié - Niveau 0 [2/4] : Le groupe s'est opposé à l' [[Oeil des Abysses]] à Pydemian avec de bons résultats. Il semble aussi s'opposer au Roi-Sorcier, un agent du [[Dieu Dragon]].
+* Compagnie des Bras Cassés ([[Bartoloméo]], [[Gagonn]] et [[Xinox]])
+** Inimité - Niveau 0 [2/4] : [[Gagonn]] est un fidèle de [[Artedar]] et [[Bartoloméo]] ne semble pas fidèle des Porteurs de Civilisation. 
+** Amitié - Niveau 0 [3/4] : [[Xinox]] s'est tourné vers [[Sulimo]] pour ressusciter [[Gagonn]], lui imposant le serment d'en protéger les fidèles ainsi qu'une dette et provoquant la colère d' [[Artedar]] à son égard.
 
 = Organisation =
 {| class="wikitable"
