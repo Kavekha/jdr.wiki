@@ -62,33 +62,31 @@
 | 4
 |}
 
-= Historique =
-== Avant l'aventure ==
-=== Héros du peuple ===
+= Apparence =
+= Aventures en Pydémian =
+== Héros du peuple ==
 ''"Je le pensais plus grand"''
 
 Le nom de Jager s'est propagé dans la cité de [[Pydemian]] lorsqu'il s'est impliqué dans une revolte paysanne, ce qui lui a valu l'hostilité de l'aristocratie de la haute ville et en particulier du Prince Marchand [[Flavian de Pydemian]].
 
-= Histoire =
 Aventurier, il traque les monstres du littoral depuis des années, de région en région. Il s'est retrouvé impliqué dans la politique de Pydemian en soutenant une révolte paysanne, ce qui l'a conduit à s'organiser avec [[Oriastr]], avec [[Jethro]] en agent opérationnel.  
 
-== Aventures à Pydemian ==
-=== Le Culte de l'Oeil dévoilé !===
+== Le Culte de l'Oeil dévoilé !==
 C'est en raison de ce passé commun que la Naine l'invite à mener l'enquête sur les disparitions dans le quartier maritime et l'apparition des nappes de brouillard qui leur feront découvrir le culte de [[oeil des abysses]] et le secret du Prince de Pydemian.  
 
-=== Expédition d'Eimrich. ===
+== Expédition d'Eimrich. ==
 Il est recruté via [[Oriastr]] pour escorter l’expédition d' [[Eimrich]] dans les profondeurs de Pydemian. Il est séparé du groupe avec [[Shizumi]] lors d'une attaque de crabes géants.  
 
 Avec [[Shizumi]], il ne peut rejoindre les héros et trouve un moyen de retourner à la surface.
 
-=== Quitter Pydemian ===
+== Quitter Pydemian ==
 Il protège la Basse Ville avec [[Shizumi]], où il se montre à la hauteur de son statut de héros. A la fin de l'assaut, lui et [[Shizumi]] quittent la ville pour une destination inconnue. Ce n'est que quelque temps plus tard qu'il apprendra qu'ils sont désormais recherchés à [[Pydemian]] pour la capture du [[Flavian de Pydemian|Prince Marchand Flavian de Pydemian]].
 
+= Aventures avec l'Académie du Savoir =
+== L'Invasion de l'Esprit Crystal ==
+Avec ses compagnons, Jager est envoyé observer l'endroit où une météorite s'est écrasée à l'Est de la région de Pydemian. Ils y découvriront des Ankhegs contrôlés par des cristaux d'ambres. Malheureusement le groupe sera limité dans ses explorations et devra fuir le terrier des créatures avant d'en avoir percé les secrets et mettre fin à l' [[Esprit Crystal]] qui semble en prendre possession.
 
 = Informations =
-== Affiliations ==
-Il travaille souvent en solitaire, mais s'est attaché à [[Jethro]] et ses aventuriers lors de ses quelques missions pour [[Oriastr]]. Par la suite, il rejoint l' [[Académie du savoir]]. 
-
 == Objets ==
 * Éventail enchanté.  
 * Bottes de pattes d'araignée.
