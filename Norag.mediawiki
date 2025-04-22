@@ -79,6 +79,10 @@ Ce groupe semble agir au Nord-Est des territoires des Clans Nains, notamment aut
 
 Un membre important connu était le Gueunaude [[Turian]], en charge de la constitution d'une armée de loup-garous rouges. Son action a été interrompu à [[Verbois]] dans une confrontation avec [[Nei]] et [[Grumble]] assistés de loup-garous blancs de [[Lucienne]] lors d'un [[pleine lune|rituel de conversion]].
 
+* Compagnie de l'Académie ([[Nei]] et [[Grumble]])
+** Inimité - Niveau 1 [2/4] : le duo a tué l'une des Gueunaudes du groupe et fait échoué un rite important pour corrompre un Loup-Garou Blanc et faire naitre une nouvelle armée de Loup-Garou rouges. Ils espèrent se venger grâce à la morsure infligée par [[Berth]]. 
+** Amitié - Niveau 0 [1/4] : La malédiction subit par [[Nei]] permettra de faire d'elle une agente.
+
 = Hiérarchie =
 
 {| class="wikitable"
@@ -92,8 +96,8 @@ Un membre important connu était le Gueunaude [[Turian]], en charge de la consti
 | Inconnu
 |-
 | Sorciers
-| [[Turian]] (Tué)
+| [[Turian]] (Mort)
 |-
 | Membres connus
-| [[Berth]] (Tuée)
+| [[Berth]] (Morte)
 |}
