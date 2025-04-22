@@ -41,9 +41,12 @@
 |
 |}
 
+= Relations =
+* Compagnie du Dragon
+** Inimité - Niveau 0 [2/4] : Le lien entre le groupe et le [[Disque Flottant]] n'est connu que tardivement et remonté par [[Annika]]. L'attaque subit par [[Muliguth]] peut leur être reproché, bien qu'involontaire. 
+** Amitié - Niveau 1 [1/4] : Le groupe a sût acquérir le [[Disque flottant]] ce qui est impressionnant. Il a aussi sauvé [[Annika]] et fourni des informations. La récompense associé à été une reconnaissance de dette et la possibilité d'un service.
+
 = Equipages =
-
-
 {| class="wikitable"
 !colspan="4"|Organisation
 |-
