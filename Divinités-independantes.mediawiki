@@ -24,6 +24,11 @@ Les Divinités indépendantes sont présentes dans la plupart des régions humai
 ** Inimité - Niveau 0 [2/4] : [[Gagonn]] est un fidèle de [[Artedar]] et [[Bartoloméo]] ne semble pas fidèle de [[Sulimo]]. 
 ** Amitié - Niveau 0 [3/4] : [[Xinox]] s'est tourné vers [[Sulimo]] pour ressusciter [[Gagonn]], lui imposant le serment d'en protéger les fidèles ainsi qu'une dette et provoquant la colère d' [[Artedar]] à son égard.
 
+== Kalynr ==
+* Compagnie des Bras Cassés ([[Xinox]] et [[Gagonn]]).
+** Inimité - Niveau 0 [1/4] : Le groupe a tué [[Regiban]], un prêtre corrompu d' [[Alidane]] ayant manifesté de l’intérêt pour [[Kalynr]].
+** Amitié - Niveau 0 [1/4] : La mort de [[Regiban]] donne l'opportunité au Dieu de s'en emparer et en faire son serviteur.
+
 = Organisation =
 {| class="wikitable"
 !territoire
