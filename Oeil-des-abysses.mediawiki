@@ -71,8 +71,7 @@
 |}
 
 
-
-= Relation avec les Aventuriers. =
+= Aventures à Pydémian =
 == Première rencontre ==
 Les aventuriers ont découverts ce culte sous la cité de Pydemian, menés par des hommes-poissons, et collaborant pleinement avec le prince marchand [[Flavian de Pydemian]].  
 
@@ -85,18 +84,23 @@ Il est même probable que plusieurs membres de l'aristocratie lui soit associé.
 * [[Jethro]] a été aperçu par [[Cedoric Jangar]] lorsque la conversation avec [[Venerable|Pyralan]] a été interrompu.  
 * En fuite de Pydemian, les héros ont été confrontés au Baron [[Kagato]] venu récupérer le [[Disque Flottant]] volé au [[Venerable]]. 
 
-= Le Culte dans l'Aristocratie de Pydemian. =
+= Cultes =
+* Compagnie du Dragon 
+** Animosité - Niveau 2 [2/4] : Le groupe a tué un prêtre Sahuagin et empêché un Pacte avec le Prince Marchand [[Flavian de Pydemian]], il a enlevé un important agent du culte (le Prince lui-même), tué le [[Venerable]] et volé le [[Disque Flottant]]. Les Sahuagins de [[Kagato]] sont la première punition. La seconde est en attente.
+** Amitié - Niveau 0 [0/4] : Le Culte ne pense pas pouvoir négocier avec eux.
+
+== l'Aristocratie de Pydemian. ==
 Une Créature-Dieu appelée par [[Venerable | Pyralan]] contre la horde du [[Dévoreur]], et dont l'influence a grandit avec la ville.  
 
-== Influence ==
 Une partie de l'Aristocratie est en lien avec ce culte.  
 
 L'enlèvement du Prince Marchand a mis en péril cette influence, mais le nouveau Régent en reprends peut-être le flambeau.  
 
-= Le Culte dans l'Empire Sahuagin =
+== Empire Sahuagin ==
 Le Baron [[Kagato]], entre [[Pydemian]] et [[Ilzagal]], est un fidèle de l'Oeil des Abysses. 
 
 Des Sahuagins avaient participés au rituel avorté de [[Flavian de Pydemian]], lorsqu'il a souhaité donner la Basse Ville à l'Oeil en échange de son soutien contre les armées du [[Dévoreur]].
+
 
 = Motivations & objectifs =
 * Renforcer le Culte à [[Pydemian]] après son affaiblissement.  
