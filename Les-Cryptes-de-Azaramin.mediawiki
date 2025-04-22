@@ -63,7 +63,7 @@
 * Dans la dernière salle de cette aile du temple se trouve un gouffre de 12m. Selon [[Tibal]], c'est ici que le père [[Regiban]] s'est rendu pour l'étude de ruines souterraines. 
 * [[Xinox]] se laisse tomber d'un salut, se sachant à l'abri des dégâts de chute. 
 * [[Gagonn]] force [[Tibal]] à descendre avec lui.
-* En bas se trouvent un couloir et une porte en pierre.
+* En bas se trouvent un couloir d'où l'on entends de l'eau et une porte en pierre.
 * Cette porte a deux bras en pierre tenant un bol. Au dessus, des inscriptions identifiées comme de l'Infernal: la langue des Tieffelins et des démons. 
 * [[Gagonn]] remarque du sang séché au fond du bol. [[Xinox]] décide d'y verser son sang.
 * Après un long moment, le bol se rempli et la porte de pierre s'écarte pour leur ouvrir le passage.
@@ -83,7 +83,21 @@
 * Les blessures sont fortes, mais [[Gagonn]] parviendra à la tenir suffisamment longtemps pour que [[Xinox]] se précipite à temps à l'abri : la porte de pierre se referme derrière lui.
 
 == Les survivants ==
-== Dans l'ombre de la statue ==
+* Le groupe décide de suivre le couloir vers le bruit d'eau.
+* Cela les conduit à une caverne où se trouve une petite cascade se déversant dans un bassin naturel.
+* Deux corps en toge de [[Alidane]] sont au sol. On peut voir que leurs poignées sont ouverts, de la même façon que [[Xinox]] l'avait fait pour remplir le bassin.
+* S’apercevant qu'ils sont tous les deux vivants, [[Xinox]] et [[Gagonn]] interviennent pour les stabiliser.
+* Les deux acolytes expriment avoir été emportés par les goules jusqu'à un Sorcier vêtu de noir à la peau sale, et qu'ils y ont été vidés de leur sang.
+* [[Tibal]] et [[Gagonn]] tentent de revenir avec les blessés mais déclenchent des pièges dans le couloir et subissent de violents dégâts.
+* [[Tibal]] repart avec ses camarades à la surface pour les guérir. 
+* [[Gagonn]] revient suivre le signe laissé par [[Xinox]] grâce à son pouvoir élémentaire vers un passage au nord.
+* Cela les conduit dans une nouvelle caverne où un Mausolée à demi-enterré se trouve. Trois tombeaux sont ouverts, et une statue représentant la Reine-Liche [[Azaramine]]. 
+* Alors qu'elle fouille les alentours [[Xinox]] découvre un petit gouffre dans lequel se trouve une goule blessée par des piques enfoncées qui tente de remonter. Le duo la détruise à distance. Ils en trouvent encore deux autres.
+* [[Gagonn]] fouille les tombeaux, mais ils s'avèrent vides. L'hypothèse est que ces tombeaux permettent de produire les goules.
+* Derrière la statue de la Reine-Liche, [[Xinox]] découvre une cache. Il y a de l'or, des potions et des lunettes de vision nocturne qu'elle s'approprie. 
+* Ne trouvant rien d'autre, le groupe décide de revenir dans la caverne à la cascade.
+* Là, [[Gagonn]] décide de fouiller le bassin : il y trouve un cadavre, le troisième acolyte qui n'a manifestement pas survécu. 
+
 == A la lumière verte du brasier ==
 == Conclusion ==
 
