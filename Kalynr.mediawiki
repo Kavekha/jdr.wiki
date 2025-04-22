@@ -1,0 +1,71 @@
+{| class="wikitable"
+!colspan="2"|Kalynr
+|-
+|Type
+|NPC
+|-
+!colspan="2"|Informations 
+|-
+|Divinité
+|Divinité Majeure
+|-
+|Panthéon(s)
+|[[Divinités independantes]]
+|-
+| Autres noms 
+| 
+|-
+|Sphères d'influence 
+| Recherche · Nouveauté · Exploration.
+|-
+|Symbole
+|Une main ouverte avec un symbole d'infini sur la paume.
+|-
+|Alignement
+|Chaotique Neutre
+|-
+| Plan d'existence
+| [[Domaines divins]]
+|-
+|Royaume
+|?
+|-
+!colspan="2"|Cultes
+|-
+|Fidèles
+|Érudits · Nécromants · Savants · Archivistes · Chercheurs
+|-
+|Héros
+|?
+|-
+|Domaine(s)
+|Vie · Lumière
+|-
+|Temples majeurs
+|Inconnu
+|-
+|Cultes connues
+|La Cabale des Cent Vérités
+|-
+|Objets légendaires
+|
+|-
+!colspan="2"|Statut
+|-
+|statut
+|Vivant
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+|[[Campagne de l'academie du savoir|Académie du Savoir]] · [[Sous le regard des Abysses]]
+|-
+|Mentionné dans
+|[[Les Cryptes de Azaramin]]
+|-
+|Première rencontre
+|
+|-
+|Dernière rencontre
+|
+|}
