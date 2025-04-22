@@ -72,3 +72,9 @@
 | Anciens habitants
 | [[Tsunagi]]
 |}
+
+== Baronnie Issado ==
+Elle se trouve entre Pydemian et Ilzagal.
+* Compagnie du Dragon
+** Animosité - Niveau 0 [3/4]: Le groupe a tué la Prêtresse de [[Kagato]] et l'a forcé à fuir. 
+** Amitié - Niveau 0 [1/4]: Le groupe a cédé à la menace et offert le [[disque flottant]].
