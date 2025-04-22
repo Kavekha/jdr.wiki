@@ -88,6 +88,11 @@
 === L'ère Oriastr ===
 === L'ère Jeffrey ===
 
+= Relations =
+* Compagnie du Dragon:
+** Inimité - Niveau 0 [0/0] : A ce stade, il n'y a eu aucun problème.
+** Amitié - Niveau 2 [0/4] : [[Jethro]] travaille depuis longtemps avec [[Oriastr]]. Lui et son groupe ont enquêtés pour [[Oriastr]], sauvés la Basse-Ville et capturé [[Flavian de Pydemian]] pour le leur livrer avec toutes les informations qui peut lui être retiré. Diverses actions en faveur du groupe ont décidés [[Jeffrey]] et [[Oriastr]] d'accorder à [[Jethro]] la possibilité de monter sa propre guilde, en plus de récompenses en objets magiques.
+
 = Objectifs & Motivations =
 * Faire tomber les [[Princes Marchands]]
 * Faire tomber les hiérarchies établies.
