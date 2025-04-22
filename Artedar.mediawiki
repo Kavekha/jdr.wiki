@@ -69,3 +69,15 @@
 |Dernière rencontre
 |
 |}
+
+= Relations =
+* Compagnie des Bras Cassés ([[Gagonn]])
+** Inimité - Niveau 1 [0/4] : [[Gagonn]] a été ressuscité par [[Sulimo]] au lieu de mourir héroïquement contre la Secte des [[Azaramine|Azaraminiens]], et lui a prêté un serment. Il sera mis au défi prochainement.
+** Amitié - Niveau 0 [3/4] : [[Gagonn]] est un fidèle et s'est opposé aux plans de [[Azaramine]]. 
+
+= Rangs =
+* Novice
+* Ecuyer
+* Chevalier
+* Heraut
+* Champion
