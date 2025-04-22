@@ -9,26 +9,6 @@ Les Divinités indépendantes sont présentes dans la plupart des régions humai
 * Sylph
 * Kalynr
 
-= Relations =
-
-== Artedar ==
-* Compagnie des Bras Cassés ([[Gagonn]])
-** Inimité - Niveau 1 [0/4] : [[Gagonn]] a été ressuscité par [[Sulimo]] au lieu de mourir héroïquement contre la Secte des [[Azaramine|Azaraminiens], et lui a prêté un serment. Il sera mis au défi prochainement.
-** Amitié - Niveau 0 [3/4] : [[Gagonn]] est un fidèle et s'est opposé aux plans de [[Azaramine]]. 
-
-== Sulimo ==
-* Compagnie du Dragon
-** Inimité - Niveau 0 [3/4] : Le groupe a tué le prêtre de [[Sulimo]] [[Gahales]] lorsqu'il s'est emparé de [[Mitsuha]], et cela a attiré leur attention et la colère du Dieu. L'absence de prêtres et de croyances envers les divinités aggrave leur situation. 
-** Amitié - Niveau 0 [2/4] : Le groupe s'est opposé à l' [[Oeil des Abysses]] à Pydemian avec de bons résultats. Il semble aussi s'opposer au Roi-Sorcier, un agent du [[Dieu Dragon]].
-* Compagnie des Bras Cassés ([[Bartoloméo]], [[Gagonn]] et [[Xinox]])
-** Inimité - Niveau 0 [2/4] : [[Gagonn]] est un fidèle de [[Artedar]] et [[Bartoloméo]] ne semble pas fidèle de [[Sulimo]]. 
-** Amitié - Niveau 0 [3/4] : [[Xinox]] s'est tourné vers [[Sulimo]] pour ressusciter [[Gagonn]], lui imposant le serment d'en protéger les fidèles ainsi qu'une dette et provoquant la colère d' [[Artedar]] à son égard.
-
-== Kalynr ==
-* Compagnie des Bras Cassés ([[Xinox]] et [[Gagonn]]).
-** Inimité - Niveau 0 [1/4] : Le groupe a tué [[Regiban]], un prêtre corrompu d' [[Alidane]] ayant manifesté de l’intérêt pour [[Kalynr]].
-** Amitié - Niveau 0 [1/4] : La mort de [[Regiban]] donne l'opportunité au Dieu de s'en emparer et en faire son serviteur.
-
 = Organisation =
 {| class="wikitable"
 !territoire
