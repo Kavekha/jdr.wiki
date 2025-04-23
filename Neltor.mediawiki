@@ -1,0 +1,64 @@
+{| class="wikitable"
+!colspan="2"|Neltor
+|-
+|Type
+|NPC
+|-
+!colspan="2"|Informations
+|-
+| Autres noms 
+| 
+|-
+|Ascendance
+| Humaine
+|-
+| Classe
+| Prêtre?
+|-
+| Niveau
+| ?
+|-
+|Age
+| 27 ans
+|-
+|Lieu
+| [[Norbrande]]
+|-
+|Connexions
+|[[Carrel Heyder]] · [[Kaz et Kin|Kaz]]
+|-
+|Affiliations connues
+|[[Roi-Sorcier]]
+|-
+|Religion
+|[[Dieu Dragon]] ?
+|-
+|Position
+|Capitaine de gardes
+|-
+!colspan="2"|Statut
+|-
+|statut
+| Vivant
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+|[[Sous le regard des Abysses]]
+|-
+|Mentionné dans
+|[[Dans la Gueule du Dragon]]
+|-
+|Première rencontre
+|[[Dans la Gueule du Dragon]]
+|-
+|Dernière rencontre
+|[[Dans la Gueule du Dragon]]
+|-
+|Nombre de sessions
+|1
+|}
+
+= Apparence =
+
+= Aventures en Norbrande =
