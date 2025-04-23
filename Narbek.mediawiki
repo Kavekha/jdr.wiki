@@ -1,0 +1,64 @@
+{| class="wikitable"
+!colspan="2"|Narbek
+|-
+|Type
+|NPC
+|-
+!colspan="2"|Informations
+|-
+| Autres noms 
+| Le Poilu
+|-
+|Ascendance
+| Nain
+|-
+| Classe
+| Aucune
+|-
+| Niveau
+| 0
+|-
+|Age
+| 56 ans
+|-
+|Lieu
+| [[Norbrande]]
+|-
+|Connexions
+|[[Oriastr]] · [[Jeffrey]] · [[Jethro]]
+|-
+|Affiliations connues
+|[[Guilde des Voleurs|Souffres-Douleurs]]
+|-
+|Religion
+|Inconnue
+|-
+|Position
+|Intendant du chapitre de [[Norbrande]] des [[Guilde des Voleurs|Souffres-Douleurs]]
+|-
+!colspan="2"|Statut
+|-
+|statut
+| Vivant
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+|[[Sous le regard des Abysses]]
+|-
+|Mentionné dans
+|[[Dans la Gueule du Dragon]]
+|-
+|Première rencontre
+|[[Dans la Gueule du Dragon]]
+|-
+|Dernière rencontre
+|[[Dans la Gueule du Dragon]]
+|-
+|Nombre de sessions
+|1
+|}
+
+= Apparence =
+
+= Aventures en Norbrande =
