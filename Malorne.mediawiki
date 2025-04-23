@@ -33,10 +33,13 @@
 |Religion
 |[[Dieu Dragon]] · [[Alidane]] (Anciennement)
 |-
+|Position
+|Haut Inquisiteur du [[Dieu Dragon]]
+|-
 !colspan="2"|Statut
 |-
 |statut
-| Vivante
+| Vivant
 |-
 !colspan="2"|Apparitions
 |-
