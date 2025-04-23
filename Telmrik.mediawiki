@@ -1,0 +1,64 @@
+{| class="wikitable"
+!colspan="2"|Telmrik
+|-
+|Type
+|NPC
+|-
+!colspan="2"|Informations
+|-
+| Autres noms 
+| 
+|-
+|Ascendance
+| Humain
+|-
+| Classe
+| Erudit
+|-
+| Niveau
+| 0
+|-
+|Age
+| 21 ans
+|-
+|Lieu
+| [[Norbrande]]
+|-
+|Connexions
+|[[Loulou]] · [[Sophie]]
+|-
+|Affiliations connues
+|[[Norbrande]] · Tul'Dia
+|-
+|Religion
+|[[Dieu Dragon]]
+|-
+|Position
+|Apprenti avocat
+|-
+!colspan="2"|Statut
+|-
+|statut
+| Vivant
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+|[[Sous le regard des Abysses]]
+|-
+|Mentionné dans
+|[[Dans la Gueule du Dragon]]
+|-
+|Première rencontre
+|[[Dans la Gueule du Dragon]]
+|-
+|Dernière rencontre
+|[[Dans la Gueule du Dragon]]
+|-
+|Nombre de sessions
+|1
+|}
+
+= Apparence =
+
+= Aventures en Norbrande =
