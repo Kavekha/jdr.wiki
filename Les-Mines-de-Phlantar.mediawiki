@@ -1,0 +1,32 @@
+{| class="wikitable"
+!colspan="2"|Les Mines de Phlantar
+|-
+|Campagne
+|[[Campagne de l'academie du savoir |Academie du Savoir]]
+|-
+|Episode
+|2x7
+|-
+|Date
+| 26 Avril 2025
+|-
+| Avec
+| [[Keylus]] · [[Gagonn]] · [[Kimiko]] · [[Bartoloméo]] · [[Sass]]
+|-
+| Lieu
+| Cité-minière de Phlantar.
+|-
+| Antagoniste(s)
+| [[Grorm]]?
+|-
+| Autres
+| 
+|-
+!colspan="2"| Ordre
+|-
+|Précédent
+|Suivant
+|-
+|[[Les Cryptes de Azaramin]]
+|
+|}
