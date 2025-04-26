@@ -22,7 +22,7 @@
 | Roublard (Assassin)
 |-
 | Niveau
-| 4
+| 5
 |-
 |Lieu
 | ?
@@ -31,7 +31,7 @@
 | ?
 |-
 |Connexions
-|[[Jager]] · [[Barbara]] · [[Bartoloméo]] · [[Kimiko]]
+|[[Jager]] · [[Barbara]] · [[Bartoloméo]] · [[Kimiko]] · [[Keylus]]
 |-
 |Affiliations connues
 | [[Académie du savoir]]
@@ -56,10 +56,10 @@
 |[[Au centre du cratère]]
 |-
 |Dernière rencontre
-|| [[Au centre du cratère]]
+|[[Les Mines de Phlantar]]
 |-
 |Sessions
-|1
+|2
 |}
 
 
