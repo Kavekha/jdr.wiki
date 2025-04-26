@@ -22,10 +22,10 @@
 | Prêtre (Domaine de la Guerre)
 |-
 | Niveau
-| 4
+| 5
 |-
 |Lieu
-| ?
+| [[Pydemian]]
 |-
 | Famille
 | ?
