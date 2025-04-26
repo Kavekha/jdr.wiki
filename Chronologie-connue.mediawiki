@@ -120,6 +120,10 @@ La date de réference est celle de l'exploration des ruines de la vieille tour d
 | Jour 27
 | Deux nouveaux aventuriers de l'Académie se rendent à Azrem récupérer une relique au temple de [[Alidane]]. Hélas, un groupe de goules sorties de nulle part attaquent et emportent une partie des acolytes.
 |[[Les Cryptes de Azaramin|2x6]]
+|-
+| Jour 34
+| Les aventuriers de l'Académie arrivent à Phlantar pour y être payés et recevoir leurs ordres. Il leur est confié la mission de capturer l'Alchimiste [[Grorm]], un demi-orc à l'origine de la destruction de la production d'une cité minière par un moyen magique. L'Académie craint que Phlantar subisse la même opération du demi-Orc et de ses Oxideurs.
+|[[Les Mines de Phlantar|2x7]]
 |}
 
 = Les Territoires =
