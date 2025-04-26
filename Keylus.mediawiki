@@ -1,0 +1,63 @@
+{| class="wikitable"
+!colspan="2"|Keylus
+|-
+|Joueur
+|Jo.
+|-
+!colspan="2"|Informations
+|-
+| Autres noms 
+| 
+|-
+|Ascendance
+|Demi-Elfe
+|-
+|Age
+|20 ans
+|-
+| Historique
+| Sage
+|-
+| Classe
+| Magicien (Évocateur)
+|-
+| Niveau
+| 5
+|-
+|Lieu
+| [[Irthos Rasvim]]
+|-
+| Famille
+| Inconnue
+|-
+|Connexions
+|[[Sass]] · [[Bartoloméo]] ·[[Gagonn]] · [[Kimiko]]
+|-
+|Affiliations connues
+| [[Académie du Savoir]]
+|-
+|Religion
+|Inconnue
+|-
+!colspan="2"|Statut
+|-
+|statut
+|Vivant 
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+|[[Campagne de l'academie du savoir|Académie du Savoir]]
+|-
+|Mentionné dans
+|[[Les Mines de Phlantar]]
+|-
+|Première rencontre
+|[[Les Mines de Phlantar]]
+|-
+|Dernière rencontre
+|[[Les Mines de Phlantar]]
+|-
+|Sessions
+|1
+|}
