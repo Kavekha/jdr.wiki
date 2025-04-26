@@ -31,7 +31,7 @@
 | 
 |-
 |Connexions
-|[[Jager]] · [[Barbara]] · [[Sass]] · [[Bartoloméo]] · [[Soulélé]]
+|[[Jager]] · [[Barbara]] · [[Sass]] · [[Bartoloméo]] · [[Soulélé]] · [[Keylus]] · [[Gagonn]]
 |-
 |Affiliations connues
 | [[Académie du savoir]]
@@ -56,10 +56,10 @@
 |[[Au centre du cratère]]
 |-
 |Dernière rencontre
-|| [[Le chasseur nocturne]]
+|[[Les Mines de Phlantar]]
 |-
 |Sessions
-| 2
+| 3
 |}
 
 
