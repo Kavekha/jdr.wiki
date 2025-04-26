@@ -57,10 +57,14 @@ L'Académie du Savoir envoie ses plus jeunes membres à la recherche d'objets, c
 |Rôdeur (Chasseur)
 |Felys
 |-
-|J.
+|rowspan="5"|J.
 |[[Jager]] 
 |Rôdeur (Chasseur)
 |Halfelin
+|-
+|[[Kylus]] 
+|Magicien (Evocateur)
+|Demi-Elfe
 |-
 |B.
 |[[Kimiko]] 
@@ -131,6 +135,13 @@ L'Académie du Savoir envoie ses plus jeunes membres à la recherche d'objets, c
 |-
 | Résumé
 |colspan="2"| Venus récupérer une relique sacrée pour le rituel de [[Oshran]], deux aventuriers se trouvent mêlées à la disparition d'acolytes par des goules.
+|-
+|2x7
+|[[Les Mines de Phlantar]]
+|26 Avril 2025
+|-
+| Résumé
+|colspan="2"| A la cité-Minière de Phlantar, nos aventuriers sont chargés de la capture de l'Alchimiste [[Grorm]] et l'empècher de détruire la source même de création du Sombre-Acier, un minerai extrêmement puissant.
 |}
 
 = Infos =
