@@ -8,68 +8,83 @@ L'Académie du Savoir envoie ses plus jeunes membres à la recherche d'objets, c
 |Nom
 |Classe
 |Race 
+|Session / Rang
 |-
 | rowspan="3"| M. 
 | [[Barbara]]
 | Barbare 
 | Humaine
+| 3 / 2
 |-
 | [[Grumble]]
 | Rôdeuse (Maitre des bêtes)
 | Gobeline
+| 2 / 3
 |-
 | [[Gagonn]]
 | Paladin (Serment de la Vengeance)
 | Minotaure
+| 2 / 3
 |-
 | rowspan="2"| N.
 | [[Acabadabra]]  
 | Sorcière
 | Humaine 
+| 1 / 3
 |-
 | [[Bartoloméo]]  
 | Prêtre de la Guerre
 | Humain
+| 2 / 4
 |-
 | rowspan="5"|G.
 | [[Le Nain]]
 | Roublard (Assassin)
 | Nain
+| 1 / 1
 |-
 | [[Nei]]
 | Ocultiste
 | Gobeline?
+| 2 / 4
 |-
 | [[Soulélé]]
 | Roublard (Voleur arcanique)
 | Humain
+| 1 / 2
 |-
 | [[Sass]]
 | Roublarde (assassin)
 | Humaine
+| 2 / 1
 |-
 | [[Xinox]]
 | Moine (Voie des éléments)
 | Felys
+| 1 / 1
 |-
 |Am.
 |[[Celestio]] 
 |Rôdeur (Chasseur)
 |Felys
+| 1 / 1
 |-
 |rowspan="2"|J.
 |[[Jager]] 
 |Rôdeur (Chasseur)
 |Halfelin
+| 3 / 3
 |-
 |[[Kylus]] 
 |Magicien (Evocateur)
 |Demi-Elfe
+| 1 / 3
 |-
 |B.
 |[[Kimiko]] 
 |Moine
 |Tieffeline
+| 3 / 2
 |}
 
 = Progression =
