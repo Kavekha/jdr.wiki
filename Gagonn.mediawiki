@@ -31,7 +31,7 @@
 | Inconnue
 |-
 |Connexions
-|[[Xinox]]
+|[[Xinox]] · [[Kimiko]] · [[Keylus]] · [[Bartoloméo]] · [[Sass]]
 |-
 |Affiliations connues
 | [[Académie du Savoir]]
@@ -59,10 +59,10 @@
 |[[Les Cryptes de Azaramin]]
 |-
 |Dernière rencontre
-|[[Les Cryptes de Azaramin]]
+|[[Les Mines de Phlantar]]
 |-
 |Sessions
-|1
+|2
 |}
 
 = Apparence =
