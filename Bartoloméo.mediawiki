@@ -31,7 +31,7 @@
 | ?
 |-
 |Connexions
-|[[Jager]] · [[Barbara]] · [[Sass]] · [[Kimiko]]
+|[[Jager]] · [[Barbara]] · [[Sass]] · [[Kimiko]] · [[Keylus]]
 |-
 |Affiliations connues
 | [[Académie du savoir]] · Culte de ?
@@ -56,10 +56,10 @@
 |[[Au centre du cratère]]
 |-
 |Dernière rencontre
-|| [[Au centre du cratère]]
+|[[Les Mines de Phlantar]]
 |-
 |Sessions
-|1
+|2
 |}
 
 
