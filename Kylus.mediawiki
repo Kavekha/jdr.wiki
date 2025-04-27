@@ -13,7 +13,7 @@
 |Demi-Elfe
 |-
 |Age
-|20 ans
+|20 ans (45 d'apparence)
 |-
 | Historique
 | Sage
@@ -61,3 +61,10 @@
 |Sessions
 |1
 |}
+
+= Apparence =
+
+= Aventures avec l'Académie =
+
+= Objets magiques & pouvoirs reçus =
+* A reçu la bénédiction de Hansë pendant les évènements de [[Les Mines de Phlantar|Phlantar]].
