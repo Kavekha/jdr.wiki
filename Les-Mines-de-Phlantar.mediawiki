@@ -17,10 +17,10 @@
 | Cité-minière de Phlantar.
 |-
 | Antagoniste(s)
-| [[Grorm]]?
+| [[Grorm]] · [[Calan]] · [[Allessandra]]
 |-
 | Autres
-| 
+| [[Iniforg]] · [[Razarg Ossépée]] · [[Arabelle de Cecilas]] · [[Takis]] · [[Fairfax]]
 |-
 !colspan="2"| Ordre
 |-
@@ -43,9 +43,9 @@
 
 = Notes =
 * [[Gagonn]] a reçu une amulette de bonne santé de [[Kylus]].
-* [[Sass]] a rejoint la guilde de [[Tarkis]].
-* Le groupe doit un service à la guilde de [[Tarkis]].
-* [[Gagonn]] a eu le pardon de son dieu [[Artedar]] ainsi qu'une récompense pour son acte héroique avec un bouclier magique +1 à ses couleurs.
+* [[Sass]] a rejoint la guilde de [[Takis]].
+* Le groupe doit un service à la guilde de [[Takis]].
+* [[Gagonn]] a eu le pardon de son dieu [[Artedar]] ainsi qu'une récompense pour son acte héroïque avec un bouclier magique +1 à ses couleurs.
 * [[Bartholoméo]] a reçu une récompense de son dieu : son symbole divin est devenu une amulette de protection +1.
 * [[Calan]] le prêtre de [[Hansë]] leur a donné la bénédiction de sa divinité.
 * [[Kylus]] n'a pas souhaité dépenser 500 pièces d'or pour traiter son vieillissement de 25 ans. 
