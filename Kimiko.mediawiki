@@ -70,9 +70,7 @@
 Avec ses compagnons, Kimiko est envoyée observer l'endroit où une météorite s'est écrasée à l'Est de la région de Pydemian. Ils y découvriront des Ankhegs contrôlés par des cristaux d'ambres. Malheureusement le groupe sera limité dans ses explorations et devra fuir le terrier des créatures avant d'en avoir percé les secrets et mettre fin à l' [[Esprit Crystal]] qui semble en prendre possession.
 
 
-== Objets ==
+== Objets & pouvoirs ==
 * Cape de Protection +1
 * 8 x perles de Force.
-
-== Motivations ==
-*
+* A reçu la bénédiction de Hansë pendant les évènements de [[Les Mines de Phlantar|Phlantar]].
