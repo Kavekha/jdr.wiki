@@ -1,0 +1,73 @@
+{| class="wikitable"
+!colspan="2"|Grorm
+|-
+|Type
+|NPC
+|-
+!colspan="2"|Informations
+|-
+| Autres noms 
+| Le Martyr · le Héros de Phlantar.
+|-
+|Ascendance
+| Demi-Orc
+|-
+|Classe
+| Barbare
+|-
+|Niveau
+| 5
+|-
+|Age
+| 30 ans.
+|-
+|Lieu
+| [[Phlantar]]
+|-
+|Connexions
+|[[Calan]]
+|-
+|Affiliations connues
+|Les Oxideurs · République d' [[Amaldie]] · Culte de [[Hansë]]
+|-
+|Position
+|Martyr des Oxideurs.
+|-
+|Religion
+|[[Hansë]]
+|-
+!colspan="2"|Statut
+|-
+|statut
+|Mort
+|-
+|Cause
+|Détruit par la Roche Fantôme (Sacrifice personnel)
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+||[[Campagne de l'academie du savoir |Academie du Savoir]]
+|-
+|Mentionné dans
+|[[Les Mines de Phlantar]]
+|-
+|Première rencontre
+|[[Les Mines de Phlantar]]
+|-
+|Dernière rencontre
+|[[Les Mines de Phlantar]]
+|-
+|Nombre de sessions
+|1
+|}
+
+= Apparence =
+Un demi-orc avec la mâchoire brisée sur le coté droit, des dents manquantes. 
+
+= Vie & mort =
+Grorm était un mineur de [[Phlantar]]. Après les révoltes écrasées par le Clan Pierre-Feu, il s'est enfuit jusqu'en Amaldie où il a trouvé le soutien officieux du gouvernement et du culte de [[Hansë]]. Les Pélerins de [[Calan]] sont venus à son aide pour préparer la destruction de la Roche Primordiale de Sombre-Acier et permettre la révolte et libération de la cité.
+
+Son sacrifice n'a pu être possible que par le changement d'avis du groupe de l'Académie qui l'avait capturé et a finalement décidé de lui offrir l'opportunité d'accomplir sa mission. Cela a provoqué l'abandon de la cité désormais sans minerai utilisable.
+
+Pour les mineurs désormais maitres de leur destin, le nom de Grorm est celui du héros de leur libération et les Oxideurs de ceux qui se sont opposés aux oppresseurs. Il a inspiré le jeune [[Iniforg]], mais pour quel résultat?  
