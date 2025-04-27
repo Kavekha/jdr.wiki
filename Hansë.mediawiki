@@ -10,7 +10,7 @@
 |Divinité Majeure
 |-
 |Panthéon(s)
-|[[Divinités indépendantes]]
+|[[Divinités independantes]] · [[Porteurs de Civilisation]]
 |-
 | Autres noms 
 | La Charitable
@@ -36,7 +36,7 @@
 |Humains
 |-
 |Héros
-|[[Shizumi]]
+|[[Shizumi]] · [[Calan]]
 |-
 |Domaine(s)
 |Duperie · Vie
@@ -70,4 +70,6 @@
 |
 |}
 
+= Actions sur le Monde =
+* A offert sa bénédiction à la Compagnie des Bras Cassés lors des évènements de [[Phlantar|Les Mines de Phlantar]].
 
