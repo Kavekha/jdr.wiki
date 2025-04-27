@@ -37,8 +37,15 @@
 == Salaire et mission ==
 == Enquête ==
 == Le territoire des fantômes ==
-== ?? ==
+== Retour et doutes ==
+== La fin des mines ==
 == Conclusion ==
+
 = Notes =
-* [[Kylus]] a découvert une amulette de bonne santé dans l'un des commerces d'objets magiques. Il l'a donné à [[Gagonn]] de bon coeur. 
-* [[Sass]] a accepté au nom du groupe de verser 500 pièces d'or et assurer un service à la guilde des voleurs de [[Tarkis]]. 100 pièces d'or ont déjà été payées en acompte. 
+* [[Gagonn]] a reçu une amulette de bonne santé de [[Kylus]].
+* [[Sass]] a rejoint la guilde de [[Tarkis]].
+* Le groupe doit un service à la guilde de [[Tarkis]].
+* [[Gagonn]] a eu le pardon de son dieu [[Artedar]] ainsi qu'une récompense pour son acte héroique avec un bouclier magique +1 à ses couleurs.
+* [[Bartholoméo]] a reçu une récompense de son dieu : son symbole divin est devenu une amulette de protection +1.
+* [[Calan]] le prêtre de [[Hansë]] leur a donné la bénédiction de sa divinité.
+* [[Kylus]] n'a pas souhaité dépenser 500 pièces d'or pour traiter son vieillissement de 25 ans. 
