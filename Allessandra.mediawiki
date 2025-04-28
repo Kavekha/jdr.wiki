@@ -1,0 +1,60 @@
+{| class="wikitable"
+!colspan="2"|Allessandra
+|-
+|Type
+|NPC
+|-
+!colspan="2"|Informations
+|-
+| Autres noms 
+| La Redoutable
+|-
+|Ascendance
+| Aasimar
+|-
+|Classe
+| Paladine de [[Alidane]]
+|-
+|Niveau
+| 8
+|-
+|Age
+| 42 ans.
+|-
+|Lieu
+|[[Phlantar]]
+|-
+|Connexions
+|[[Arabelle de Cecilas]] · [[Razarg Ossépée]]
+|-
+|Affiliations connues
+|[[Académie du Savoir]] · Culte de [[Alidane]] · Clan Pierre-Feu.
+|-
+|Position
+|Haute Autorité de [[Alidane]] pour l' [[Académie du Savoir]] auprès des Clans Nains de [[BriseWyrm]]
+|-
+|Religion
+|[[Alidane]]
+|-
+!colspan="2"|Statut
+|-
+|statut
+|Vivante
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+||[[Campagne de l'academie du savoir |Academie du Savoir]]
+|-
+|Mentionné dans
+|[[Les Mines de Phlantar]]
+|-
+|Première rencontre
+|[[Les Mines de Phlantar]]
+|-
+|Dernière rencontre
+|[[Les Mines de Phlantar]]
+|-
+|Nombre de sessions
+|1
+|}
