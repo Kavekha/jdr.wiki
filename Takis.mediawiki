@@ -1,0 +1,60 @@
+{| class="wikitable"
+!colspan="2"|Takis
+|-
+|Type
+|NPC
+|-
+!colspan="2"|Informations
+|-
+| Autres noms 
+| ?
+|-
+|Ascendance
+| Demi-Orc
+|-
+|Classe
+| Roublard
+|-
+|Niveau
+| 3
+|-
+|Age
+| 29 ans.
+|-
+|Lieu
+|[[Phlantar]]
+|-
+|Connexions
+|[[Iniforg]] · [[Sass]]
+|-
+|Affiliations connues
+|Guilde des Voleurs de [[Takis]]
+|-
+|Position
+|Montagne (Caillou, Pierre, Roche, Colline, Montagne).
+|-
+|Religion
+|Inconnue
+|-
+!colspan="2"|Statut
+|-
+|statut
+|Vivant
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+||[[Campagne de l'academie du savoir |Academie du Savoir]]
+|-
+|Mentionné dans
+|[[Les Mines de Phlantar]]
+|-
+|Première rencontre
+|[[Les Mines de Phlantar]]
+|-
+|Dernière rencontre
+|[[Les Mines de Phlantar]]
+|-
+|Nombre de sessions
+|1
+|}
