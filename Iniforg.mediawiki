@@ -1,0 +1,60 @@
+{| class="wikitable"
+!colspan="2"|Iniforg
+|-
+|Type
+|NPC
+|-
+!colspan="2"|Informations
+|-
+| Autres noms 
+| ?
+|-
+|Ascendance
+| Demi-Orc
+|-
+|Classe
+| Roublard
+|-
+|Niveau
+| 2
+|-
+|Age
+| 16 ans.
+|-
+|Lieu
+|[[Phlantar]]
+|-
+|Connexions
+|[[Takis]] · [[Calan]]
+|-
+|Affiliations connues
+|Guilde des Voleurs de [[Takis]]
+|-
+|Position
+|Pierre (Caillou, Pierre, Roche, Colline, Montagne).
+|-
+|Religion
+|[[Hansë]]
+|-
+!colspan="2"|Statut
+|-
+|statut
+|Vivant
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+||[[Campagne de l'academie du savoir |Academie du Savoir]]
+|-
+|Mentionné dans
+|[[Les Mines de Phlantar]]
+|-
+|Première rencontre
+|[[Les Mines de Phlantar]]
+|-
+|Dernière rencontre
+|[[Les Mines de Phlantar]]
+|-
+|Nombre de sessions
+|1
+|}
