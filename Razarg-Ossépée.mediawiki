@@ -1,0 +1,60 @@
+{| class="wikitable"
+!colspan="2"|Razarg Ossépée
+|-
+|Type
+|NPC
+|-
+!colspan="2"|Informations
+|-
+| Autres noms 
+| La Hache de Sombre-Acier.
+|-
+|Ascendance
+| Nain
+|-
+|Classe
+| Guerrier
+|-
+|Niveau
+| 8
+|-
+|Age
+| 45 ans.
+|-
+|Lieu
+|[[Phlantar]] · [[BriseWyrm]]
+|-
+|Connexions
+|[[Allessandra]] · [[Arabelle de Cecilas]]
+|-
+|Affiliations connues
+|[[Académie du Savoir]] · Clan Pierre-Feu ([[BriseWyrm]]).
+|-
+|Position
+|Autorité militaire dans les Cités-Minières de [[BriseWyrm]]
+|-
+|Religion
+|Inconnue
+|-
+!colspan="2"|Statut
+|-
+|statut
+|Vivant
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+||[[Campagne de l'academie du savoir |Academie du Savoir]]
+|-
+|Mentionné dans
+|[[Les Mines de Phlantar]]
+|-
+|Première rencontre
+|[[Les Mines de Phlantar]]
+|-
+|Dernière rencontre
+|[[Les Mines de Phlantar]]
+|-
+|Nombre de sessions
+|1
+|}
