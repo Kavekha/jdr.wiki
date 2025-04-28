@@ -1,0 +1,60 @@
+{| class="wikitable"
+!colspan="2"|Arabelle de Cecilas
+|-
+|Type
+|NPC
+|-
+!colspan="2"|Informations
+|-
+| Autres noms 
+| ?
+|-
+|Ascendance
+| Humaine
+|-
+|Classe
+| Magicienne
+|-
+|Niveau
+| 8
+|-
+|Age
+| 38 ans.
+|-
+|Lieu
+|[[Phlantar]]
+|-
+|Connexions
+|[[Allessandra]] · [[Razarg Ossépée]]
+|-
+|Affiliations connues
+|[[Académie du Savoir]] · Clan Pierre-Feu.
+|-
+|Position
+|Maitre Mage de l' [[Académie du Savoir]] auprès des Clans Nains de [[BriseWyrm]]
+|-
+|Religion
+|[[Porteurs de Civilisation]]
+|-
+!colspan="2"|Statut
+|-
+|statut
+|Vivante
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+||[[Campagne de l'academie du savoir |Academie du Savoir]]
+|-
+|Mentionné dans
+|[[Les Mines de Phlantar]]
+|-
+|Première rencontre
+|[[Les Mines de Phlantar]]
+|-
+|Dernière rencontre
+|[[Les Mines de Phlantar]]
+|-
+|Nombre de sessions
+|1
+|}
