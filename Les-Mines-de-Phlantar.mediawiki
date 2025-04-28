@@ -18,9 +18,12 @@
 |-
 | Antagoniste(s)
 | [[Grorm]] · [[Calan]] · [[Allessandra]]
+|- 
+|Alliés
+|[[Iniforg]]
 |-
 | Autres
-| [[Iniforg]] · [[Razarg Ossépée]] · [[Arabelle de Cecilas]] · [[Takis]] · [[Fairfax]]
+| [[Razarg Ossépée]] · [[Arabelle de Cecilas]] · [[Takis]] · [[Fairfax]]
 |-
 !colspan="2"| Ordre
 |-
