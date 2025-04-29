@@ -122,7 +122,7 @@ La date de réference est celle de l'exploration des ruines de la vieille tour d
 |[[Les Cryptes de Azaramin|2x6]]
 |-
 | Jour 34
-| Les aventuriers de l'Académie arrivent à Phlantar pour y être payés et recevoir leurs ordres. Il leur est confié la mission de capturer l'Alchimiste [[Grorm]], un demi-orc à l'origine de la destruction de la production d'une cité minière par un moyen magique. L'Académie craint que Phlantar subisse la même opération du demi-Orc et de ses Oxideurs.
+| Le meneur des Oxideurs, [[Grorm]] l'Alchimiste, est arrêté mais parvient à s'échapper et se sacrifie pour détruire la Roche Primordiale de Sombre-Acier de [[Phlantar]], ruinant la production de la cité-minière. Dans les jours qui suivront commerces et autorités abandonneront la cité. La république de [[Phlantar]] sera alors annoncée.
 |[[Les Mines de Phlantar|2x7]]
 |}
 
