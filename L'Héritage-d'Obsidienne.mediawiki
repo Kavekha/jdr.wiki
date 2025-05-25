@@ -78,7 +78,7 @@ Troisième arc de la campagne [[Sous le regard des abysses]]. Il succède à [[L
 |-
 !rowspan="3"|Personnes
 |Alliés
-|[[Mitsuha]] · [[Medelmerick]] · [[Vargun]] · [[Flano]] · [[Généreuse Dame]] · [[Palanu]] · [[Monique]] · [[Saark]] · [[Telmrik]]
+|[[Mitsuha]] · [[Medelmerick]] · [[Vargun]] · [[Flano]] · [[Généreuse Dame]] · [[Polanu]] · [[Monique]] · [[Saark]] · [[Telmrik]]
 |-
 |Opposants
 | [[Esprit Foyer]] · [[Dame Tisseuse]] · [[Carrel Heyder]] · [[Loulou]] · [[Kaz et Kin|Kaz]] · [[Malorne]]
