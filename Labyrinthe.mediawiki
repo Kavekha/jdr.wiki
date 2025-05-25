@@ -1,0 +1,74 @@
+{| class="wikitable"
+!colspan="2"|Labyrinthe
+|-
+|Campagne
+|[[Sous le regard des Abysses]]
+|-
+|Arc
+|[[L'Héritage d'Obsidienne]]
+|-
+|Épisode
+|1x26
+|-
+|Date
+|25 Mai 2025
+|-
+| Avec
+| [[Draky]] · [[Jethro]] · [[Sophie]]
+|-
+| Lieu
+| [[Norbrande]]
+|-
+| Antagoniste(s)
+| [[Malorne]]
+|-
+| Allié(es)
+|[[Palanu]]
+|-
+| Autre(s)
+| [[Xan]] · 
+|-
+!colspan="2"| Ordre
+|-
+|Précédent
+|Suivant
+|-
+|[[Un livre plein de secrets]]
+|
+|}
+
+= Déroulement =
+== On nous suit ==
+== Recrutés par accident ==
+== La ville qui bouge ==
+== Dans les engrenages ==
+== Le cas des gardes ==
+== Rencontre avec Palanu et visions ==
+
+= Personnages =
+== Nouveaux ==
+* [[Polanu]]
+* [[Zonazaan]]
+* Chalbi, gamin gnome.
+* Arvincen, garde maladroit.
+* Vingard, garde ambitieux.
+* Graïde, garde. 
+
+== Connus ==
+* [[Xan]]
+
+== Mentionnés ==
+* [[Annaphira]]
+* [[Telmrik]]
+* [[Narbek]]
+* [[Namikigama]]
+* [[Mitsuha]]
+* [[Pagavarin]]
+* [[Roi Sorcier]]
+* Sabine, gnome sculpteuse.
+
+
+= Notes =
+
+
+== Conséquences == 
