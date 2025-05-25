@@ -59,7 +59,7 @@ Troisième arc de la campagne [[Sous le regard des abysses]]. Il succède à [[L
 |11 Mai 2025
 |-
 | Résumé
-|colspan="2"| Une lettre de [[Telmrick]] envoyée à [[Sophie]] les informe qu'il a acquis un livre magique étrange chez l'Inquisition et pourrait avoir des ennuis à cause de cela.
+|colspan="2"| Une lettre de [[Telmrik]] envoyée à [[Sophie]] les informe qu'il a acquis un livre magique étrange chez l'Inquisition et pourrait avoir des ennuis à cause de cela.
 |-
 |1x26
 |[[Labyrinthe]]
@@ -78,7 +78,7 @@ Troisième arc de la campagne [[Sous le regard des abysses]]. Il succède à [[L
 |-
 !rowspan="3"|Personnes
 |Alliés
-|[[Mitsuha]] · [[Medelmerick]] · [[Vargun]] · [[Flano]] · [[Généreuse Dame]] · [[Palanu]] · [[Monique]] · [[Saark]]
+|[[Mitsuha]] · [[Medelmerick]] · [[Vargun]] · [[Flano]] · [[Généreuse Dame]] · [[Palanu]] · [[Monique]] · [[Saark]] · [[Telmrik]]
 |-
 |Opposants
 | [[Esprit Foyer]] · [[Dame Tisseuse]] · [[Carrel Heyder]] · [[Loulou]] · [[Kaz et Kin|Kaz]] · [[Malorne]]
