@@ -53,6 +53,20 @@ Troisième arc de la campagne [[Sous le regard des abysses]]. Il succède à [[L
 |-
 | Résumé
 |colspan="2"| Quittant la grande montagne de Khrad Drud, nos héros décident de se rendre dans la capitale Nara-Baer, motivés pour y mettre en place un commerce et établir la guilde de [[Jethro]]. Ce voyage nécessite une certaine discrétion. 
+|-
+|1x25
+|[[Un livre plein de secrets]]
+|11 Mai 2025
+|-
+| Résumé
+|colspan="2"| Une lettre de [[Telmrick]] envoyée à [[Sophie]] les informe qu'il a acquis un livre magique étrange chez l'Inquisition et pourrait avoir des ennuis à cause de cela.
+|-
+|1x26
+|[[Labyrinthe]]
+|25 Mai 2025
+|-
+| Résumé
+|colspan="2"| Déterminé à rencontrer les Druides Gnomes, [[Draky]] infiltre avec [[Sophie]] une équipe de soldats de l'Inquisiteur [[Malorne]] dont l'objectif est d'atteindre le centre du quartier gnome assiégé. 
 |}
 
 
@@ -64,10 +78,10 @@ Troisième arc de la campagne [[Sous le regard des abysses]]. Il succède à [[L
 |-
 !rowspan="3"|Personnes
 |Alliés
-|[[Mitsuha]] · [[Medelmerick]] · [[Vargun]] · [[Flano]] · [[Généreuse Dame]]
+|[[Mitsuha]] · [[Medelmerick]] · [[Vargun]] · [[Flano]] · [[Généreuse Dame]] · [[Palanu]] · [[Monique]] · [[Saark]]
 |-
 |Opposants
-| [[Esprit Foyer]] · [[Dame Tisseuse]] · [[Carrel Heyder]] · [[Loulou]] · [[Kaz et Kin|Kaz]]
+| [[Esprit Foyer]] · [[Dame Tisseuse]] · [[Carrel Heyder]] · [[Loulou]] · [[Kaz et Kin|Kaz]] · [[Malorne]]
 |-
 | Autres
 | [[Annika]] · [[Vieillard]] · [[Auread]] · [[Draxis]] · [[Annaphira]]
