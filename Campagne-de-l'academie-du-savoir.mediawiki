@@ -10,7 +10,7 @@ L'Académie du Savoir envoie ses plus jeunes membres à la recherche d'objets, c
 |Race 
 |Session / Rang
 |-
-| rowspan="3"| M. 
+| rowspan="4"| M. 
 | [[Barbara]]
 | Barbare 
 | Humaine
@@ -26,6 +26,11 @@ L'Académie du Savoir envoie ses plus jeunes membres à la recherche d'objets, c
 | Minotaure
 | 2 / 3
 |-
+| [[Mona]]
+| Moine (Voie des Éléments)
+| Feral (Hyène)
+| 1 / 2
+|-
 | rowspan="2"| N.
 | [[Acabadabra]]  
 | Sorcière
@@ -37,7 +42,7 @@ L'Académie du Savoir envoie ses plus jeunes membres à la recherche d'objets, c
 | Humain
 | 2 / 4
 |-
-| rowspan="5"|G.
+| rowspan="6"|G.
 | [[Le Nain]]
 | Roublard (Assassin)
 | Nain
@@ -61,7 +66,12 @@ L'Académie du Savoir envoie ses plus jeunes membres à la recherche d'objets, c
 | [[Xinox]]
 | Moine (Voie des éléments)
 | Felys
-| 1 / 1
+| 1 / 2
+|-
+| [[Tûnn]]
+| Chasseur Sanguinaire (Ordre de la Lune Pâle)
+| Féral (Rat)
+| 1 / 2
 |-
 |Am.
 |[[Celestio]] 
@@ -157,6 +167,13 @@ L'Académie du Savoir envoie ses plus jeunes membres à la recherche d'objets, c
 |-
 | Résumé
 |colspan="2"| A la cité-Minière de Phlantar, nos aventuriers sont chargés de la capture de l'Alchimiste [[Grorm]] et l'empècher de détruire la source même de création du Sombre-Acier, un minerai extrêmement puissant.
+|-
+|2x8
+|[[La Joie des Espaces Extra dimensionnels]]
+|1 Juillet 2025
+|-
+| Résumé
+|colspan="2"| Deux Féraux se retrouvent dans un étrange Manoir perdu au milieu de la mer Astrale. Ils ne se souviennent pas pourquoi, et leurs souvenirs sont éparpillés dans le domaine. Une étrange créature semble rôder aussi...
 |}
 
 = Infos =
