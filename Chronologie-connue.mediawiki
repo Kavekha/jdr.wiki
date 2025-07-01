@@ -132,6 +132,10 @@ La date de réference est celle de l'exploration des ruines de la vieille tour d
 | Jour 34
 | Le meneur des Oxideurs, [[Grorm]] l'Alchimiste, est arrêté mais parvient à s'échapper et se sacrifie pour détruire la Roche Primordiale de Sombre-Acier de [[Phlantar]], ruinant la production de la cité-minière. Dans les jours qui suivront commerces et autorités abandonneront la cité. La république de [[Phlantar]] sera alors annoncée.
 |[[Les Mines de Phlantar|2x7]]
+|-
+| Jour 42
+| Deux Féraux se retrouvent dans un étrange Manoir perdu au milieu de la mer Astrale. Ils ne se souviennent pas pourquoi, et leurs souvenirs sont éparpillés dans le domaine. Une étrange créature semble rôder aussi...
+|[[La Joie des Espaces Extra-dimensionnels|2x8]]
 |}
 
 = Les Territoires =
