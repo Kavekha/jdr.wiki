@@ -38,30 +38,46 @@
 |
 |}
 
-
 = Membres =
 
 {| class="wikitable"
 !colspan="2"|Académie du Savoir
 |-
 | Haut Conseil
-|
+| ?
 |-
 | Grands Maitres
-| [[Oshran]]
+| [[Oshran]] · [[Arabelle de Cecilas]]
 |-
 | Maitres / Professeurs
 | [[Eimrich]]
 |-
-| Hauts membres
-| [[Pavi]] · [[Acabadabra]] · [[Nei]]
+| Compagnons (Rang 4)
+|
 |-
-| Membres
-| [[Celestio]] · [[Barbara]] · [[Lenain]] · [[Grumble]]
+| Initiés (Rang 3)
+| [[Barbara]] · [[Nei]] · [[Acabadabra]] · [[Pavi]] · [[Bartoloméo]] · [[Jager]] · [[Kylus]] · [[Kimiko]]
+|-
+| Apprentis (Rang 2) 
+| [[Grumble]] · [[Gagonn]] · [[Soulélé]] · [[Sass]] · [[Xinox]] · [[Tûnn]]
+|-
+| Novices (Rang 1) 
+| [[Lenain]] · [[Mona]]
+|-
+| Aspirants (Rang 0)
+| [[Celestio]]
 |-
 | Anciens membres
 |[[Kalepo]] 
 |}
+
+== Hierarchie ==
+* Aspirants : Mission d'épreuve pour rejoindre l'Académie.
+* Novices : Premier rang après une épreuve, pour les non-mages.
+* Apprentis : S'atteint après une mission accomplie, ou rang de début pour les mages intermédiaires.
+* Initiés : S'atteint après trois missions accomplies, ou rang de début pour les mages.
+* Compagnons : S'atteint après six missions accomplies.
+* Maitres : S'atteint après dix missions ou un accomplissement particulier. Indépendance et moyens.
 
 
 = Histoire =
