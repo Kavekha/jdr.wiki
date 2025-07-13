@@ -1,0 +1,62 @@
+{| class="wikitable"
+!colspan="2"|Xan
+|-
+|Type
+|NPC
+|-
+!colspan="2"|Informations
+|-
+|Ascendance
+| Demi-Elfe
+|-
+| Classe
+| Sorcier?
+|-
+| Niveau
+| 0
+|-
+|Age
+| 25 ans
+|-
+|Lieu
+| [[Norbrande]]
+|-
+|Connexions
+|?
+|-
+|Affiliations connues
+|?
+|-
+|Religion
+|Inconnue
+|-
+|Position
+|Vendeur de l'Apothicairerie de [[Sophie]]
+|-
+!colspan="2"|Statut
+|-
+|statut
+| Vivant
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+|[[Sous le regard des Abysses]]
+|-
+|Mentionné dans
+|[[Un livre plein de secrets]]
+|-
+|Première rencontre
+|[[Un livre plein de secrets]]
+|-
+|Dernière rencontre
+|[[Affaire de Guilde]]
+|-
+|Nombre de sessions
+|3
+|}
+
+= Apparence =
+
+= Aventures en Norbrande =
+* Maintient le commerce de l'Apothicairerie. Subit l'attaque des fidèles de [[Quiloron]]. 
