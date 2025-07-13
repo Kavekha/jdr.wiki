@@ -1,0 +1,65 @@
+{| class="wikitable"
+!colspan="2"|Zonazaan
+|-
+|Type
+|NPC
+|-
+!colspan="2"|Informations
+|-
+| Autres noms 
+| L’Ingénieur raté
+|-
+|Ascendance
+| Gnome
+|-
+| Classe
+| Artificier?
+|-
+| Niveau
+| 1?
+|-
+|Age
+| 30 ans
+|-
+|Lieu
+| [[Norbrande]]
+|-
+|Connexions
+|[[Polanu]]
+|-
+|Affiliations connues
+|
+|-
+|Religion
+|Grand Pommier
+|-
+|Position
+|Ingenieur de la Communauté de la Graine de Nara-Baer.
+|-
+!colspan="2"|Statut
+|-
+|statut
+| Vivant
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+|[[Sous le regard des Abysses]]
+|-
+|Mentionné dans
+|[[Labyrinthe]]
+|-
+|Première rencontre
+|[[Labyrinthe]]
+|-
+|Dernière rencontre
+|[[Labyrinthe]]
+|-
+|Nombre de sessions
+|1
+|}
+
+= Apparence =
+
+= Aventures en Norbrande =
+* Assure la maintenance des engrenages des fausses maisons du quartier Gnome de Nara-Baer. 
