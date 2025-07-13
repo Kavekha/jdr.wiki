@@ -1,0 +1,66 @@
+{| class="wikitable"
+!colspan="2"|Affaire de guilde
+|-
+|Campagne
+|[[Sous le regard des Abysses]]
+|-
+|Arc
+|[[L'Héritage d'Obsidienne]]
+|-
+|Épisode
+|1x27
+|-
+|Date
+|13 Juillet 2025
+|-
+| Avec
+| [[Draky]] · [[Jethro]] · [[Sophie]]
+|-
+| Lieu
+| [[Norbrande]]
+|-
+| Antagoniste(s)
+| [[Quiloron]] · [[Malorne]]
+|-
+| Allié(es)
+|[[Narbek]] · [[Toret Aleback]] · [[Xan]] · [[Telmrik]]
+|-
+| Autre(s)
+| [[Sigmard]] · [[Kerik]]
+|-
+!colspan="2"| Ordre
+|-
+|Précédent
+|Suivant
+|-
+|[[Labyrinthe]]
+|
+|}
+
+= Déroulement =
+
+= Personnages =
+== Nouveaux ==
+* [[Toret Aleback]], jeune cartographe Nain.
+* [[Sigmard]], Maitre de la Guilde des Apothicaires.
+* [[Kerik]], demi-orc du village de [[Sophie]], contrôlé par "le Maitre de l'Eau" puis libéré. 
+* [[Vortulax]] (Non nommé), homme d'affaire.
+
+== Connus ==
+* [[Xan]]
+* Arvincen, garde maladroit.
+* Vingard, garde ambitieux.
+* Graïde, garde. 
+* [[Malorne]]
+* [[Neltor]], capitaine de gardes.
+
+== Mentionnés ==
+* [[Roi Sorcier]]
+* [[Polanu]]
+
+
+= Notes =
+* 1190 xp.
+
+
+== Conséquences == 
