@@ -1,0 +1,67 @@
+{| class="wikitable"
+!colspan="2"|Toret Aleback
+|-
+|Type
+|NPC
+|-
+!colspan="2"|Informations
+|-
+| Autres noms 
+| 
+|-
+|Ascendance
+| Nain
+|-
+| Classe
+| Cartographe
+|-
+| Niveau
+| 0
+|-
+|Age
+| 23 ans
+|-
+|Lieu
+| [[BriseWyrm]]
+|-
+|Connexions
+|[[Narbek]] · [[Oriastr]]
+|-
+|Affiliations connues
+|[[Oriastr]]
+|-
+|Religion
+|Inconnue.
+|-
+|Position
+|Apprenti Cartographe de [[BriseWyrm]] · Étudiant étranger.
+|-
+!colspan="2"|Statut
+|-
+|statut
+| Vivant
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+|[[Sous le regard des Abysses]]
+|-
+|Mentionné dans
+|[[Affaire de Guilde]]
+|-
+|Première rencontre
+|[[Affaire de Guilde]]
+|-
+|Dernière rencontre
+|[[Affaire de Guilde]]
+|-
+|Nombre de sessions
+|1
+|}
+
+= Apparence =
+Jeune nain, cheveux et barbe courts. 
+
+= Aventures en Norbrande =
+* Organise la cartographie et l'exploration des tunnels pour [[Jethro]].
+* Cherche les passages alentours de la taverne et l'apothicairerie, ainsi qu'avec les entrepôts.
