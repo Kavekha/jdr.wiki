@@ -53,12 +53,15 @@
 |[[Dans la Gueule du Dragon]]
 |-
 |Dernière rencontre
-|[[Dans la Gueule du Dragon]]
+|[[Affaire de Guilde]]
 |-
 |Nombre de sessions
-|1
+|3
 |}
 
 = Apparence =
 
 = Aventures en Norbrande =
+* Détruit les ouvrages en contradiction avec la religion du Dieu-Dragon. 
+* Veut la destruction ou la soumission du quartier Gnome de Nara-Baer.
+* Humilier les hérétiques ou criminels comme [[Telmrik]].
