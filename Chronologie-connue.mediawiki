@@ -87,6 +87,10 @@ La date de réference est celle de l'exploration des ruines de la vieille tour d
 | Jour 65
 | Un assaut de [[Malorne]] contre le quartier gnome se déroule sans conséquence forte. Nos héros parviennent à le traverser et faire la connaissance de l'Archidruidesse [[Polanu]]. 
 |[[Labyrinthe|1x26]]
+|-
+| Jour 73
+| L'apothicairerie de nos héros est attaquée par des agents manipulés d'un mystérieux [[Quiloron |"Maitre des Eaux"]].
+|[[Affaire de guilde|1x27]]
 |}
 
 == Chronologie de la compagnie des Maladroits ==
