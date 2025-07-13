@@ -67,6 +67,13 @@ Troisième arc de la campagne [[Sous le regard des abysses]]. Il succède à [[L
 |-
 | Résumé
 |colspan="2"| Déterminé à rencontrer les Druides Gnomes, [[Draky]] infiltre avec [[Sophie]] une équipe de soldats de l'Inquisiteur [[Malorne]] dont l'objectif est d'atteindre le centre du quartier gnome assiégé. 
+|-
+|1x27
+|[[Affaire de guilde]]
+|13 Juillet 2025
+|-
+| Résumé
+|colspan="2"| L'apothicairerie de nos héros est attaqué par un groupe d'individus sous l'effet d'une potion magique étrange. L'enquête conduit sur plein de pistes : membres d'un culte ancien représenté par un cercle avec un point au centre, manipulations de la guilde des Apothicaires...?
 |}
 
 
