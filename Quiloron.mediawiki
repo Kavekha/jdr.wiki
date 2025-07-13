@@ -1,0 +1,63 @@
+{| class="wikitable"
+!colspan="2"|Quiloron
+|-
+|Type
+|NPC
+|-
+!colspan="2"|Informations
+|-
+| Autres noms 
+| "Maitre de l'Eau"
+|-
+|Ascendance
+| Aboleth
+|-
+| Danger
+| 10
+|-
+|Age
+| Très vieux.
+|-
+|Lieu
+| [[Norbrande]]
+|-
+|Connexions
+|[[Oeil des Abysses]]
+|-
+|Affiliations connues
+|[[Oeil des Abysses]] · [[Kerik]]
+|-
+|Religion
+|Inconnue
+|-
+|Position
+|Maitre du Culte à [[Norbrande]] · Cofondateur du Culte de [[Oeil des Abysses]]
+|-
+!colspan="2"|Statut
+|-
+|statut
+| Vivant
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+|[[Sous le regard des Abysses]]
+|-
+|Mentionné dans
+|[[Affaire de guilde]]
+|-
+|Première rencontre
+|
+|-
+|Dernière rencontre
+|
+|-
+|Nombre de sessions
+|0
+|}
+
+= Apparence =
+Un mélange de poisson et d'anguille de très grande taille, translucide comme une méduse avec la bouche d'un grand ver. 
+
+= Aventures en Norbrande =
+* A contrôlé mentalement le demi-orc [[Kerik]] pour le faire cambrioler des apothicaires, notamment celle de [[Sophie]]. 
