@@ -53,12 +53,16 @@
 |[[Dans la Gueule du Dragon]]
 |-
 |Dernière rencontre
-|[[Dans la Gueule du Dragon]]
+|[[Affaire de guilde]]
 |-
 |Nombre de sessions
-|1
+|2
 |}
 
 = Apparence =
+Le Nain le plus poilu de la région. On voit a peine ses yeux. 
 
 = Aventures en Norbrande =
+* Accueille [[Jethro]] au nom de [[Oriastr]].
+* Lui présente différents lieux possibles où sa guilde pourrait s'installer. 
+* Assiste [[Jethro]] pour trouver des gens de confiance, notamment [[Toret Aleback]]. 
