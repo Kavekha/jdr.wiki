@@ -1,0 +1,65 @@
+{| class="wikitable"
+!colspan="2"|Sigmard
+|-
+|Type
+|NPC
+|-
+!colspan="2"|Informations
+|-
+| Autres noms 
+| 
+|-
+|Ascendance
+| Humaine
+|-
+| Classe
+| Marchand
+|-
+| Niveau
+| 0
+|-
+|Age
+| 40 ans
+|-
+|Lieu
+| [[Norbrande]]
+|-
+|Connexions
+|[[Vortulax]]
+|-
+|Affiliations connues
+|?
+|-
+|Religion
+|Inconnue
+|-
+|Position
+|Chef de la Guilde des Artisans.
+|-
+!colspan="2"|Statut
+|-
+|statut
+| Vivant
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+|[[Sous le regard des Abysses]]
+|-
+|Mentionné dans
+|[[Affaire de Guilde]]
+|-
+|Première rencontre
+|[[Affaire de Guilde]]
+|-
+|Dernière rencontre
+|[[Affaire de Guilde]]
+|-
+|Nombre de sessions
+|1
+|}
+
+= Apparence =
+
+= Aventures en Norbrande =
+* Reçoit [[Sophie]] dans la guilde et lui propose un contrat d'achat d'une plante qui semble liée aux potions de force consommées par les agents du symbole de [[Quiloron]].
