@@ -1,0 +1,75 @@
+{| class="wikitable"
+!colspan="2"|Brombrix
+|-
+|Joueur
+|M.
+|-
+!colspan="2"|Informations
+|-
+| Autres noms 
+| 
+|-
+|Ascendance
+|Forgelier
+|-
+|Age
+|1235 ans.
+|-
+| Historique
+| Marin
+|-
+| Classe
+| Guerrier
+|-
+| Niveau
+| 1 (330 xp)
+|-
+|Lieu
+| Retrouvé dans les tréfonds de la mer par le Capitaine [[Xorn]].
+|-
+| Famille
+| Aucune connue.
+|-
+|Connexions
+|[[Schabernack]] · [[Lyra]]
+|-
+|Affiliations connues
+| [[Equipage du Goellant Sanguinaire]]
+|-
+|Religion
+|Inconnue
+|-
+!colspan="2"|Statut
+|-
+|statut
+|Vivant
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+|[[Campagne des Archipels]]
+|-
+|Mentionné dans
+|[[Le Naufrage du Goellant Sanguinaire]]
+|-
+|Première rencontre
+|[[Le Naufrage du Goellant Sanguinaire]]
+|-
+|Dernière rencontre
+|[[Le Naufrage du Goellant Sanguinaire]]
+|-
+|Sessions
+| 1
+|}
+
+= Apparence =
+= Aventures avec le Capitaine [[Xorn]] =
+
+= Informations =
+* Se bats avec une faux nommée "Faucheuse" cachée dans son corps.
+* Cache des armes dans son corps. 
+* Est fait en Orien, un métal supportant l'eau et les profondeurs maritimes. 
+
+== Motivations ==
+* Etre libre.
+* Eviter de tuer des gens.  
