@@ -1,0 +1,64 @@
+{| class="wikitable"
+!colspan="2"|Xorn
+|-
+|Type
+|NPC
+|-
+!colspan="2"|Informations
+|-
+| Autres noms 
+| Le Capitaine
+|-
+|Ascendance
+| Humain
+|-
+|Classe
+| Occultiste associé à une forme d'ombre.  
+|-
+|Niveau
+| 5
+|-
+|Age
+| 43 ans.
+|-
+|Lieu
+| ?
+|-
+|Connexions
+|[[Equipage du Goellant Sanguinaire]] · [[Finaldon]]
+|-
+|Affiliations connues
+|[[Equipage du Goellant Sanguinaire]] · L'Ombre. 
+|-
+|Position
+|Capitaine du Goellant Sanguinaire
+|-
+|Religion
+|Inconnue 
+|-
+!colspan="2"|Statut
+|-
+|statut
+|Vivant
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+||[[Campagne des Archipels]]
+|-
+|Mentionné dans
+|[[Le Naufrage du Goellant Sanguinaire]]
+|-
+|Première rencontre
+|[[Le Naufrage du Goellant Sanguinaire]]
+|-
+|Dernière rencontre
+|[[Le Naufrage du Goellant Sanguinaire]]
+|-
+|Nombre de sessions
+|1
+|}
+
+= Apparence =
+
+= Aventures avec les Pirates Malgré Eux =
