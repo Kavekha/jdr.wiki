@@ -1,0 +1,72 @@
+{| class="wikitable"
+!colspan="2"|Schabernack
+|-
+|Joueur
+|M.
+|-
+!colspan="2"|Informations
+|-
+| Autres noms 
+| 
+|-
+|Ascendance
+|Humaine
+|-
+|Age
+|20 ans.
+|-
+| Historique
+| Marin
+|-
+| Classe
+| Sorcière
+|-
+| Niveau
+| 1 (330 xp)
+|-
+|Lieu
+| Membre de l'équipage du Capitaine [[Xorn]] depuis la destruction de son village.
+|-
+| Famille
+| Tuée suite au massacre du Capitaine [[Xorn]].
+|-
+|Connexions
+|[[Schabernack]] · [[Brombrix]]
+|-
+|Affiliations connues
+| [[Equipage du Goellant Sanguinaire]]
+|-
+|Religion
+|Inconnue
+|-
+!colspan="2"|Statut
+|-
+|statut
+|Vivante
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+|[[Campagne des Archipels]]
+|-
+|Mentionné dans
+|[[Le Naufrage du Goellant Sanguinaire]]
+|-
+|Première rencontre
+|[[Le Naufrage du Goellant Sanguinaire]]
+|-
+|Dernière rencontre
+|[[Le Naufrage du Goellant Sanguinaire]]
+|-
+|Sessions
+| 1
+|}
+
+= Apparence =
+= Aventures avec le Capitaine Xorn =
+
+= Informations =
+* Une menteuse hors paire, très intimidante. 
+
+== Motivations ==
+* Venger sa famille et son village en tuant le capitaine [[Xorn]].   
