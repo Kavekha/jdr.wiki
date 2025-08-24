@@ -1,0 +1,64 @@
+{| class="wikitable"
+!colspan="2"|Finaldon
+|-
+|Type
+|NPC
+|-
+!colspan="2"|Informations
+|-
+| Autres noms 
+| L'Halfelin
+|-
+|Ascendance
+| Halfelin
+|-
+|Classe
+| Prêtre  
+|-
+|Niveau
+| 7
+|-
+|Age
+| 37 ans.
+|-
+|Lieu
+| ?
+|-
+|Connexions
+|[[Xorn]]
+|-
+|Affiliations connues
+|[[Equipage du Goellant Sanguinaire]]
+|-
+|Position
+|Conseiller du Capitaine [[Xorn]] au sein de l' [[Equipage du Goellant Sanguinaire]]
+|-
+|Religion
+|Inconnue ([[Kalynr]])
+|-
+!colspan="2"|Statut
+|-
+|statut
+|Vivant
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+||[[Campagne des Archipels]]
+|-
+|Mentionné dans
+|[[Le Naufrage du Goellant Sanguinaire]]
+|-
+|Première rencontre
+|[[Le Naufrage du Goellant Sanguinaire]]
+|-
+|Dernière rencontre
+|[[Le Naufrage du Goellant Sanguinaire]]
+|-
+|Nombre de sessions
+|1
+|}
+
+= Apparence =
+
+= Aventures avec les Pirates Malgré Eux =
