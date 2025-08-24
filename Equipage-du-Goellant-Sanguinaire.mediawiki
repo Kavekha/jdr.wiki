@@ -1,0 +1,102 @@
+{| class="wikitable"
+!colspan="2"| Goellant Sanguinaire
+|-
+|Autres noms
+|Pirates du Capitaine [[Xorn]]
+|-
+|Type
+| Pirate · Activités criminelles
+|-
+|Base
+|Inconnue
+|-
+|Objectifs
+|Saccager des villages · Trouver le trésor des Brumes Mortelles
+|-
+!colspan="2"|Membres
+|-
+|Individus
+| 15 (40 originellement)
+|-
+|Ascendances
+|Multiples (Majorité Humaine).
+|-
+!colspan="2"|Relations diplomatiques
+|-
+|Allégeance
+|Aucune connue
+|-
+|Alliés
+|Aucun connu
+|-
+|Ennemis
+|[[Princes Marchands]]
+|-
+|Neutres
+|
+|-
+!colspan="2"|Histoire
+|-
+|Date de création
+|
+|}
+
+= Hauts faits connus =
+* Destruction du village de [[Schabernack]].  
+
+= Equipage =
+{| class="wikitable"
+!colspan="4"|Organisation
+|-
+!Capitaine
+|colspan="2" |[[Xorn]]
+|-
+!Second
+|colspan="2" |Jeshol 
+|-
+! Bosco
+|colspan="2" | Galk le Puant
+|-
+! Quartier-Maitre
+|colspan="2" | Volkryn
+|-
+|Equipage actuel
+|Malori (Goliath) · Mirork (Demi-Orc) · Gregun (Nain) · Dordarin (Nouveau cuisinier) · Carisira (Medecin) · Adrik (Humain) · Chuck (Humain) · [[Lyra]] · [[Schabernack]]
+|-
+!Passagers
+|[[Finaldon]] · [[Brombrix]]
+|-
+|Ancien équipage (Décédés)
+| Sorlack · Relm · Yamoth
+|}
+
+= Membres =
+[[Xorn]] : A ordonné le sac du village de [[Schabernack]].
+
+[[Finaldon]] : Connaissait l'emplacement de [[Brombrix]] et semble en savoir plus sur le secret du trésor des Brumes Mortelles.
+
+<u>Jeshol</u> : Humain. A capturé le trio de Pirates Malgré Eux pendant le combat dans l'épave lors [[Le Naufrage du Goellant Sanguinaire|Naufrage du Goellant Sanguinaire]]. Connait l'emplacement du trésor de [[Xorn]] sur l'Ile du Naufrage.
+
+<u>Galk</u>  : Gnome puant. Bosco. 
+
+<u>Volkryn</u>  : Drakeide blanc. Quartier-maitre.
+
+<u>Malori</u>  : Goliath. Maltraite les faibles comme Chuck. Assomé à coup de trait ensorcelé par [[Schabernack]]. 
+
+<u>Mirork</u>  : Demi-Orc. Assommé par [[Lyra]] puis [[Brombrix]]. Maltraité.
+
+<u>Gregun</u>  : Nain. Accompagne [[Xorn]] pour cacher le trésor de [[Xorn]].  
+
+<u>Dordarin</u>  : Humain. Nouveau cuisinier après le décès de Sorlack.  
+
+<u>Carisira</u>  : Humaine. Medecin. Froide et efficace. 
+
+<u>Adrik</u>  : Humain. Capturé par [[Schabernack]] qui l'a dépouillé de sa gemme magique brillante. Reprise après la capture du trio.  
+
+<u>Chuck</u>  : Humain. Maltraité. Ami de [[Schabernack]]. Prêt à se mutiner avec elle pour trouver le trésor des Brumes Mortelles.  
+
+<u>''Relm''</u> +  : Humain. Tué par de jeunes Khutics dans la grotte servant de refuge. 
+
+<u>''Yamoth''</u> +  : Humain. Tué par de jeunes Khutics dans la grotte servant de refuge. 
+
+<u>''Sorlack''</u> + : Humain. Ancien cuisinier, mort lors du naufrage.  
