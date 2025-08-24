@@ -68,10 +68,10 @@ Cette dépense est équivalente à Niv x Niv x 10 pièces d'or. Le but est d'enc
 | Chuck
 |-
 |Opposants
-| [[Xorn]] · Le Prêtre Halfelin
+| [[Xorn]] · [[Finaldon]]
 |-
 | Autres
-| [[Equipage du Goellant Sanguinaire]] · Malori (Goliath) · Galk (Gnome qui pue) · Mirork (Demi-Orc) · Vokryn (Drakeide Blanc) · Gregun (Nain) · Jeshol (Humain, Second de [[Xorn]]) · Dordarin (Nouveau cuisinier) · Carisira (Medecin) · Adrik (Humain)
+| [[Equipage du Goellant Sanguinaire]]
 |-
 !Lieux
 |colspan="2"|
