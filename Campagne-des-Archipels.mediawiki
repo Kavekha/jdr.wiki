@@ -1,0 +1,78 @@
+Nous suivons les aventures de jeunes gens mêlés malgré eux à des pirates et le projet de leur sombre capitaine [[Xorn]] de pénétrer dans l'Ile des Brumes Mortelles où se cacherait un incroyable trésor.  
+
+
+= Personnages principaux = 
+
+{| class="wikitable"
+!Joué par 
+|Nom
+|Classe
+|Race 
+|Niveau
+|-
+| rowspan="1"| M. 
+| [[Brombrix]]
+| Guerrier
+| Forelier
+| 1 (330 xp)
+|-
+| rowspan="1"|G.
+| [[Schabernack]]
+| Sorcière
+| Humaine
+| 1 (330 xp)
+|-
+|B.
+|[[Lyra]] 
+|Druide
+|Humaine
+| 1 (330 xp)
+|}
+
+= Progression =
+Pour note : outre l'expérience, il est requis du temps et des dépenses pour passer au niveau suivant.
+Cette dépense est équivalente à Niv x Niv x 10 pièces d'or. Le but est d'encourager la chasse aux trésors.  
+
+{| class="wikitable"
+!Niveau
+!Atteint
+!Session
+|-
+|1
+|[[Le Naufrage du Goellant Sanguinaire]]
+|1
+|}
+
+
+= Aventures =
+{| class="wikitable"
+!No
+|Titre
+|Date 
+|-
+|3x1
+|[[Le Naufrage du Goellant Sanguinaire]]
+|24 Aout 2025
+|-
+| Résumé
+|colspan="2"| Nos héros se trouvent pris dans le naufrage du Goellant Sanguinaire, bateau du terrible Capitaine [[Xorn]]. 
+|}
+
+= Infos =
+
+{| class="wikitable"
+!colspan="3"|Pirates Malgré eux
+|-
+!rowspan="3"|Personnes
+|Alliés
+| Chuck
+|-
+|Opposants
+| [[Xorn]] · Le Prêtre Halfelin
+|-
+| Autres
+| [[Equipage du Goellant Sanguinaire]] · Malori (Goliath) · Galk (Gnome qui pue) · Mirork (Demi-Orc) · Vokryn (Drakeide Blanc) · Gregun (Nain) · Jeshol (Humain, Second de [[Xorn]]) · Dordarin (Nouveau cuisinier) · Carisira (Medecin) · Adrik (Humain)
+|-
+!Lieux
+|colspan="2"|
+|}
