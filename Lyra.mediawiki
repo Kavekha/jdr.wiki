@@ -1,0 +1,72 @@
+{| class="wikitable"
+!colspan="2"|Lyra
+|-
+|Joueur
+|B.
+|-
+!colspan="2"|Informations
+|-
+| Autres noms 
+| 
+|-
+|Ascendance
+|Humaine
+|-
+|Age
+|12 ans.
+|-
+| Historique
+| Charlatane
+|-
+| Classe
+| Druidesse
+|-
+| Niveau
+| 1 (330 xp)
+|-
+|Lieu
+| Passagère clandestine du Goellant Sanguinaire du Capitaine [[Xorn]]. Née à Xandar. 
+|-
+| Famille
+| Aucune connue.
+|-
+|Connexions
+|[[Schabernack]] · [[Brombrix]]
+|-
+|Affiliations connues
+| [[Equipage du Goellant Sanguinaire]]
+|-
+|Religion
+|Inconnue
+|-
+!colspan="2"|Statut
+|-
+|statut
+|Vivante
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+|[[Campagne des Archipels]]
+|-
+|Mentionné dans
+|[[Le Naufrage du Goellant Sanguinaire]]
+|-
+|Première rencontre
+|[[Le Naufrage du Goellant Sanguinaire]]
+|-
+|Dernière rencontre
+|[[Le Naufrage du Goellant Sanguinaire]]
+|-
+|Sessions
+| 1
+|}
+
+= Apparence =
+= Aventures avec le Capitaine [[Xorn]] =
+
+= Informations =
+* Est capable de se transformer en petit serpent. 
+
+== Motivations ==
+* Se rendre dans un lieu qu'elle a découvert sur une carte.  
