@@ -13,10 +13,10 @@
 | Humain
 |-
 |Classe
-| Occultiste associé à une forme d'ombre.  
+| Occultiste (Protégé du Non-Mort).  
 |-
 |Niveau
-| 5
+| 6
 |-
 |Age
 | 43 ans.
