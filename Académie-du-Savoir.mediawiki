@@ -59,10 +59,10 @@
 | [[Barbara]] · [[Nei]] · [[Acabadabra]] · [[Pavi]] · [[Bartoloméo]] · [[Jager]] · [[Kylus]] · [[Kimiko]]
 |-
 | Apprentis (Rang 2) 
-| [[Grumble]] · [[Gagonn]] · [[Soulélé]] · [[Sass]] · [[Xinox]] · [[Tûnn]]
+| [[Grumble]] · [[Gagonn]] · [[Soulélé]] · [[Sass]] · [[Tûnn]]
 |-
 | Novices (Rang 1) 
-| [[Lenain]] · [[Mona]]
+| [[Lenain]] · [[Mona]] · [[Xinox]]
 |-
 | Aspirants (Rang 0)
 | [[Celestio]]
