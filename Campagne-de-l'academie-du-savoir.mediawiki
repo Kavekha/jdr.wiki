@@ -8,93 +8,110 @@ L'Académie du Savoir envoie ses plus jeunes membres à la recherche d'objets, c
 |Nom
 |Classe
 |Race 
-|Session / Rang
+|Session
+|
 |-
 | rowspan="4"| M. 
 | [[Barbara]]
 | Barbare 
 | Humaine
-| 3 / 2
+| 3 
+| Apprentie (r2)
 |-
 | [[Grumble]]
 | Rôdeuse (Maitre des bêtes)
 | Gobeline
-| 2 / 3
+| 2
+| Initiée (r3)
 |-
 | [[Gagonn]]
 | Paladin (Serment de la Vengeance)
 | Minotaure
-| 2 / 3
+| 2
+| Initié (r3)
 |-
 | [[Mona]]
 | Moine (Voie des Éléments)
 | Feral (Hyène)
-| 1 / 2
+| 1 
+| Novice (r1)
 |-
 | rowspan="2"| N.
 | [[Acabadabra]]  
 | Sorcière
 | Humaine 
-| 1 / 3
+| 1
+| Initiée (r3)
 |-
 | [[Bartoloméo]]  
 | Prêtre de la Guerre
 | Humain
-| 2 / 4
+| 2 
+| Initié (r3)
 |-
 | rowspan="6"|G.
 | [[Le Nain]]
 | Roublard (Assassin)
 | Nain
-| 1 / 1
+| 1
+| Novice (r1)
 |-
 | [[Nei]]
 | Ocultiste
 | Gobeline?
-| 2 / 4
+| 2
+| Initiée (r3)
 |-
 | [[Soulélé]]
 | Roublard (Voleur arcanique)
 | Humain
-| 1 / 2
+| 1
+| Apprenti (r2)
 |-
 | [[Sass]]
 | Roublarde (assassin)
 | Humaine
-| 2 / 1
+| 2
+| Apprentie (r2)
 |-
 | [[Xinox]]
 | Moine (Voie des éléments)
 | Felys
-| 1 / 2
+| 1
+| Novice (r1)
 |-
 | [[Tûnn]]
 | Chasseur Sanguinaire (Ordre de la Lune Pâle)
 | Féral (Rat)
-| 1 / 2
+| 1
+| Apprenti (r2)
 |-
 |Am.
 |[[Celestio]] 
 |Rôdeur (Chasseur)
 |Felys
-| 1 / 1
+| 1 
+| Aspirant (r0)
 |-
 |rowspan="2"|J.
 |[[Jager]] 
 |Rôdeur (Chasseur)
 |Halfelin
-| 3 / 3
+| 3 
+| Initié (r3)
 |-
 |[[Kylus]] 
 |Magicien (Evocateur)
 |Demi-Elfe
-| 1 / 3
+| 1
+| Initié (r3)
 |-
 |B.
 |[[Kimiko]] 
 |Moine
 |Tieffeline
-| 3 / 2
+| 3 
+| Initiée (r3)
 |}
 
 = Progression =
@@ -118,62 +135,80 @@ L'Académie du Savoir envoie ses plus jeunes membres à la recherche d'objets, c
 !No
 |Titre
 |Date 
+| Meta
 |-
 |2x1
 |[[La gloriette des Illustres Magiciens]]
 |24 Aout 2024
+|Faerie
 |-
 | Résumé
 |colspan="2"| Kalepo, camarade de la compagnie, demande aux aventuriers de déposer ses cendres dans la gloriette des Illustres magiciens, sur son île natale.
+|
 |-
 |2x2
 |[[Suivre le fil]]
 |21 Septembre 2024
+| Rituel
 |-
 | Résumé
 |colspan="2"| Deux gobelins de la Compagnie sont chargés de récupérer le venin d'une araignée errante pour accomplir un rituel.
+|
 |-
 |2x3
 |[[Pleine lune]]
 |29 Octobre 2024
+| Rituel · Fils de Norag
 |-
 | Résumé
 |colspan="2"| Attaquées par des loups en route pour Verbois, nos deux gobelines se trouvent mêlées à une histoire d'enlèvements d'enfants et de monstres.
+|
 |-
 |2x4
 |[[Au centre du cratère]]
 |26 Février 2025
+| Esprit Cristal
 |-
 | Résumé
 |colspan="2"| Nos aventuriers se rendent dans la forêt où s'est écrasé une météore venue d'une déchirure dans le ciel pour en percer les secrets.
+|
 |-
 |2x5
 |[[Le chasseur nocturne]]
 |26 Mars 2025
+|
 |-
 | Résumé
 |colspan="2"| En voyage au travers les plaines, nos aventuriers autour du feu entendent un cri horrible au loin, et il semble se rapprocher. 
+|
 |-
 |2x6
 |[[Les Cryptes de Azaramin]]
 |16 Avril 2025
+| Reine-Liche
 |-
 | Résumé
 |colspan="2"| Venus récupérer une relique sacrée pour le rituel de [[Oshran]], deux aventuriers se trouvent mêlées à la disparition d'acolytes par des goules.
+|
 |-
 |2x7
 |[[Les Mines de Phlantar]]
 |26 Avril 2025
+| Révolution
 |-
 | Résumé
 |colspan="2"| A la cité-Minière de Phlantar, nos aventuriers sont chargés de la capture de l'Alchimiste [[Grorm]] et l'empècher de détruire la source même de création du Sombre-Acier, un minerai extrêmement puissant.
+|
 |-
 |2x8
 |[[La Joie des Espaces Extra dimensionnels]]
 |1 Juillet 2025
+| Esprit-Cristal
 |-
 | Résumé
-|colspan="2"| Deux Féraux se retrouvent dans un étrange Manoir perdu au milieu de la mer Astrale. Ils ne se souviennent pas pourquoi, et leurs souvenirs sont éparpillés dans le domaine. Une étrange créature semble rôder aussi...
+|colspan="2"| Deux Féraux se retrouvent dans un étrange Manoir perdu au milieu de la mer Astrale. Ils ne se souviennent pas pourquoi, et leurs souvenirs 
+sont éparpillés dans le domaine. Une étrange créature semble rôder aussi...
+|
 |}
 
 = Infos =
