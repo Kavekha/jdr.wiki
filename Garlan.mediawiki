@@ -1,0 +1,71 @@
+{| class="wikitable"
+!colspan="2"|Garlan
+|-
+|Type
+|NPC
+|-
+!colspan="2"|Informations
+|-
+| Autres noms 
+| Le Drake Rouge
+|-
+|Ascendance
+| Drakeide Rouge
+|-
+|Classe
+| Druide
+|-
+|Niveau
+| 3
+|-
+|Age
+| 28 ans.
+|-
+|Lieu
+| Nomade
+|-
+|Connexions
+|[[Silk]]
+|-
+|Affiliations connues
+| Les Drakes Rouges (Anciennement)
+|-
+|Position
+|Ancien fondateur des Drakes Rouges. 
+|-
+|Religion
+|Inconnue
+|-
+!colspan="2"|Statut
+|-
+|statut
+|Vivant
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+||[[Campagne de l'academie du savoir |Academie du Savoir]]
+|-
+|Mentionné dans
+|[[Traque dans les neiges]]
+|-
+|Première rencontre
+|[[Traque dans les neiges]]
+|-
+|Dernière rencontre
+|[[Traque dans les neiges]]
+|-
+|Nombre de sessions
+|1
+|}
+
+= Apparence =
+Des ecailles écarlates, une robe brune, du tissu enroulé autour de ses bras et jambes. 
+
+= Histoire et influence =
+Fondateur d'un groupe de mercenaires assez standard, jusqu'à leur capture et extermination par la Guenaude Tsolka dites "Globule", à des fins de recherche pour le compte de [[Fresrek]]. 
+
+= La Révolution de Phlantar =
+Après avoir été sauvé par [[Silk]] et ses alliés des griffes de Globule, Garlan a décidé de rejoindre la cité-libre de [[Phlantar]]. Il est aussi très concerné par l'Artefact de [[Nim Bragos]] que les héros ont envoyés au capitaine après l'avoir sauvé. 
+
+
