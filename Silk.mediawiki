@@ -1,0 +1,74 @@
+{| class="wikitable"
+!colspan="2"|Silk
+|-
+|Joueur
+|N.
+|-
+!colspan="2"|Informations
+|-
+| Autres noms 
+| 
+|-
+|Ascendance
+|Humain
+|-
+|Age
+|25 ans
+|-
+| Historique
+| Criminel
+|-
+| Classe
+| Roublard (Assassin)
+|-
+| Niveau
+| 5
+|-
+|Lieu
+| Tombegel
+|-
+| Famille
+| Inconnue
+|-
+|Connexions
+|[[Laya]] · [[Dynamite]] · [[Moineau]] · [[Shklonk]]
+|-
+|Affiliations connues
+| [[Académie du Savoir]]
+|-
+|Religion
+|Inconnue
+|-
+!colspan="2"|Statut
+|-
+|statut
+|Vivant
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+|[[Campagne de l'academie du savoir|Académie du Savoir]]
+|-
+|Mentionné dans
+|[[Traque dans les neiges]]
+|-
+|Première rencontre
+|[[Traque dans les neiges]]
+|-
+|Dernière rencontre
+|[[Traque dans les neiges]]
+|-
+|Sessions
+|1
+|}
+
+
+= Apparence =
+Petite taille, un peu ventripotent. Surprenamment agile. 
+
+= Aventures avec l'Académie du Savoir =
+== La Révolution de Phlantar ==
+Silk a participé à la [[Traque dans les neiges| récupération]] de l'Artefact de [[Nim Bragos]] afin d'obtenir le soutien du Contrebandier pour la ville. Il a notamment reveillé et sauvé le Drakeide Rouge [[Garlan]].
+
+= Notes =
+* Epée courte +2
