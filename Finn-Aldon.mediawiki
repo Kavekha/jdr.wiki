@@ -1,5 +1,5 @@
 {| class="wikitable"
-!colspan="2"|Finaldon
+!colspan="2"|Finn Aldon
 |-
 |Type
 |NPC
@@ -13,7 +13,7 @@
 | Halfelin
 |-
 |Classe
-| Prêtre  
+| Prêtre (Tombe) 
 |-
 |Niveau
 | 7
