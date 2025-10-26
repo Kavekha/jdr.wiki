@@ -1,0 +1,75 @@
+{| class="wikitable"
+!colspan="2"|Dynamite
+|-
+|Joueur
+|G.
+|-
+!colspan="2"|Informations
+|-
+| Autres noms 
+| 
+|-
+|Ascendance
+|Humain
+|-
+|Age
+|20 ans
+|-
+| Historique
+| ?
+|-
+| Classe
+| Sorcière (?)
+|-
+| Niveau
+| 5
+|-
+|Lieu
+| Tombegel
+|-
+| Famille
+| Inconnue
+|-
+|Connexions
+|[[Laya]] · [[Silk]] · [[Moineau]] · [[Shklonk]]
+|-
+|Affiliations connues
+| [[Académie du Savoir]]
+|-
+|Religion
+|Inconnue
+|-
+!colspan="2"|Statut
+|-
+|statut
+|Vivant
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+|[[Campagne de l'academie du savoir|Académie du Savoir]]
+|-
+|Mentionné dans
+|[[Traque dans les neiges]]
+|-
+|Première rencontre
+|[[Traque dans les neiges]]
+|-
+|Dernière rencontre
+|[[Traque dans les neiges]]
+|-
+|Sessions
+|1
+|}
+
+
+= Apparence =
+Non-binaire, cheveux courts et blonds.  
+
+= Aventures avec l'Académie du Savoir =
+== La Révolution de Phlantar ==
+Dynamite a participé à la [[Traque dans les neiges| récupération]] de l'Artefact de [[Nim Bragos]] afin d'obtenir le soutien du Contrebandier pour la ville. 
+
+= Notes =
+* Flûte terrifiante
+* Globe Flottant
