@@ -167,80 +167,70 @@ L' [[Académie du Savoir]] envoie ses plus jeunes membres à la recherche d'obje
 !No
 |Titre
 |Date 
-| Meta
 |-
 |2x1
 |[[La gloriette des Illustres Magiciens]]
 |24 Aout 2024
-|Faerie
 |-
 | Résumé
 |colspan="2"| Kalepo, camarade de la compagnie, demande aux aventuriers de déposer ses cendres dans la gloriette des Illustres magiciens, sur son île natale.
-|
 |-
 |2x2
 |[[Suivre le fil]]
 |21 Septembre 2024
-| Rituel
 |-
 | Résumé
 |colspan="2"| Deux gobelins de la Compagnie sont chargés de récupérer le venin d'une araignée errante pour accomplir un rituel.
-|
 |-
 |2x3
 |[[Pleine lune]]
 |29 Octobre 2024
-| Rituel · Fils de Norag
 |-
 | Résumé
 |colspan="2"| Attaquées par des loups en route pour Verbois, nos deux gobelines se trouvent mêlées à une histoire d'enlèvements d'enfants et de monstres.
-|
 |-
 |2x4
 |[[Au centre du cratère]]
 |26 Février 2025
-| Esprit Cristal
 |-
 | Résumé
 |colspan="2"| Nos aventuriers se rendent dans la forêt où s'est écrasé une météore venue d'une déchirure dans le ciel pour en percer les secrets.
-|
 |-
 |2x5
 |[[Le chasseur nocturne]]
 |26 Mars 2025
-|
 |-
 | Résumé
 |colspan="2"| En voyage au travers les plaines, nos aventuriers autour du feu entendent un cri horrible au loin, et il semble se rapprocher. 
-|
 |-
 |2x6
 |[[Les Cryptes de Azaramin]]
 |16 Avril 2025
-| Reine-Liche
 |-
 | Résumé
 |colspan="2"| Venus récupérer une relique sacrée pour le rituel de [[Oshran]], deux aventuriers se trouvent mêlées à la disparition d'acolytes par des goules.
-|
 |-
 |2x7
 |[[Les Mines de Phlantar]]
 |26 Avril 2025
-| Révolution
 |-
 | Résumé
 |colspan="2"| A la cité-Minière de Phlantar, nos aventuriers sont chargés de la capture de l'Alchimiste [[Grorm]] et l'empècher de détruire la source même de création du Sombre-Acier, un minerai extrêmement puissant.
-|
 |-
 |2x8
 |[[La Joie des Espaces Extra dimensionnels]]
 |1 Juillet 2025
-| Esprit-Cristal
 |-
 | Résumé
 |colspan="2"| Deux Féraux se retrouvent dans un étrange Manoir perdu au milieu de la mer Astrale. Ils ne se souviennent pas pourquoi, et leurs souvenirs 
 sont éparpillés dans le domaine. Une étrange créature semble rôder aussi...
-|
+|-
+|2x9
+|[[Traque dans les neiges]]
+|26 Octobre 2025
+|-
+| Résumé
+|colspan="2"| Les Protecteurs de Phlantar envoient des membres obtenir le soutien politique et logistique du contrebandier Halfelin [[Nim Bragos]]. Ce support se pait d'un service à lui rendre : récuperer un mysterieux coffre transporté par un groupe de mercenaires au travers les montagnes. 
 |}
 
 = Infos =
