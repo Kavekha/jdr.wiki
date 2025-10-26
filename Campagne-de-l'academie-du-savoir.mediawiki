@@ -240,13 +240,13 @@ sont éparpillés dans le domaine. Une étrange créature semble rôder aussi...
 |-
 !rowspan="3"|Personnes
 |Alliés
-|[[Kalepo]] · [[Lucienne]] · [[Kodan]] · [[Kargut]] · [[Tibal]]
+|[[Kalepo]] · [[Lucienne]] · [[Kodan]] · [[Kargut]] · [[Tibal]] · [[Garlan]]
 |-
 |Opposants
-|Graine Malefique · [[Turian]] · [[Berth]] · [[Norag]] · [[Esprit-Crystal]] · Chasseur Nocturne · Père [[Regiban]] · Crâne Murmurant (Reine-Liche [[Azaramine]])
+|Graine Malefique · [[Turian]] et les Soeurs Guenaudes · [[Berth]] · [[Norag]] · [[Esprit-Crystal]] · Chasseur Nocturne · Père [[Regiban]] · Crâne Murmurant (Reine-Liche [[Azaramine]])
 |-
 | Autres
-| [[Onegia]] · [[Augal]] · [[Zakin]] · [[Oshran]] · [[Forel]]
+| [[Onegia]] · [[Augal]] · [[Zakin]] · [[Oshran]] · [[Forel]] · [[Nim Bragos]]
 |-
 !Lieux
 |colspan="2"|[[Ilzagal]] · [[Irthos Rasvim]] · Morteforet (Clans Nains) · [[Verbois]] · [[Azrem]] · Cratère des Cristaux · Longues Plaines
