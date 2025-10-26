@@ -36,6 +36,12 @@ L' [[Académie du Savoir]] envoie ses plus jeunes membres à la recherche d'obje
 | 1 
 | Novice (r1)
 |-
+| [[Laya]]
+| Chasseuse de Sang (Lycanthropie)
+| Humaine
+| 1 
+| Apprentie (r2)
+|-
 | rowspan="2"| N.
 | [[Acabadabra]]  
 | Sorcière
@@ -48,6 +54,12 @@ L' [[Académie du Savoir]] envoie ses plus jeunes membres à la recherche d'obje
 | Humain
 | 2 
 | Initié (r3)
+|-
+| [[Silk]]
+| Roublard (Assassin)
+| Humain
+| 1 
+| Novice (r1)
 |-
 | rowspan="6"|G.
 | [[Le Nain]]
@@ -86,6 +98,12 @@ L' [[Académie du Savoir]] envoie ses plus jeunes membres à la recherche d'obje
 | 1
 | Apprenti (r2)
 |-
+| [[Dynamite]]
+| Sorcière
+| Humain
+| 1 
+| Initiée (r3)
+|-
 |Am.
 |[[Celestio]] 
 |Rôdeur (Chasseur)
@@ -112,6 +130,20 @@ L' [[Académie du Savoir]] envoie ses plus jeunes membres à la recherche d'obje
 |Tieffeline
 | 3 
 | Initiée (r3)
+|-
+|Bri.
+|[[Moineau]] 
+|Moine
+|Demi-Orc
+|1
+|Novice (r1)
+|-
+|Armo.
+|[[Shklonk]] 
+|Barbare
+|Demi-Orc
+|1
+|Novice (r1)
 |}
 
 = Progression =
