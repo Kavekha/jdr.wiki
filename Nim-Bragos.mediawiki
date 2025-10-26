@@ -1,0 +1,71 @@
+{| class="wikitable"
+!colspan="2"|Nim Bragos
+|-
+|Type
+|NPC
+|-
+!colspan="2"|Informations
+|-
+| Autres noms 
+| Le Patriarche
+|-
+|Ascendance
+| Halfelin
+|-
+|Classe
+| Contrebandier
+|-
+|Niveau
+| 0
+|-
+|Age
+| 55 ans.
+|-
+|Lieu
+| Nomade
+|-
+|Connexions
+|[[Silk]]
+|-
+|Affiliations connues
+|Famille Bragos
+|-
+|Position
+|Chef d'une Fratrie de la Famille Bragos. 
+|-
+|Religion
+|Inconnue
+|-
+!colspan="2"|Statut
+|-
+|statut
+|Vivant
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+||[[Campagne de l'academie du savoir |Academie du Savoir]]
+|-
+|Mentionné dans
+|[[Traque dans les neiges]]
+|-
+|Première rencontre
+|[[Traque dans les neiges]]
+|-
+|Dernière rencontre
+|[[Traque dans les neiges]]
+|-
+|Nombre de sessions
+|1
+|}
+
+= Apparence =
+Vêtements de qualité, des favoris et fume la pipe. Très jovial et à l'aise.
+
+= Histoire et influence =
+L'Halfelin est connu dans les milieux criminels comme un homme d'affaire en maitrise de son sujet, attaché à sa famille mais moins pour ses agents intérimaires. 
+
+= La Révolution de Phlantar =
+Les protecteurs de [[Phlantar]] ont contacté Nim Bragos pour avoir son soutien et l'exclusivité de ses services dans les conflits politiques à venir contre ses opposants. Des membres de l'Académie assurent pour lui une [[Traque dans les neiges|mission]] dans les montagnes de Tombegel pour récupéré pour lui un coffre contenant un Artefact inconnu. 
+
+
