@@ -1,0 +1,73 @@
+{| class="wikitable"
+!colspan="2"|Laya
+|-
+|Joueur
+|M.
+|-
+!colspan="2"|Informations
+|-
+| Autres noms 
+| 
+|-
+|Ascendance
+|Humain
+|-
+|Age
+|20 ans
+|-
+| Historique
+| Criminelle
+|-
+| Classe
+| Chasseuse de Sang (Lycanthropie)
+|-
+| Niveau
+| 5
+|-
+|Lieu
+| Tombegel
+|-
+| Famille
+| Inconnue
+|-
+|Connexions
+|[[Silk]] · [[Dynamite]] · [[Moineau]] · [[Shklonk]]
+|-
+|Affiliations connues
+| [[Académie du Savoir]]
+|-
+|Religion
+|Inconnue
+|-
+!colspan="2"|Statut
+|-
+|statut
+|Vivante
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+|[[Campagne de l'academie du savoir|Académie du Savoir]]
+|-
+|Mentionné dans
+|[[Traque dans les neiges]]
+|-
+|Première rencontre
+|[[Traque dans les neiges]]
+|-
+|Dernière rencontre
+|[[Traque dans les neiges]]
+|-
+|Sessions
+|1
+|}
+
+
+= Apparence =
+
+= Aventures avec l'Académie du Savoir =
+== La Révolution de Phlantar ==
+Laya a participé à la [[Traque dans les neiges| récupération]] de l'Artefact de [[Nim Bragos]] afin d'obtenir le soutien du Contrebandier pour la ville. Elle est venue en aide à un Hibours dont les yeux ont été arrachés et utilisés par une Guenaude pour créer un Mutant.  
+
+= Notes =
+* Armure d'écaille +1
