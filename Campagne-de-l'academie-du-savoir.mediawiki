@@ -11,7 +11,7 @@ L' [[Académie du Savoir]] envoie ses plus jeunes membres à la recherche d'obje
 |Session
 |
 |-
-| rowspan="4"| M. 
+| rowspan="5"| M. 
 | [[Barbara]]
 | Barbare 
 | Humaine
@@ -42,7 +42,7 @@ L' [[Académie du Savoir]] envoie ses plus jeunes membres à la recherche d'obje
 | 1 
 | Apprentie (r2)
 |-
-| rowspan="2"| N.
+| rowspan="3"| N.
 | [[Acabadabra]]  
 | Sorcière
 | Humaine 
@@ -61,7 +61,7 @@ L' [[Académie du Savoir]] envoie ses plus jeunes membres à la recherche d'obje
 | 1 
 | Novice (r1)
 |-
-| rowspan="6"|G.
+| rowspan="7"|G.
 | [[Le Nain]]
 | Roublard (Assassin)
 | Nain
