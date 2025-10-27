@@ -27,7 +27,7 @@
 |Précédent
 |Suivant
 |-
-|[[Equipage du Goellant Sanguinaire]]
+|[[Le Naufrage du Goellant Sanguinaire]]
 |
 |}
 
@@ -41,7 +41,11 @@
 * Pendant la nuit, [[Brombrix]] constate la montée des eaux ou la chute de l'ile, qu'il suppose être une créature monstrueuse. 
 * Au petit matin, [[Mallori]] arrive avec une bouteille d'alcool qu'il a trouvé flottant dans l'eau que [[Schabernack]] reconnait être issu de son village. Le Goliath veut le partager avec chaque membre de l'équipage ayant participé au pillage. 
 == Marée haute soudaine ! ==
-* Lorsque l'eau commence à se deverser
+* Lorsque l'eau commence à se déverser, et [[Brombrix]] hurle l'information à l'équipage.
+* Chacun commence à s'enfuir par la grotte sur ordre de [[Jeshol]] en prenant une caisse si possible. Le capitaine [[Xorn]] prends ses cartes.
+* Alors que la plupart des membres commence à monter la falaise au dessus de la grotte, une projection d'eau venue des couloirs de la grotte propulse [[Brombrix] dans la mer.
+* Sous l'eau, [[Brombrix]] aperçoit l'épave du Goellant Sanguinaire mais surtout des créatures ressemblant à des poissons avec bras et jambes, armés de trident, s'approchent en grand nombre vers la surface de l'île.
+* Le Capitaine [[Xorn]] ordonne a des membres de son équipage d'aller récuperer [[Brombrix]] tombé à l'eau, et [[Mallori]] et [[Schabernack]] s'y précipitent. 
 == Séparation ==
 == Combats dans la tour ==
 
