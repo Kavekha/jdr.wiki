@@ -56,6 +56,13 @@ Cette dépense est équivalente à Niv x Niv x 10 pièces d'or. Le but est d'enc
 |-
 | Résumé
 |colspan="2"| Nos héros se trouvent pris dans le naufrage du Goellant Sanguinaire, bateau du terrible Capitaine [[Xorn]]. 
+|-
+|3x2
+|[[Marée haute]]
+|27 Octobre 2025
+|-
+| Résumé
+|colspan="2"| L'Ile de nos héros naufragés s'enfonce dans les eaux tandis que des Kuo-Toa sortent de la mer pour capturer des victimes. 
 |}
 
 = Infos =
