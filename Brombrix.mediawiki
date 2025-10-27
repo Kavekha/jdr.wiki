@@ -7,7 +7,7 @@
 !colspan="2"|Informations
 |-
 | Autres noms 
-| 
+| L'Armure Vivante
 |-
 |Ascendance
 |Forgelier
@@ -22,7 +22,7 @@
 | Guerrier
 |-
 | Niveau
-| 1 (330 xp)
+| 1 (660 xp)
 |-
 |Lieu
 | Retrouvé dans les tréfonds de la mer par le Capitaine [[Xorn]].
@@ -56,10 +56,10 @@
 |[[Le Naufrage du Goellant Sanguinaire]]
 |-
 |Dernière rencontre
-|[[Le Naufrage du Goellant Sanguinaire]]
+|[[Marée Haute]]
 |-
 |Sessions
-| 1
+| 2
 |}
 
 = Apparence =
