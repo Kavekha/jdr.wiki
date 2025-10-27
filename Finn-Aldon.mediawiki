@@ -34,7 +34,7 @@
 |Conseiller du Capitaine [[Xorn]] au sein de l' [[Equipage du Goellant Sanguinaire]]
 |-
 |Religion
-|Inconnue ([[Kalynr]])
+|[[Kalynr]]
 |-
 !colspan="2"|Statut
 |-
@@ -53,10 +53,10 @@
 |[[Le Naufrage du Goellant Sanguinaire]]
 |-
 |Dernière rencontre
-|[[Le Naufrage du Goellant Sanguinaire]]
+|[[Marée Haute]]
 |-
 |Nombre de sessions
-|1
+|2
 |}
 
 = Apparence =
