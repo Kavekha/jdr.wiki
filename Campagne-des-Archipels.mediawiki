@@ -14,13 +14,13 @@ Nous suivons les aventures de jeunes gens mêlés malgré eux à des pirates et 
 | [[Brombrix]]
 | Guerrier
 | Forelier
-| 1 (330 xp)
+| 1 (660 xp)
 |-
 | rowspan="1"|G.
 | [[Schabernack]]
 | Sorcière
 | Humaine
-| 1 (330 xp)
+| 1 (660 xp)
 |-
 |B.
 |[[Lyra]] 
