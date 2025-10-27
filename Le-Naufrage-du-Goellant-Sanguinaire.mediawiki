@@ -5,7 +5,7 @@
 |[[Campagne des Archipels]]
 |-
 |Arc
-|Le tésor des Brumes Mortelles
+|Le trésor des Brumes Mortelles
 |-
 |Episode
 |3x1
@@ -28,7 +28,7 @@
 |Suivant
 |-
 |
-|
+|[[Marée haute]]
 |}
 
 = Déroulement =
