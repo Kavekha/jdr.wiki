@@ -74,13 +74,13 @@
 |}
 
 = Membres =
+== Actuels ==
 [[Xorn]] : A ordonné le sac du village de [[Schabernack]].
 
 [[Finn Aldon]] : Connaissait l'emplacement de [[Brombrix]] et semble en savoir plus sur le secret du trésor des Brumes Mortelles.
 
 <u>Jeshol</u> : Humain. A capturé le trio de Pirates Malgré Eux pendant le combat dans l'épave lors [[Le Naufrage du Goellant Sanguinaire|Naufrage du Goellant Sanguinaire]]. Connait l'emplacement du trésor de [[Xorn]] sur l'Ile du Naufrage.
 
-<u>Galk</u>  : Gnome puant. Bosco. Disparu après l'attaque des Kuo-Toa.  
 
 <u>Volkryn</u>  : Drakeide blanc. Quartier-maitre.
 
@@ -89,6 +89,10 @@
 <u>Mirork</u>  : Demi-Orc. Assommé par [[Lyra]] puis [[Brombrix]]. Maltraité.
 
 <u>Gregun</u>  : Nain. Accompagne [[Xorn]] pour cacher le trésor de [[Xorn]].  
+
+
+== Passés ==
+<u>Galk</u>  : Gnome puant. Bosco. Disparu après l'attaque des Kuo-Toa.  
 
 <u>Dordarin</u>  : Humain. Nouveau cuisinier après le décès de Sorlack. Disparu après l'attaque des Kuo-Toa.    
 
