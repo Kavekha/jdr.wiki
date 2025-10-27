@@ -39,7 +39,7 @@
 |?
 |-
 |Domaine(s)
-|Vie · Lumière
+|Vie · Tombe
 |-
 |Temples majeurs
 |Inconnu
@@ -58,7 +58,7 @@
 !colspan="2"|Apparitions
 |-
 |Campagne
-|[[Campagne de l'academie du savoir|Académie du Savoir]] · [[Sous le regard des Abysses]]
+|[[Campagne de l'academie du savoir|Académie du Savoir]] · [[Sous le regard des Abysses]] · [[Campagne des Archipels]]
 |-
 |Mentionné dans
 |[[Les Cryptes de Azaramin]]
@@ -70,7 +70,18 @@
 |
 |}
 
-= Relations =
-* Compagnie des Bras Cassés ([[Xinox]] et [[Gagonn]]).
-** Inimité - Niveau 0 [1/4] : Le groupe a tué [[Regiban]], un prêtre corrompu d' [[Alidane]] ayant manifesté de l’intérêt pour [[Kalynr]].
-** Amitié - Niveau 0 [1/4] : La mort de [[Regiban]] donne l'opportunité au Dieu de s'en emparer et en faire son serviteur.
+= Aventures = 
+
+== Mentions ==
+* [[Les Cryptes de Azaramin]]
+* [[Marée haute]]
+
+= Académie du Savoir =
+== La Reine-Liche ==
+Les membres [[Xinox]] et [[Gagonn]] ont éliminés un prêtre corrompu de [[Alidane]] tombé sous l'influence de [[Kalynr]]. Ils ont empéchés la résurrection de [[Azaramine]]. 
+
+= Agents =
+* Reine-Liche [[Azaramine]] : Phylactère est une énorme émeraude, propriété d'un marchand quelconque.
+* [[Regiban]] : Prêtre corrompu tué, dont l'Ame appartient désormais au Dieu.  
+* [[Finn Aldon]] : Un Prêtre des Archipels.
+* [[Xorn]] : Protégé de l'Immortel.
