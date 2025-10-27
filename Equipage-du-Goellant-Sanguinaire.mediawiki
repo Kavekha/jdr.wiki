@@ -16,7 +16,7 @@
 !colspan="2"|Membres
 |-
 |Individus
-| 15 (40 originellement)
+| 8 (40 originellement, 15 après le naufrage)
 |-
 |Ascendances
 |Multiples (Majorité Humaine).
@@ -61,10 +61,10 @@
 |colspan="2" | Volkryn
 |-
 |Equipage actuel
-|Malori (Goliath) · Mirork (Demi-Orc) · Gregun (Nain) · Chuck (Humain) · [[Lyra]] · [[Schabernack]]
+|Malori (Goliath) · Mirork (Demi-Orc) · Gregun (Nain) · Chuck (Humain) · [[Schabernack]]
 |-
 | Disparus
-| Dordarin · Carisira (Medecin) · Adrik (Humain) · Galk le Puant
+| Dordarin · Carisira (Medecin) · Adrik (Humain) · Galk le Puant · [[Lyra]]
 |-
 !Passagers
 |[[Finn Aldon]] · [[Brombrix]]
