@@ -55,13 +55,16 @@
 |colspan="2" |Jeshol 
 |-
 ! Bosco
-|colspan="2" | Galk le Puant
+|colspan="2" | ??
 |-
 ! Quartier-Maitre
 |colspan="2" | Volkryn
 |-
 |Equipage actuel
-|Malori (Goliath) · Mirork (Demi-Orc) · Gregun (Nain) · Dordarin (Nouveau cuisinier) · Carisira (Medecin) · Adrik (Humain) · Chuck (Humain) · [[Lyra]] · [[Schabernack]]
+|Malori (Goliath) · Mirork (Demi-Orc) · Gregun (Nain) · Chuck (Humain) · [[Lyra]] · [[Schabernack]]
+|-
+| Disparus
+| Dordarin · Carisira (Medecin) · Adrik (Humain) · Galk le Puant
 |-
 !Passagers
 |[[Finn Aldon]] · [[Brombrix]]
