@@ -22,7 +22,7 @@
 | Sorcière
 |-
 | Niveau
-| 1 (330 xp)
+| 1 (660 xp)
 |-
 |Lieu
 | Membre de l'équipage du Capitaine [[Xorn]] depuis la destruction de son village.
@@ -56,10 +56,10 @@
 |[[Le Naufrage du Goellant Sanguinaire]]
 |-
 |Dernière rencontre
-|[[Le Naufrage du Goellant Sanguinaire]]
+|[[Marée Haute]]
 |-
 |Sessions
-| 1
+|2
 |}
 
 = Apparence =
