@@ -40,6 +40,7 @@
 * La voie est ouverte par [[Shklonk]], qui fait une mauvaise chute et est retenu par [[Moineau]].
 * Les trois autres suivent sans encombre. 
 * Pourquoi sont-ils ici?
+
 == Le campement du Contrebandier ==
 * Deux jours auparavant, ils arrivaient au camp Halfelin pour y rencontrer le contrebandier [[Nim Bragos]].
 * Leur objectif est d'obtenir le soutien du Contrebandier à la cité de [[Phlantar]] et des menaces de guerre à venir. 
@@ -50,12 +51,21 @@
 * L'hypothèse est que le groupe se soit perdu ou ait été victime d'un incident. A eux de s'y rendre.
 * Ils reçoivent une avance de 250 pièces d'or sur la promesse d'un total de 1000 pièces d'or. 
 * Hors de la tente, les Halfelins attendent avec leurs stands pour leur vendre au mieux leur camelote. Des potions sont achetés ainsi qu'un globe lumineux magique trouvé par [[Silk]]. 
-* [[Dynamite]] assure une réduction des coûts tandis que [[Laya]] évite à [[Shklonk]] de se faire arnaquer. 
+* [[Dynamite]] assure une réduction des coûts tandis que [[Laya]] évite à [[Shklonk]] de se faire arnaquer.
+ 
 == Au travers la Montagne ==
 * Nos héros traversent une rivière gelée grâce à un sort de vol de [[Dynamite]] et la force de [[Laya]] pour transporter chaque membre de l'équipe d'un coté à l'autre.
 * Dans un plateau au dela, ils aperçoivent un Hibours. Un Hibours entouré à distance de singes humanoïdes appairant en chasse. [[Laya]] découvre que ses yeux ont été arrachés. 
 * Un combat s'enchaine contre les Singes et même l'Hibours. Le groupe les élimine rapidement. [[Laya]] soigne le Hibours et lui permets de trouver refuge. 
+
 == La tente ==
+* Au sommet de la montagne, le groupe découvre une tente en peau de bêtes abandonnée au vent. Le blizzard s'approche.
+* [[Silk]] s'y rends discrètement et constate la présence d'un homme attaché, des sacs de couchage et diverses affaires ici et là. Aucun coffre.
+* Le groupe pénètre dans la tente et dévoile le corps : pas d'yeux, pas de langue, pas de dents.
+* L'hypothèse est posée d'un règlement de compte entre les membres des Drakes Rouges.
+* [[Shklonk]] et [[Moineau]] vont récupérer du feu, [[Laya]] enterre le corps, [[Dynamite]] et [[Silk]] explorent les alentours et constatent la présence d'un chemin marqué par des batons de marche, ainsi que la trace de deux ou trois corps trainés au sol.
+* Le groupe décide de se réfugier dans la tente pour laisser le Blizzard passer. 
+
 == Après le blizzard ==
 == La caverne et le gorille ==
 == Le laboratoire secret ==
