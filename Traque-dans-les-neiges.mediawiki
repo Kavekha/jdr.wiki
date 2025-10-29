@@ -52,11 +52,13 @@
 * Ils reçoivent une avance de 250 pièces d'or sur la promesse d'un total de 1000 pièces d'or. 
 * Hors de la tente, les Halfelins attendent avec leurs stands pour leur vendre au mieux leur camelote. Des potions sont achetés ainsi qu'un globe lumineux magique trouvé par [[Silk]]. 
 * [[Dynamite]] assure une réduction des coûts tandis que [[Laya]] évite à [[Shklonk]] de se faire arnaquer.
- 
+
 == Au travers la Montagne ==
 * Nos héros traversent une rivière gelée grâce à un sort de vol de [[Dynamite]] et la force de [[Laya]] pour transporter chaque membre de l'équipe d'un coté à l'autre.
 * Dans un plateau au dela, ils aperçoivent un Hibours. Un Hibours entouré à distance de singes humanoïdes appairant en chasse. [[Laya]] découvre que ses yeux ont été arrachés. 
-* Un combat s'enchaine contre les Singes et même l'Hibours. Le groupe les élimine rapidement. [[Laya]] soigne le Hibours et lui permets de trouver refuge. 
+* Un combat s'enchaine contre les Singes et même l'Hibours. Le groupe les élimine rapidement. 
+* L'hypothèse de [[Silk]], que l'hibours soit un druide, ne se confirme pas : la créature reste etendue au sol.
+* [[Laya]] soigne le Hibours et lui permets de trouver refuge. 
 
 == La tente ==
 * Au sommet de la montagne, le groupe découvre une tente en peau de bêtes abandonnée au vent. Le blizzard s'approche.
@@ -67,7 +69,24 @@
 * Le groupe décide de se réfugier dans la tente pour laisser le Blizzard passer. 
 
 == Après le blizzard ==
+* Au petit matin, le paysage a changé sous les coups du Blizzard. Les traces ont disparues.
+* [[Dynamite]] lance sur [[Laya]] un sort de vol pour qu'elle puisse observer de haut la situation.
+* A plusieurs centaines de mètres de là, [[Laya]] aperçoit une grotte dans la paroi montagneuse qui se présente à elle.
+* Plus inquiétant, elle croit voir une forme de gorille à la recherche de quelque chose sur cette paroi, et celui-ci soudain s'arrête comme s'il l'avait vu aussi.
+* Une fois l'information révélée, le groupe décide de partir vers la grotte.
+
 == La caverne et le gorille ==
+* Arrivés à la caverne, le groupe constate qu'elle est bien plus profonde qu'imaginé.
+* [[Moineau]] constate la présence de plumes de Hibours, et décide de la suivre.
+* Cela les conduit à Thalia, tieffelin sorcière membre des Drakes Rouges, et connaissance de [[Dynamite]].
+* Seules [[Dynamite]] et [[Laya]] s'approchent d'elle, constatant qu'elle est en vie.
+* [[Laya]] tente de la soigner, mais fait tomber de sa cape une fiole provoquant une explosion achevant la Tieffelin et blessant les deux femmes. 
+* [[Silk]] et [[Shklonk]] partent en exploration, pendant que [[Moineau]] soigne les blessés.
+* [[Silk]] entends dans l'un des boyaux de la grotte des cris d'animaux torturés. Il découvre un passage secret ouvrant sur un tunnel artificiel et conduisant sans doute à un laboratoire. 
+* Alors que [[Moineau]] soigne ses camarades, la créature à l'allure de Gorille - en réalité un monstre composé de différents animaux et de mécanismes - attirée par le bruit s'attaque à eux. 
+* La créature s'avère dangereuse mais [[Silk]] et [[Shklonk]] arrivent à temps pour prêter main forte et reprendre l'avantage.
+* Le groupe hésite, mais décide de pénétrer dans le tunnel. 
+
 == Le laboratoire secret ==
 
 = Notes =
