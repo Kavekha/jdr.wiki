@@ -1,0 +1,60 @@
+{| class="wikitable"
+!colspan="2"|Globule
+|-
+|Type
+|NPC
+|-
+!colspan="2"|Informations
+|-
+| Autres noms 
+| Tsolka
+|-
+|Ascendance
+| Grande Guenaude Verte
+|-
+| Dangerosité
+| 5
+|-
+|Age
+| Inconnu.
+|-
+|Lieu
+| [[Tombegel]]
+|-
+|Connexions
+|[[Turian]] · [[Fresrek]]
+|-
+|Affiliations connues
+| Les Soeurs Gueunaudes
+|-
+|Position
+| Disciple de [[Fresrek]]. 
+|-
+|Religion
+|Inconnue
+|-
+!colspan="2"|Statut
+|-
+|statut
+|Morte
+|-
+| Tuée par
+| Attaques d'opportunité de [[Laya]], [[Moineau]], [[Garlan]] et [[Shklonk]]
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+||[[Campagne de l'academie du savoir |Academie du Savoir]]
+|-
+|Mentionné dans
+|[[Traque dans les neiges]]
+|-
+|Première rencontre
+|[[Traque dans les neiges]]
+|-
+|Dernière rencontre
+|[[Traque dans les neiges]]
+|-
+|Nombre de sessions
+|1
+|}
