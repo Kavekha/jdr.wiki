@@ -1,0 +1,84 @@
+{| class="wikitable"
+!colspan="2"|Cité Libre de Phlantar
+|-
+|Type
+| Cité libre
+|-
+|Dirigeant
+|[[Calan]] (Temporaire) · [[Allessandra]] (Ancienement)
+|-
+|Armée
+| Armée improvisée
+|-
+|Cultes
+|Culte de [[Hansë]] · Geste d' [[Artedar]] · Divinité de [[Bartoloméo]]
+|-
+!colspan="2"|Relations diplomatiques
+|-
+|Alliés
+|République d' [[Amaldie]] · Les Oxydeurs
+|-
+|Ennemis
+|[[Académie du savoir]] · [[Dévoreur|Armée du Dévoreur]] · Clan Pierre-Feu de [[BriseWyrm]]
+|-
+|Neutres
+|
+|-
+!colspan="2"|Géographie
+|-
+|Plan d'existence
+|Monde
+|-
+|Région
+|Bassin
+|-
+!colspan="2"|Histoire
+|-
+|Date de création
+|
+|}
+
+
+= Histoire =
+
+== Fondation ==
+=== Officiellement ===
+
+= Société =
+Les riches en Haute Ville, les pauvres dans la Basse Ville.  
+
+Cité État, portuaire, vivant du commerce avec les cités voisines.  
+
+
+= Population =
+
+{| class="wikitable"
+!colspan="2"|Population
+|-
+| Figures historiques
+| [[Grorm]], libérateur de la Cité-Minière
+|-
+| Conseil
+| [[Calan]] le Pelerin, temporairement la tête de la Cité.  <br/>
+[[Takis]], chef de la Guilde des Voleurs. <br />
+|-
+| Notables
+| 
+|-
+| Personnalités
+| [[Iniforg]], demi-orc membre de la Guilde des Voleurs. <br />
+[[Sass]], membre de la Guilde des Voleurs.
+|-
+| Habitants
+| [[Fairfax]], mineur et magouilleur. 
+|-
+| Anciens habitants
+| [[Arabelle de Cecilas]], dirigeante du Chapitre de l' [[Académie du Savoir]] <br />
+[[Razarg Ossépée]], chef de la Garnison <br />
+[[Allessandra]] la Redoutable, chef du Clergé de [[Alidane]] de la Cité-Minière.
+|-
+| Criminels recherchés
+| [[Grorm]], anciennement.
+|}
+
+= Lieux notables =
