@@ -83,11 +83,40 @@
 * [[Laya]] tente de la soigner, mais fait tomber de sa cape une fiole provoquant une explosion achevant la Tieffelin et blessant les deux femmes. 
 * [[Silk]] et [[Shklonk]] partent en exploration, pendant que [[Moineau]] soigne les blessés.
 * [[Silk]] entends dans l'un des boyaux de la grotte des cris d'animaux torturés. Il découvre un passage secret ouvrant sur un tunnel artificiel et conduisant sans doute à un laboratoire. 
-* Alors que [[Moineau]] soigne ses camarades, la créature à l'allure de Gorille - en réalité un monstre composé de différents animaux et de mécanismes - attirée par le bruit s'attaque à eux. 
+* Alors que [[Moineau]] soigne ses camarades, la créature à l'allure de Gorille - en réalité un monstre composé de différents animaux dont les yeux de l'Hibours et de mécanismes en métaux divers - attirée par le bruit s'attaque à eux. 
 * La créature s'avère dangereuse mais [[Silk]] et [[Shklonk]] arrivent à temps pour prêter main forte et reprendre l'avantage.
 * Le groupe hésite, mais décide de pénétrer dans le tunnel. 
 
 == Le laboratoire secret ==
+* La première salle est constituée d'une table et des instruments chirurgicaux. Des notes peuvent être trouvés au sujet des Drakeides, et mentionnent un certain [[Fresrek]]. 
+* Guidés par les cris d'animaux, le groupe arrive dans une grande salle pleine de cages où sont enfermées des créatures singes similaires à celles rencontrées au cour de leur périple. 
+* Dans ces cages, nos héros découvrent la guerrière demi-orc Bruga, que [[Silk]] libère de sa cage avec une telle efficacité qu'on peut se demander si elle était bien fermée. 
+* Bruga explique que [[Garlan]], Iovus et Thalia ont été capturés par le Gorille et apporté jusqu'à une créature à la chevelure hirsute, des griffes gigantesques et des yeux sortant de leurs orbites que le groupe surnomme rapidement "Globule". 
+* Dans une pièce à part, le groupe trouve l'équipement des voyageurs capturés au fil des décennies. Le coffre de [[Nim Bragos]], objet de leur mission, en fait parti avec d'autres objets magiques. 
+* Il y au une hésitation au sein du groupe sur la volonté d'assister Bruga pour libérer le chef des Drakes Rouges [[Garlan]], et [[Silk]] insiste pour qu'une tentative soit faites, notamment en raison de la rareté des Drakeides.
+* Accompagnés de Bruga, le groupe pénètre au coeur du laboratoire : une gigantesque salle avec d'imposantes cuves où flottent des specimens imparfaits, et des tuyaux en partent vers le fond de la pièce.
+* [[Silk]] et [[Dynamite]] s'approchent discrètement, et découvrent au fond de la pièce le drakeide rouge allongé, les tuyaux plantés dans son corps. On aperçoit aussi un gorille similaire à celui auquel le groupe s'est confronté déjà. 
+* [[Moineau]] se place dans le coin nord de la pièce, [[Shklonk]] reste avec Bruga dans l'ouverture de la porte, tandis que [[Laya]] décide de briser l'un des tuyaux : le liquide de la cuve se disperse immédiatement et le specimen à l'interieur commence à s'agiter.
+* Un murmure autour de [[Silk]] et [[Dynamite]] peut être entendu : "vous n'êtes pas parfaits, mais je peux vous le faire devenir". 
+
+== L'affrontement ==
+* [[Silk]] ouvre le combat d'un tir d'arbalète contre le Gorille, alors qu'il se dirige vers les bruits provoqués par [[Laya]] en libérant le specimen. 
+* [[Moineau]] achève de détruire la cuve, projetant le specimen au sol, et lui et [[Laya]] se dépêchent de l'achever. 
+* [[Shklonk]] et Bruga s'élancent sur le Gorille pour l'affronter avant qu'il n'emporte l'un d'entre eux avec lui.
+* Des projectiles magiques sortent des ombres et frappent violemment [[Silk]], manquant de la mettre à terre, alors que se dévoile Globule, la Gueunaude en charge des lieux. 
+* Certains specimens commencent à s'agiter, menaçant de sortir à leur tour de leurs cuves.
+* [[Laya]], [[Moineau]], Bruga et [[Shklonk]] concentrent leurs efforts sur le Gorille, et celui-ci après avoir blessé grièvement le Barbare fini par mettre à terre Bruga et l'achever avec un coup d'une terrible violence. 
+* [[Silk]] et [[Dynamite]] utilisent tous leurs talents pour affronter Globule, mais celle-ci disparait régulièrement, obligeant la Sorcière à user de ses météores pour couvrir des zones larges mais libérant par la même occasion des specimens. 
+* Alors que le Gorille s'effondre sous les coups, le groupe commence à souffrir des Specimens imparfaits qui se libèrent de leur cuve. [[Silk]] est assommé par Globule et sauvé par [[Dynamite]], et [[Dynamite]] sera elle-même assommée par un Specimen et sauvé par [[Laya]].  
+* Le groupe parle de s'enfuir, d'abandonner le combat contre une Guenaude bien trop forte avant qu'ils ne soient emportés. 
+* [[Silk]] décide de jouer le tout pour le tout en réveillant le drakeide rouge [[Garlan]]. Il est perdu mais prêt à fuir, et reçoit une rapière en main pour se faire.
+* Tout le groupe commence à s'enfuir au milieu des specimens, et [[Garlan]] sort de la pièce en passant devant un [[Shklonk]] en embuscade. C'est à ce moment que la Guenaude Globule tente sa chance pour s'emparer du Drakeide qui par chance parvient à esquiver.
+* La malchance continue de poursuivre Globule alors qu'elle ne parvient pas à disparaitre après son echec, la rendant vulnerable aux attaques de ses ennemis. [[Shklonk]] est le premier à porter les coups, rapidement suivi de [[Moineau]] et [[Laya]]. 
+* La Gueunaude ne parvient pas à devenir invisible et se risque, après une nouvelle tentative de s'emparer de [[Garlan]], à s'enfuir. Le groupe saisit l'opportunité et la transperce de toute part : la créature s'effondre et meurt. 
+
+== Conclusion ==
+
+
 
 = Notes =
 * 2250 xp (5625 / 9000).
