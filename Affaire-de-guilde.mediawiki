@@ -38,13 +38,39 @@
 |}
 
 = Déroulement =
+== Première partie ==
+* De retour du quartier Gnome, [[Sophie]] et [[Draky]] assistent à l'attaque de l'apothicairerie par des individus au regard eteint.
+* Avec [[Jethro]], ils parviennent à vaincre ou repousser ces individus. 
+* Ils capturent un demi-orc du nom de [[Kerik]], que [[Sophie]] reconnait.
+* [[Jethro]] rencontre [[Toret Aleback]], un jeune nain cartographe, que [[Narbek]] lui présente : il s'occupera de cartographier les souterrains.
+* [[Xan]], leur employé demi-elfe sorcier à l'apothicairerie, remarque qu'ils ont tenté de voler des herbes et notamment de la Borage.
+* Le groupe remarque que les Voleurs portent une marque d'un cercle avec un point en son centre.
+* Leur prisonnier [[Kerik]] est completement apathique, parlant de sa mission de récuperer les herbes et son desir de revenir à l'eau.
+* [[Draky]] dissipe les effets de domination que le demi-orc subit, et celui-ci explique son enlèvement et qu'il a été mis en face d'une créature énorme, ressemblant à un poisson gigantesque avec des tentacules. 
+* [[Sophie]], sous l'apparence d'Alice, décide de se rendre à l'Académie pour obtenir des informations supplémentaires. Cela la mets sur la piste d'un Aboleth, une créature vieille de plusieurs siècles. 
+* [[Jethro]] sous le nom de Jared rencontre le chef de la guilde des apothicaires, [[Sigmard]]. Il fait rejoindre officiellement l'apothicairerie à la Guilde des Apothicaires.
+* Le groupe se demande si [[Sigmard]] n'est pas derrière les voleurs de Borage.
+== Seconde partie ==
+* Deux semaines plus tard, le groupe est en commerce avec [[Sigmard]] ce qui leur rapporte environ 150 pièces d'or par semaine.
+* Le groupe est invité à une soirée organisée par [[Sigmard]] où ils recevront son principal client le seigneur [[Vortulax]].
+* [[Jethro]] sous le nom de Jared se fait de nombreux contacts pour sa couverture de scribe. 
+* [[Sophie]] se fait remarquée en chantant à tue-tête, mais se fait écarter de la scène par les serviteurs.
+* [[Draky]] vient avec son ours, mais cela en fait d'avantage le sujet de moqueries.
+* [[Jetho]] profite de la detresse d'un jeune paysan du nom de [[Karv]] pour lui acheter son jardin et l'engager pour cultiver la Borage. 
+* Les tambours annoncent l'arrivée du Seigneur [[Vortulax]]. Il se trouve qu'il est accompagné d'une ancienne connaissance de [[Jethro]] et [[Draky]] : le dénommé [[Cedoric Jangar]], ancien régent de Pydemian et desormais son ambassadeur à Nara-Baer. 
+* Heureusement, [[Jethro]] n'est pas reconnu. 
+* Le groupe ne fait rien de plus et décide de rentrer chez lui.
+* [[Sophie]] retourne au siège de la guilde pour voir quelles potions il est possible de faire avec de la Borage : elle y trouve la recette de potions de resistance mentale, rien de plus. 
+* [[Draky]] visite le quartier et entends des rumeurs autour des taxes, de réunion de voleurs et de pièces de platinium. Il a l'opportunité d'en acheter une pour 3 pièces d'or.
+
 
 = Personnages =
 == Nouveaux ==
 * [[Toret Aleback]], jeune cartographe Nain.
 * [[Sigmard]], Maitre de la Guilde des Apothicaires.
 * [[Kerik]], demi-orc du village de [[Sophie]], contrôlé par "le Maitre de l'Eau" puis libéré. 
-* [[Vortulax]] (Non nommé), homme d'affaire.
+* [[Vortulax]], homme d'affaire.
+* [[Karv]], jeune paysan devenu herboriste et désormais ruiné. Recruté par [[Jethro]]. 
 
 == Connus ==
 * [[Xan]]
@@ -53,6 +79,7 @@
 * Graïde, garde. 
 * [[Malorne]]
 * [[Neltor]], capitaine de gardes.
+* [[Cedoric Jangar]], ambassadeur de Pydemian.
 
 == Mentionnés ==
 * [[Roi Sorcier]]
@@ -60,7 +87,12 @@
 
 
 = Notes =
-* 1190 xp.
+* 1190 xp (Première partie)
+* 410 xp (Seconde partie)
 
 
-== Conséquences == 
+== Notes == 
+* A la fin de la seconde partie, un point est fait sur les objectifs des personnages car rien n'a pu avancer et le groupe est un peu perdu sur ce qu'il veut et peut faire. 
+** [[Jethro]] recrute des gens de qualité, mets en place de la contrebande auprès des nobles et commets ensuite des cambriolages contre eux. 
+** [[Draky]] veut en apprendre plus sur le [[Roi Sorcier]] et les Drakeides.
+** [[Sophie]] veut liberer [[Telmrik]] et découvrir la situation de [[Loulou]]. 
