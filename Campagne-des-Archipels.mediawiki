@@ -14,13 +14,13 @@ Nous suivons les aventures de jeunes gens mêlés malgré eux à des pirates et 
 | [[Brombrix]]
 | Guerrier
 | Forelier
-| 1 (660 xp)
+| 1 (1220 xp)
 |-
 | rowspan="1"|G.
 | [[Schabernack]]
 | Sorcière
-| Humaine
-| 1 (660 xp)
+| Humain
+| 1 (1220 xp)
 |-
 |B.
 |[[Lyra]] 
@@ -41,6 +41,10 @@ Cette dépense est équivalente à Niv x Niv x 10 pièces d'or. Le but est d'enc
 |1
 |[[Le Naufrage du Goellant Sanguinaire]]
 |1
+|-
+|2
+|[[Quartier libre]]
+|3
 |}
 
 
@@ -63,6 +67,13 @@ Cette dépense est équivalente à Niv x Niv x 10 pièces d'or. Le but est d'enc
 |-
 | Résumé
 |colspan="2"| L'Ile de nos héros naufragés s'enfonce dans les eaux tandis que des Kuo-Toa sortent de la mer pour capturer des victimes. 
+|-
+|3x3
+|[Quartier libre]]
+|12 décembre 2025
+|-
+| Résumé
+|colspan="2"| Nos héros préparent leur fuite loin du Capitaine [[Xorn]], avec l'intention de trouver à sa place le trésor de l'île des Brumes Mortelles.  
 |}
 
 = Infos =
@@ -72,13 +83,13 @@ Cette dépense est équivalente à Niv x Niv x 10 pièces d'or. Le but est d'enc
 |-
 !rowspan="3"|Personnes
 |Alliés
-| Chuck
+| Chuck · Mirork
 |-
 |Opposants
 | [[Xorn]] · [[Finn Aldon]]
 |-
 | Autres
-| [[Equipage du Goellant Sanguinaire]]
+| [[Equipage du Goellant Sanguinaire]] · 
 |-
 !Lieux
 |colspan="2"|
