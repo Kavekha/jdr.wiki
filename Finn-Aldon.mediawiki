@@ -53,12 +53,13 @@
 |[[Le Naufrage du Goellant Sanguinaire]]
 |-
 |Dernière rencontre
-|[[Marée Haute]]
+|[[Quartier Libre]]
 |-
 |Nombre de sessions
-|2
+|3
 |}
 
 = Apparence =
 
-= Aventures avec les Pirates Malgré Eux =
+= Thu-Na-Rog, l'Ile du Naufrage =
+Avec la trahison de [[Schabernack]], le Pretre de [[Kalynr]] a perdu l'Armure Vivante [[Brombrix]] et son idéal sacrifice.
