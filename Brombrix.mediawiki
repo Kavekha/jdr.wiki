@@ -59,11 +59,15 @@
 |[[Marée Haute]]
 |-
 |Sessions
-| 2
+| 3
 |}
 
 = Apparence =
+
 = Aventures avec le Capitaine Xorn =
+
+= Souvenirs =
+* Une histoire partagé par [[Relukkas]] déclenche le souvenir d'une bataille aux cotés d'autres forgeliers, sous un terrible orage, contre une armée gigantesque et infinie de morts-vivants. Une forme de Dragon apparait, ainsi que l'ombre d'un bâtiment volant. 
 
 = Informations =
 * Se bats avec une faux nommée "Faucheuse" cachée dans son corps.
