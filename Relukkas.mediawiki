@@ -1,0 +1,66 @@
+{| class="wikitable"
+!colspan="2"|Relukkas
+|-
+|Type
+|NPC
+|-
+!colspan="2"|Informations
+|-
+| Autres noms 
+| L'Homme-Oiseau
+|-
+|Ascendance
+| Aarakocra
+|-
+|Classe
+| ?
+|-
+|Niveau
+| 2 
+|-
+|Age
+| Inconnu
+|-
+|Lieu
+| Thu-Na-Rog (En voyage)
+|-
+|Connexions
+|[[Brombrix]]
+|-
+|Affiliations connues
+| Inconnue, mais opposée à l' [[Immortel]] et semble connaitre les Forgeliers. 
+|-
+|Position
+| Inconnue
+|-
+|Religion
+| Inconnue
+|-
+!colspan="2"|Statut
+|-
+|statut
+|Vivant
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+||[[Campagne des Archipels]]
+|-
+|Mentionné dans
+|[[Quartier libre]]
+|-
+|Première rencontre
+|[[Quartier libre]]
+|-
+|Dernière rencontre
+|[[Quartier libre]]
+|-
+|Nombre de sessions
+|1
+|}
+
+= Apparence =
+
+= Aventures avec les Pirates Malgré Eux =
+Relukkas rencontre [[Brombrix]] à Thu-Na-Rug et réalise qu'il s'agit d'un Forgelier. Il l'invite à le rejoindre lui et ses alliés pour s'opposé à l'eveil de l' [[Immortel]], la créature qui régna sur les Mort-Vivants dans l'Archipel il y a mille ans et que [[Finn Aldon]] et le Capitaine [[Xorn]] semblent vouloir libérer. 
+Non seulement [[Brombrix]] repoussera l'offre de l'Aarakocra, mais il le fera accusé d'avoir volé une gemme à [[Adrick]] de l'équipage du capitaine [[Xorn]], l'obligeant à quitter les lieux au plus vite comme [[Nesski]] le souhaitait. 
