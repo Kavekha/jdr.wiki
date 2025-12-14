@@ -28,7 +28,7 @@
 |[[Equipage du Goellant Sanguinaire]] · [[Finn Aldon]]
 |-
 |Affiliations connues
-|[[Equipage du Goellant Sanguinaire]] · L'Ombre. 
+|[[Equipage du Goellant Sanguinaire]] · L' [[immortel]] 
 |-
 |Position
 |Capitaine du Goellant Sanguinaire
@@ -53,12 +53,14 @@
 |[[Le Naufrage du Goellant Sanguinaire]]
 |-
 |Dernière rencontre
-|[[Marée Haute]]
+|[[Quartier libre]]
 |-
 |Nombre de sessions
-|2
+|3
 |}
 
 = Apparence =
 
-= Aventures avec les Pirates Malgré Eux =
+
+= Thu-Na-Rog, l'île du Naufrage =
+Le naufrage du Goellant Sanguinaire lui a couté une partie de son trésor, de son équipage et l'Armure Vivante [[Brombrix]] qu'il venait de récuperer avec [[Finn Aldon]], à cause de la trahison de [[Schabernack]]. 
