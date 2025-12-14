@@ -20,7 +20,7 @@
 | Ile des Naufragés
 |-
 | Antagoniste(s)
-| Capitaine [[Xorn]] · 
+| Capitaine [[Xorn]] · [[Jeshol]] · [[Relukkas]] 
 |-
 !colspan="2"| Ordre
 |-
@@ -35,11 +35,12 @@
 
 = Personnages = 
 == Déjà connus ==
-* [[Xorn]]
-* [[Finn Aldon]]
-* [[Chuck]]
-* [[Mirork]]
-* [[Malori]]
+* [[Xorn]], protégé de l' [[Immortel]]. 
+* [[Finn Aldon]], halfelin prêtre de [[Kalynr]].
+* [[Chuck]], jeune pirate maltraité.
+* [[Mirork]], jeune pirate demi-orc maltraité.
+* [[Malori]], le goliath brutal.
+* [[Jeshol]], le Second du Capitaine [[Xorn]].
 * L' [[Equipage du Goellant Sanguinaire]]
 
 
