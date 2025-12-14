@@ -22,7 +22,7 @@
 | Guerrier
 |-
 | Niveau
-| 1 (660 xp)
+| 2 (1220 xp)
 |-
 |Lieu
 | Retrouvé dans les tréfonds de la mer par le Capitaine [[Xorn]].
