@@ -179,6 +179,14 @@ La date de réference est celle de l'exploration des ruines de la vieille tour d
 | Jour 75
 | L'ile de Thu-na-rog s'enfonce partiellement dans les eaux et les Kuo-toa partent capturer des sacrifices. L'équipage de [[Xorn]] suit [[Brombrix]] et [[Schabernack]] jusqu'à une tour où ils se refugient.
 | [[Marée haute|3x2]]
+|-
+| Jour 78
+| L'équipage de [[Xorn]] découvre le village de Thu-na-rog. Un quartier libre est annoncé le temps que l'Armada arrive pour les récuperer eux et leur précieuse cargaison [[Brombrix]].
+| [[Quartier libre|3x3]]
+|-
+| Jour 82
+| Dans la soirée, [[Schabernack]], [[Brombrix]], [[Chuck]] et [[Mirork]] quittent l'île de Thu-Na-Rog en direction de l'Ile de l'Oracle dans l'espoir de trouver un bateau et s'éloigner le plus vite du Capitaine [[Xorn]].
+| [[Quartier libre|3x3]]
 |}
 
 = Les Territoires =
