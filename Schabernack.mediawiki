@@ -22,7 +22,7 @@
 | Sorcière
 |-
 | Niveau
-| 1 (660 xp)
+| 2 (1220 xp)
 |-
 |Lieu
 | Membre de l'équipage du Capitaine [[Xorn]] depuis la destruction de son village.
@@ -31,13 +31,13 @@
 | Tuée suite au massacre du Capitaine [[Xorn]].
 |-
 |Connexions
-|[[Schabernack]] · [[Brombrix]]
+|[[Chuck]] · [[Brombrix]]
 |-
 |Affiliations connues
-| [[Equipage du Goellant Sanguinaire]]
+| [[Equipage du Goellant Sanguinaire]] (Anciennement)
 |-
 |Religion
-|Inconnue
+| Inconnue
 |-
 !colspan="2"|Statut
 |-
@@ -59,11 +59,14 @@
 |[[Marée Haute]]
 |-
 |Sessions
-|2
+|3
 |}
 
 = Apparence =
 = Aventures avec le Capitaine Xorn =
+
+= Souvenirs & Rêves =
+* En prenant la gemme d'illumination volée à [[Adrick]], Schabernack voit à l'interieur des nuages et la pluie, recouvert par le bruit de l'orage. La foudre frappe soudainement et le silence se fait, laissant la place à un chant lointain.
 
 = Informations =
 * Une menteuse hors paire, très intimidante. 
