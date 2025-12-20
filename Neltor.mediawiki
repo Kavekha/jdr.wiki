@@ -13,10 +13,10 @@
 | Humaine
 |-
 | Classe
-| Prêtre?
+| Guerrier
 |-
 | Niveau
-| ?
+| 3
 |-
 |Age
 | 27 ans
