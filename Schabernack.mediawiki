@@ -71,5 +71,9 @@
 = Informations =
 * Une menteuse hors paire, très intimidante. 
 
+== Objets magiques ==
+* Gemme d'illumination, volée à [[Adrick]]
+
 == Motivations ==
 * Venger sa famille et son village en tuant le capitaine [[Xorn]].   
+
