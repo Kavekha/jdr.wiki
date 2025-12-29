@@ -1,0 +1,70 @@
+{| class="wikitable"
+!colspan="2"|immortel
+|-
+|Type
+|NPC
+|-
+!colspan="2"|Informations
+|-
+| Autres noms 
+| ?
+|-
+|Ascendance
+| Mort-Vivant?
+|-
+|Classe
+| ?? 
+|-
+|Niveau
+| ??
+|-
+|Age
+| Plus de 1000 ans.
+|-
+|Lieu
+| ?
+|-
+|Connexions
+|[[Xorn]] · [[Finn Aldon]]
+|-
+|Affiliations connues
+|[[Kalynr]]
+|-
+|Position
+| Seigneur dominant l'Archipel, à la tête des Morts-Vivants?
+|-
+|Religion
+|[[Kalynr]]
+|-
+!colspan="2"|Statut
+|-
+|statut
+| Inconnu
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+||[[Campagne des Archipels]]
+|-
+|Mentionné dans
+|[[Quartier Libre]]
+|-
+|Première rencontre
+|
+|-
+|Dernière rencontre
+|
+|-
+|Nombre de sessions
+|0
+|}
+
+= Apparence =
+
+
+= Thu-Na-Rog, l'île du Naufrage =
+L'existence de l'Immortel est révélé à nos héros par [[Relukkas]] comme un danger terrible sur le retour que les Forgeliers ont combattus par le passé et que [[Xorn]] servirait. Pour [[Relukkas]], [[Brombrix]] doit l'affronter à nouveau. Nos héros pensent que l'ombre de [[Xorn]] apperçue serait celle de l'Immortel. 
+
+= Apparitions =
+== Mentions ==
+* [[Quartier libre]]
