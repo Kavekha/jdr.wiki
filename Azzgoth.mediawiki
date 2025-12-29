@@ -1,0 +1,71 @@
+{| class="wikitable"
+!colspan="2"|Azzgoth
+|-
+|Type
+|NPC
+|-
+!colspan="2"|Informations
+|-
+| Autres noms 
+| 
+|-
+|Ascendance
+| Hobgobelin
+|-
+|Classe
+| Roublard (Espion)
+|-
+|Niveau
+| 3
+|-
+|Age
+| 30 ans
+|-
+|Lieu
+| Thur-Na-Rog
+|-
+|Connexions
+| Inconnue
+|-
+|Affiliations connues
+| Empire Hobgobelin
+|-
+|Position
+| Voyageur
+|-
+|Religion
+| Inconnue
+|-
+!colspan="2"|Statut
+|-
+|statut
+|Vivant
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+||[[Campagne des Archipels]]
+|-
+|Mentionné dans
+|[[Quartier Libre]]
+|-
+|Première rencontre
+|[[Quartier Libre]]
+|-
+|Dernière rencontre
+|[[Un visage dans la tempete]]
+|-
+|Nombre de sessions
+|2
+|}
+
+= Apparence =
+Peau rouge clair, oreilles pointues, longue chevelure sombre, tatouages sous les yeux.  
+Se bats à l'épée courte.
+
+= Thu-Na-Rog, l'île du Naufrage =
+Azzgoth manifeste de la curiosité en découvrant [[Brombrix]] l'Armure Vivante. Il décide de se rendre sur l'Ile de l'Oracle pour entrer en contact avec des agents de l'Empire Hobgobelin. Il découvre sur le trajet la présence de [[Schabernack]] et son équipage, qu'il pense être au service de [[Xorn]]. [[Brombrix]] lui fait croire qu'ils sont en mission pour le Capitaine [[Xorn]]. 
+
+= Apparitions =
+== Présence ==
+* De [[Quartier Libre]] à [[Un visage dans la tempete]]
