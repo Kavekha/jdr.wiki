@@ -187,6 +187,10 @@ La date de réference est celle de l'exploration des ruines de la vieille tour d
 | Jour 82
 | Dans la soirée, [[Schabernack]], [[Brombrix]], [[Chuck]] et [[Mirork]] quittent l'île de Thu-Na-Rog en direction de l'Ile de l'Oracle dans l'espoir de trouver un bateau et s'éloigner le plus vite du Capitaine [[Xorn]].
 | [[Quartier libre|3x3]]
+|-
+| Jour 84
+| Lors de son voyage vers l'Ile de l'Oracle, l'équipage de [[Schabernack]] et [[Brombrix]] sont confrontés à des Harpies et une créature de foudre qui leur permets de controler les tempêtes. 
+| [[Un visage dans la tempete|3x4]]
 |}
 
 = Les Territoires =
