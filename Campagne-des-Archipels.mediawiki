@@ -14,13 +14,13 @@ Nous suivons les aventures de jeunes gens mêlés malgré eux à des pirates et 
 | [[Brombrix]]
 | Guerrier
 | Forelier
-| 2 (1220 xp)
+| 2 (1530 xp)
 |-
 | rowspan="1"|G.
 | [[Schabernack]]
 | Sorcière
 | Humain
-| 2 (1220 xp)
+| 2 (1530 xp)
 |-
 |B.
 |[[Lyra]] 
@@ -74,6 +74,13 @@ Cette dépense est équivalente à Niv x Niv x 10 pièces d'or. Le but est d'enc
 |-
 | Résumé
 |colspan="2"| Nos héros préparent leur fuite loin du Capitaine [[Xorn]], avec l'intention de trouver à sa place le trésor de l'île des Brumes Mortelles.  
+|-
+|3x4
+|[[Un visage dans la tempete]]
+|29 décembre 2025
+|-
+| Résumé
+|colspan="2"| Lors de la traversée du passage des îlots en direction de l'Ile de l'Oracle, nos héros sont attaqués par des Harpies contrôlant la tempête grâce à une sorte de chien de foudre.
 |}
 
 = Infos =
@@ -83,13 +90,13 @@ Cette dépense est équivalente à Niv x Niv x 10 pièces d'or. Le but est d'enc
 |-
 !rowspan="3"|Personnes
 |Alliés
-| Chuck · Mirork
+| [[Chuck]] · [[Mirork]]
 |-
 |Opposants
 | [[Xorn]] · [[Finn Aldon]] · [[Jeshol]] · [[Equipage du Goellant Sanguinaire]]
 |-
 | Autres
-| [[Azzgoth]] · [[Nisski]] · [[Relukkas]]
+| [[Azzgoth]] · [[Nisski]] · [[Relukkas]] · [[Mornok]] · [[Raxil Firosk]]
 |-
 !Lieux
 |colspan="2"|
