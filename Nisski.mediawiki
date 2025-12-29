@@ -1,0 +1,70 @@
+{| class="wikitable"
+!colspan="2"|Nisski
+|-
+|Type
+|NPC
+|-
+!colspan="2"|Informations
+|-
+| Autres noms 
+| 
+|-
+|Ascendance
+| Humain (Yuan-Ti)
+|-
+|Classe
+| Marchand louche d'objets magiques et de potions
+|-
+|Niveau
+| 0
+|-
+|Age
+| Inconnu
+|-
+|Lieu
+| Thur-Na-Rog
+|-
+|Connexions
+|
+|-
+|Affiliations connues
+|
+|-
+|Position
+| Marchand
+|-
+|Religion
+| Inconnue
+|-
+!colspan="2"|Statut
+|-
+|statut
+|Vivant
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+||[[Campagne des Archipels]]
+|-
+|Mentionné dans
+|[[Quartier Libre]]
+|-
+|Première rencontre
+|[[Quartier Libre]]
+|-
+|Dernière rencontre
+|[[Quartier Libre]]
+|-
+|Nombre de sessions
+|1
+|}
+
+= Apparence =
+La peau verdâtre maladive, avec des yeux jaunâtres. Sa langue sussure comme un serpent. 
+
+= Thu-Na-Rog, l'île du Naufrage =
+Nisski a proposé à nos héros de l'or en échange de faire partir [[Relukkas]] l'aarakokra pour une raison inconnue. 
+
+= Apparitions =
+== Présence ==
+* [[Quartier Libre]].
