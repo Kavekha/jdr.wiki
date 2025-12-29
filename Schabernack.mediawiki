@@ -22,7 +22,7 @@
 | Sorcière
 |-
 | Niveau
-| 2 (1220 xp)
+| 2 (1530 xp)
 |-
 |Lieu
 | Membre de l'équipage du Capitaine [[Xorn]] depuis la destruction de son village.
@@ -31,7 +31,7 @@
 | Tuée suite au massacre du Capitaine [[Xorn]].
 |-
 |Connexions
-|[[Chuck]] · [[Brombrix]]
+|[[Chuck]] · [[Brombrix]] · [[Mirork]]
 |-
 |Affiliations connues
 | [[Equipage du Goellant Sanguinaire]] (Anciennement)
@@ -56,10 +56,10 @@
 |[[Le Naufrage du Goellant Sanguinaire]]
 |-
 |Dernière rencontre
-|[[Marée Haute]]
+|[[Un visage dans la tempete]]
 |-
 |Sessions
-|3
+|4
 |}
 
 = Apparence =
@@ -67,6 +67,7 @@
 
 = Souvenirs & Rêves =
 * En prenant la gemme d'illumination volée à [[Adrick]], Schabernack voit à l'interieur des nuages et la pluie, recouvert par le bruit de l'orage. La foudre frappe soudainement et le silence se fait, laissant la place à un chant lointain.
+* Lors de la traversée du Passage des Ilots, Schabernack est attaquée par des Harpies transportant un Chien-Elementaire. Schabernack a eu l'impression que cette créature, qui produisait la tempête, tentait de lui parler. Elle n'a pas été capable de la comprendre. 
 
 = Informations =
 * Une menteuse hors paire, très intimidante. 
@@ -76,4 +77,6 @@
 
 == Motivations ==
 * Venger sa famille et son village en tuant le capitaine [[Xorn]].   
+* Trouver le trésor des Brumes Mortelles.
+* Aller voir l'Oracle pour savoir où se trouve le trésor?
 
