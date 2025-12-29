@@ -1,5 +1,5 @@
 {| class="wikitable"
-!colspan="2"|Marée haute
+!colspan="2"|Quartier libre
 |-
 |Campagne
 |[[Campagne des Archipels]]
