@@ -1,0 +1,70 @@
+{| class="wikitable"
+!colspan="2"|Jeshol
+|-
+|Type
+|NPC
+|-
+!colspan="2"|Informations
+|-
+| Autres noms 
+| Double-Lame
+|-
+|Ascendance
+| Demi-Elfe
+|-
+|Classe
+| Guerrier
+|-
+|Niveau
+| 4
+|-
+|Age
+| 25 ans.
+|-
+|Lieu
+| Thur-Na-Rog
+|-
+|Connexions
+|[[Xorn]] · [[Malori]]
+|-
+|Affiliations connues
+|[[Equipage du Goellant Sanguinaire]]
+|-
+|Position
+| Second de [[Xorn]]
+|-
+|Religion
+| Inconnue
+|-
+!colspan="2"|Statut
+|-
+|statut
+|Vivant
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+||[[Campagne des Archipels]]
+|-
+|Mentionné dans
+|[[Le Naufrage du Goellant Sanguinaire]]
+|-
+|Première rencontre
+|[[Le Naufrage du Goellant Sanguinaire]]
+|-
+|Dernière rencontre
+|[[Quartier Libre]]
+|-
+|Nombre de sessions
+|3
+|}
+
+= Apparence =
+
+= Thu-Na-Rog, l'île du Naufrage =
+Jeshol fait parti des survivants du naufrage du Goellant Sanguinaire. Il n'a pas confiance en [[Schabernack]] et l'a surveillé à la demande de [[Xorn]]. Lorsque ceux-là ce sont enfuis avec [[Chuck]] et [[Mirork]], le capitaine [[Xorn]] lui a ordonné de retrouver l'Armure Vivante sur l'Ile de l'Oracle.
+
+
+= Apparitions =
+== Présence ==
+* De [[Le Naufrage du Goellant Sanguinaire]] à [[Quartier Libre]].
