@@ -22,7 +22,7 @@
 | Guerrier
 |-
 | Niveau
-| 2 (1220 xp)
+| 2 (1530 xp)
 |-
 |Lieu
 | Retrouvé dans les tréfonds de la mer par le Capitaine [[Xorn]].
@@ -56,10 +56,10 @@
 |[[Le Naufrage du Goellant Sanguinaire]]
 |-
 |Dernière rencontre
-|[[Marée Haute]]
+|[[Un visage dans la tempete]]
 |-
 |Sessions
-| 3
+| 4
 |}
 
 = Apparence =
@@ -68,6 +68,7 @@
 
 = Souvenirs =
 * Une histoire partagé par [[Relukkas]] déclenche le souvenir d'une bataille aux cotés d'autres forgeliers, sous un terrible orage, contre une armée gigantesque et infinie de morts-vivants. Une forme de Dragon apparait, ainsi que l'ombre d'un bâtiment volant. 
+* La vision d'une épave de metal Naine déclenche le souvenir d'une armada de bateaux similaires transportant multiples forgeliers et en compagnie de soldats nains, en direction vers une ile gélée. Le ciel est couvert par les nuages d'une terrible tempête, et des formes peuvent être vues au travers. Il a la forte sensation que la tempête était "avec eux". 
 
 = Informations =
 * Se bats avec une faux nommée "Faucheuse" cachée dans son corps.
@@ -76,4 +77,4 @@
 
 == Motivations ==
 * Etre libre.
-* Eviter de tuer des gens.  
+* Eviter de tuer des gens, les proteger.  
