@@ -1,0 +1,70 @@
+{| class="wikitable"
+!colspan="2"|Mirork
+|-
+|Type
+|NPC
+|-
+!colspan="2"|Informations
+|-
+| Autres noms 
+| 
+|-
+|Ascendance
+| Demi-Orc
+|-
+|Classe
+| Aucune
+|-
+|Niveau
+| 0
+|-
+|Age
+| 19 ans.
+|-
+|Lieu
+| En compagnie de [[Schabernack]]
+|-
+|Connexions
+|[[Schabernack]] · [[Brombrix]] · [[Chuck]]
+|-
+|Affiliations connues
+|Equipage de [[Schabernack]] · [[Equipage du Goellant Sanguinaire]] (Anciennement)
+|-
+|Position
+| Aucune
+|-
+|Religion
+| Inconnue
+|-
+!colspan="2"|Statut
+|-
+|statut
+|Vivant
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+||[[Campagne des Archipels]]
+|-
+|Mentionné dans
+|[[Le Naufrage du Goellant Sanguinaire]]
+|-
+|Première rencontre
+|[[Le Naufrage du Goellant Sanguinaire]]
+|-
+|Dernière rencontre
+|[[Un visage dans la tempete]]
+|-
+|Nombre de sessions
+|4
+|}
+
+= Apparence =
+
+= Thu-Na-Rog, l'île du Naufrage =
+Mirork fait parti des derniers recrues de l'équipage du Goellant Sanguinaire du Capitaine [[Xorn]]. Comme [[Chuck]], il n'a pas participé à l'assaut contre l'ile de [[Schabernack]]. Souvent maltraité, il a fini par accepté de trahir le capitaine avec[[Schabernack]] et trouver le trésor des Brumes Mortelles en emportant [[Brombrix]]. 
+
+
+= Apparitions =
+== Présence ==
+* De [[Le Naufrage du Goellant Sanguinaire]] à [[Un visage dans la tempete]].
