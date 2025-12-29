@@ -1,0 +1,71 @@
+{| class="wikitable"
+!colspan="2"|Agatrid
+|-
+|Type
+|NPC
+|-
+!colspan="2"|Informations
+|-
+| Autres noms 
+| Le Géant du Tonneau
+|-
+|Ascendance
+| Géant des Tempêtes
+|-
+|Classe
+| Chevalier Occulte
+|-
+|Niveau
+| ?
+|-
+|Age
+| 36 ans
+|-
+|Lieu
+| Inconnue
+|-
+|Connexions
+| ?
+|-
+|Affiliations connues
+| ?
+|-
+|Position
+| ?
+|-
+|Religion
+| Inconnue
+|-
+!colspan="2"|Statut
+|-
+|statut
+|Vivant
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+||[[Campagne des Archipels]]
+|-
+|Mentionné dans
+|[[Quartier libre]]
+|-
+|Première rencontre
+|
+|-
+|Dernière rencontre
+|
+|-
+|Nombre de sessions
+|0
+|}
+
+= Apparence =
+
+
+= Thu-Na-Rog, l'île du Naufrage =
+Agatrid est mentionné comme étant arrivé dans un tonneau géant transporté par des tempêtes. Il s'est battu au coté du Brakor contre les Kuo-Toa lors des évènements de la Marée Haute, avant de repartir pour une destination inconnue.  
+Lorsque [[Schabernack]] croise un Chien-Elementaire tenue par des Harpies, elle pense que cette créature faites de foudre peut être liée au "Géant du Tonneau". 
+
+= Apparitions =
+== Mentions ==
+* De [[Quartier libre]] à [[Un visage dans la tempete]]
