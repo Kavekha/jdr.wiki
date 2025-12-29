@@ -1,0 +1,72 @@
+{| class="wikitable"
+!colspan="2"|Malori
+|-
+|Type
+|NPC
+|-
+!colspan="2"|Informations
+|-
+| Autres noms 
+| La Brute
+|-
+|Ascendance
+| Goliath
+|-
+|Classe
+| Barbare
+|-
+|Niveau
+| 2
+|-
+|Age
+| 23 ans.
+|-
+|Lieu
+| Thur-Na-Rog
+|-
+|Connexions
+|[[Xorn]] · [[Brombrix]] · [[Jeshol]]
+|-
+|Affiliations connues
+|[[Equipage du Goellant Sanguinaire]]
+|-
+|Position
+| Aucune
+|-
+|Religion
+| Inconnue
+|-
+!colspan="2"|Statut
+|-
+|statut
+|Vivant
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+||[[Campagne des Archipels]]
+|-
+|Mentionné dans
+|[[Le Naufrage du Goellant Sanguinaire]]
+|-
+|Première rencontre
+|[[Le Naufrage du Goellant Sanguinaire]]
+|-
+|Dernière rencontre
+|[[Quartier Libre]]
+|-
+|Nombre de sessions
+|3
+|}
+
+= Apparence =
+
+= Thu-Na-Rog, l'île du Naufrage =
+Malori fait parti des survivants du naufrage du Goellant Sanguinaire. Avec [[Brombrix]], il a échappé à la Marée Haute des Kuo-Toa et il s'est rapproché de lui suite à cela.  
+Au village Ogre, Malori a été induit en erreur par [[Brombrix]] et [[Schabernack]] contre [[Relukkas]] et conduit à mettre le désordre. Il a été arrêté et enfermé.   
+Le capitaine [[Xorn]] pour punition lui a imposé de partir avec [[Jeshol]] pour récuperer [[Brombrix]] à l'Ile de l'Oracle. 
+
+
+= Apparitions =
+== Présence ==
+* De [[Le Naufrage du Goellant Sanguinaire]] à [[Quartier Libre]].
