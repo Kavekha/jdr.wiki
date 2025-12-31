@@ -79,5 +79,11 @@
 * Compagnons : S'atteint après six missions accomplies.
 * Maitres : S'atteint après dix missions ou un accomplissement particulier. Indépendance et moyens.
 
+== Salaires mensuels ==
+* Aspirants : 2 pièces d'or, 1 potion mineure de soin.
+* Novices : 5 pièces d'or, 1 potion de soin.
+* Apprentis : 10 pièces d'or, 2 potions de soin.
+* Initiés : 20 pièces d'or, 2 potions de soin majeures.
+* Compagnons : 30 pièces d'or, 3 potions de soins majeures.
+* Maitres : 45 pièces d'or, 2 potions de soins suprêmes. 
 
-= Histoire =
