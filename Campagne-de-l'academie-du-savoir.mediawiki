@@ -231,6 +231,13 @@ sont éparpillés dans le domaine. Une étrange créature semble rôder aussi...
 |-
 | Résumé
 |colspan="2"| Les Protecteurs de Phlantar envoient des membres obtenir le soutien politique et logistique du contrebandier Halfelin [[Nim Bragos]]. Ce support se pait d'un service à lui rendre : récuperer un mysterieux coffre transporté par un groupe de mercenaires au travers les montagnes. 
+|-
+|2x10
+|[[Une profonde et grouillante obscurité]]
+|31 décembre 2025
+|-
+| Résumé
+|colspan="2"| Pour le compte de la Guilde de [[Takis]] à Phlantar, nos héros se rendent au village abandonné de Vermeillon y récuperer une cargaison d'armes tenu par les Contrebandiers d'un certain Gorfim. Malheureusement des créatures féeriques semblent en avoir fait leur domaine.
 |}
 
 = Infos =
@@ -243,11 +250,11 @@ sont éparpillés dans le domaine. Une étrange créature semble rôder aussi...
 |[[Kalepo]] · [[Lucienne]] · [[Kodan]] · [[Kargut]] · [[Tibal]] · [[Garlan]]
 |-
 |Opposants
-|Graine Malefique · [[Turian]] et les Soeurs Guenaudes · [[Berth]] · [[Norag]] · [[Esprit-Crystal]] · Chasseur Nocturne · Père [[Regiban]] · Crâne Murmurant (Reine-Liche [[Azaramine]])
+|Graine Malefique · [[Turian]] et les Soeurs Guenaudes · [[Berth]] · [[Norag]] · [[Esprit-Crystal]] · Chasseur Nocturne · Père [[Regiban]] · Crâne Murmurant (Reine-Liche [[Azaramine]]) · Esquade de l'Asticot
 |-
 | Autres
 | [[Onegia]] · [[Augal]] · [[Zakin]] · [[Oshran]] · [[Forel]] · [[Nim Bragos]]
 |-
 !Lieux
-|colspan="2"|[[Ilzagal]] · [[Irthos Rasvim]] · Morteforet (Clans Nains) · [[Verbois]] · [[Azrem]] · Cratère des Cristaux · Longues Plaines
+|colspan="2"|[[Ilzagal]] · [[Irthos Rasvim]] · Morteforet (Clans Nains) · [[Verbois]] · [[Azrem]] · Cratère des Cristaux · Longues Plaines · Vermeillon
 |}
