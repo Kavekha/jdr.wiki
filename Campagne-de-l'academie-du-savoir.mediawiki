@@ -11,7 +11,7 @@ L' [[Académie du Savoir]] envoie ses plus jeunes membres à la recherche d'obje
 |Session
 |
 |-
-| rowspan="5"| M. 
+| rowspan="6"| M. 
 | [[Barbara]]
 | Barbare 
 | Humaine
@@ -42,6 +42,12 @@ L' [[Académie du Savoir]] envoie ses plus jeunes membres à la recherche d'obje
 | 1 
 | Apprentie (r2)
 |-
+| [[Galpine]]
+| Occultiste (Grand Ancien)
+| Gobeline
+| 1
+| Initié (r3)
+|-
 | rowspan="3"| N.
 | [[Acabadabra]]  
 | Sorcière
@@ -52,7 +58,7 @@ L' [[Académie du Savoir]] envoie ses plus jeunes membres à la recherche d'obje
 | [[Bartoloméo]]  
 | Prêtre de la Guerre
 | Humain
-| 2 
+| 3
 | Initié (r3)
 |-
 | [[Silk]]
@@ -83,8 +89,8 @@ L' [[Académie du Savoir]] envoie ses plus jeunes membres à la recherche d'obje
 | [[Sass]]
 | Roublarde (assassin)
 | Humaine
-| 2
-| Apprentie (r2)
+| 3
+| Initiée (r3)
 |-
 | [[Xinox]]
 | Moine (Voie des éléments)
@@ -115,7 +121,7 @@ L' [[Académie du Savoir]] envoie ses plus jeunes membres à la recherche d'obje
 |[[Jager]] 
 |Rôdeur (Chasseur)
 |Halfelin
-| 3 
+| 4
 | Initié (r3)
 |-
 |[[Kylus]] 
@@ -124,12 +130,18 @@ L' [[Académie du Savoir]] envoie ses plus jeunes membres à la recherche d'obje
 | 1
 | Initié (r3)
 |-
-|B.
+|rowspan="2"|B.
 |[[Kimiko]] 
 |Moine
 |Tieffeline
 | 3 
 | Initiée (r3)
+|-
+|[[Yuki]] 
+|Barbare (Berserk)
+| Humaine
+| 1
+| Novice (r1)
 |-
 |Bri.
 |[[Moineau]] 
