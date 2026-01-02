@@ -22,13 +22,13 @@
 | Rôdeur (Chasseur)
 |-
 | Niveau
-| 4
+| 5
 |-
 |Lieu
 | [[Pydemian]]
 |-
 | Famille
-| 
+| Inconnue
 |-
 |Connexions
 |[[Draky]] · [[Namikigama]] · [[Jethro]] · [[Jeffrey]] · [[Oriastr]] · [[Shizumi]] · [[Flavian de Pydemian]] (Ennemi) · [[Barbara]] · [[Kimiko]] · [[Sass]] · [[Bartoloméo]]
@@ -56,10 +56,10 @@
 |[[De l'Abime il vous regarde]]
 |-
 |Dernière rencontre
-|| [[Le chasseur nocturne]]
+|| [[Une profonde et grouillante obscurité]]
 |-
 |Sessions
-| 4
+| 5
 |}
 
 = Apparence =
@@ -87,6 +87,8 @@ Il protège la Basse Ville avec [[Shizumi]], où il se montre à la hauteur de s
 Avec ses compagnons, Jager est envoyé observer l'endroit où une météorite s'est écrasée à l'Est de la région de Pydemian. Ils y découvriront des Ankhegs contrôlés par des cristaux d'ambres. Malheureusement le groupe sera limité dans ses explorations et devra fuir le terrier des créatures avant d'en avoir percé les secrets et mettre fin à l' [[Esprit Crystal]] qui semble en prendre possession.
 
 = Informations =
+La tête de Jager a sa tête mise à prix pour 1000 pièces d'or. 
+
 == Objets ==
 * Éventail enchanté.  
 * Bottes de pattes d'araignée.
@@ -96,3 +98,5 @@ Avec ses compagnons, Jager est envoyé observer l'endroit où une météorite s'
 * Traque les monstruosités des littoraux depuis des années sans n'avoir jamais découvert l'origine de ce mal. 
 * Mettre un terme au culte de l' [[oeil des abysses]]
 * Soutenir les victimes du pouvoir dans le monde.  
+* Faire fortune.
+* Ne pas être capturé.
