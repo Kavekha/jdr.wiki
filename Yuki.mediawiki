@@ -1,0 +1,71 @@
+{| class="wikitable"
+!colspan="2"|Yuki
+|-
+|Joueur
+|Bl.
+|-
+!colspan="2"|Informations
+|-
+| Autres noms 
+| 
+|-
+|Ascendance
+|Humain
+|-
+|Age
+|17 ans
+|-
+| Historique
+| Soldate
+|-
+| Classe
+| Barbare (Berserk)
+|-
+| Niveau
+| 5
+|-
+|Lieu
+| ?
+|-
+| Famille
+| ?
+|-
+|Connexions
+|[[Jager]] · [[Yuki]] · [[Sass]] · [[Bartoloméo]]
+|-
+|Affiliations connues
+| [[Académie du savoir]]
+|-
+|Religion
+|?
+|-
+!colspan="2"|Statut
+|-
+|statut
+|Vivante
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+|[[Campagne de l'academie du savoir]]
+|-
+|Mentionné dans
+|[[Une profonde et grouillante obscurité]]
+|-
+|Première rencontre
+|[[Une profonde et grouillante obscurité]]
+|-
+|Dernière rencontre
+|[[Une profonde et grouillante obscurité]]
+|-
+|Sessions
+|1
+|}
+
+
+= Apparence =
+Une humaine de petite taille avec une énorme hache. Très concernée par son espace vitale et ses affaires, qu'elle protègera avec violence.
+
+= Aventures avec l'Académie du Savoir =
+
+= Informations =
