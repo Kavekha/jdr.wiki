@@ -56,10 +56,10 @@
 |[[Au centre du cratère]]
 |-
 |Dernière rencontre
-|[[Les Mines de Phlantar]]
+|[[Une profonde et grouillante obscurité]]
 |-
 |Sessions
-|2
+|3
 |}
 
 
@@ -69,7 +69,11 @@
 == L'Invasion de l'Esprit Crystal ==
 Avec ses compagnons, Sass est envoyée observer l'endroit où une météorite s'est écrasée à l'Est de la région de Pydemian. Ils y découvriront des Ankhegs contrôlés par des cristaux d'ambres. Malheureusement le groupe sera limité dans ses explorations et devra fuir le terrier des créatures avant d'en avoir percé les secrets et mettre fin à l' [[Esprit Crystal]] qui semble en prendre possession.
 
-= Objets magiques & pouvoirs reçus =
+= Notes & Informations = 
+== Objets magiques & pouvoirs reçus ==
 * A reçu la bénédiction de Hansë pendant les évènements de [[Les Mines de Phlantar|Phlantar]].
 * Bottes en peau d'Ankheg (Resistance à l'Acide).
+
+== Notes ==
 * A rejoint la guilde de [[Takis]] à Phlantar.
+* Responsable aux yeux de [[Takis]] des échecs de la récupération d'armes auprès des Contrebandiers Nains au village abandonné de [[Une profonde et grouillante obscurité | Vermeillon]]. 
