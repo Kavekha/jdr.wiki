@@ -144,6 +144,14 @@ La date de réference est celle de l'exploration des ruines de la vieille tour d
 | Jour 46
 | Une équipe est envoyée de [[Phlantar]] pour s'assurer d'une alliance avec le contrebandier [[Nim Bragos]] et se retrouve à explorer les montagnes à la recherche d'un coffre contenant un artefact précieux.
 |[[Traque dans les Neiges|2x9]]
+|-
+| Jour 62
+| Une nouvelle équipe est envoyée au village abandonné de Vermeillon y récuperer des armes de contrebandiers Nains. Hélas, d'etranges créatures semblent en avoir fait leur nid et la situation se complique bien vite.
+|[[Une profonde et grouillante obscurité|2x10]]
+|-
+| Jour 77
+| [[Sass]], dont la vie s'est compliquée à cause de [[Takis]], rejoint la rôdeuse [[Grumble]] pour une nouvelle mission pour l'Archimage [[Oshran]] : la récupération d'un talisman magique nécessaire à son grand rituel. 
+|[[Des cendres aux cendres|2x11]]
 |}
 
 
