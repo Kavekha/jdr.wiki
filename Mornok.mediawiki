@@ -1,0 +1,71 @@
+{| class="wikitable"
+!colspan="2"|Mornok
+|-
+|Type
+|NPC
+|-
+!colspan="2"|Informations
+|-
+| Autres noms 
+| 
+|-
+|Ascendance
+| Minotaure
+|-
+|Classe
+| Guerrier
+|-
+|Niveau
+| 3
+|-
+|Age
+| Inconnu (Agé)
+|-
+|Lieu
+| Thur-Na-Rog
+|-
+|Connexions
+| Inconnue
+|-
+|Affiliations connues
+| Aucune
+|-
+|Position
+| Voyageur
+|-
+|Religion
+| Inconnue
+|-
+!colspan="2"|Statut
+|-
+|statut
+|Vivant
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+||[[Campagne des Archipels]]
+|-
+|Mentionné dans
+|[[Un visage dans la tempete]]
+|-
+|Première rencontre
+|[[Un visage dans la tempete]]
+|-
+|Dernière rencontre
+|[[Un visage dans la tempete]]
+|-
+|Nombre de sessions
+|1
+|}
+
+= Apparence =
+Cornes émoussées, un anneau dans le museau, beaucoup de poils blancs. Il parle avec lenteur.
+Il utilise un marteau de guerre.
+
+= Entre Thu-Na-Rog et l'Ile de l'Oracle =
+Le Minotaure prétends avoir tout vu et tout fait. Il parvient à se battre efficacement contre les Harpies.
+
+= Apparitions =
+== Présence ==
+* [[Un visage dans la tempete]]
