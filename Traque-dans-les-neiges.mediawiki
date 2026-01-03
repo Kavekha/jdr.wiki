@@ -123,7 +123,7 @@
 
 
 = Notes =
-* 2250 xp (5625 / 9000).
+* 1250 xp (5000 / 7500)
 * Epée courte +2, récupérée par [[Silk]].
 * Flûte terrifiante, récupérée par [[Dynamite]].
 * Armure d'écaille +1, récupérée par [[Laya]].
