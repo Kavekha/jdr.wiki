@@ -62,8 +62,7 @@
 = Apparence =
 
 = Aventures avec l'Académie du Savoir =
-
-== Le Rite de la MorteForêt =
+== Le Rite de la MorteForêt ==
 Pour le compte de [[Oshran]], [[Grumble]] et [[Nei]] sont parti à la recherche de différents ingrédients nécessaires à un rituel supposé guérir la MorteForêt.
 
 == Les Enfants de la Lune ==
