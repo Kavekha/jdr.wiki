@@ -22,7 +22,7 @@
 | Roublard (Assassin)
 |-
 | Niveau
-| 5
+| 6
 |-
 |Lieu
 | ?
@@ -31,7 +31,7 @@
 | ?
 |-
 |Connexions
-|[[Jager]] · [[Barbara]] · [[Bartoloméo]] · [[Kimiko]] · [[Kylus]] · [[Gagonn]]
+|[[Jager]] · [[Barbara]] · [[Bartoloméo]] · [[Kimiko]] · [[Kylus]] · [[Gagonn]] · [[Grumble]]
 |-
 |Affiliations connues
 | [[Académie du savoir]]
@@ -56,10 +56,10 @@
 |[[Au centre du cratère]]
 |-
 |Dernière rencontre
-|[[Une profonde et grouillante obscurité]]
+|[[Des cendres aux cendres]]
 |-
 |Sessions
-|3
+|4
 |}
 
 
@@ -77,3 +77,4 @@ Avec ses compagnons, Sass est envoyée observer l'endroit où une météorite s'
 == Notes ==
 * A rejoint la guilde de [[Takis]] à Phlantar.
 * Responsable aux yeux de [[Takis]] des échecs de la récupération d'armes auprès des Contrebandiers Nains au village abandonné de [[Une profonde et grouillante obscurité | Vermeillon]]. 
+* S'est fait un ennemi en la personne du géant d'Airain Krazen. 
