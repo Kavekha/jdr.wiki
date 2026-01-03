@@ -38,10 +38,6 @@ Cette dépense est équivalente à Niv x Niv x 10 pièces d'or. Le but est d'enc
 !Atteint
 !Session
 |-
-|1
-|[[Le Naufrage du Goellant Sanguinaire]]
-|1
-|-
 |2
 |[[Quartier libre]]
 |3
