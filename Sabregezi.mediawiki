@@ -1,0 +1,67 @@
+{| class="wikitable"
+!colspan="2"|Sabregezi
+|-
+|Type
+|NPC
+|-
+!colspan="2"|Informations
+|-
+| Autres noms 
+| 
+|-
+|Ascendance
+| Illithid
+|-
+|Dangerosité
+| 5
+|-
+|Age
+| Inconnue
+|-
+|Lieu
+| Thur-Na-Rog · Ile de l'Oracle
+|-
+|Connexions
+| Inconnue
+|-
+|Affiliations connues
+| Oracle
+|-
+|Position
+| Capitaine du Phare de l'Aube
+|-
+|Religion
+| [[Oeil des Abysses]]
+|-
+!colspan="2"|Statut
+|-
+|statut
+|Vivant
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+||[[Campagne des Archipels]]
+|-
+|Mentionné dans
+|[[Quartier Libre]]
+|-
+|Première rencontre
+|[[Quartier Libre]]
+|-
+|Dernière rencontre
+|[[Un visage dans la tempete]]
+|-
+|Nombre de sessions
+|2
+|}
+
+= Apparence =
+Long crâne violet avec des tatouages, quelques tentacules tenant une pipe. 
+
+= Voyage entre Thur-Na-Rog et l'Ile de l'Oracle =
+Le Capitaine du Phare de l'Aube transporte les voyageurs de Thur-Na-Rog jusqu'à l'Ile de l'Oracle, principalement les jeunes Ogres qui viennent se voir révéler leur destin.
+
+= Apparitions =
+== Présence ==
+* De [[Quartier Libre]] à [[Un visage dans la tempete]]
