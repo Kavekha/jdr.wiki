@@ -21,7 +21,7 @@ L' [[Académie du Savoir]] envoie ses plus jeunes membres à la recherche d'obje
 | [[Grumble]]
 | Rôdeuse (Maitre des bêtes)
 | Gobeline
-| 2
+| 3
 | Initiée (r3)
 |-
 | [[Gagonn]]
@@ -89,7 +89,7 @@ L' [[Académie du Savoir]] envoie ses plus jeunes membres à la recherche d'obje
 | [[Sass]]
 | Roublarde (assassin)
 | Humaine
-| 3
+| 4
 | Initiée (r3)
 |-
 | [[Xinox]]
@@ -250,6 +250,13 @@ sont éparpillés dans le domaine. Une étrange créature semble rôder aussi...
 |-
 | Résumé
 |colspan="2"| Pour le compte de la Guilde de [[Takis]] à Phlantar, nos héros se rendent au village abandonné de Vermeillon y récuperer une cargaison d'armes tenu par les Contrebandiers d'un certain Gorfim. Malheureusement des créatures féeriques semblent en avoir fait leur domaine.
+|-
+|2x11
+|[[Des cendres aux cendres]]
+|3 Janvier 2026
+|-
+| Résumé
+|colspan="2"| La rôdeuse [[Grumble]] poursuit sa mission pour l'Archimage [[Orshan]] accompagnée d'une [[Sass]] tombée en défaveur auprès de sa guilde. Il s'agit de se rendre au village de Arnolt et obtenir de son seigneur un talisman, mais elles découvrent bien vite que le maitre des lieux vient de décéder et que d'etranges phénomènes touchent son domaine.
 |}
 
 = Infos =
@@ -262,11 +269,11 @@ sont éparpillés dans le domaine. Une étrange créature semble rôder aussi...
 |[[Kalepo]] · [[Lucienne]] · [[Kodan]] · [[Kargut]] · [[Tibal]] · [[Garlan]]
 |-
 |Opposants
-|Graine Malefique · [[Turian]] et les Soeurs Guenaudes · [[Berth]] · [[Norag]] · [[Esprit-Crystal]] · Chasseur Nocturne · Père [[Regiban]] · Crâne Murmurant (Reine-Liche [[Azaramine]]) · escouade de l' [[Asticot]]
+|Graine Malefique · [[Turian]] et les Soeurs Guenaudes · [[Berth]] · [[Norag]] · [[Esprit-Crystal]] · Chasseur Nocturne · Père [[Regiban]] · Crâne Murmurant (Reine-Liche [[Azaramine]]) · escouade de l' [[Asticot]] · Krazen le Geant de Feu
 |-
 | Autres
 | [[Onegia]] · [[Augal]] · [[Zakin]] · [[Oshran]] · [[Forel]] · [[Nim Bragos]]
 |-
 !Lieux
-|colspan="2"|[[Ilzagal]] · [[Irthos Rasvim]] · Morteforet (Clans Nains) · [[Verbois]] · [[Azrem]] · Cratère des Cristaux · Longues Plaines · Vermeillon
+|colspan="2"|[[Ilzagal]] · [[Irthos Rasvim]] · Morteforet (Clans Nains) · [[Verbois]] · [[Azrem]] · Cratère des Cristaux · Longues Plaines · Vermeillon · Cryptes de la famille Arnolt
 |}
