@@ -35,7 +35,39 @@
 |}
 
 = Déroulement =
-
+== Introduction ==
+* [[Grumble]] quitte Monarat après la guerison de [[Neï]] de sa malédiction lycanthropique. 
+* Elle est envoyée en mission par [[Oshran]] récuperer le Talisman de l'Araignée chez le seigneur Willard Arnolt.
+* Elle reçoit l'assistance de [[Sass]].
+* Selon les rumeurs, [[Sass]] est soupçonnée d'avoir vendue des armes à une Horde Gnoll, trahissant le chef de sa guilde [[Takis]].
+* On apprends par la même occasion que [[Jager]] a quitté Phlantar suite à la présence de Chasseurs de Prime, possiblement invités par [[Takis]] lui-même. 
+== Un village en deuil ==
+* [[Grumble]] guide le groupe au travers la région, leur évitant d'être confronté à une patrouille Gnoll sur la route.
+* Le village est fait de barraques en bois entourées par une palissade. Au centre se trouve un manoir en pierre de bonne taille.
+* Le garde refuse de prendre au serieux [[Grumble]], mais [[Sass]] parvient à le convaincre de les laisser entrer. Elle a cependant la responsabilité de ce que sa compère fera. 
+* Elles se rendent au Manoir, où deux gardes s'interposent de nouveau.
+* Alors qu'elles réclament à voir le seigneur Willard, elles apprennent son décès il y a une semaine de cela. 
+* Elles insistent et la situation empire avant qu'intimidés par elles, les gardes acceptent d'en informer la dame Amélia Arnolt et son conseiller Amanti Vesto. Elles seront contactées à l'auberge.
+== La partie de cartes ==
+* A l'auberge, [[Grumble]] boit tandis que [[Sass]] joue aux cartes.
+* Alors que les paris montent à 7 pièces d'or, [[Sass]] triche mais se fait remarquer.
+* La situation dégénère, et les clients de l'auberge deviennent aggressifs.
+* [[Sass]] récupère quelques pièces, mais la garde est prévenue.
+* [[Sass]] est conduite en cellule. [[Grumble]] préfère payer l'amende de 5 pièces d'or. La garde indique qu'elle est désormais responsable de [[Sass]]. 
+* Finalement, un garde vient les informer qu'elles vont être reçues.
+== Un accord avec la famille Arnolt ==
+* Les deux femmes entrent dans le manoir : les volets sont fermés, il fait sombre.
+* Dame Amélia Arnolt est en deuil. A ses cotés, le conseiller nain Amanti Vesto.
+* [[Grumble]] remarque le symbole religieux du Nain : celui de la déesse [[Liloe]], plutot lié aux nobles et bourgeois ou autres gens d'argent. 
+* [[Grumble]] les informe des raisons de leur mission : récuperer le talisman de l'araignée.
+* Le nain Amanti Vesto les informe que le talisman a bien été inventorié, et n'a pas été enterré avec le défunt Willard Arnolt. 
+* Il ne connait pas l'Archimage [[Oshran]] mentionné par [[Grumble]]. Celle-ci lui présente des documents officiels de l'Académie du Savoir, mais cela ne suffit pas à convaincre le Nain.
+* Suite à un murmure de la dame Amélia Arnolt, le nain Amanti Vesto leur parle d'une problématique dans la gigantesque crypte familiale : une sorte d'incendie s'y est déclaré et brûle depuis une semaine, mais le Nain pense qu'il s'agit d'un phénomène démoniaque. 
+* Amanti Vesto leur demande de régler le problème aussi vite que possible, et la dame Amélia leur confiera ce talisman souhaité. 
+* [[Sass]] demande ouvertement si elles pourront profaner les tombes pour y récuperer des biens, ce qui scandalise Amanti Vesto et la dame Amélia Arnolt s'évanouit.
+* L'incident est réglé, et [[Sass]] accepte de faire profil bas.
+== La fournaise ==
+== Face au Géant ==
 
 = Notes =
 * 1125 xp (Passage au Niveau 6).
