@@ -13,16 +13,16 @@
 |Gobeline
 |-
 |Age
-|20 ans
+|14 ans
 |-
 | Historique
-| Criminel
+| Criminelle
 |-
 | Classe
-| Rôdeur (Maitre des Bêtes)
+| Rôdeuse (Maitre des Bêtes)
 |-
 | Niveau
-| 4
+| 6
 |-
 |Lieu
 | [[Irthos Rasvim]]
@@ -31,7 +31,7 @@
 | Inconnue
 |-
 |Connexions
-|[[Nei]]
+|[[Nei]] · [[Sass]]
 |-
 |Affiliations connues
 | [[Académie du Savoir]]
@@ -56,7 +56,7 @@
 |[[Suivre le fil]]
 |-
 |Dernière rencontre
-|[[Pleine Lune]]
+|[[Des cendres aux cendres]]
 |}
 
 = Apparence =
@@ -68,3 +68,8 @@ Pour le compte de [[Oshran]], [[Grumble]] et [[Nei]] sont parti à la recherche 
 
 == Les Enfants de la Lune ==
 A la recherche d'un ingrédient à [[Verbois]] pour [[Oshran]], [[Grumble]] et [[Nei]] se retrouvent à prendre le parti des Loups-Garous Blancs contre les [[Norag|Fils de Norag]]. [[Nei]] est mordue et victime de la malédiction. 
+
+= Informations =
+== Objets ==
+* Bracelets d'archer
+
