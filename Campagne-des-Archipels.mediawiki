@@ -14,13 +14,13 @@ Nous suivons les aventures de jeunes gens mêlés malgré eux à des pirates et 
 | [[Brombrix]]
 | Guerrier
 | Forelier
-| 2 (1530 xp)
+| 2 (1950 xp)
 |-
 | rowspan="1"|G.
 | [[Schabernack]]
 | Sorcière
 | Humain
-| 2 (1530 xp)
+| 2 (1950 xp)
 |-
 |B.
 |[[Lyra]] 
@@ -77,6 +77,13 @@ Cette dépense est équivalente à Niv x Niv x 10 pièces d'or. Le but est d'enc
 |-
 | Résumé
 |colspan="2"| Lors de la traversée du passage des îlots en direction de l'Ile de l'Oracle, nos héros sont attaqués par des Harpies contrôlant la tempête grâce à une sorte de chien de foudre.
+|-
+|3x5
+|[[Invités de l'Empire]]
+|4 Janvier 2026
+|-
+| Résumé
+|colspan="2"| Un navire de guerre de l'Empire Hobgobelin intercepte le Phare de l'Aube, et son capitaine invite [[Brombrix]] et ses compagnons à se joindre à eux. 
 |}
 
 = Infos =
@@ -89,11 +96,11 @@ Cette dépense est équivalente à Niv x Niv x 10 pièces d'or. Le but est d'enc
 | [[Chuck]] · [[Mirork]]
 |-
 |Opposants
-| [[Xorn]] · [[Finn Aldon]] · [[Jeshol]] · [[Equipage du Goellant Sanguinaire]]
+| [[Xorn]] · [[Finn Aldon]] · [[Jeshol]] · [[Equipage du Goellant Sanguinaire]] · [[Azzgoth]] · [[Zargoruk]] · [[Serevandes]]
 |-
 | Autres
-| [[Azzgoth]] · [[Nisski]] · [[Relukkas]] · [[Mornok]] · [[Raxil Firosk]]
+| [[Azzgoth]] · [[Nisski]] · [[Relukkas]] · [[Mornok]] · [[Raxil Firosk]] · [[Druzza]]
 |-
 !Lieux
-|colspan="2"|Thur-Na-Rog · Passage des îlots · Ile de l'Oracle
+|colspan="2"|Thur-Na-Rog · Passage des îlots · Ile de l'Oracle · L'Oubliette
 |}
