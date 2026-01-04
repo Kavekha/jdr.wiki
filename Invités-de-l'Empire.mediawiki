@@ -37,7 +37,7 @@
 * Un navire de guerre Hobgobelin approche. Cela inquiète [[Schabernack]].
 * Les ogres présents s'inquiètent aussi : il est dans les habitudes de l'Empire d'en capturer et les mettre en esclavage.
 * [[Brombrix]] ne veut pas laisser les Hobgobelins s'emparer des Ogres, mais mis au vote aucun membre de l'équipage ne souhaite se mettre en danger pour eux.
-* Azzgoth prends le temps de rassurer [[Brombrix] : tout va bien se passer.
+* Azzgoth prends le temps de rassurer [[Brombrix]] : tout va bien se passer.
 * Lorsque le Navire de guerre aborde le Phare de l'Aube, la capitaine [[Druzza]] débarque suivi par un [[Lugzug|magicien]] dont le nom n'est pas partagé.
 * Alors que la capitaine échange des papiers avec le capitaine [[Sabregezi]], [[Azzgoth]] vient parler avec le magicien.
 * [[Schabernack]] écoute leur discussion autant que possible. Il entends [[Azzgoth]] parler de "mission" et "forgelier", tandis que le magicien parle de "voix", "tempete", "accord", "brisé". 
@@ -71,7 +71,7 @@
 * Le groupe arrive à l'Oubliette dans l'après-midi du 12° jour après leur Naufrage (Jour 86).
 * 420 xp
 
-= Conséquences & suivi =
+== Conséquences & suivi ==
 * L'Armada a certainement rejoint le capitaine [[Xorn]] à Thur-Na-Rog.
 * [[Malori]] est emprisonné par le Brakor. Son cas est sans doute négocié. 
 * [[Chuck]] et [[Mirork]] s’inquiètent pour le trésor.
