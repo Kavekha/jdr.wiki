@@ -55,6 +55,14 @@
 * Le navire fait demi-tour et retourne bien vers l'Ile de l'Oracle.
 * A distance, on peut voir le Phare de l'Aube poursuivre sa route dans la même direction.
 
+== L'arrivée sur l'Ile de l'Oracle ==
+
+== L'interrogatoire ==
+
+== Evasion ! ==
+
+== La fumée noire de la prison ==
+
 = Personnages = 
 == Déjà connus ==
 * [[Chuck]], jeune pirate maltraité.
