@@ -1,0 +1,75 @@
+{| class="wikitable"
+!colspan="2"|Zargoruk
+|-
+|Type
+|NPC
+|-
+!colspan="2"|Informations
+|-
+| Autres noms 
+| 
+|-
+|Ascendance
+| Hobgobelin
+|-
+|Classe
+| Rodeur (Maitre des Bêtes)
+|-
+|Niveau
+| 6
+|-
+|Age
+| 38 ans
+|-
+|Lieu
+| L'Oubliette (Ile de l'Oracle)
+|-
+|Connexions
+| [[Serevandes]] · [[Azzgoth]] · [[Tazzik Drokhtar]]
+|-
+|Affiliations connues
+| Empire Hobgobelin · Colonie de l'Ile des Predictions (Ile de l'Oracle)
+|-
+|Position
+| Gardien de l'Oubliette
+|-
+|Religion
+| Inconnue
+|-
+!colspan="2"|Statut
+|-
+|statut
+|Vivant
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+||[[Campagne des Archipels]]
+|-
+|Mentionné dans
+|[[Invités de l'Empire]]
+|-
+|Première rencontre
+|[[Invités de l'Empire]]
+|-
+|Dernière rencontre
+|[[Invités de l'Empire]]
+|-
+|Nombre de sessions
+|1
+|}
+
+= Apparence =
+Une sorte d'ours au visage gobelinoide, recouvert de cuir clouté, un fouet au coté. Ses poils sont tout ébouriffés, comme un porc épique.
+
+Il tient le plus souvent en lisse ses trois Bargeshs : Martinet, Fouettard, Flagelation.
+
+= Aventures =
+== Ile de l'Oracle ==
+Zargoruk acceuille, apporté par la Capitaine [[Druzza]], le forgelier [[Brombrix]] et ses camarades. Son but immédiat est de le faire interroger par le tortionnaire [[Severandes]] qui sert son chef le Gouverneur [[Tazzik Drokhtar]] et d'être rassuré sur l'état de l'Accord avec la [[Voix de la Tempete]]. 
+
+Il est clair que [[Azzgoth]] est l'un de ses espions dans la région, notamment à Thu-Na-Rog. 
+
+= Apparitions =
+== Présence ==
+* [[Invités de l'Empire]]
