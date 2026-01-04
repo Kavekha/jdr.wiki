@@ -1,0 +1,73 @@
+{| class="wikitable"
+!colspan="2"|Druzza
+|-
+|Type
+|NPC
+|-
+!colspan="2"|Informations
+|-
+| Autres noms 
+| 
+|-
+|Ascendance
+| Hobgobeline
+|-
+|Classe
+| Roublarde (Bretteuse)
+|-
+|Niveau
+| 5
+|-
+|Age
+| 28 ans.
+|-
+|Lieu
+| Navire "Le Messager Sans Peur"
+|-
+|Connexions
+|[[Logonog]]
+|-
+|Affiliations connues
+| Empire Hobgobelin · Messager Sans Peur
+|-
+|Position
+|Capitaine du Messager Sans Peur
+|-
+|Religion
+| Inconnue
+|-
+!colspan="2"|Statut
+|-
+|statut
+|Vivante
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+||[[Campagne des Archipels]]
+|-
+|Mentionné dans
+|[[Invités de l'Empire]]
+|-
+|Première rencontre
+|[[Invités de l'Empire]]
+|-
+|Dernière rencontre
+|[[Invités de l'Empire]]
+|-
+|Nombre de sessions
+|1
+|}
+
+= Apparence =
+Une femme forte à la peau rouge éclatante, cheveux courts et bleutés. Deux grandes boucles d'oreille. Rapière. 
+
+= Aventures =
+== Entre Thu-Na-Rog et l'Ile de l'Oracle ==
+Le Messager Sans Peur, bateau de la capitaine Druzza, intercepte le Phare de l'Aube. Informée par [[Azzagoth]] de la nature du forgelier [[Brombrix]] et de la relation de [[Schabernack]] avec le pirate [[Xorn]], Druzza invite le groupe au bord de son navire.
+
+Elle les conduira et les livrera au gardien de l'Oubliette, le gobelours [[Zargoruk]] et ses terribles Bargeshs. Son mage [[Logonog]] restera sur place.
+
+= Apparitions =
+== Présence ==
+* [[Invités de l'Empire]]
