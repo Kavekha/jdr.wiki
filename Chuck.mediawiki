@@ -31,7 +31,10 @@
 |Equipage de [[Schabernack]] · [[Equipage du Goellant Sanguinaire]] (Anciennement)
 |-
 |Position
-| Aucune
+| Mousaillon
+|-
+| Expertise
+| Escamotage
 |-
 |Religion
 | Inconnue
@@ -53,13 +56,14 @@
 |[[Le Naufrage du Goellant Sanguinaire]]
 |-
 |Dernière rencontre
-|[[Un visage dans la tempete]]
+|[[Invités de l'Empire]]
 |-
 |Nombre de sessions
-|4
+|5
 |}
 
 = Apparence =
+Il a une 20aine d'années, un œil plus petit que l'autre et un bandana rouge au front. Il se bats avec un coutelas et une arbalète.
 
 = Thu-Na-Rog, l'île du Naufrage =
 Chuck a été recruté dans l'équipage du Goellant Sanguinaire du Capitaine [[Xorn]] en même temps que [[Schabernack]]. Souvent maltraité, il a fini par accepté de trahir le capitaine avec[[Schabernack]] et trouver le trésor des Brumes Mortelles en emportant [[Brombrix]]. 
@@ -67,4 +71,4 @@ Chuck a été recruté dans l'équipage du Goellant Sanguinaire du Capitaine [[X
 
 = Apparitions =
 == Présence ==
-* De [[Le Naufrage du Goellant Sanguinaire]] à [[Un visage dans la tempete]].
+* De [[Le Naufrage du Goellant Sanguinaire]] à [[Invités de l'Empire]].
