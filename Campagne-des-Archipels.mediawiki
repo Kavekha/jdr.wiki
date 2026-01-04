@@ -93,7 +93,7 @@ Cette dépense est équivalente à Niv x Niv x 10 pièces d'or. Le but est d'enc
 |-
 !rowspan="3"|Personnes
 |Alliés
-| [[Chuck]] · [[Mirork]]
+| [[Chuck]] · [[Mirork]] · [[Razug]]
 |-
 |Opposants
 | [[Xorn]] · [[Finn Aldon]] · [[Jeshol]] · [[Equipage du Goellant Sanguinaire]] · [[Azzgoth]] · [[Zargoruk]] · [[Serevandes]]
