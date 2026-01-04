@@ -70,7 +70,9 @@
 * Lors de la traversée du Passage des Ilots, Schabernack est attaquée par des Harpies transportant un Chien-Elementaire. Schabernack a eu l'impression que cette créature, qui produisait la tempête, tentait de lui parler. Elle n'a pas été capable de la comprendre. 
 
 = Informations =
-* Une menteuse hors paire, très intimidante. 
+* Un menteur hors pair, très intimidant. 
+* Assommé par [[Jeshol]] lors du [[Le Naufrage du Goellant Sanguinaire]]. 
+* Assommé par les gardes Hobgobelins pendant la tentative d'évasion à l'Oubliette pendant [[Invités de l'Empire]].
 
 == Objets magiques ==
 * Gemme d'illumination, volée à [[Adrick]]
@@ -78,5 +80,7 @@
 == Motivations ==
 * Venger sa famille et son village en tuant le capitaine [[Xorn]].   
 * Trouver le trésor des Brumes Mortelles.
-* Aller voir l'Oracle pour savoir où se trouve le trésor?
+* Rencontrer l' [[Oracle]].
+* Trouver un bateau.
+* Recruter un équipage.
 
