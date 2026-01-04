@@ -1,0 +1,70 @@
+{| class="wikitable"
+!colspan="2"|Invités de l'Empire
+|-
+|Campagne
+|[[Campagne des Archipels]]
+|-
+|Arc
+|Le trésor des Brumes Mortelles
+|-
+|Episode
+|3x5
+|-
+|Date
+|4 Janvier 2026
+|-
+| Avec
+| [[Schabernack]] · [[Brombrix]]
+|-
+| Lieu
+| Passage des îlots (Entre Thu-Na-Rog et l'Ile de l'Oracle) · L'Oubliette
+|-
+| Antagoniste(s)
+| Empire Hobgobelin · [[Zargoruk]] · [[Serevandes]]
+|-
+!colspan="2"| Ordre
+|-
+|Précédent
+|Suivant
+|-
+|[[Un visage dans la tempete]]
+|
+|}
+
+= Déroulement =
+
+= Personnages = 
+== Déjà connus ==
+* [[Chuck]], jeune pirate maltraité.
+* [[Mirork]], jeune pirate demi-orc maltraité.
+* [[Azzgoth]] l'espion Hobgobelin.
+* [[Sabregezi]], Capitaine du Phare de l'Aube.
+* [[Mornok]], vieux Minotaure au lent parlé et ayant tout vu.
+* [[Raxil Firosk]], tigre féral loin de Monarat et à la recherche de l' [[Esprit-Crystal]].
+
+== Nouveaux ==
+* [[Razug]], jeune ogre emprisonné.
+* [[Zargoruk]], gardien de l'Oubliette et propriétaire de trois bargeshs. 
+* [[Serevandes]], tortionnaire tieffelin pour le compte du Gouverneur.
+* [[Druzza]], capitaine hobgobeline à la tête du Messager Sans Peur.
+* [[Lugzug]] (Nom inconnu), mage hobgobelin.
+* [[Naugnovi]] (Nom inconnu), gnomette tatouée.
+
+== Mentionnés ==
+* [[Xorn]], capitaine trahi et protégé de l' [[Immortel]]. 
+* [[Voix de la Tempete]], dont l'accord avec l'Empire Hobgobelin a été mentionné par [[Serevandes]].
+* [[Tazzik Drokhtar]] (Nom inconnu), gouverneur hogbogelin de l'Ile de l'Oracle.
+
+
+= Notes =
+* Le groupe arrive à l'Oubliette dans l'après-midi du 12° jour après leur Naufrage (Jour 86).
+* 420 xp
+
+= Conséquences & suivi =
+* L'Armada a certainement rejoint le capitaine [[Xorn]] à Thur-Na-Rog.
+* [[Malori]] est emprisonné par le Brakor. Son cas est sans doute négocié. 
+* [[Chuck]] et [[Mirork]] s’inquiètent pour le trésor.
+* [[Jeshol]], sur ordre de [[Xorn]], s'apprête à partir récupérer [[Brombrix]]. 
+* Le rôle de [[Azzgoth]] comme espion de l'Empire est révélé.
+* Le tortionnaire [[Serevandes]] connait les objectifs de [[Brombrix]] : trouver un navire et se rendre à Fer'Hala. 
+* Le gouverneur [[Tazzik Drokhtar]] fera envoyer, en raison des mensonges de [[Brombrix]], chercher ce fameux talisman qui serait sa mission. 
