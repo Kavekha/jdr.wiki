@@ -62,7 +62,8 @@
 = Apparence =
 Des vêtements de qualité, un sabre à son coté. Importante capacité d'intuition.
 
-= Voyage de Thu-Na-Rog à l'Ile de l'Oracle =
+= Aventures =
+== Voyage de Thu-Na-Rog à l'Ile de l'Oracle ==
 Son arrogance lui attire l'agacement de [[Schabernack]] pendant une partie du trajet et même pendant le combat contre les Harpies. [[Brombrix]] lui sauve la vie alors qu'il tombe au milieu des requins des recifs, mais le tigre feral sauve l'Armure vivante peu de temps après lors du même combat. 
 
 Pendant le voyage, il informe [[Schabernack]] et [[Brombrix]] qu'il vient de Monirat, une cité ferale assiégée par des créatures sous le controle d'un [[Esprit-Crystal]]. Il vient voir l'Oracle dans l'espoir de réponses à ses questions. 
