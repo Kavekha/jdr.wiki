@@ -38,14 +38,14 @@
 * Les ogres présents s'inquiètent aussi : il est dans les habitudes de l'Empire d'en capturer et les mettre en esclavage.
 * [[Brombrix]] ne veut pas laisser les Hobgobelins s'emparer des Ogres, mais mis au vote aucun membre de l'équipage ne souhaite se mettre en danger pour eux.
 * Azzgoth prends le temps de rassurer [[Brombrix]] : tout va bien se passer.
-* Lorsque le Navire de guerre aborde le Phare de l'Aube, la capitaine [[Druzza]] débarque suivi par un [[Lugzug|magicien]] dont le nom n'est pas partagé.
+* Lorsque le Navire de guerre aborde le Phare de l'Aube, la capitaine [[Druzza]] débarque suivi par un [[Logonog|magicien]] dont le nom n'est pas partagé.
 * Alors que la capitaine échange des papiers avec le capitaine [[Sabregezi]], [[Azzgoth]] vient parler avec le magicien.
 * [[Schabernack]] écoute leur discussion autant que possible. Il entends [[Azzgoth]] parler de "mission" et "forgelier", tandis que le magicien parle de "voix", "tempete", "accord", "brisé". 
 * Le magicien murmure à la capitaine [[Druzza]], et celle-ci se tourne vers [[Brombrix]] et l'invite, au nom du gouverneur, à la rejoindre dans le navire.
 * [[Brombrix]] accepte l'invitation, à condition d'être accompagné de [[Schabernack]], [[Chuck]] et [[Mirork]]. Ces deux derniers les suivent, confiants.
 
 == Les quartiers de la capitaine ==
-* Une fois sur le navire du Messager Sans Peur, nos héros sont conduits par le [[Lugzug|magicien]] vers les quartiers de la Capitaine [[Druzza]].
+* Une fois sur le navire du Messager Sans Peur, nos héros sont conduits par le [[Logonog|magicien]] vers les quartiers de la Capitaine [[Druzza]].
 * Dans les quartiers, un serviteur humain sort d'un coin d'ombre et commence à leur servir un verre d'alcool.
 * [[Brombrix]] boit sans attendre. [[Mirork]], expert en Poisons, ne trouve rien à reprocher à cette boisson et la boit cul-sec (Echec critique).
 * [[Chuck]] et [[Schabernack]] les imitent et boivent à leur tour.
@@ -69,7 +69,7 @@
 * [[Zargoruk]], gardien de l'Oubliette et propriétaire de trois bargeshs. 
 * [[Serevandes]], tortionnaire tieffelin pour le compte du Gouverneur.
 * [[Druzza]], capitaine hobgobeline à la tête du Messager Sans Peur.
-* [[Lugzug]] (Nom inconnu), mage hobgobelin.
+* [[Logonog]] (Nom inconnu), mage hobgobelin.
 * [[Naugnovi]] (Nom inconnu), gnomette tatouée.
 
 == Mentionnés ==
@@ -92,4 +92,3 @@
 * [[Malori]] est emprisonné par le Brakor. Son cas est sans doute négocié. 
 * [[Chuck]] et [[Mirork]] s’inquiètent pour le trésor.
 * [[Jeshol]], sur ordre de [[Xorn]], s'apprête à partir récupérer [[Brombrix]]. 
-
