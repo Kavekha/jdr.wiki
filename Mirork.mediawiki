@@ -31,7 +31,10 @@
 |Equipage de [[Schabernack]] · [[Equipage du Goellant Sanguinaire]] (Anciennement)
 |-
 |Position
-| Aucune
+| Mousaillon
+|-
+|Expertise
+|Poisons
 |-
 |Religion
 | Inconnue
@@ -53,10 +56,10 @@
 |[[Le Naufrage du Goellant Sanguinaire]]
 |-
 |Dernière rencontre
-|[[Un visage dans la tempete]]
+|[[Invités de l'Empire]]
 |-
 |Nombre de sessions
-|4
+|5
 |}
 
 = Apparence =
@@ -67,4 +70,4 @@ Mirork fait parti des derniers recrues de l'équipage du Goellant Sanguinaire du
 
 = Apparitions =
 == Présence ==
-* De [[Le Naufrage du Goellant Sanguinaire]] à [[Un visage dans la tempete]].
+* De [[Le Naufrage du Goellant Sanguinaire]] à [[Invités de l'Empire]].
