@@ -44,6 +44,17 @@
 * Le magicien murmure à la capitaine [[Druzza]], et celle-ci se tourne vers [[Brombrix]] et l'invite, au nom du gouverneur, à la rejoindre dans le navire.
 * [[Brombrix]] accepte l'invitation, à condition d'être accompagné de [[Schabernack]], [[Chuck]] et [[Mirork]]. Ces deux derniers les suivent, confiants.
 
+== Les quartiers de la capitaine ==
+* Une fois sur le navire du Messager Sans Peur, nos héros sont conduits par le [[Lugzug|magicien]] vers les quartiers de la Capitaine [[Druzza]].
+* Dans les quartiers, un serviteur humain sort d'un coin d'ombre et commence à leur servir un verre d'alcool.
+* [[Brombrix]] boit sans attendre. [[Mirork]], expert en Poisons, ne trouve rien à reprocher à cette boisson et la boit cul-sec (Echec critique).
+* [[Chuck]] et [[Schabernack]] les imitent et boivent à leur tour.
+* La capitaine [[Druzza]] entre à son tour, se fait servir et boit à son tour. Elle les informe qu'il s'agit de son meilleur cru.
+* Elle les informe que le navire arrivera dans une heure à destination.
+* Lorsque la Capitaine part à ses tâches, [[Brombrix]] prends le temps de sortir sur le pont un instant. Il voit des gobelours sortir de la cale, avec des chaines vides en mains. Au loin, il lui semble voir le magicien en compagnie de [[Azzgoth]], mais il n'en est pas sur. 
+* Le navire fait demi-tour et retourne bien vers l'Ile de l'Oracle.
+* A distance, on peut voir le Phare de l'Aube poursuivre sa route dans la même direction.
+
 = Personnages = 
 == Déjà connus ==
 * [[Chuck]], jeune pirate maltraité.
@@ -51,7 +62,7 @@
 * [[Azzgoth]] l'espion Hobgobelin.
 * [[Sabregezi]], Capitaine du Phare de l'Aube.
 * [[Mornok]], vieux Minotaure au lent parlé et ayant tout vu.
-* [[Raxil Firosk]], tigre féral loin de Monarat et à la recherche de l' [[Esprit-Crystal]].
+* [[Raxil Firosk]], tigre féral loin de Monarat pour rencontrer l' [[Oracle]].
 
 == Nouveaux ==
 * [[Razug]], jeune ogre emprisonné.
@@ -70,12 +81,15 @@
 = Notes =
 * Le groupe arrive à l'Oubliette dans l'après-midi du 12° jour après leur Naufrage (Jour 86).
 * 420 xp
-
-== Conséquences & suivi ==
+* Nous découvrons que [[Mirork]] est expert en poisons.
+* [[Razug]] devient membre de l'équipage !
+* Le rôle de [[Azzgoth]] comme espion de l'Empire est révélé.
+== Conséquences ==
+* Le tortionnaire [[Serevandes]] connait les objectifs de [[Brombrix]] : trouver un navire et se rendre à Fer'Hala. 
+* Le gouverneur [[Tazzik Drokhtar]] fera envoyer, en raison des mensonges de [[Brombrix]], chercher ce fameux talisman qui serait sa mission. 
+== suivi ==
 * L'Armada a certainement rejoint le capitaine [[Xorn]] à Thur-Na-Rog.
 * [[Malori]] est emprisonné par le Brakor. Son cas est sans doute négocié. 
 * [[Chuck]] et [[Mirork]] s’inquiètent pour le trésor.
 * [[Jeshol]], sur ordre de [[Xorn]], s'apprête à partir récupérer [[Brombrix]]. 
-* Le rôle de [[Azzgoth]] comme espion de l'Empire est révélé.
-* Le tortionnaire [[Serevandes]] connait les objectifs de [[Brombrix]] : trouver un navire et se rendre à Fer'Hala. 
-* Le gouverneur [[Tazzik Drokhtar]] fera envoyer, en raison des mensonges de [[Brombrix]], chercher ce fameux talisman qui serait sa mission. 
+
