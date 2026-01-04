@@ -53,10 +53,10 @@
 |[[Un visage dans la tempete]]
 |-
 |Dernière rencontre
-|[[Un visage dans la tempete]]
+|[[Invités de l'Empire]]
 |-
 |Nombre de sessions
-|1
+|2
 |}
 
 = Apparence =
@@ -66,6 +66,9 @@ Il utilise un marteau de guerre.
 = Entre Thu-Na-Rog et l'Ile de l'Oracle =
 Le Minotaure prétends avoir tout vu et tout fait. Il parvient à se battre efficacement contre les Harpies.
 
+Il n'est pas dérangé par les Hobgobelins quand ceux-ci viennent s'emparer de [[Brombrix]] et ses alliés. 
+
 = Apparitions =
 == Présence ==
 * [[Un visage dans la tempete]]
+* [[Invités de l'Empire]]
