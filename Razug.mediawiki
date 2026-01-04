@@ -1,0 +1,82 @@
+{| class="wikitable"
+!colspan="2"|Razug
+|-
+|Type
+|NPC
+|-
+!colspan="2"|Informations
+|-
+| Autres noms 
+| 
+|-
+|Ascendance
+| Ogrillon
+|-
+|Classe
+| Aucune
+|-
+|Niveau
+| 0
+|-
+|Age
+| 15 ans.
+|-
+|Lieu
+| En compagnie de [[Schabernack]]
+|-
+|Connexions
+|[[Schabernack]] · [[Brombrix]] · [[Mirork]] · [[Chuck]]
+|-
+|Affiliations connues
+|Equipage de [[Schabernack]] · Thu-Na-Rog
+|-
+|Position
+| Mousaillon
+|-
+| Expertise
+| Inconnue
+|-
+|Religion
+| Inconnue
+|-
+!colspan="2"|Statut
+|-
+|statut
+|Vivant
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+||[[Campagne des Archipels]]
+|-
+|Mentionné dans
+|[[Invités de l'Empire]]
+|-
+|Première rencontre
+|[[Invités de l'Empire]]
+|-
+|Dernière rencontre
+|[[Invités de l'Empire]]
+|-
+|Nombre de sessions
+|1
+|}
+
+= Apparence =
+Un jeune Ogrillon aux cheveux de paille. Utilise une Fronde & Marteau.
+
+= Entre Thu-Na-Rog et l'Ile de l'Oracle =
+Razug faisait parti des Ogres du Phare de l'Aube en direction de l'ile de l'Oracle pour en apprendre plus sur sa destiné.  
+
+Avant d'arriver sur l'ile, Razug a été désigné aux voyageurs ogres comme prix à payer par la capitaine [[Druzza]]. Il s'est retrouvé enchainé et enfermé dans la cale du Messager Sans Peur et déposé en même temps que [[Schabernack]] et son groupe à l'Oubliette.
+
+Lors de la tentative d'évasion de [[Schabernack]], Razug s'y associe et parvient à sauver [[Schabernack]] après que le jeune sorcier soit foudroyé par un trait ensorcelé du Hobgobelin [[Logonog]]. Il est assommé à son tour par les nombreux gardes.
+
+Il est aidé par [[Brombrix]] lorsqu'ils doivent trouver refuge dans les cellules quand la Noire Fumée se repends dans la cour de la prison. 
+
+= Apparitions =
+== Présence ==
+* [[Invités de l'Empire]].
+
+= Notes =
+* Assommé par les Gardes Gobelours de l'Oubliette pendant [[Invités de l'Empire]].
