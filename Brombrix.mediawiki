@@ -59,7 +59,7 @@
 |[[Un visage dans la tempete]]
 |-
 |Sessions
-| 4
+| 5
 |}
 
 = Apparence =
@@ -74,6 +74,9 @@
 * Se bats avec une faux nommée "Faucheuse" cachée dans son corps.
 * Cache des armes dans son corps. 
 * Est fait en Orien, un métal supportant l'eau et les profondeurs maritimes. 
+* Assommé par [[Jeshol]] lors du [[Le Naufrage du Goellant Sanguinaire]]. 
+* Assommé par les Harpies lors de leur voyage vers l'Ile de l'Oracle et sauvé par [[Raxil Firosk]] pendant [[Un visage dans la tempete]]. 
+* Assommé par les gardes Hobgobelins pendant la tentative d'évasion à l'Oubliette pendant [[Invités de l'Empire]].
 
 == Motivations ==
 * Etre libre.
