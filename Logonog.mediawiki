@@ -1,0 +1,73 @@
+{| class="wikitable"
+!colspan="2"|Logonog
+|-
+|Type
+|NPC
+|-
+!colspan="2"|Informations
+|-
+| Autres noms 
+| "Le magicien"
+|-
+|Ascendance
+| Hobgobeline
+|-
+|Classe
+| Magicien (Divinateur)
+|-
+|Niveau
+| 3
+|-
+|Age
+| 31 ans.
+|-
+|Lieu
+| Navire "Le Messager Sans Peur"
+|-
+|Connexions
+|[[Druzza]]
+|-
+|Affiliations connues
+| Empire Hobgobelin · Messager Sans Peur
+|-
+|Position
+|Mage du Messager Sans Peur
+|-
+|Religion
+| Inconnue
+|-
+!colspan="2"|Statut
+|-
+|statut
+|Vivant
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+||[[Campagne des Archipels]]
+|-
+|Mentionné dans
+|[[Invités de l'Empire]]
+|-
+|Première rencontre
+|[[Invités de l'Empire]]
+|-
+|Dernière rencontre
+|[[Invités de l'Empire]]
+|-
+|Nombre de sessions
+|1
+|}
+
+= Apparence =
+Un male à la peau rouge sombre pleine de symboles magiques violets. 
+
+= Aventures =
+== Entre Thu-Na-Rog et l'Ile de l'Oracle ==
+Le Messager Sans Peur, bateau de la capitaine [[Druzza]], intercepte le Phare de l'Aube. Informée par [[Azzagoth]] de la nature du forgelier [[Brombrix]] et de la relation de [[Schabernack]] avec le pirate [[Xorn]], Logonog encourage [[Druzza]] à inviter le groupe au bord de son navire.
+
+Il escorte [[Schabernack]] et ses camarades vers l'Oubliette, et les affronte lors de leur tentative d'évasion, assommant le pauvre sorcier avec un trait traçant d'une terrible violence. 
+
+= Apparitions =
+== Présence ==
+* [[Invités de l'Empire]]
