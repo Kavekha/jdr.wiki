@@ -1,0 +1,70 @@
+{| class="wikitable"
+!colspan="2"|Oracle
+|-
+|Type
+|NPC
+|-
+!colspan="2"|Informations
+|-
+| Autres noms 
+| Phenoon
+|-
+|Ascendance
+| Inconnue
+|-
+|Dangerosité
+| Inconnue
+|-
+|Age
+| Inconnu
+|-
+|Lieu
+| Ile de l'Oracle
+|-
+|Connexions
+| [[Sabregezi]]
+|-
+|Affiliations connues
+| Inconnue
+|-
+|Position
+| Oracle de l'Ile des Prédictions
+|-
+|Religion
+|[[Oeil des Abysses]]
+|-
+!colspan="2"|Statut
+|-
+|statut
+|Vivant
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+||[[Campagne des Archipels]]
+|-
+|Mentionné dans
+|[[Quartier libre]]
+|-
+|Première rencontre
+|
+|-
+|Dernière rencontre
+|
+|-
+|Nombre de sessions
+|0
+|}
+
+= Apparence =
+L'Oracle n'a pas encore été rencontré.
+
+= Aventures =
+== Ile de l'Oracle ==
+L'existence de l'Oracle est dévoilé à nos héros lors de leur passage à Thu-Na-Rog, mais leur motivation de le rencontrer ne se fait qu'au fur et à mesure de la manifestation d’intérêt pour lui de plusieurs des individus qu'ils rencontrent pendant leur voyage.
+
+= Apparitions =
+== Mentions ==
+* [[Quartier libre]]
+* [[Un visage dans la tempete]]
+* [[Invités de l'Empire]]
