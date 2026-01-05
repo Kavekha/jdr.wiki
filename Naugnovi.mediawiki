@@ -1,0 +1,71 @@
+{| class="wikitable"
+!colspan="2"|Naugnovi
+|-
+|Type
+|NPC
+|-
+!colspan="2"|Informations
+|-
+| Autres noms 
+| La Jardinière tatouée
+|-
+|Ascendance
+| Gnome
+|-
+|Classe
+| Inconnue
+|-
+|Niveau
+| ?
+|-
+|Age
+| 80 ans environ
+|-
+|Lieu
+| L'Oubliette (Ile de l'Oracle)
+|-
+|Connexions
+| Inconnue
+|-
+|Affiliations connues
+| Les Jardiniers
+|-
+|Position
+| Main Verte des Jardiniers
+|-
+|Religion
+| Inconnue
+|-
+!colspan="2"|Statut
+|-
+|statut
+|Vivante
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+||[[Campagne des Archipels]]
+|-
+|Mentionné dans
+|[[Invités de l'Empire]]
+|-
+|Première rencontre
+|[[Invités de l'Empire]]
+|-
+|Dernière rencontre
+|[[Invités de l'Empire]]
+|-
+|Nombre de sessions
+|1
+|}
+
+= Apparence =
+Une petite gnome à la peau parcheminée, pleine de tatouages et les doigts sales.
+
+= Aventures =
+== Ile de l'Oracle ==
+Nos héros rencontrent la vieille gnome lors de leur emprisonnement dans l'Oubliette. C'est elle qui les accueille une fois réfugiés dans les cellules pour éviter l'assaut de la Noire Fumée des lieux. 
+
+= Apparitions =
+== Présence ==
+* [[Invités de l'Empire]]
