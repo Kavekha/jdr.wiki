@@ -199,6 +199,10 @@ La date de réference est celle de l'exploration des ruines de la vieille tour d
 | Jour 84
 | Lors de son voyage vers l'Ile de l'Oracle, l'équipage de [[Schabernack]] et [[Brombrix]] sont confrontés à des Harpies et une créature de foudre qui leur permets de controler les tempêtes. 
 | [[Un visage dans la tempete|3x4]]
+|-
+| Jour 86
+| Invités sur un navire de guerre de l'Empire Hobgobelin, nos héros sont conduits à l'Oubliette où beaucoup de questions les attendent et dont ils n'ont pas les réponses.
+| [[Invités de l'Empire|3x5]]
 |}
 
 = Les Territoires =
