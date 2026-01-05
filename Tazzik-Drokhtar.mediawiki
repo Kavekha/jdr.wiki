@@ -1,0 +1,71 @@
+{| class="wikitable"
+!colspan="2"|Tazzik Drokhtar
+|-
+|Type
+|NPC
+|-
+!colspan="2"|Informations
+|-
+| Autres noms 
+| Le Gouverneur
+|-
+|Ascendance
+| Hobgobelin
+|-
+|Classe
+| Inconnu
+|-
+|Niveau
+| ?
+|-
+|Age
+| La cinquantaine
+|-
+|Lieu
+| L'Oubliette (Ile de l'Oracle)
+|-
+|Connexions
+| [[Zargoruk]] · [[Tazzik Drokhtar]] · [[Serevandes]]
+|-
+|Affiliations connues
+| Empire Hobgobelin · Colonie de l'Ile des Predictions (Ile de l'Oracle)
+|-
+|Position
+| Gouverneur de la colonie
+|-
+|Religion
+| Inconnue
+|-
+!colspan="2"|Statut
+|-
+|statut
+|Vivant
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+||[[Campagne des Archipels]]
+|-
+|Mentionné dans
+|[[Invités de l'Empire]]
+|-
+|Première rencontre
+|
+|-
+|Dernière rencontre
+|
+|-
+|Nombre de sessions
+|0
+|}
+
+= Apparence =
+Un Hobgobelin à la peau rouge grisée, presque rose. Cheveux bleutés organisés en chignon. Une belle armure de plaque avec deux katanas sur le coté.
+
+= Aventures =
+== Ile de l'Oracle ==
+Il s'agit du Gouverneur de l'Ile de l'Oracle et manifestement à la tête d'une importante armée pour l'Empire dans ces lieux. Le tortionnaire [[Serevandes]] et l'espion [[Azzgoth]] travaillent pour lui à l'obtention d'informations pour l'Empire et ses propres objectifs.
+
+= Apparitions =
+== Mentions ==
+* [[Invités de l'Empire]]
