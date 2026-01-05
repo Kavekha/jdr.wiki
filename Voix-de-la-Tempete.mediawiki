@@ -1,0 +1,70 @@
+{| class="wikitable"
+!colspan="2"|Voix de la Tempete
+|-
+|Type
+|NPC
+|-
+!colspan="2"|Informations
+|-
+| Autres noms 
+| 
+|-
+|Ascendance
+| ?
+|-
+|Dangerosité
+| ?
+|-
+|Age
+| Inconnu
+|-
+|Lieu
+| ?
+|-
+|Connexions
+| Empire Hobgobelin
+|-
+|Affiliations connues
+| ?
+|-
+|Position
+| ?
+|-
+|Religion
+| ?
+|-
+!colspan="2"|Statut
+|-
+|statut
+| ?
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+||[[Campagne des Archipels]]
+|-
+|Mentionné dans
+|[[Invités de l'Empire]]
+|-
+|Première rencontre
+|
+|-
+|Dernière rencontre
+|
+|-
+|Nombre de sessions
+|0
+|}
+
+= Apparence =
+Inconnue.
+
+= Aventures =
+== Ile de l'Oracle ==
+Le nom de la Voix de la Tempête est mentionné pour la première fois par des membres de l'Empire Hobgobelin, inquiets que la présence de [[Brombrix]] signifie qu'un accord entre l'Empire et la Voix de la Tempête soit rompu. 
+
+Une hypothèse de [[Brombrix]] et [[Schabernack]] est que cette Voix soit liée à l'Ile-Tempête au Nord-Ouest de l'Ile de l'Oracle, ou bien à ce géant passé par Thu-Na-Rog, ou encore avec ce chien-élémentaire captif des Harpies. 
+
+= Apparitions =
+== Mentions ==
+* [[Invités de l'Empire]]
