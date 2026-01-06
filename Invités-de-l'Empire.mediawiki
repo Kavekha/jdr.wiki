@@ -69,12 +69,35 @@
 == L'interrogatoire ==
 * [[Brombrix]] fait face à [[Serevandes]] le tortionnaire Tieffelin, entouré par des soldats ainsi que [[Azzgoth]] et [[Zargoruk]]. Les Bargeshs sont toujours là, attentifs.
 * Le Tieffelin commence par sa question la plus importante : "Est-ce que l'Accord avec la [[Voix de la Tempete]] tient toujours?". 
-* [[Brombix]] a du mal à trouver une réponse. Il croit se souvenir - mais c'était il y a longtemps - qu'un tel accord signifiait la paix, la trêve, la fin d'une longue guerre. Mais il n'est pas sûr. 
-* Constatant que la réponse attendue était probablement une réponse positive, [[Brombix]] leur donne ce qu'ils souhaitent. Chaque membre de l'Empire est soulagé à cette réponse.
+* [[Brombrix]] a du mal à trouver une réponse. Il croit se souvenir - mais c'était il y a longtemps - qu'un tel accord signifiait la paix, la trêve, la fin d'une longue guerre. Mais il n'est pas sûr. 
+* Constatant que la réponse attendue était probablement une réponse positive, [[Brombrix]] leur donne ce qu'ils souhaitent. Chaque membre de l'Empire est soulagé à cette réponse.
+* Une nouvelle question du tieffelin [[Serevandes]] concerne les raisons de l'eveil du forgelier : pourquoi? Pourquoi s'est-il éveillé? Et cela, [[Brombrix]] ne le sait pas. 
+* Où va-t-il? Pourquoi est-il là? Les questions se poursuivent et [[Brombrix]] révèle leur recherche d'un bateau, leur décision de se rendre sur l'ile de Fer'Hala. Mais il les justifie par la recherche d'un talisman dont ils ne sont pas même certains qu'il existe.
+* Ces mensonges troublent [[Azzgoth]] et [[Zargoruk]], mais le tieffelin [[Serevandes]] semble y croire. Il semble souhaiter que ce talisman soit retrouvé pour l'Empire. 
+* [[Brombrix]] s'inquiète d'un destin que l' [[Oracle]] pourrait lui réveler : qu'il doive sauver le monde. 
 
 == Evasion ! ==
+* Sur le chemin de ronde autour de la cour de l'Oubliette, [[Schabernack]] lance l'attaque d'un trait de feu sur le [[Logonog|magicien]] qui riposte par un violent trait ensorcelé contre lui. 
+* [[Chuck]] et [[Mirork]] s'élancent contre le magicien dans l'espoir de le projeter sur la plateforme mais ils échouent et se mettent même en mauvaise posture. 
+* Derrière, le jeune [[Razug|Ogre]] se rebelle à son tour contre les cinq gardes qui l'entourent : il en assomme un, subit les coups des autres mais tient bon. 
+* Pour le pauvre [[Schabernack]], le combat ne tient pas longtemps : le trait ensorcelé de [[Logonog|magicien]] le mets à terre, agonisant. L' [[Razug|Ogre]] prends le risque de se précipiter sur lui pour le stabiliser au plus vite, présentant son dos à ses adversaires qui l’étendent. 
+* [[Chuck]] et [[Mirork]] tentent de tenir bon comme ils peuvent mais le rapport de force n'est pas à leur avantage et ils sont à leur tour assommés. 
+* Pendant ce temps [[Brombrix]] décide de tenter sa chance, craignant le pire face au tortionnaire : il se précipite vers une fenêtre, jettant avec Fougue sa corde autour d'une statue et se jette dans le vide en comptant sur elle pour le maintenir.
+* Il se retrouve à se balancer au dessus de ses camarades assommés, que les soldats Gobelours commencent à jeter sur la plate-forme.
+* [[Brombrix]] se jette sur la plate-forme en question et commence à la faire descendre pour échapper aux soldats, mais ceux-ci sont déjà en train d'en briser les chaines qui la retienne pour la précipiter dans la cour des prisonniers plus bas.
 
 == La fumée noire de la prison ==
+* Lorsque la plateforme s'effondre sur les derniers mètres, les prisonniers les entourent, curieux. 
+* Ses camarades étant toujours assommés, [[Brombrix]] se dépêche de réveiller [[Schabernack]] et ensemble ils réveillent l' [[Razug|Ogre]], [[Chuck]] et [[Mirork]]. 
+* [[Brombrix]] constate deux portes massives dans la muraille qui fait le tour de la cour des prisonniers, mais aussi de petites meurtrières d'où une noire fumée commence à sortir.
+* Les prisonniers voyant la fumée commencent à courir vers les portes, et le groupe décide de les suivre.
+* La fumée se répends dans toute la cour, mais chacun a grand mal à maintenir la cadence.
+* [[Chuck]], [[Mirork]] et le jeune [[Razug|Ogre]] parviennent à se mettre à l'abri grâce à l'aide de [[Schabernack]] et [[Brombrix]] mais nos deux héros subissent la corrosion qu'inflige cette fumée magique. 
+* Le jeune [[Razug|Ogre]] les tire alors pour les mettre à l'abri, et parvient à stabiliser [[Brombrix]] qui s'était évanoui sous la douleur. 
+* Une vieille gnomette tatouée se penche sur eux et leur souhaite la bienvenue dans l'Oubliette, et les invite à choisir un endroit où dormir en leur présentant le couloir plein de cellules. 
+* Le groupe se sépare en deux cellules : [[Brombrix]], [[Mirork]] et [[Razug|Ogre]] d'un coté, [[Schabernack]] et [[Chuck]] dans l'autre.
+* Le jeune ogre se présente sous le nom de [[Razug]] à [[Brombrix]]. Le Forgelier lui propose de rejoindre leur équipage, ce que [[Razug]] accepte. 
+
 
 = Personnages = 
 == Déjà connus ==
@@ -86,7 +109,7 @@
 * [[Raxil Firosk]], tigre féral loin de Monarat pour rencontrer l' [[Oracle]].
 
 == Nouveaux ==
-* [[Razug]], jeune ogre emprisonné.
+* [[Razug]], jeune ogre emprisonné et nouveau membre de l'équipage.
 * [[Zargoruk]], gardien de l'Oubliette et propriétaire de trois bargeshs. 
 * [[Serevandes]], tortionnaire tieffelin pour le compte du Gouverneur.
 * [[Druzza]], capitaine hobgobeline à la tête du Messager Sans Peur.
