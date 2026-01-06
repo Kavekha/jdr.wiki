@@ -52,19 +52,22 @@
 |colspan="2" |[[Xorn]]
 |-
 !Second
-|colspan="2" |Jeshol 
+|colspan="2" |[[Jeshol]]
 |-
 ! Bosco
 |colspan="2" | ??
 |-
 ! Quartier-Maitre
-|colspan="2" | Volkryn
+|colspan="2" | [[Volkryn]]
 |-
 |Equipage actuel
-|Malori (Goliath) · Mirork (Demi-Orc) · Gregun (Nain) · Chuck (Humain) · [[Schabernack]]
+|[[Malori]] (Goliath) · [[Gregun]] (Nain) · [[Adrik]] (Humain)
 |-
 | Disparus
-| Dordarin · Carisira (Medecin) · Adrik (Humain) · Galk le Puant · [[Lyra]]
+| Dordarin · Carisira (Medecin) · Galk le Puant · [[Lyra]]
+|-
+| Traitres !
+| [[Mirork]] (Demi-Orc) · [[Chuck]] (Humain) · [[Schabernack]]
 |-
 !Passagers
 |[[Finn Aldon]] · [[Brombrix]]
@@ -79,16 +82,15 @@
 
 [[Finn Aldon]] : Connaissait l'emplacement de [[Brombrix]] et semble en savoir plus sur le secret du trésor des Brumes Mortelles.
 
-<u>Jeshol</u> : Humain. A capturé le trio de Pirates Malgré Eux pendant le combat dans l'épave lors [[Le Naufrage du Goellant Sanguinaire|Naufrage du Goellant Sanguinaire]]. Connait l'emplacement du trésor de [[Xorn]] sur l'Ile du Naufrage.
+<u>[[Jeshol]]</u> : Humain. A capturé le trio de Pirates Malgré Eux pendant le combat dans l'épave lors [[Le Naufrage du Goellant Sanguinaire|Naufrage du Goellant Sanguinaire]]. Connait l'emplacement du trésor de [[Xorn]] sur l'Ile du Naufrage.
 
+<u>[[Adrik]]</u>  : Humain. Capturé par [[Schabernack]] qui l'a dépouillé de sa gemme magique brillante. Reprise après la capture du trio. Disparu après l'attaque des Kuo-Toa. Semble y avoir échappé par la suite.  
 
-<u>Volkryn</u>  : Drakeide blanc. Quartier-maitre.
+<u>[[Volkryn]]</u>  : Drakeide blanc. Quartier-maitre.
 
-<u>Malori</u>  : Goliath. Maltraite les faibles comme Chuck. Assommé à coup de trait ensorcelé par [[Schabernack]]. 
+<u>[[Malori]]</u>  : Goliath. Maltraite les faibles comme Chuck. Assommé à coup de trait ensorcelé par [[Schabernack]]. 
 
-<u>Mirork</u>  : Demi-Orc. Assommé par [[Lyra]] puis [[Brombrix]]. Maltraité.
-
-<u>Gregun</u>  : Nain. Accompagne [[Xorn]] pour cacher le trésor de [[Xorn]].  
+<u>[[Gregun]]</u>  : Nain. Accompagne [[Xorn]] pour cacher le trésor de [[Xorn]].  
 
 
 == Passés ==
@@ -98,12 +100,12 @@
 
 <u>Carisira</u>  : Humaine. Medecin. Froide et efficace. Disparu après l'attaque des Kuo-Toa.  
 
-<u>Adrik</u>  : Humain. Capturé par [[Schabernack]] qui l'a dépouillé de sa gemme magique brillante. Reprise après la capture du trio. Disparu après l'attaque des Kuo-Toa.    
-
-<u>Chuck</u>  : Humain. Maltraité. Ami de [[Schabernack]]. Prêt à se mutiner avec elle pour trouver le trésor des Brumes Mortelles.  
-
 <u>''Relm''</u> +  : Humain. Tué par de jeunes Khutics dans la grotte servant de refuge. 
 
 <u>''Yamoth''</u> +  : Humain. Tué par de jeunes Khutics dans la grotte servant de refuge. 
 
 <u>''Sorlack''</u> + : Humain. Ancien cuisinier, mort lors du naufrage.  
+
+<u>[[Chuck]]</u>  : Humain. Maltraité. Ami de [[Schabernack]]. Abandonne l'équipage avec [[Schabernack]] et [[Brombrix]] pour trouver le trésor des Brumes Mortelles.  
+
+<u>[[Mirork]]</u>  : Demi-Orc. Assommé par [[Lyra]] puis [[Brombrix]]. Maltraité. Abandonne l'équipage avec [[Schabernack]] et [[Brombrix]] pour trouver le trésor des Brumes Mortelles.  
