@@ -22,7 +22,7 @@
 | Druide (Cercle de la Lune)
 |-
 | Niveau
-| 6
+| 7
 |-
 |Lieu
 | [[Pydemian]] · [[Norbrande]] (Origine)
@@ -56,7 +56,7 @@
 ||[[Les Ruines de la Vieille Tour]]
 |-
 |Dernière rencontre
-||[[Caché dans l'écume]]
+||[[Nuit de crimes]]
 |}
 
 Draky est un enfant Drakeide noir au corps d'adulte. Enfant perdu dans les rues de [[Pydemian]], il suit la voie des druides du Cercle de la Lune. Son étrange existence semble liée à des expérimentations commises par l'alchimiste [[Fresrek]] sur plusieurs drakeides noirs, pour le compte du [[Roi Sorcier]].
