@@ -74,6 +74,13 @@ Troisième arc de la campagne [[Sous le regard des abysses]]. Il succède à [[L
 |-
 | Résumé
 |colspan="2"| L'apothicairerie de nos héros est attaqué par un groupe d'individus sous l'effet d'une potion magique étrange. L'enquête conduit sur plein de pistes : membres d'un culte ancien représenté par un cercle avec un point au centre, manipulations de la guilde des Apothicaires...?
+|-
+|1x28
+|[[Nuit de crimes]]
+|18 janvier 2026
+|-
+| Résumé
+|colspan="2"| Dans le quartier des épaves, trois silhouettes attendent l'arrivée du bateau contrebandier. Sous l'eau visqueuse nagent un ancien ennemi et ses serviteurs prêts à attaquer. La guilde de nos héros est en activité, une nuit de crimes se prépare !
 |}
 
 
@@ -91,7 +98,7 @@ Troisième arc de la campagne [[Sous le regard des abysses]]. Il succède à [[L
 | [[Esprit Foyer]] · [[Dame Tisseuse]] · [[Carrel Heyder]] · [[Loulou]] · [[Kaz et Kin|Kaz]] · [[Malorne]]
 |-
 | Autres
-| [[Annika]] · [[Vieillard]] · [[Auread]] · [[Draxis]] · [[Annaphira]]
+| [[Annika]] · [[Vieillard]] · [[Auread]] · [[Draxis]] · [[Annaphira]] · [[Vargun]]
 |-
 !Lieux
 |colspan="2"| Mer de Pydemian · [[Norbrande]] · Kharad Drud · Nara Baer
