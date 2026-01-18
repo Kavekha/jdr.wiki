@@ -22,7 +22,7 @@
 | Roublard (assassin)
 |-
 | Niveau
-| 6
+| 7
 |-
 |Lieu
 | [[Pydemian]]
@@ -34,7 +34,7 @@
 |[[Draky]] · [[Namikigama]] · [[Jeffrey]] · [[Oriastr]] · [[Sophie]]
 |-
 |Affiliations connues
-| [[Guilde des Voleurs|La Guilde (Pydemian)]]
+| [[Guilde des Voleurs|La Guilde (Pydemian, Nara-Baer)]]
 |-
 |Religion
 |Inconnue
@@ -56,7 +56,7 @@
 |[[La Traversée du Retour]]
 |-
 |Dernière rencontre
-||[[Caché dans l'écume]]
+||[[Nuit de crimes]]
 |}
 
 Jethro "Neuf vies" dit Jet est un membre de la [[Guilde des Voleurs]] de [[Pydemian]] associé à [[Oriastr]] et [[Jeffrey]]. Homme au bon coeur, il s'attache à [[Draky]] et [[Namikigama]] et se retrouve embarqué dans un conflit contre la domination du culte de l' [[Oeil des Abysses]] et les intrigues du [[Roi Sorcier]] contre les drakeides.
