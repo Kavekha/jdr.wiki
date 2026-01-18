@@ -23,7 +23,7 @@
 | [[Quiloron]]
 |-
 | Allié(es)
-|[[Narbek]] · [[Toret Aleback]] · [[Xan]] · [[Telmrik]]
+|[[Vargun]]
 |-
 | Autre(s)
 | 
@@ -44,6 +44,7 @@
 == Nouveaux ==
 * Equipage de [[Vargun]] : Quoresh l'humain barbare, Kynirhal le Nain Artificier et Nylian le demi-elfe des ombres.
 * Recrues de [[Jethro]] : Liskara la Tieffeline guerrière, Jorve le Pretre du Hasard, Vimerith le Borgne, Zindala halfeline roublarde, Korvat le barde malin.
+* [[Oothip]] la Kuo-Toa (Non nommée) : A fuit après une violente décharge occulte de [[Sophie]] : "Je ne suis pas payée assez cher pour ça!".
 
 == Connus ==
 * [[Toret Aleback]], jeune cartographe Nain.
@@ -61,10 +62,13 @@
 * [[Jeffrey]], de Pydemian.
 * [[Oriastr]], de BriseWyrm.
 * [[Généreuse Dame]], Archifée protectrice de [[Sophie]].
-
+* [[Xavier de Verchant]], noble fidèle à [[Brand]]] III, mal vu du [[Roi Sorcier]].
+* [[Brand]] III°, roi destitué par le [[Roi Sorcier]].
+* [[Arve Moncroix]], chevalier lié à la Baronnie de la Nuit et à la chasse aux Archifées.
 
 = Notes =
 * 2170 xp (32 330 / 34 000).
+
 == Trésors ==
 * 2000 pièces d'or.
 * 30 pièces de platinum.
@@ -85,4 +89,4 @@
 * Découvrir qui et où est le Roi [[Brand]] III.
 * Trouver l'origine de la Potion et son Antidote.
 * [[Draky]] veut découvrir des choses sur la ville et en apprendre plus sur le [[Roi Sorcier]] et les Drakeides.
-* [[Sophie]] veut liberer [[Telmrik]] et découvrir la situation de [[Loulou]]. 
+* [[Sophie]] veut découvrir la situation de [[Loulou]]. 
