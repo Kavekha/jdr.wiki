@@ -1,0 +1,88 @@
+{| class="wikitable"
+!colspan="2"|Nuit de crimes
+|-
+|Campagne
+|[[Sous le regard des Abysses]]
+|-
+|Arc
+|[[L'Héritage d'Obsidienne]]
+|-
+|Épisode
+|1x28
+|-
+|Date
+|18 Janvier 2026
+|-
+| Avec
+| [[Draky]] · [[Jethro]] · [[Sophie]]
+|-
+| Lieu
+| [[Norbrande]]
+|-
+| Antagoniste(s)
+| [[Quiloron]]
+|-
+| Allié(es)
+|[[Narbek]] · [[Toret Aleback]] · [[Xan]] · [[Telmrik]]
+|-
+| Autre(s)
+| 
+|-
+!colspan="2"| Ordre
+|-
+|Précédent
+|Suivant
+|-
+|[[Affaire de guilde]]
+|
+|}
+
+= Déroulement =
+
+
+= Personnages =
+== Nouveaux ==
+* Equipage de [[Vargun]] : Quoresh l'humain barbare, Kynirhal le Nain Artificier et Nylian le demi-elfe des ombres.
+* Recrues de [[Jethro]] : Liskara la Tieffeline guerrière, Jorve le Pretre du Hasard, Vimerith le Borgne, Zindala halfeline roublarde, Korvat le barde malin.
+
+== Connus ==
+* [[Toret Aleback]], jeune cartographe Nain.
+* [[Xan]]
+* [[Vargun]], Capitaine du Requin des Flots et contrebandier.
+* Brax le Skum, Créature des profondeurs. Morte de ses blessures après les carreaux d'arbalète de [[Jethro]]. 
+* [[Telmrik]], libéré de prison par [[Sophie]], paiement. 
+
+== Mentionnés ==
+* [[Sigmard]], Maitre de la Guilde des Apothicaires.
+* [[Roi Sorcier]]
+* Arvincen, garde maladroit.
+* Vingard, garde ambitieux.
+* Graïde, garde. 
+* [[Jeffrey]], de Pydemian.
+* [[Oriastr]], de BriseWyrm.
+* [[Généreuse Dame]], Archifée protectrice de [[Sophie]].
+
+
+= Notes =
+* 2170 xp (32 330 / 34 000).
+== Trésors ==
+* 2000 pièces d'or.
+* 30 pièces de platinum.
+* Baguette de detection de la magie, récupérée par [[Sophie]].
+* Perles de pouvoir, récupérée par [[Sophie]].
+* Invitation non-nominative aux Enchères de la Baronnie de la Nuit.
+* Invitation nominative à la Grande Chasse à l'Archifée du chevalier [[Arve Moncroix]].
+* Lettres compromettantes de [[Xavier de Verchant]] contre le [[Roi Sorcier]], d'une collaboration avec [[Owen]] le Brigand concernant une arme particulière, sur le Roi [[Brand]].
+* Bague précieuse du Roi [[Brand]] III°.
+
+== Conséquences ==
+* [[Xavier de Verchant]] va découvrir le vol et le message de menaces laissé par [[Jethro]]. 
+
+== Objectifs == 
+* Infiltrer la Chasse à l'Archifée du Chevalier [[Arve Moncroix]]. 
+* Participer aux Enchères de la Baronnerie de la Nuit. 
+* Entrer en contact avec le brigand [[Owen]].
+* Découvrir qui et où est le Roi [[Brand]] III.
+* Trouver l'origine de la Potion et son Antidote.
+* [[Draky]] veut découvrir des choses sur la ville et en apprendre plus sur le [[Roi Sorcier]] et les Drakeides.
+* [[Sophie]] veut liberer [[Telmrik]] et découvrir la situation de [[Loulou]]. 
