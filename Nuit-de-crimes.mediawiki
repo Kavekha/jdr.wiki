@@ -38,7 +38,15 @@
 |}
 
 = Déroulement =
-
+== Préparatifs nocturnes ==
+* Dans le quartier abandonné des épaves, nos héros attendent l'arrivée du Requin des flots, bateau du contrebandier et camarade [[Vargun]].
+* [[Sophie]] a pris le soin de contacter des gardes de sa connaissance, pour demander à ce que les patrouilles écartent de potentiels opposants.
+* [[Draky]] vole dans le périmètre sous forme de colibri. Il repère la marque du Point Dans le Cercle, signalant que l'endroit est réclamé. 
+* Il remarque aussi l'eau visqueuse et puante s'emparant des épaves abandonnées.
+* Un navire approche : [[Draky]] se déplace pour l'identifier.
+* Il entends les marins discuter de l'odeur, du fait d'être bientôt arrivés. Il reconnait [[Vargun]] et voit le nom du navire : le Requin des Flots.
+* Le bateau approche, et [[Jethro]] fait des signes aux silhouettes des marins. 
+* Soudainement, [[Jethro]] et [[Draky]] aperçoivent des sillons dans l'eau visqueuse s'approchant dangereusement du navire, tandis qu'une silhouette peut être aperçue sur le mat du navire de [[Vargun]] : ami ou ennemi? 
 
 = Personnages =
 == Nouveaux ==
@@ -47,7 +55,7 @@
 * [[Oothip]] la Kuo-Toa (Non nommée) : A fuit après une violente décharge occulte de [[Sophie]] : "Je ne suis pas payée assez cher pour ça!".
 
 == Connus ==
-* [[Toret Aleback]], jeune cartographe Nain.
+* [[Narbek]], vieux Nain poilu.
 * [[Xan]]
 * [[Vargun]], Capitaine du Requin des Flots et contrebandier.
 * Brax le Skum, Créature des profondeurs. Morte de ses blessures après les carreaux d'arbalète de [[Jethro]]. 
