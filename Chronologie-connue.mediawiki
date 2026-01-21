@@ -91,6 +91,10 @@ La date de réference est celle de l'exploration des ruines de la vieille tour d
 | Jour 73
 | L'apothicairerie de nos héros est attaquée par des agents manipulés d'un mystérieux [[Quiloron |"Maitre des Eaux"]].
 |[[Affaire de guilde|1x27]]
+|-
+| Jour 86
+| Nos héros s'adonnent à la contrebande et au cambriolage, rencontrant anciens ennemis et découvrant nouvelles informations.
+|[[Nuit de crimes|1x28]]
 |}
 
 == Chronologie de la compagnie des Maladroits ==
