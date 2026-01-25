@@ -65,30 +65,23 @@ Draky est un enfant Drakeide noir au corps d'adulte. Enfant perdu dans les rues 
 Draky affirme être un drakeide de une année, bien qu'il mesure 2m de haut. 
 
 = Histoire =
-== Enfance ==
-=== Sujet d'expérimentation ===
+== Sujet d'expérimentation ==
 Selon sa soeur [[Mitsuha]], il serait né à [[Norbrande]] le royaume du [[Roi Sorcier]] où il aurait été enlevé par [[Carrel Heyder]] et aurait subit des expérimentations par l'alchimiste [[Fresrek]].  
 
-=== Fuite vers Pydemian ===
 Grace à sa force incroyable provoquée par les expérimentations, sa soeur [[Mitsuha]] a pu provoquer une évasion des drakeides noirs, qu'elle a conduit à [[Pydemian]]. Elle s'y est occupée de son jeune frère jusqu'à ce qu'elle soit capturée par les hommes de [[Flavian de Pydemian]] dans le cadre d'une négociation militaire avec le [[Roi Sorcier]].
 
-=== Découverte du druidisme. ===
 Après la disparition de sa sœur [[Mitsuha]], Draky est devenue le protégé de [[Monique]], une humaine druidesse. Elle lui a enseigné les bases du druidisme autant qu'elle le pouvait, avant de quitter la ville pour vivre en tant que glouton sanguinaire dans les forêts avoisinantes.   
 
-=== La rencontre avec Namikigama ===
 Désormais seul, il a rencontré dans la Basse Ville de [[Pydemian]] la tieffelin [[Namikigama]]. Celle-ci l'invitera à la recherche d'un trésor dans les ruines d'une vieille tour.
 
 == Aventures à Pydemian ==
-=== Le Prince Marchand et les Drakeides ===
 C'est lors de l'exploration de la Vieille tour qu'il fera la rencontre de [[Jethro]]. Avec ses nouveaux compagnons, il s'opposera au culte de l' [[Oeil des Abysses]] et l'un de ses dirigeants, le [[Flavian de Pydemian|Prince Marchand Flavian de Pydemian]]. Ils apprennent lors de leur [[De l'abime il vous regarde|enquête]] que [[Pydemian]] capture les drakeides pour une négociation militaire avec le [[Roi Sorcier]] en vue de briser le siège de la cité qu'impose [[Vashnu]] et l'armée du [[Dévoreur]].
 
-=== Libération de Mitsuha et proie du Roi Sorcier. ===
 Draky et ses compagnons profitent de leur présence à la Haute Ville et de la panique lors du [[Le Signe du Ver|Signe du Ver]] pour intercepter la cage de [[Mitsuha]] alors qu'elle était embarquée sur le bateau-Vouivre de [[Carrel Heyder]] et prête à être conduite à [[Norbrande]] chez le [[Roi Sorcier]].  
 
 Il est désormais connu du gnome aux cheveux verts, [[Kaz et Kin|Kin]], qui la traque avec [[Xaes]].
 
 == Aventures à Ilzagal ==
-=== La blessure de Mitsuha ===
 Sur le trajet vers [[Norbrande]], la [[Libellule]] est attaquée par les forces du baron [[Kagato]] et la soeur de Draky, [[Mitsuha]], est grièvement blessée et tombe dans une sorte de coma en murmurant le nom de [[Annaphira]]. 
 
 Le groupe trouve refuge dans l'Auberge du Dernier Naufrage tenu par [[Pauthak]]. [[Flano]] soignera [[Mitsuha]] autant que possible, mais [[Draky]] se résignera à se rendre au quartier du temple pour y trouver quelqu'un pour soigner sa sœur en la personne de [[Gahales]]. 
@@ -104,12 +97,44 @@ Lorsque nos héros protègent [[Baneheru]] pendant l'attaque du Monastère de [[
 == Affiliations ==
 Par l’intermédiaire de [[Jethro]] et en tant qu'habitant de la Basse Ville, il se retrouve impliqué dans la [[Guilde des Voleurs]] de Pydemian mené par [[Oriastr]].
 
-== Pouvoirs ==
-Il suit la voie de la Lune, ce qui lui permets d'adopter un grand nombre de transformations animales.   
+== Compétences ==
+Pouvoirs : Il suit la voie de la Lune, ce qui lui permets d'adopter un grand nombre de transformations animales.   
+Maitrise : Discrétion, Dressage, Perspicacité, Survie.
+Savoir druidique : arcanes, nature.
 
-== Objets ==
-* Une Perle qui permets de servir de boussole vers toute chose ou être auquel il pense.  
+== Transformations ==
+* Requin, crapaud géant, loup sanguinaire, Aigle de sang, chauve-souris géante, rat géant, araignée géante, ours polaire, tigre dents de sabre.
+
+== Sortilèges == 
+* Cantiques : Druidisme, Epargner les Mourants, Flammes, Feu-follet étoile, 
+* Niveau 1 : Soins, Mot de guerison, enchevetrement, Detection de la Magie, Communication avec animaux, Vague tonnante, Appel du familier, 
+* Niveau 2 : Bourrasque, Rayon de lune, passage sans trace, messager animal, Immobilisation de personne
+* Niveau 3 : Revivre, Aura de vitalité, appel de la foudre, Respiration sous l'eau, Conjuration d'animaux, Dissipation de la magie.
+* Niveau 4 : Fontaine lunaire, Tempête de grêle, flétrissement, liberté de mouvement.
+
+== Objets magiques ==
+* Une Perle qui permets de servir de boussole vers toute chose ou être auquel il pense. 
+* Anneau d'influence sur les animaux, offert par [[Monique]]. 
+* Anneau Abyssal, récupéré sur le corps du [[Venerable]]. Réaction sur une attaque subit : tentacule spectrale pour agripper la cible.
+* Gantelet de Puissance, offert par [[Mitsuha]] et volé au [[Roi Sorcier]]. 
+* Bouclier-Sentinelle.
+* Baguette de projectiles.
+* Baton vipère, offert par [[Saark]].
+* Cape de protection +1, offerte par le Conseil d' [[ilzagal]].
+* Capuchon de respiration, pour respirer sous l'eau.
+* Armure d'ecailles de dragon +1 (ca 12), réalisée par [[Nakko]] le Nibelung et offerte par la [[Généreuse dame]]. Resistance au Poison, Avantage contre le souffle et la présence terrifiante des dragons. Detecte la présence de dragon dans les 30km (1 / semaine). 
+* Epée de lumière lunaire, offerte par maitre [[Mekkadil]].
+
+== Autres objets ==
 * Babiole: Un canari mécanique dans une lampe de gnome.
+* Parchemin : Controle des vents.
+* Parchemin : communion avec la nature.
+* Parchemin : passage par les arbres.
+* Parchemin : Voie vegetale
+* Parchemin : Mur d'épines
+* Parchemin : Marche sur les Vents.
+* Potion d'Agrandissement.
+
 
 ==  Objectifs & Motivations ==
 === actuels===
