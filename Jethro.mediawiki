@@ -62,50 +62,61 @@
 Jethro "Neuf vies" dit Jet est un membre de la [[Guilde des Voleurs]] de [[Pydemian]] associé à [[Oriastr]] et [[Jeffrey]]. Homme au bon coeur, il s'attache à [[Draky]] et [[Namikigama]] et se retrouve embarqué dans un conflit contre la domination du culte de l' [[Oeil des Abysses]] et les intrigues du [[Roi Sorcier]] contre les drakeides.
 
 = Histoire =
-== Avant l'aventure ==
-=== Contrebandier ===
+== Contrebandier ==
 Au sein de la [[guilde des voleurs]], il gagne la confiance de [[Oriastr]] et [[Jeffrey]] dans des opérations de contrebande.
-
-=== La rébellion paysanne ===
 Il fournit au héros local [[Jager]] des armes pour soutenir l'effort des paysans rebelles contre le tyran [[Flavian de Pydemian]] le Prince Marchand. 
 
 == Aventures à Pydemian ==
-=== Récupération d'un paquetage et rencontre avec ses compagnons ===
 Envoyé à la frontière du [[Domaine du Corbeau]] pour y récupérer un miroir magique pour [[Oriastr]], il rencontre [[Draky]] et [[Namikigama]] avec qui il s'associe pour retourner à la cité alors que les armées du [[Dévoreur]] commence l'invasion de la région.
-
-=== Destruction du convoi et héros anonyme ===
 Lors du trajet du retour, Jethro et ses compagnons interceptent un convoi d'explosifs menés par [[Hagren]] dont l'objectif etait de faire exploser l'un des murs d'enceinte de [[Pydemian]], ouvrant la voie à l'invasion.
-
 Cet exploit est resté anonyme, seulement connu d' [[Oriastr]] et [[Jeffrey]].
 
-=== Capture du Prince Marchand ===
+== Capture du Prince Marchand ==
 Lors de l' [[De l'Abime il vous regarde|enquête]] sur des disparitions mystérieuses dans la Basse Ville, Jethro découvre le culte de l' [[Oeil des Abysses]] et la tentative du Prince Marchand [[Flavian de Pydemian]] de sacrifier la Basse Ville à sa divinité monstrueuse pour contrer le siège mené par le [[Dévoreur]].  
-
 Il intervient avec ses compagnons et parvient à capturer le Prince Marchand, qu'il livre à [[Jeffrey]] pour jugement. [[Flavian de Pydemian]] restera prisonnier et révèlera à [[Oriastr]] tous ses secrets, permettant à la [[Guilde des Voleurs]] de gagner en influence.
 
-=== Libération de Mitsuha ===
+== Libération de Mitsuha ==
 Au cours de l'assaut du [[Dévoreur]] pendant [[Le signe du ver]], Jethro propose de profiter de la panique pour liberer les Drakeides tenus prisonniers et livrés à [[Carrel Heyder]] dans le cadre d'un pacte avec le [[Roi Sorcier]]. L'opération permets de libérer [[Mitsuha]] la soeur de [[Draky]] mais mets une cible sur leur dos.
-
-=== Une proposition des Souffre-Douleurs ===
 Alors que la situation devient délicate à [[Pydemian]], [[Jeffrey]] et [[Oriastr]] proposent à Jethro de les rejoindre à la tête de la [[guilde des voleurs]] dans son combat contre les [[Princes Marchands]].
-
 Il lui est fourni de l'or pour pouvoir mettre en place sa propre branche là où il le souhaite et de se retrouver dans quelques mois pour faire le point à [[BriseWyrm]] où [[Oriastr]] se retire en laissant le contrôle de la basse ville de [[Pydemian]] à [[Jeffrey]].
 
 == Aventures à Ilzagal ==
-=== Le plus riche gnome du monde ===
-=== Négociations avec Papa Boran ===
+
 
 = Informations =
 == Affiliations ==
 Jethro est désormais du trio à la tête des [[guilde des voleurs|Souffre Douleurs]] aux cotés de [[Oriastr]] et [[Jeffrey]], et doit construire sa propre branche où il le souhaite. 
 
+== Compétences ==
+* Maitrise : Athlétisme, escamotage, histoire, Tromperie.
+* Expertise : Discrétion, investigation, Perception, Persuasion.
+
+== Objets magiques ==
+* Vêtements raccommodeurs, donnés par [[Namikigama]] lors de leur séparation à Ilzagal.
+* Canne de vétéran, se transformant en épée ou en bracelet sur prononciation d'un mot magique. Offert par [[Oriastr]].
+* Cape de protection +1, offerte par le Conseil de Ilzagal au nom du peuple gnome du Grand Pommier.
+* Broche d'Argent, donnée par [[Eimrich]] et appartenant originellement au [[Venerable]]. Immunité aux projectiles magiques et resistance aux dégats de force.
+* Dague de [[Shaelegh]]. +1 Attaque / dégâts. 
+* Bracelet mécanique. Offert par [[Jeffrey]]. Transforme un Jet d'Attaque en 10. 1 / jour.
+* Cimeterre d'Aujir Tural +1.
+* Cape de la Raie Manta. Respirer sous l'eau et nager à grande vitesse (18m).
+* Cartes tranchantes. Offerte par [[Oriastr]] via [[Narbek]]. Distribution mortelle (1/jour) : Jet d'attaque pour infliger 3d8 + dex Force, sournoise possible. Dispersion de cartes (1/jour) : cone de 6m, sauvegarde Dexterité 15 pour 1/2 de 3d10 & aveuglement.
+* Armure Forgée par les Ombres +1 (ca 12), offerte par le Nibelung Nakko de la [[Généreuse dame]]. Flou (1/jour). 
+* Anneau de Barrière Mentale, donnée par [[Mekkadil]]. Immunité aux lectures de pensées, detection du mensonge magique. Impossible de communiquer par télépathie sauf si le porteur l'accepte. L'anneau peut être invisible. 
+
+== Autres objets ==
+* Reconnaissance de dette de 300 po de [[Annika]], pour informations sur le [[Disque]].
+* Pièce de cuivre, donnée par [[Annika]] en remerciement du sauvetage.
+
+
 == Objectifs & Motivations ==
 * Assurer la survie de sa famille, protéger les innocents.
-* Mettre en place sa propre guilde, à priori à [[Norbrande]].
 * Ne pas se faire remarquer du public.
 
 === Accomplis ===
 * Que sa valeur soit reconnue au sein de la [[Guilde des Voleurs]].
+* Mettre en place sa propre guilde à [[Norbrande]].
+
 
 == Evenements importants ==
 {| class="wikitable"
