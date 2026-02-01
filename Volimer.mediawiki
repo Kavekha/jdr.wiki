@@ -16,7 +16,7 @@
 | Aucune
 |-
 |Niveau
-| 0 [ 5 pv ]
+| 0 ( 5 pv )
 |-
 |Age
 | 60 ans.
