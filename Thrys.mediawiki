@@ -1,0 +1,83 @@
+{| class="wikitable"
+!colspan="2"|Thrys
+|-
+|Type
+|NPC
+|-
+!colspan="2"|Informations
+|-
+| Autres noms 
+| 
+|-
+|Ascendance
+| Naine
+|-
+|Classe
+| Aucune
+|-
+|Niveau
+| 0 [ 9 pv ]
+|-
+|Age
+| 18 ans.
+|-
+|Lieu
+| En compagnie de [[Schabernack]]
+|-
+|Connexions
+|[[Schabernack]] · [[Brombrix]] · [[Mirork]] · [[Chuck]] · [[Razug]] · [[Volimer]]
+|-
+|Affiliations connues
+|Equipage de [[Schabernack]] · Ile de l'Oracle
+|-
+|Position
+| Mousaillon
+|-
+| Expertise
+| Objets magiques
+|-
+|Religion
+| Inconnue
+|-
+!colspan="2"|Statut
+|-
+|statut
+|Vivante
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+||[[Campagne des Archipels]]
+|-
+|Mentionné dans
+|[[Plans B]]
+|-
+|Première rencontre
+|[[Plans B]]
+|-
+|Dernière rencontre
+|[[Plans B]]
+|-
+|Nombre de sessions
+|1
+|}
+
+= Apparence =
+
+
+= L'Ile de l'Oracle =
+La jeune Naine se présente à [[Brombrix]] comme une étudiante des Forgeliers, et lui demande s'il compte se rendre sur l'Ile-Machine de Fregoreim où les Nains construisent une nouvelle génération de Forgeliers.  
+
+Elle propose à [[Brombrix]] d'explorer ses capacités mais bien qu'elle soit convaincue de leur présence, elle n'est pas capable de les activer dans les conditions de la prison. Elle sera en mesure par contre de transformer la gemme d'Illumination de [[Adrick]] pour capturer une partie de la fumée du gardien ténébreux de l'Oubliette.
+
+Elle rejoint l'équipage et participe à l'évasion de l'Oubliette. 
+
+
+
+
+= Apparitions =
+== Présence ==
+* [[Plans B]]
+
+= Notes =
+* Assommée par l'otyugh lors de l'évasion de l'Oubliette. Elle manque d'y mourir. 
