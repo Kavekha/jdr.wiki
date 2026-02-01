@@ -16,7 +16,7 @@
 | Aucune
 |-
 |Niveau
-| 0 [ 9 pv ]
+| 0 ( 9 pv )
 |-
 |Age
 | 18 ans.
