@@ -56,10 +56,10 @@
 |[[Le Naufrage du Goellant Sanguinaire]]
 |-
 |Dernière rencontre
-|[[Invités de l'Empire]]
+|[[Plans B]]
 |-
 |Nombre de sessions
-|5
+|6
 |}
 
 = Apparence =
@@ -70,4 +70,4 @@ Mirork fait parti des derniers recrues de l'équipage du Goellant Sanguinaire du
 
 = Apparitions =
 == Présence ==
-* De [[Le Naufrage du Goellant Sanguinaire]] à [[Invités de l'Empire]].
+* De [[Le Naufrage du Goellant Sanguinaire]] à [[Plans B]].
