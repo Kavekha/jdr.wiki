@@ -295,3 +295,37 @@ L'An 0 de [[Ilzagal]] est la date où la graine du Grand Pommier a été planté
 | Le [[Roi Sorcier]] s'empare de [[Norbrande]].
 | [[Ou vous portera le vent|1x10]]
 |}
+
+
+== Chronologie des Archipels ==
+
+== Chronologie de Norbrande ==
+
+{| class="wikitable"
+!colspan="5"|Chronologie des Archipels.
+|-
+|Date relative 
+| Date Officielle
+|Évènement 
+|Chapitre lié 
+|-
+| -2250 ans
+| -1290 Avant Renouveau
+| Naissance du Premier EmpireHobgobelin
+| 
+|-
+| -960 ans
+| An 0
+| Renouveau de l'Empire Hobgobelin
+| 
+|-
+| -350 ans
+| An 610
+| Les Dragons sont chassés des Archipels
+| 
+|-
+| -12 ans
+| An 948
+| Le Nouvel Empereur est nommé. 
+| 
+|}
