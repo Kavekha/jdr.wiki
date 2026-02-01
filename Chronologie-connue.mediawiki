@@ -207,6 +207,10 @@ La date de réference est celle de l'exploration des ruines de la vieille tour d
 | Jour 86
 | Invités sur un navire de guerre de l'Empire Hobgobelin, nos héros sont conduits à l'Oubliette où beaucoup de questions les attendent et dont ils n'ont pas les réponses.
 | [[Invités de l'Empire|3x5]]
+|-
+| Jour 89
+| Evadés de l'Oubliette, nos héros et leur équipage atteint la plage de l'Ile de l'Oracle. 
+| [[Plans B|3x6]]
 |}
 
 = Les Territoires =
