@@ -44,6 +44,9 @@
 |statut
 |Vivante
 |-
+|Nombre de missions
+| 4
+|-
 !colspan="2"|Apparitions
 |-
 |Campagne
@@ -56,17 +59,23 @@
 |[[Suivre le fil]]
 |-
 |Dernière rencontre
-|[[Des cendres aux cendres]]
+|[[Jeux d'Espions]]
 |}
 
 = Apparence =
 
 = Aventures avec l'Académie du Savoir =
 == Le Rite de la MorteForêt ==
-Pour le compte de [[Oshran]], [[Grumble]] et [[Nei]] sont parti à la recherche de différents ingrédients nécessaires à un rituel supposé guérir la MorteForêt.
+Pour le compte de [[Oshran]], [[Grumble]] et [[Nei]] sont parti à la recherche de différents ingrédients nécessaires à un rituel supposé guérir la MorteForêt. 
+
+A ce stade, [[Grumble]] a récupéré plusieurs ingredients mais le rituel n'est toujours pas prêt. 
 
 == Les Enfants de la Lune ==
 A la recherche d'un ingrédient à [[Verbois]] pour [[Oshran]], [[Grumble]] et [[Nei]] se retrouvent à prendre le parti des Loups-Garous Blancs contre les [[Norag|Fils de Norag]]. [[Nei]] est mordue et victime de la malédiction. 
+
+== La Cité Libre de Phlantar ==
+[[Grumble]] part en eclaireur à Kyrm pour repérer de potentiels assassins contre le Pélerin [[Calan]], en préparation d'importantes négociations.
+
 
 = Informations =
 == Objets ==
