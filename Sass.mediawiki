@@ -44,6 +44,9 @@
 |statut
 |Vivante
 |-
+|Nombre de missions
+| 5
+|-
 !colspan="2"|Apparitions
 |-
 |Campagne
@@ -56,10 +59,7 @@
 |[[Au centre du cratère]]
 |-
 |Dernière rencontre
-|[[Des cendres aux cendres]]
-|-
-|Sessions
-|4
+|[[Jeux d'espions]]
 |}
 
 
@@ -68,6 +68,9 @@
 = Aventures avec l'Académie du Savoir =
 == L'Invasion de l'Esprit Crystal ==
 Avec ses compagnons, Sass est envoyée observer l'endroit où une météorite s'est écrasée à l'Est de la région de Pydemian. Ils y découvriront des Ankhegs contrôlés par des cristaux d'ambres. Malheureusement le groupe sera limité dans ses explorations et devra fuir le terrier des créatures avant d'en avoir percé les secrets et mettre fin à l' [[Esprit Crystal]] qui semble en prendre possession.
+
+== Cité Libre de Phlantar ==
+Sass fait parti des principaux intervenants pour la libération de la cité de Phlantar. Malheureusement sa réputation s'est effondrée après l'echec d'une mission de contrebande où elle devait récuperer des armes pour le compte de son maitre de guilde [[Takis]]. Soupçonnée d'avoir saboté la mission voire de l'avoir détourner à son profit, elle tente de retrouver la confiance de ses pairs en accomplissant des missions dangereuses.
 
 = Notes & Informations = 
 == Objets magiques & pouvoirs reçus ==
@@ -78,3 +81,4 @@ Avec ses compagnons, Sass est envoyée observer l'endroit où une météorite s'
 * A rejoint la guilde de [[Takis]] à Phlantar.
 * Responsable aux yeux de [[Takis]] des échecs de la récupération d'armes auprès des Contrebandiers Nains au village abandonné de [[Une profonde et grouillante obscurité | Vermeillon]]. 
 * S'est fait un ennemi en la personne du géant d'Airain Krazen. 
+* Repérée à Kyrm lors de la tentative d'assassinat contre Horacio, l'agent de l' [[Esprit Crystal]].
