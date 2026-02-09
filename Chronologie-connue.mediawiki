@@ -156,6 +156,10 @@ La date de réference est celle de l'exploration des ruines de la vieille tour d
 | Jour 77
 | [[Sass]], dont la vie s'est compliquée à cause de [[Takis]], rejoint la rôdeuse [[Grumble]] pour une nouvelle mission pour l'Archimage [[Oshran]] : la récupération d'un talisman magique nécessaire à son grand rituel. 
 |[[Des cendres aux cendres|2x11]]
+|-
+| Jour 86
+| Notre duo [[Sass]] et [[Grumble]] sont envoyés par [[Takis]] dans la cité de Kyrm pour espionner un mage du nom de Horacio Altarim soupçonné d'être un potentiel assassin contre le pélerin [[Calan]], représentant de la cité Libre de Phlantar.
+|[[Jeux d'espions|2x12]]
 |}
 
 
