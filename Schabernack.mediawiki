@@ -19,10 +19,10 @@
 | Marin
 |-
 | Classe
-| Sorcière
+| Sorcier (Tempête)
 |-
 | Niveau
-| 2 (1530 xp)
+| 3 (3000 xp)
 |-
 |Lieu
 | Membre de l'équipage du Capitaine [[Xorn]] depuis la destruction de son village.
@@ -56,10 +56,10 @@
 |[[Le Naufrage du Goellant Sanguinaire]]
 |-
 |Dernière rencontre
-|[[Un visage dans la tempete]]
+|[[Les Révelations de l'Oracle]]
 |-
 |Sessions
-|5
+|7
 |}
 
 = Apparence =
@@ -75,7 +75,7 @@
 * Assommé par les gardes Hobgobelins pendant la tentative d'évasion à l'Oubliette pendant [[Invités de l'Empire]].
 
 == Objets magiques ==
-* Gemme d'illumination, volée à [[Adrick]]
+* 
 
 == Motivations ==
 * Venger sa famille et son village en tuant le capitaine [[Xorn]].   
