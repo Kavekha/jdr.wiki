@@ -99,7 +99,7 @@ La date de réference est celle de l'exploration des ruines de la vieille tour d
 
 == Chronologie de la compagnie des Maladroits ==
 {| class="wikitable"
-!colspan="4"|Chronologie des Héros.
+!colspan="4"|Chronologie des Maladroits.
 |-
 |Date relative
 |Évènement 
@@ -215,6 +215,11 @@ La date de réference est celle de l'exploration des ruines de la vieille tour d
 | Jour 89
 | Evadés de l'Oubliette, nos héros et leur équipage atteint la plage de l'Ile de l'Oracle. 
 | [[Plans B|3x6]]
+|-
+| Jour 90
+| Nos héros rencontrent l'Oracle et reçoivent de lui des visions de leur futur. 
+| [[Les Révelations de l'Oracle|3x7]]
+
 |}
 
 = Les Territoires =
