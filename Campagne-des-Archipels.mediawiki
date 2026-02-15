@@ -14,13 +14,13 @@ Nous suivons les aventures de jeunes gens mêlés malgré eux à des pirates et 
 | [[Brombrix]]
 | Guerrier
 | Forelier
-| 2 (2670 xp)
+| 3 (3000 xp)
 |-
 | rowspan="1"|G.
 | [[Schabernack]]
 | Sorcière
 | Humain
-| 2 (2670 xp)
+| 3 (3000 xp)
 |-
 |B.
 |[[Lyra]] 
@@ -41,6 +41,10 @@ Cette dépense est équivalente à Niv x Niv x 10 pièces d'or. Le but est d'enc
 |2
 |[[Quartier libre]]
 |3
+|-
+|3
+|[[Les Révelations de l'Oracle]]
+|7
 |}
 
 
@@ -91,6 +95,13 @@ Cette dépense est équivalente à Niv x Niv x 10 pièces d'or. Le but est d'enc
 |-
 | Résumé
 |colspan="2"| Prisonniers de l'Oubliette, nos héros organisent multiple plans pour s'évader au plus vite. 
+|-
+|3x7
+|[[Les Révelations de l'Oracle]]
+|15 fevrier 2026
+|-
+| Résumé
+|colspan="2"| Nos héros rencontrent enfin l'Oracle et se voient révéler leur terrible futur, et les indices nécessaires à leur chasse au trésor.
 |}
 
 = Infos =
