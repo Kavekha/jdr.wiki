@@ -1,5 +1,5 @@
 {| class="wikitable"
-!colspan="2"|Invités de l'Empire
+!colspan="2"|Plans B
 |-
 |Campagne
 |[[Campagne des Archipels]]
