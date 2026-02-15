@@ -19,10 +19,10 @@
 | Marin
 |-
 | Classe
-| Guerrier
+| Guerrier (Chevalier écho)
 |-
 | Niveau
-| 2 (1530 xp)
+| 3 (3000 xp)
 |-
 |Lieu
 | Retrouvé dans les tréfonds de la mer par le Capitaine [[Xorn]].
@@ -56,10 +56,10 @@
 |[[Le Naufrage du Goellant Sanguinaire]]
 |-
 |Dernière rencontre
-|[[Un visage dans la tempete]]
+|[[Les Révelations de l'Oracle]]
 |-
 |Sessions
-| 5
+| 7
 |}
 
 = Apparence =
@@ -77,6 +77,9 @@
 * Assommé par [[Jeshol]] lors du [[Le Naufrage du Goellant Sanguinaire]]. 
 * Assommé par les Harpies lors de leur voyage vers l'Ile de l'Oracle et sauvé par [[Raxil Firosk]] pendant [[Un visage dans la tempete]]. 
 * Assommé par les gardes Hobgobelins pendant la tentative d'évasion à l'Oubliette pendant [[Invités de l'Empire]].
+
+== Objets magiques ==
+* Gemme de fumée des ténèbres, transformée par [[Thrys]] à partir de la gemme d'illumination volée à [[Adrick]]
 
 == Motivations ==
 * Etre libre.
