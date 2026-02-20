@@ -1,0 +1,70 @@
+{| class="wikitable"
+!colspan="2"|Tazzik Drokthar
+|-
+|Type
+|NPC
+|-
+!colspan="2"|Informations
+|-
+| Autres noms 
+| 
+|-
+|Ascendance
+| Hobgobelin
+|-
+|Classe
+| Guerrier
+|-
+|Niveau
+| ?
+|-
+|Age
+| ? ans
+|-
+|Lieu
+| Ile de l'Oracle
+|-
+|Connexions
+| [[Logonog]] · [[Oracle]]
+|-
+|Affiliations connues
+| Empire Hobgobelin
+|-
+|Position
+| Gouverneur de l'Ile de l'Oracle
+|-
+|Religion
+| Inconnue
+|-
+!colspan="2"|Statut
+|-
+|statut
+|Vivant
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+||[[Campagne des Archipels]]
+|-
+|Mentionné dans
+|[[Les Révelations de l'Oracle]]
+|-
+|Première rencontre
+|[[Les Révelations de l'Oracle]]
+|-
+|Dernière rencontre
+|[[Les Révelations de l'Oracle]]
+|-
+|Nombre de sessions
+|1
+|}
+
+= Apparence =
+Un Hobgobelin à la peau rouge grisée, presque rose. Cheveux bleutés organisés en chignon. Une belle armure de plaque avec deux katanas sur le coté. 
+
+= Ile de l'Oracle =
+Le gouverneur hobgobelin est aperçu aux cotés de [[Logonog]] dans la procession des riches fidèles en direction du Dôme de l' [[Oracle]]. Ici, il a recueilli des informations au sujet du géant [[Agatrid]] et de ses motivations.
+
+= Apparitions =
+* [[Les Révelations de l'Oracle]]
+== Mentions ==
