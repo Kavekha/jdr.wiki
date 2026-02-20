@@ -56,10 +56,10 @@
 |[[Plans B]]
 |-
 |Dernière rencontre
-|[[Plans B]]
+|[[Les Révelations de l'Oracle]]
 |-
 |Nombre de sessions
-|1
+|2
 |}
 
 = Apparence =
@@ -72,7 +72,7 @@ Nos héros rencontrent le vieux Volimer dans la mine de l'Oubliette. C'est lui q
 
 = Apparitions =
 == Présence ==
-* [[Plans B]]
+* [[Plans B]] à [[Les Révelations de l'Oracle]]
 
 = Notes =
 * On découvre qu'il est un guérisseur lorsqu'il tente de soigner [[Thrys]], assommée lors de l'évasion. 
