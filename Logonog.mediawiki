@@ -53,10 +53,10 @@
 |[[Invités de l'Empire]]
 |-
 |Dernière rencontre
-|[[Invités de l'Empire]]
+|[[Les Révelations de l'Oracle]]
 |-
 |Nombre de sessions
-|1
+|2
 |}
 
 = Apparence =
@@ -68,6 +68,9 @@ Le Messager Sans Peur, bateau de la capitaine [[Druzza]], intercepte le Phare de
 
 Il escorte [[Schabernack]] et ses camarades vers l'Oubliette, et les affronte lors de leur tentative d'évasion, assommant le pauvre sorcier avec un trait traçant d'une terrible violence. 
 
+On le retrouve au coté du gouverneur [[Tazzik Drokthar]] lors de sa visite à l' [[Oracle]]. Il participe à la traque de nos héros. 
+
 = Apparitions =
 == Présence ==
 * [[Invités de l'Empire]]
+* [[Les Révelations de l'Oracle]]
