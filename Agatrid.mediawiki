@@ -50,13 +50,13 @@
 |[[Quartier libre]]
 |-
 |Première rencontre
-|
+|[[Les Révelations de l'Oracle]]
 |-
 |Dernière rencontre
-|
+|[[Les Révelations de l'Oracle]]
 |-
 |Nombre de sessions
-|0
+|1
 |}
 
 = Apparence =
@@ -67,6 +67,7 @@ Agatrid est mentionné comme étant arrivé dans un tonneau géant transporté p
 Lorsque [[Schabernack]] croise un Chien-Elementaire tenue par des Harpies, elle pense que cette créature faites de foudre peut être liée au "Géant du Tonneau". 
 
 = Apparitions =
+* Apperçu pour la première fois lors de [[Les Révelations de l'Oracle]], dans une vision de [[Schabernack]]. 
 == Mentions ==
 * De [[Quartier libre]] à [[Un visage dans la tempete]]
 * [[Les Révelations de l'Oracle]] lors d'une couversation entre l' [[Oracle]] et le gouverneur [[Tazzik Drokthar]].
