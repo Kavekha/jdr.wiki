@@ -56,10 +56,10 @@
 |[[Le Naufrage du Goellant Sanguinaire]]
 |-
 |Dernière rencontre
-|[[Plans B]]
+|[[Les Révelations de l'Oracle]]
 |-
 |Nombre de sessions
-|6
+|7
 |}
 
 = Apparence =
@@ -70,4 +70,4 @@ Mirork fait parti des derniers recrues de l'équipage du Goellant Sanguinaire du
 
 = Apparitions =
 == Présence ==
-* De [[Le Naufrage du Goellant Sanguinaire]] à [[Plans B]].
+* De [[Le Naufrage du Goellant Sanguinaire]] à [[Les Révelations de l'Oracle]].
