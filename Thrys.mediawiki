@@ -56,10 +56,10 @@
 |[[Plans B]]
 |-
 |Dernière rencontre
-|[[Plans B]]
+|[[Les Révelations de l'Oracle]]
 |-
 |Nombre de sessions
-|1
+|2
 |}
 
 = Apparence =
@@ -77,7 +77,7 @@ Elle rejoint l'équipage et participe à l'évasion de l'Oubliette.
 
 = Apparitions =
 == Présence ==
-* [[Plans B]]
+* De [[Plans B]] à [[Les Révelations de l'Oracle]]
 
 = Notes =
 * Assommée par l'otyugh lors de l'évasion de l'Oubliette. Elle manque d'y mourir. 
