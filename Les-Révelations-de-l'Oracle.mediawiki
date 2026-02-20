@@ -69,6 +69,7 @@
 
 == Nouveaux ==
 * L' [[Oracle]], celui qui attire les Ogres pour connaitre leur destiné. 
+* Le gouverneur [[Tazzik Drokthar]], de l'Empire Hobgobelin.
 
 == Mentionnés ==
 * [[Xorn]], capitaine trahi et protégé de l' [[Immortel]]. 
@@ -79,7 +80,7 @@
 = Notes =
 * Le duo rejoint l'Auberge de la Roue à Aube avec [[Razug]], au soir du 16° jour (Jour 90). 
 * 330 xp
-* [[Schabernack]] et [[Bombrix]] sont passés au Niveau 3 grâce aux revelations de l'Oracle, avec leurs points de vie maximum possibles.
+* [[Schabernack]] et [[Brombrix]] sont passés au Niveau 3 grâce aux revelations de l'Oracle, avec leurs points de vie maximum possibles.
 
 == Objectifs ==
 * L'objectif "Rencontrer l'Oracle" a été résolu.
