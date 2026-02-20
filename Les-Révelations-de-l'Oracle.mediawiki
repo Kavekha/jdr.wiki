@@ -17,10 +17,10 @@
 | [[Schabernack]] · [[Brombrix]]
 |-
 | Lieu
-| Le Dome de l'Oracle · Lieux divers de visions
+| Le Dôme de l'Oracle · Lieux divers de visions
 |-
 | Antagoniste(s)
-| Empire Hobgobelin
+| Empire Hobgobelin · [[Tazzik Drokthar]]
 |-
 !colspan="2"| Ordre
 |-
@@ -87,6 +87,6 @@
 * L'objectif "Retrouver le Disque aux Coordonnées" a été ajouté.
 
 == Blessures & fatigue ==
-* [[Schabernack]] et [[Bombrix]] sont épuisés des conséquences de leur Vision dans le Bassin de l'Oracle.
+* [[Schabernack]] et [[Brombrix]] sont épuisés des conséquences de leur Vision dans le Bassin de l'Oracle.
 
 == Conséquences ==
