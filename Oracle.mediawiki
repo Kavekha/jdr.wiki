@@ -47,23 +47,28 @@
 |[[Quartier libre]]
 |-
 |Première rencontre
-|
+|[[Les Révelations de l'Oracle]]
 |-
 |Dernière rencontre
-|
+|[[Les Révelations de l'Oracle]]
 |-
 |Nombre de sessions
-|0
+|1
 |}
 
 = Apparence =
-L'Oracle n'a pas encore été rencontré.
+La forme d'un poisson de plusieurs mètres de long dans une carapace de crustacé, un visage plat doté de trois yeux alignés verticalement. Quatre longues antennes semblent pousser de derrière son crâne.
 
 = Aventures =
 == Ile de l'Oracle ==
 L'existence de l'Oracle est dévoilé à nos héros lors de leur passage à Thu-Na-Rog, mais leur motivation de le rencontrer ne se fait qu'au fur et à mesure de la manifestation d’intérêt pour lui de plusieurs des individus qu'ils rencontrent pendant leur voyage.
 
+La créature parle au gouverneur [[Tazzik Drokthar]] par l’intermédiaire d'une grosse perle tenue par le guerrier illithid à son service. 
+
+Il partage avec la foule, dont [[Schabernack]] et [[Brombrix]], des visions de leur futur. Plus tard, il sauvera le duo traqué par les soldats hobgobelins du gouverneur [[Tazzik Drokthar]]. 
+
 = Apparitions =
+* [[Les Révelations de l'Oracle]]
 == Mentions ==
 * [[Quartier libre]]
 * [[Un visage dans la tempete]]
