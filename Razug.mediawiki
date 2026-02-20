@@ -56,10 +56,10 @@
 |[[Invités de l'Empire]]
 |-
 |Dernière rencontre
-|[[Plans B]]
+|[[Les Révelations de l'Oracle]]
 |-
 |Nombre de sessions
-|2
+|3
 |}
 
 = Apparence =
@@ -78,6 +78,7 @@ Il est aidé par [[Brombrix]] lorsqu'ils doivent trouver refuge dans les cellule
 == Présence ==
 * [[Invités de l'Empire]]
 * [[Plans B]]
+* [[Les Révelations de l'Oracle]]
 
 = Notes =
 * Assommé par les Gardes Gobelours de l'Oubliette pendant [[Invités de l'Empire]].
