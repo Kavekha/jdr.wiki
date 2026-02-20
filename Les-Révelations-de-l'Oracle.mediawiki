@@ -33,7 +33,29 @@
 
 = Déroulement =
 == Rejoindre la cité ==
+* Sur la plage au petit matin, le groupe prends un repos court.
+* [[Chuck]] et [[Mirork]] demandent à [[Schabernack]] la suite du plan : quitter l'ile pour se rendre à Fer'Hala. 
+* [[Volimer]] explique qu'il est vieux et qu'il préfererait retourner au temple de [[Sulimo]].
+* [[Thrys]] affirme qu'elle accompagnera [[Brombrix]] partout où il ira.
+* [[Razug]] veut rencontrer l' [[Oracle]] pour connaitre son destin. 
+* Le groupe se mets en route, guidé par [[Brombrix]] d'abord.
+* [[Schabernack]] mets le pied dans un piège sans le vouloir.
+* Le groupe guidé par [[Schabernack]] se rapproche du lac et repère des habitations.
+* [[Brombrix]] propose d'aller à un endroit où des orages semblent se réunir pour explorer, mais [[Schabernack]] et le groupe préfèrent rejoindre la ville.
 == Sous le Dôme ==
+* Le groupe parvient jusqu'au lac.
+* Ils voient des processions en route vers le dôme au centre du lac.
+* Le groupe se sépare : [[Razug]] accompagne [[Brombrix]] et [[Schabernack]], les autres guidés par [[Thrys]] se rendent à l'auberge de la Roue à Aube.
+* Alors qu'ils se mélangent à la procession, le groupe remarque une étrange créature mélange de crabe et de homard semblant surveiller les passants.
+* [[Schabernack]] et [[Brombrix]] évitent ses antennes mais [[Razug]] attire malgré tout l'attention sur lui.
+* Au loin, le groupe remarque sur le pont de pierre reservé aux plus riches la présence du gouverneur [[Tazzik Drokthar]], accompagné du [[Logonog | mage hobgobelin]] qui les a capturé ainsi que d'une escorte monté sur des sortes de loups. 
+* Nos héros entrent sous le Dôme, qui de l'interieur semble présenter le ciel d'un autre monde surplombé d'une lumière d'un astre pâle semblable à un oeil. 
+* Le dôme se présente sous forme d'amphitheatre et au coeur de celui-ci se trouve une plateforme et quelques marches s'enfonçant dans les eaux.
+* Une créature étrange est sur cette plateforme : un illithid semblable à [[Sabregezi]], doté d'une armure sombre faites de crochets et de fouets.
+* Le Gouverneur [[Tazzik Drokthar]] se rapproche de l'Illithid, et les créatures crabe-homards, les Chuuls, lui ouvrent le passage.
+* [[Schabernack]] se rapproche pour écouter la conversation entre le Gouverneur et l'Illithid. Il en manque une partie mais court le risque en se rapprochant d'avantage.
+* La conversation porte sur les intentions du géant [[Agatrid]], et l' [[Oracle]] au travers une grosse perle tenue par l'Illithid révèle ceci : que le géant cherche la réincarnation de la [[Fille des Orages]] pour recevoir d'elle une couronne sans tête. 
+
 == Visions ==
 == Une dette envers l'Oracle ==
 
@@ -48,10 +70,10 @@
 == Nouveaux ==
 * L' [[Oracle]], celui qui attire les Ogres pour connaitre leur destiné. 
 
-
 == Mentionnés ==
 * [[Xorn]], capitaine trahi et protégé de l' [[Immortel]]. 
 * [[Agatrid]] le géant, de passage à l'Ile de l'Oracle et possiblement à l'origine des Chiens elementaires. 
+* La [[Fille des Orages]], dont le géant [[Agatrid]] "cherche la reincarnation pour recevoir d'elle une couronne sans tête" d'après l' [[Oracle]].
 
 
 = Notes =
