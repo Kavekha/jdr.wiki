@@ -53,19 +53,23 @@
 |[[Le Naufrage du Goellant Sanguinaire]]
 |-
 |Dernière rencontre
-|[[Quartier libre]]
+|[[Chasse à la goule]]
 |-
 |Nombre de sessions
-|3
+|4
 |}
 
 = Apparence =
 
-
-= Thu-Na-Rog, l'île du Naufrage =
+= Aventures =
+== Thu-Na-Rog, l'île du Naufrage ==
 Il fait parti des Naufragés. Assommé par [[Schabernack]], il a été volé par elle une première fois de sa gemme d'illumination. Cette gemme lui fut volée de nouveau par [[Chuck]] à la demande de [[Schabernack]], dans un complot pour faire fuir [[Relukkas]] de Thu-Na-Rog.   
 Après la trahison de [[Schabernack]], [[Adrick]] s'est porté volontairement auprès de [[Jeshol]] pour retrouver les traitres. 
+
+== Ile de l'Oracle ==
+Adrick est aux cotés de [[Jeshol]] lors de la course poursuite de nos héros. Le bateau saboté coule, l'obligeant avec son équipage à rester sur l'Ile de l'Oracle le temps de trouver une solution. 
 
 = Apparitions =
 == Présence ==
 * De [[Le Naufrage du Goellant Sanguinaire]] à [[Un visage dans la tempete]]
+* Pendant [[Chasse à la goule]].
