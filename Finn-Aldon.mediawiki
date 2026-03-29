@@ -61,5 +61,16 @@
 
 = Apparence =
 
-= Thu-Na-Rog, l'Ile du Naufrage =
+= Aventures =
+== Thu-Na-Rog, l'Ile du Naufrage ==
 Avec la trahison de [[Schabernack]], le Pretre de [[Kalynr]] a perdu l'Armure Vivante [[Brombrix]] et son idéal sacrifice.
+
+== Ile de l'Oracle ==
+On apprends qu'il avait pour garde du corps le troll [[Lakjin]] des mercenaires de Pallagorn menés par [[Filifar]]. Il aurait rencontré une ancienne connaissance le prêtre halfelin Linton Ulfer, pour obtenir des informations sur un sujet inconnu.
+
+= Apparition =
+== Présence ==
+* De [[Le Naufrage du Goellant Sanguinaire]] à [[Quartier Libre]]
+== Mentionné ==
+* [[Chasse à la goule]]
+
