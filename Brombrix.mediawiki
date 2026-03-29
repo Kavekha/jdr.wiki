@@ -63,9 +63,10 @@
 |}
 
 = Apparence =
+Je suis une source d'énergie avec une armure. Pendant la [[chasse à la goule]], [[Thrys]] me dévoile un nouveau pouvoir : je peux changer mon armure et la rendre soit plus solide, soit plus légère(elle fait moins de bruit) et je peux faire apparaitre un bouclier à mon bras. Je peux sortir une de mes armes en arrachant les morceaux de mon corps.
+
 
 = Aventures avec le Capitaine Xorn =
-
 = Souvenirs =
 * Une histoire partagé par [[Relukkas]] déclenche le souvenir d'une bataille aux cotés d'autres forgeliers, sous un terrible orage, contre une armée gigantesque et infinie de morts-vivants. Une forme de Dragon apparait, ainsi que l'ombre d'un bâtiment volant. 
 * La vision d'une épave de metal Naine déclenche le souvenir d'une armada de bateaux similaires transportant multiples forgeliers et en compagnie de soldats nains, en direction vers une ile gélée. Le ciel est couvert par les nuages d'une terrible tempête, et des formes peuvent être vues au travers. Il a la forte sensation que la tempête était "avec eux". 
