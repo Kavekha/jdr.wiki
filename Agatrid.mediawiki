@@ -61,13 +61,21 @@
 
 = Apparence =
 
-
-= Thu-Na-Rog, l'île du Naufrage =
+= Aventures =
+== Thu-Na-Rog, l'île du Naufrage ==
 Agatrid est mentionné comme étant arrivé dans un tonneau géant transporté par des tempêtes. Il s'est battu au coté du Brakor contre les Kuo-Toa lors des évènements de la Marée Haute, avant de repartir pour une destination inconnue.  
 Lorsque [[Schabernack]] croise un Chien-Elementaire tenue par des Harpies, elle pense que cette créature faites de foudre peut être liée au "Géant du Tonneau". 
 
+== Ile de l'Oracle ==
+Il est responsable de la destruction de plusieurs habitations, ce qui permets à nos héros d'en déduire qu'il s'est rendu au Temple de Pallagorn. Sur la base des informations récupérés, il aurait aussi rencontré le gouverneur Hobgobelin [[Tazzik Drokthar]] et invoqué les Chiens-Elementaires.  
+
+D'après les écrits trouvés par [[Schabernack]] sous le Temple, [[Agatrid]] aurait receuilli [[Filifar]] pour récuperer des Savants et les lui conduire dans la ville principale de l'Ile de Fer'Hala. 
+
+
 = Apparitions =
 * Apperçu pour la première fois lors de [[Les Révelations de l'Oracle]], dans une vision de [[Schabernack]]. 
+
 == Mentions ==
 * De [[Quartier libre]] à [[Un visage dans la tempete]]
 * [[Les Révelations de l'Oracle]] lors d'une couversation entre l' [[Oracle]] et le gouverneur [[Tazzik Drokthar]].
+* [[Chasse à la Goule]], où on découvre qu'il a recruté [[Filifar]] pour capturer des savants, dont [[Thrys]]. 
