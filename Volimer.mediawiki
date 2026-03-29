@@ -56,10 +56,10 @@
 |[[Plans B]]
 |-
 |Dernière rencontre
-|[[Les Révelations de l'Oracle]]
+|[[Chasse à la goule]]
 |-
 |Nombre de sessions
-|2
+|3
 |}
 
 = Apparence =
@@ -70,9 +70,12 @@ Nos héros rencontrent le vieux Volimer dans la mine de l'Oubliette. C'est lui q
 
 [[Schabernack]] et [[Brombrix]] veilleront sur lui lors de l'effondrement et de l’évasion, assurant sa survie. 
 
+Après avoir manifesté son intention de quitter l'équipage, [[Schabernack]] l'accompagne jusqu'au Temple de Sulimo. Le vieillard lui donne une Amulette de Cicatrisation. 
+
 = Apparitions =
 == Présence ==
-* [[Plans B]] à [[Les Révelations de l'Oracle]]
+* [[Plans B]] à [[Chasse à la goule]]
 
 = Notes =
 * On découvre qu'il est un guérisseur lorsqu'il tente de soigner [[Thrys]], assommée lors de l'évasion. 
+* Il quitte l'équipage en rejoignant le Temple de Sulimo après leur évasion durant la [[Chasse à la goule]].
