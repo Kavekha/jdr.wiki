@@ -1,0 +1,86 @@
+{| class="wikitable"
+!colspan="2"|Chasse à la goule
+|-
+|Campagne
+|[[Campagne des Archipels]]
+|-
+|Arc
+|Le trésor des Brumes Mortelles
+|-
+|Episode
+|3x8
+|-
+|Date
+|29 mars 2026
+|-
+| Avec
+| [[Schabernack]] · [[Brombrix]]
+|-
+| Lieu
+| La Cité de l'Oracle · Quartier des Temples · Crypte de la Fosse
+|-
+| Antagoniste(s)
+| Empire Hobgobelin · [[Malory]] · [[Jashol]] · [[Filifar]] · Goules
+|-
+!colspan="2"| Ordre
+|-
+|Précédent
+|Suivant
+|-
+|[[Les Révelations de l'Oracle]]
+|
+|}
+
+= Déroulement =
+== Décisions et révelation de l'armure adaptive ==
+== Retour au temple de Sulimo et proposition ==
+== A la recherche d'un bateau, retrouvailles et sabotage ==
+== La disparition de Thrys ==
+== Le passage du géant et la divination de Pallagorn ==
+== La Crypte à coté de la Fosse ==
+== Des cages Sous le temple de Pallagorn ==
+== A la poursuite ! ==
+
+= Personnages = 
+== Déjà connus ==
+* [[Chuck]], jeune pirate maltraité.
+* [[Mirork]], jeune pirate demi-orc maltraité.
+* [[Razug]], jeune ogre emprisonné et nouveau membre de l'équipage.
+* [[Volimer]], vieillard docteur.
+* [[Thrys]], jeune naine experte en objets magiques, à la recherche de l'Ile-Machine de Fregoreim.
+* [[Jeshol]], second du capitaine [[Xorn]], présent sur l'Ile de l'Oracle pour capturer nos héros.
+* [[Malori]], goliath à la peau grise, cicatrice de cockatrice. Gardait le bateau saboté par [[Brombrix]].
+* [[Adrick]], de l'équipage de [[Jeshol]].
+
+== Nouveaux ==
+* [[Filifar]], prêtre de Pallagorn.
+* Linton Ulfer, vieil halfelin prêtre de Sulimo, connaissance de [[Finn Aldon]] et camarade de [[Volimer]].
+* Delemos, fidèle de Kalynr. Mort on ne sait comment. Transformé en Goule par Linton Ulfer.
+* Fargrum (Nom inconnu), Ogre-zombi de l'équipage de [[Jeshol]].
+* Rujeti, Nain hirsute et ivrogne du Comptoir de Fregoreim.
+* Kattim, Naine amie de [[Thrys]] et susceptible de faire des découvertes sur la gemme des ténèbres.
+* Moussemendel, Auto-gnome du Comptoir Nain, enlevé par [[Filifar]] et les mercenaires de Pallagorn.
+
+== Mentionnés ==
+* [[Agatrid]] le géant, recruteur des mercenaires de Pallagorn, réclamant des Savants.
+* [[Xorn]], capitaine trahi et protégé de l' [[Immortel]]. 
+* [[Finn Aldon]], halfelin de Kalynr, connaissance de Linton Ulfer.
+* [[Azzgoth]], l'espion sans doute responsable des affiches de recherche de [[Schabernack]] et [[Brombrix]].
+* [[Lakjin]], le Troll des mercenaires de Pallagorn.
+* [[Eryndor]] (Nom inconnu), le genesi mercenaire de Pallagorn.
+
+
+= Notes =
+* L'aventure se déroule le 17° jour après le naufrage.
+* 720 xp
+
+== Objectifs ==
+* L'objectif "Tuer la goule" a été résolu.
+* L'objectif "Retrouver Thrys" a été ajouté. 
+* L'objectif "Retrouver Moussemendel l'Auto-Gnome" a été ajouté.
+
+== Blessures & fatigue ==
+* Aucun épuisement.
+
+== Conséquences ==
+* Le bateau de [[Jeshol]] a coulé après sabotage. Le groupe perdra plusieurs jours avant de retrouver un moyen de navigation.
