@@ -78,6 +78,8 @@ Je suis une source d'énergie avec une armure. Pendant la [[chasse à la goule]]
 * Assommé par [[Jeshol]] lors du [[Le Naufrage du Goellant Sanguinaire]]. 
 * Assommé par les Harpies lors de leur voyage vers l'Ile de l'Oracle et sauvé par [[Raxil Firosk]] pendant [[Un visage dans la tempete]]. 
 * Assommé par les gardes Hobgobelins pendant la tentative d'évasion à l'Oubliette pendant [[Invités de l'Empire]].
+== Affiche de recherche ==
+* L'Empire Hobgobelin mets 100 pièces d'or à qui donnera des informations conduisant à sa capture en vie. L'affiche est diffusée sur l'Ile de l'Oracle. Elle ne lui ressemble pas assez pour qu'il soit clairement identifié comme un Forgelier ([[Chasse à la Goule]]).
 
 == Objets magiques ==
 * Gemme de fumée des ténèbres, transformée par [[Thrys]] à partir de la gemme d'illumination volée à [[Adrick]]
