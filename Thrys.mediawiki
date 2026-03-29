@@ -56,10 +56,10 @@
 |[[Plans B]]
 |-
 |Dernière rencontre
-|[[Les Révelations de l'Oracle]]
+|[[Chasse à la goule]]
 |-
 |Nombre de sessions
-|2
+|3
 |}
 
 = Apparence =
@@ -72,12 +72,13 @@ Elle propose à [[Brombrix]] d'explorer ses capacités mais bien qu'elle soit co
 
 Elle rejoint l'équipage et participe à l'évasion de l'Oubliette. 
 
-
+Elle est enlevée lorsqu'elle était seule à l'auberge sur l'Ile de l'Oracle par les alliés de [[Filifar]] : [[Eryndor]] et [[Lakjin]] le Troll. Depuis le temple de Pallagorn, elle est emportée en bateau en direction de Fer'Hala, pour être livrée à [[Agatrid]] selon les documents.
 
 
 = Apparitions =
 == Présence ==
-* De [[Plans B]] à [[Les Révelations de l'Oracle]]
+* De [[Plans B]] à [[Chasse à la goule]]
 
 = Notes =
 * Assommée par l'otyugh lors de l'évasion de l'Oubliette. Elle manque d'y mourir. 
+* Elle connait la Naine Kattim du Comptoir de Fregoreim à l'Ile de l'Oracle. 
