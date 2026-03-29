@@ -53,20 +53,25 @@
 |[[Le Naufrage du Goellant Sanguinaire]]
 |-
 |Dernière rencontre
-|[[Quartier Libre]]
+|[[Chasse à la goule]]
 |-
 |Nombre de sessions
-|3
+|4
 |}
 
 = Apparence =
 
-= Thu-Na-Rog, l'île du Naufrage =
+= Aventures =
+== Thu-Na-Rog, l'île du Naufrage ==
 Malori fait parti des survivants du naufrage du Goellant Sanguinaire. Avec [[Brombrix]], il a échappé à la Marée Haute des Kuo-Toa et il s'est rapproché de lui suite à cela.  
 Au village Ogre, Malori a été induit en erreur par [[Brombrix]] et [[Schabernack]] contre [[Relukkas]] et conduit à mettre le désordre. Il a été arrêté et enfermé.   
 Le capitaine [[Xorn]] pour punition lui a imposé de partir avec [[Jeshol]] pour récuperer [[Brombrix]] à l'Ile de l'Oracle. 
+
+== Ile de l'Oracle ==
+[[Brombrix]] repère Malori alors qu'il cherche un navire avec [[Chuck]] et [[Razug]]. Il profite de son inattention pour saboter son bateau. Celui-ci coulera lorsque lui et l'équipage de [[Jeshol]] poursuivront nos héros.
 
 
 = Apparitions =
 == Présence ==
 * De [[Le Naufrage du Goellant Sanguinaire]] à [[Quartier Libre]].
+* De [[Chasse à la goule]].
