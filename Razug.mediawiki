@@ -59,7 +59,7 @@
 |[[Les Révelations de l'Oracle]]
 |-
 |Nombre de sessions
-|3
+|4
 |}
 
 = Apparence =
@@ -76,9 +76,7 @@ Il est aidé par [[Brombrix]] lorsqu'ils doivent trouver refuge dans les cellule
 
 = Apparitions =
 == Présence ==
-* [[Invités de l'Empire]]
-* [[Plans B]]
-* [[Les Révelations de l'Oracle]]
+* Depuis [[Invités de l'Empire]] jusqu'à [[Chasse à la goule]]
 
 = Notes =
 * Assommé par les Gardes Gobelours de l'Oubliette pendant [[Invités de l'Empire]].
