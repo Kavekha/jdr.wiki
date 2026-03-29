@@ -53,18 +53,22 @@
 |[[Le Naufrage du Goellant Sanguinaire]]
 |-
 |Dernière rencontre
-|[[Quartier Libre]]
+|[[Chasse à la goule]]
 |-
 |Nombre de sessions
-|3
+|4
 |}
 
 = Apparence =
 
-= Thu-Na-Rog, l'île du Naufrage =
+= Aventures =
+== Thu-Na-Rog, l'île du Naufrage ==
 Jeshol fait parti des survivants du naufrage du Goellant Sanguinaire. Il n'a pas confiance en [[Schabernack]] et l'a surveillé à la demande de [[Xorn]]. Lorsque ceux-là ce sont enfuis avec [[Chuck]] et [[Mirork]], le capitaine [[Xorn]] lui a ordonné de retrouver l'Armure Vivante sur l'Ile de l'Oracle.
 
+== Ile de l'Oracle ==
+Il cherche nos héros sur l'Ile de l'Oracle, ainsi que [[Finn Aldon]]. Son bateau, gardé par [[Malori]], est saboté par [[Brombrix]]. Le bateau coule lorsqu'il poursuit nos héros, l'obligeant à mettre en place un radeau de secours.
 
 = Apparitions =
 == Présence ==
 * De [[Le Naufrage du Goellant Sanguinaire]] à [[Quartier Libre]].
+* Pendant [[Chasse à la Goule]].
