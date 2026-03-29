@@ -14,13 +14,13 @@ Nous suivons les aventures de jeunes gens mêlés malgré eux à des pirates et 
 | [[Brombrix]]
 | Guerrier
 | Forelier
-| 3 (3000 xp)
+| 3 (3720 xp)
 |-
 | rowspan="1"|G.
 | [[Schabernack]]
 | Sorcière
 | Humain
-| 3 (3000 xp)
+| 3 (3720 xp)
 |-
 |B.
 |[[Lyra]] 
@@ -102,6 +102,13 @@ Cette dépense est équivalente à Niv x Niv x 10 pièces d'or. Le but est d'enc
 |-
 | Résumé
 |colspan="2"| Nos héros rencontrent enfin l'Oracle et se voient révéler leur terrible futur, et les indices nécessaires à leur chasse au trésor.
+|-
+|3x8
+|[[Chasse à la goule]]
+|29 mars 2026
+|-
+| Résumé
+|colspan="2"| Désormais recherchés par l'Empire Hobgobelin, nos héros doivent préparer un départ rapide.  Alors qu'ils cherchent or et bateau, nos héros sont pris de court par l'enlèvement de leur camarade [[Thrys]]. Leur enquête les conduira à une chasse à la goule et quelques révélations.
 |}
 
 = Infos =
@@ -114,7 +121,7 @@ Cette dépense est équivalente à Niv x Niv x 10 pièces d'or. Le but est d'enc
 | [[Chuck]] · [[Mirork]] · [[Razug]] · [[Volimer]] · [[Thrys]]
 |-
 |Opposants
-| [[Xorn]] · [[Finn Aldon]] · [[Jeshol]] · [[Equipage du Goellant Sanguinaire]] · [[Azzgoth]] · [[Zargoruk]] · [[Serevandes]] · [[Logonog]] · [[Tazzik Drokthar]]
+| [[Xorn]] · [[Finn Aldon]] · [[Jeshol]] · [[Equipage du Goellant Sanguinaire]] · [[Azzgoth]] · [[Zargoruk]] · [[Serevandes]] · [[Logonog]] · [[Tazzik Drokthar]] · [[Filifar]]
 |-
 | Autres
 | [[Nisski]] · [[Relukkas]] · [[Mornok]] · [[Raxil Firosk]] · [[Druzza]] · [[Naugnovi]] · [[Agatrid]] · [[Fille des Orages]]
