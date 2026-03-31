@@ -2,66 +2,10 @@ La date de référence est celle de l'exploration des ruines de la vieille tour 
 
 * [[Chronologie des héros]]
 * [[chronologie de la compagnie des maladroits]]
+* [[Chronologie des pirates des Archipels]]
 
 
 == Chronologie des Pirates malgré eux ==
-
-{| class="wikitable"
-!colspan="4"| Pirates Malgré eux
-|-
-|Date relative
-|Évènement 
-|Chapitre lié 
-|-
-| Jour 37
-| L'Armada du Capitaine [[Xorn]] attaque, pille et massacre le village de [[Schabernack]], sa seule survivante. 
-| [[Marée haute|3x2]]
-|-
-| Jour 51
-| Le jeune [[Schabernack]] rejoint l'équipage du Goellant Sanguinaire avec l'intention d'en tuer le capitaine.
-| [[Le Naufrage du Goellant Sanguinaire|3x1]]
-|-
-| Jour 62
-| Le Goellant Sanguinaire explore des vestiges maritimes et y découvre le millenaire Forgelier [[Brombrix]].
-| [[Le Naufrage du Goellant Sanguinaire|3x1]]
-|-
-| Jour 68
-| Lors d'une escale du Goellant Sanguinaire, la jeune [[Lyra]] s'invite comme passagère clandestine. 
-| [[Le Naufrage du Goellant Sanguinaire|3x1]]
-|-
-| Jour 73
-| Le Goellant Sanguinaire du Capitaine [[Xorn]] fait naufrage aux bords de l'ile de Thu-na-rog.
-| [[Le Naufrage du Goellant Sanguinaire|3x1]]
-|-
-| Jour 75
-| L'ile de Thu-na-rog s'enfonce partiellement dans les eaux et les Kuo-toa partent capturer des sacrifices. L'équipage de [[Xorn]] suit [[Brombrix]] et [[Schabernack]] jusqu'à une tour où ils se refugient.
-| [[Marée haute|3x2]]
-|-
-| Jour 78
-| L'équipage de [[Xorn]] découvre le village de Thu-na-rog. Un quartier libre est annoncé le temps que l'Armada arrive pour les récuperer eux et leur précieuse cargaison [[Brombrix]].
-| [[Quartier libre|3x3]]
-|-
-| Jour 82
-| Dans la soirée, [[Schabernack]], [[Brombrix]], [[Chuck]] et [[Mirork]] quittent l'île de Thu-Na-Rog en direction de l'Ile de l'Oracle dans l'espoir de trouver un bateau et s'éloigner le plus vite du Capitaine [[Xorn]].
-| [[Quartier libre|3x3]]
-|-
-| Jour 84
-| Lors de son voyage vers l'Ile de l'Oracle, l'équipage de [[Schabernack]] et [[Brombrix]] sont confrontés à des Harpies et une créature de foudre qui leur permets de controler les tempêtes. 
-| [[Un visage dans la tempete|3x4]]
-|-
-| Jour 86
-| Invités sur un navire de guerre de l'Empire Hobgobelin, nos héros sont conduits à l'Oubliette où beaucoup de questions les attendent et dont ils n'ont pas les réponses.
-| [[Invités de l'Empire|3x5]]
-|-
-| Jour 89
-| Evadés de l'Oubliette, nos héros et leur équipage atteint la plage de l'Ile de l'Oracle. 
-| [[Plans B|3x6]]
-|-
-| Jour 90
-| Nos héros rencontrent l'Oracle et reçoivent de lui des visions de leur futur. 
-| [[Les Révelations de l'Oracle|3x7]]
-
-|}
 
 = Les Territoires =
 
