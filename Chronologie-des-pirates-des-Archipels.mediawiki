@@ -55,5 +55,8 @@ Cette chronologie suit les aventures du pirate [[Schabernack]] et son complice [
 | Jour 90
 | Nos héros rencontrent l'Oracle et reçoivent de lui des visions de leur futur. 
 | [[Les Révelations de l'Oracle|3x7]]
-
+|-
+| Jour 91
+| [[Thrys]] se fait enlever par des mercenaires de Pallagorn. Nos héros volent un bateau et partent à sa poursuite vers Fer'Hala.
+| [[Chasse à la goule|3x8]]
 |}
