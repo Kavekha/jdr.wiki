@@ -1,0 +1,97 @@
+Cette chronologie corresponds aux évènements survenus entre Pydemian et Norbrand, contre le [[Roi Sorcier]] et l'héritage de [[Annaphira]].  
+
+
+{| class="wikitable"
+!colspan="4"|Chronologie des Héros.
+|-
+|Date relative
+|Évènement 
+|Chapitre lié 
+|-
+| Il y a 6 ans
+|[[Namikigama]] part à la recherche de son père.
+|
+|-
+| Jour 1
+| [[Draky]] et [[Namikigama]] explorent les ruines de la vieille tour de [[Pydemian]]
+| [[Les Ruines de la Vieille Tour|1x1]]
+|-
+| Jour 2
+| * Avec [[Jethro]], [[Namikigama]] et [[Draky]] empêchent l'assaut surprise des forces du [[Dévoreur]] en interceptant le convoi du [[Docteur Boum-Boum]]. 
+* Le Siège de Pydemian commence.
+| [[La Traversée du retour|1x2]]
+|-
+| Jour 8
+| Avec l'aide de [[Jager]] et [[Shizumi]], les héros capturent [[Flavian de Pydemian]] et le livrent à [[Oriastr]].
+| [[De l'Abime Il vous regarde|1x3]]
+|-
+| Jour 17
+| * Les héros tuent le [[Venerable]] et quittent la Première Cité de [[Pydemian]] par un portail magique.
+* [[Namikigama]] vole le [[Disque Flottant]]. 
+| [[Entre Ver et Kraken | 1x6]]
+|-
+| Jour 18
+| * Evasion de [[Mitsuha]].
+* Les héros tuent [[Shaeleg]], mettant fin aux murs d'épines isolant les quartiers de Pydemian.
+| [[Le Signe du Ver | 1x8]]
+|-
+| Jour 21
+|[[Jethro]], [[Namikigama]] et [[Draky]] quittent la cité avec [[Mitsuha]], transportés par [[Medelmerick]] au bord de la Libellule.
+| [[Ou vous portera le vent|1x10]]
+|-
+| Jour 23
+|La Libellule est attaquée par les Sahuagins du Baron [[Kagato]] et leur pierre des Vents brisée pendant le combat.
+|[[Dans notre sillage|1x11]]
+|-
+| Jour 24
+|La Libellule arrive à [[Ilzagal]] au moment où l'île subit soudainement des vents d'une terrible violence.
+|[[Les Naufragés|1x12]]
+|-
+| Jour 25
+|[[Namikigama]] est libérée de sa malédiction après un affrontement contre l' [[Kolvir|Armure Vivante]]. 
+|[[Un désir de vengeance|1x13]]
+|-
+| Jour 26
+|Le groupe organise un cambriolage pour récupérer [[Chatouille]] à [[Antheo Ipscen]], et se retrouve endettés auprès de [[Boran]] des Naufrageurs. 
+|[[Visite Nocturne|1x14]]
+|-
+| Jour 27
+|[[Sophie]] rejoint le groupe pour s'introduire dans une fête privée dédiée aux bonnes gens de [[Ilzagal]], révèlent les dangers du projet de [[Panaben]] et libèrent le grand esprit [[Baneheru]].
+|[[Le Procès de Panaben|1x17]]
+|-
+| Jour 28
+|Lors de la Fête du Pommier, un prêtre de [[Sulimo]] enlève [[Mitsuha]]. Nos héros interviennent pour la sauver.
+|[[Sang de dragon|1x18]]
+|-
+| Jour 32
+|Nos héros fouillent les épaves de la confrontation entre [[Chasseurs d'ecumes]] et le Prince [[Akebhé]]. Ils y sauvent [[Annika]] et trouvent des informations sur les réfugiés drakeides noirs. 
+|[[Caché dans l'écume|1x19]]
+|-
+| Jour 34
+|A Oxvin en [[Norbrande]], nos héros sauvent [[Monique]] de l'emprise de l' [[Esprit Foyer]] et découvre une partie du secret des marécages.
+|[[Le triste sort de l'Esprit Foyer|1x21]]
+|-
+| Jour 37
+|Nos héros libèrent les drakeides noirs des cocons de la [[Dame Tisseuse]] à Kharad Drud, un jour avant la venue de [[Carrel Heyder]] et ses chevaliers-vouivres. 
+|[[La convocation de la Généreuse Dame|1x23]]
+|-
+| Jour 44
+|Nos héros pénètrent dans Nara-Baer déguisés en troupe de spectacle avec leur ours et prennent contact avec [[Narbek]].
+|[[Dans la Gueule du Dragon|1x24]]
+|-
+| Jour 58
+|Nos héros récupèrent chez [[Telmrik]] un ouvrage magique important contenant de nombreuses révélations sur les drakeides et les motivations du [[Roi Sorcier]].
+|[[Un livre plein de secrets|1x25]]
+|-
+| Jour 65
+| Un assaut de [[Malorne]] contre le quartier gnome se déroule sans conséquence forte. Nos héros parviennent à le traverser et faire la connaissance de l'Archidruidesse [[Polanu]]. 
+|[[Labyrinthe|1x26]]
+|-
+| Jour 73
+| L'apothicairerie de nos héros est attaquée par des agents manipulés d'un mystérieux [[Quiloron |"Maitre des Eaux"]].
+|[[Affaire de guilde|1x27]]
+|-
+| Jour 86
+| Nos héros s'adonnent à la contrebande et au cambriolage, rencontrant anciens ennemis et découvrant nouvelles informations.
+|[[Nuit de crimes|1x28]]
+|}
