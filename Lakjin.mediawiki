@@ -1,0 +1,75 @@
+{| class="wikitable"
+!colspan="2"|Lakjin
+|-
+|Type
+|NPC
+|-
+!colspan="2"|Informations
+|-
+| Autres noms 
+| 
+|-
+|Ascendance
+| Troll
+|-
+|Classe
+| Barbare
+|-
+|Niveau
+| 7
+|-
+|Age
+| 28 ans
+|-
+|Lieu
+| Ile de l'Oracle
+|-
+|Connexions
+| [[Filifar]] · [[Eryndor]]
+|-
+|Affiliations connues
+| Mercenaires de Pallagorn
+|-
+|Position
+| Mercenaire
+|-
+|Religion
+| [[Pallagorn]]
+|-
+!colspan="2"|Statut
+|-
+|statut
+|Vivant
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+||[[Campagne des Archipels]]
+|-
+|Mentionné dans
+|[[Chasse à la goule]]
+|-
+|Première rencontre
+|[[Chasse à la goule]]
+|-
+|Dernière rencontre
+|[[Chasse à la goule]]
+|-
+|Nombre de sessions
+|1
+|}
+
+= Apparence =
+Une créature de 2m50 à la peau jaunatre et pustuleuse, aux bras et jambes démesurées. Il tient un marteau gigantesque. 
+
+= Aventures =
+== Ile de l'Oracle ==
+L'existence de Lakjin a été révélé à [[Schabernack]] lorsque le père Linton Ulfer a mentionné la venue de [[Finn Aldon]] au temple de [[Sulimo]] : le troll lui servait d'escorte.  
+
+Le troll a été mentionné de nouveau après la disparition de [[Thrys]] comme l'accompagnant hors de l'auberge alors qu'elle était dans un état second. 
+
+Lorsque nos héros sont partis à la poursuite du bateau de [[Pallagorn]], ils ont pu constater la présence du troll dans le voyage vers Fer'Hala. 
+
+= Apparitions =
+== Présence ==
+* Aperçu dans le bateau de Pallagorn le Joyau des Océans après la [[Chasse à la goule]].
