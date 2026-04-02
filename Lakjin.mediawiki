@@ -60,7 +60,7 @@
 |}
 
 = Apparence =
-Une créature de 2m50 à la peau jaunatre et pustuleuse, aux bras et jambes démesurées. Il tient un marteau gigantesque. 
+Une créature de 2m80 à la peau jaunatre et pustuleuse, aux bras et jambes démesurées. Il tient un marteau gigantesque. 
 
 = Aventures =
 == Ile de l'Oracle ==
