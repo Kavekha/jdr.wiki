@@ -16,13 +16,13 @@ La chronologie de ces évènements : [[Chronologie des pirates des Archipels]].
 | [[Brombrix]]
 | Guerrier
 | Forelier
-| 3 (3720 xp)
+| 4 (4470 xp)
 |-
 | rowspan="1"|G.
 | [[Schabernack]]
 | Sorcière
 | Humain
-| 3 (3720 xp)
+| 4 (4470 xp)
 |-
 |B.
 |[[Lyra]] 
@@ -47,6 +47,10 @@ Cette dépense est équivalente à Niv x Niv x 10 pièces d'or. Le but est d'enc
 |3
 |[[Les Révelations de l'Oracle]]
 |7
+|-
+|4
+|[[Traque en haute mer]]
+|9
 |}
 
 
@@ -111,6 +115,13 @@ Cette dépense est équivalente à Niv x Niv x 10 pièces d'or. Le but est d'enc
 |-
 | Résumé
 |colspan="2"| Désormais recherchés par l'Empire Hobgobelin, nos héros doivent préparer un départ rapide.  Alors qu'ils cherchent or et bateau, nos héros sont pris de court par l'enlèvement de leur camarade [[Thrys]]. Leur enquête les conduira à une chasse à la goule et quelques révélations.
+|-
+|3x9
+|[[Traque en haute mer]]
+|12 avril 2026
+|-
+| Résumé
+|colspan="2"| Une course poursuite maritime s'engage entre nos Héros et les Mercenaires de Pallagorn. Le Prêtre [[Filifar]] tente l'impossible pour les repousser et conduire ses prisonniers sur Fer'Hala pour le compte du géant [[Agatrid]].
 |}
 
 = Infos =
