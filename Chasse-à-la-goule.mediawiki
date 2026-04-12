@@ -28,7 +28,7 @@
 |Suivant
 |-
 |[[Les Révelations de l'Oracle]]
-|
+|[[Traque en haute mer]]
 |}
 
 = Déroulement =
@@ -59,7 +59,7 @@
 * Fargrum (Nom inconnu), Ogre-zombi de l'équipage de [[Jeshol]].
 * Rujeti, Nain hirsute et ivrogne du Comptoir de Fregoreim.
 * Kattim, Naine amie de [[Thrys]] et susceptible de faire des découvertes sur la gemme des ténèbres.
-* Moussemendel, Auto-gnome du Comptoir Nain, enlevé par [[Filifar]] et les mercenaires de Pallagorn.
+* [[Moussemendel]], Auto-gnome du Comptoir Nain, enlevé par [[Filifar]] et les mercenaires de Pallagorn.
 
 == Mentionnés ==
 * [[Agatrid]] le géant, recruteur des mercenaires de Pallagorn, réclamant des Savants.
@@ -67,7 +67,7 @@
 * [[Finn Aldon]], halfelin de Kalynr, connaissance de Linton Ulfer.
 * [[Azzgoth]], l'espion sans doute responsable des affiches de recherche de [[Schabernack]] et [[Brombrix]].
 * [[Lakjin]], le Troll des mercenaires de Pallagorn.
-* [[Eryndor]] (Nom inconnu), le genesi mercenaire de Pallagorn.
+* [[Eyndor]] (Nom inconnu), le genesi mercenaire de Pallagorn.
 
 
 = Notes =
@@ -77,7 +77,7 @@
 == Objectifs ==
 * L'objectif "Tuer la goule" a été résolu.
 * L'objectif "Retrouver Thrys" a été ajouté. 
-* L'objectif "Retrouver Moussemendel l'Auto-Gnome" a été ajouté.
+* L'objectif "Retrouver [[Moussemendel]] l'Auto-Gnome" a été ajouté.
 
 == Blessures & fatigue ==
 * Aucun épuisement.
