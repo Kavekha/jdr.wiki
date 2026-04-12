@@ -20,7 +20,7 @@
 | Haute mer entre l'Ile de l'Oracle et Fer'Hala
 |-
 | Antagoniste(s)
-| [[Filifar]] · [[Lakjin]] · [[Eryndor]]
+| [[Filifar]] · [[Lakjin]] · [[Eyndor]]
 |-
 !colspan="2"| Ordre
 |-
@@ -47,7 +47,7 @@
 * [[Thrys]], jeune naine experte en objets magiques, à la recherche de l'Ile-Machine de Fregoreim.
 * [[Filifar]], prêtre de Pallagorn.
 * [[Lakjin]], le Troll des mercenaires de Pallagorn.
-* [[Eryndor]] (Nom inconnu), le genesi mercenaire de Pallagorn.
+* [[Eyndor]], le genesi mercenaire de Pallagorn.
 * [[Moussemendel]], Auto-gnome du Comptoir Nain, enlevé par [[Filifar]] et les mercenaires de Pallagorn.
 * [[Finn Aldon]], halfelin de Kalynr, enlevé par [[Filifar]] et les mercenaires de Pallagorn.
 
@@ -75,7 +75,7 @@
 * L'objectif "Retrouver Moussemendel l'Auto-Gnome" a été résolu. 
 
 == Blessures & fatigue ==
-* [[Schabernack]] est mis à terre par une flèche sournoise brutale de [[Eryndor]]. [[Mirork]] le relève avec entrain!
+* [[Schabernack]] est mis à terre par une flèche sournoise brutale de [[Eyndor]]. [[Mirork]] le relève avec entrain!
 * [[Brombrix]] est mis à terre par un éclair projeté par [[Filifar]] et [[Lakjin]] le lance dans l'océan. [[Chuck]] plonge pour lui sauver la vie.
 * [[Chuck]] est brisé par un coup d'une terrible violence du troll [[Lakjin]]. Son état ne peut pas être rétabli pour longtemps.
 
