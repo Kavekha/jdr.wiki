@@ -1,0 +1,87 @@
+{| class="wikitable"
+!colspan="2"|Traque en haute mer
+|-
+|Campagne
+|[[Campagne des Archipels]]
+|-
+|Arc
+|Le trésor des Brumes Mortelles
+|-
+|Episode
+|3x9
+|-
+|Date
+|12 avril 2026
+|-
+| Avec
+| [[Schabernack]] · [[Brombrix]]
+|-
+| Lieu
+| Haute mer entre l'Ile de l'Oracle et Fer'Hala
+|-
+| Antagoniste(s)
+| [[Filifar]] · [[Lakjin]] · [[Eryndor]]
+|-
+!colspan="2"| Ordre
+|-
+|Précédent
+|Suivant
+|-
+|[[Chasse à la goule]]
+|
+|}
+
+= Déroulement =
+== Poursuite dans le brouillard ==
+== Vie de marins ==
+== Assaut elementaire ==
+== A l'Abordage ! ==
+== Un terrible combat ==
+== Nos nouveaux alliés ==
+
+= Personnages = 
+== Déjà connus ==
+* [[Chuck]], second de [[Schabernack]]. Grièvement blessé.
+* [[Mirork]], jeune pirate demi-orc en colère !!
+* [[Razug]], jeune ogre emprisonné.
+* [[Thrys]], jeune naine experte en objets magiques, à la recherche de l'Ile-Machine de Fregoreim.
+* [[Filifar]], prêtre de Pallagorn.
+* [[Lakjin]], le Troll des mercenaires de Pallagorn.
+* [[Eryndor]] (Nom inconnu), le genesi mercenaire de Pallagorn.
+* [[Moussemendel]], Auto-gnome du Comptoir Nain, enlevé par [[Filifar]] et les mercenaires de Pallagorn.
+* [[Finn Aldon]], halfelin de Kalynr, enlevé par [[Filifar]] et les mercenaires de Pallagorn.
+
+== Nouveaux ==
+* [[Angevin Holomor]], un barde humain faisant parti des prisonniers. Invité à rejoindre l'Equipage de [[Schabernack]].
+
+
+== Mentionnés ==
+* Linton Ulfer, vieil halfelin prêtre de Sulimo, connaissance de [[Finn Aldon]] et camarade de [[Volimer]].
+* Kattim, Naine amie de [[Thrys]] et susceptible de faire des découvertes sur la gemme des ténèbres.
+* [[Jeshol]], second du capitaine [[Xorn]], naufragé une nouvelle fois.
+* [[Malori]], goliath à la peau grise, cicatrice de cockatrice, naufragé une nouvelle fois.
+* [[Adrick]], de l'équipage de [[Jeshol]], naufragé une nouvelle fois.
+* Fargrum (Nom inconnu), Ogre-zombi de l'équipage de [[Jeshol]].
+* [[Agatrid]] le géant, recruteur des mercenaires de Pallagorn, réclamant des Savants.
+* [[Xorn]], capitaine trahi et protégé de l' [[Immortel]]. 
+
+
+= Notes =
+* L'aventure se déroule le 21° jour après le naufrage.
+* 750 xp
+
+== Objectifs ==
+* L'objectif "Retrouver Thrys" a été résolu. 
+* L'objectif "Retrouver Moussemendel l'Auto-Gnome" a été résolu. 
+
+== Blessures & fatigue ==
+* [[Schabernack]] est mis à terre par une flèche sournoise brutale de [[Eryndor]]. [[Mirork]] le relève avec entrain!
+* [[Brombrix]] est mis à terre par un éclair projeté par [[Filifar]] et [[Lakjin]] le lance dans l'océan. [[Chuck]] plonge pour lui sauver la vie.
+* [[Chuck]] est brisé par un coup d'une terrible violence du troll [[Lakjin]]. Son état ne peut pas être rétabli pour longtemps.
+
+== Conséquences ==
+* [[Moussemendel]] leur propose une invitation vers l'Ile-Machine de Fregoreim plutot qu'une récompense pour l'avoir sauvé.
+* L'épave de nos héros a coulée. 
+* Les Mercenaires de [[Pallagorn]] ont été grièvement blessés : le Dieu leur en voudra-t-il?
+* [[Finn Aldon]] est recruté et motivé par leur quête pour l'Ile des Brumes Mortelles ! Il les pense au service du Capitaine [[Xorn]].
+* [[Angevin Holomor]] est recruté au sein de l'équipage comme musicien. Personne ne le connait vraiment pour le moment.
