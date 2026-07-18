@@ -22,7 +22,7 @@
 | Rôdeuse (Maitre des Bêtes)
 |-
 | Niveau
-| 6
+| 6  [ 3 / 12 ]
 |-
 |Lieu
 | [[Irthos Rasvim]]
