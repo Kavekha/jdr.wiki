@@ -22,7 +22,7 @@
 | Prêtre (Domaine de la Guerre)
 |-
 | Niveau
-| 5
+| 5 ( 4 / 10 )
 |-
 |Lieu
 | [[Pydemian]]
