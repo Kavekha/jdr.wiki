@@ -22,7 +22,7 @@
 | Barbare (Berserk)
 |-
 | Niveau
-| 5
+| 5 ( 2 / 10 )
 |-
 |Lieu
 | ?
