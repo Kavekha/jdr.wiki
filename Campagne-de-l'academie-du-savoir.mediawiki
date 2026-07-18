@@ -11,153 +11,189 @@ La chronologie de leurs aventures peut être suivie ici : [[chronologie de la co
 |Classe
 |Race 
 |Session
-|
+|Reputation Academie
 |-
-| rowspan="6"| M. 
+| rowspan="7"| M. 
 | [[Barbara]]
 | Barbare 
 | Humaine
 | 3 
-| Apprentie (r2)
+| -1
 |-
 | [[Grumble]]
 | Rôdeuse (Maitre des bêtes)
 | Gobeline
-| 3
-| Initiée (r3)
+| 5
+| +5
 |-
 | [[Gagonn]]
 | Paladin (Serment de la Vengeance)
 | Minotaure
 | 2
-| Initié (r3)
+| +3
 |-
 | [[Mona]]
 | Moine (Voie des Éléments)
 | Feral (Hyène)
 | 1 
-| Novice (r1)
+| +1
 |-
 | [[Laya]]
 | Chasseuse de Sang (Lycanthropie)
 | Humaine
 | 1 
-| Apprentie (r2)
+| +1
 |-
 | [[Galpine]]
 | Occultiste (Grand Ancien)
 | Gobeline
 | 1
-| Initié (r3)
+| +1
+|-
+| [[Oishii]]
+| Roublarde
+| Dhampyr
+| 1
+| +1
 |-
 | rowspan="3"| N.
 | [[Acabadabra]]  
 | Sorcière
 | Humaine 
 | 1
-| Initiée (r3)
+| +2
 |-
 | [[Bartoloméo]]  
 | Prêtre de la Guerre
 | Humain
 | 3
-| Initié (r3)
+| +2
 |-
 | [[Silk]]
 | Roublard (Assassin)
 | Humain
 | 1 
-| Novice (r1)
+| +0
 |-
-| rowspan="7"|G.
+| rowspan="9"|G.
 | [[Le Nain]]
 | Roublard (Assassin)
 | Nain
 | 1
-| Novice (r1)
+| +0
 |-
 | [[Nei]]
 | Ocultiste
 | Gobeline?
 | 2
-| Initiée (r3)
+| +4
 |-
 | [[Soulélé]]
 | Roublard (Voleur arcanique)
 | Humain
 | 1
-| Apprenti (r2)
+| +1
 |-
 | [[Sass]]
 | Roublarde (assassin)
 | Humaine
-| 4
-| Initiée (r3)
+| 5
+| +1
 |-
 | [[Xinox]]
 | Moine (Voie des éléments)
 | Felys
 | 1
-| Novice (r1)
+| +1
 |-
 | [[Tûnn]]
 | Chasseur Sanguinaire (Ordre de la Lune Pâle)
 | Féral (Rat)
 | 1
-| Apprenti (r2)
+| +2
 |-
 | [[Dynamite]]
 | Sorcière
 | Humain
 | 1 
-| Initiée (r3)
+| +2
+|-
+| [[Eldeth]] Tête-de-Glantier
+| Druidesse (Lune)
+| Naine
+| 1
+| +3
+|-
+| [[Yume]]
+| Occultiste (Archifée) 
+| Changelin
+| 1
+| +2
 |-
 |Am.
 |[[Celestio]] 
 |Rôdeur (Chasseur)
 |Felys
 | 1 
-| Aspirant (r0)
+| +1
 |-
-|rowspan="2"|J.
+|rowspan="3"|J.
 |[[Jager]] 
 |Rôdeur (Chasseur)
 |Halfelin
-| 4
-| Initié (r3)
+| 3
+| -2
 |-
 |[[Kylus]] 
 |Magicien (Evocateur)
 |Demi-Elfe
 | 1
-| Initié (r3)
+| +4
 |-
-|rowspan="2"|B.
+| [[Zoï]] Tête-de-Glantier
+| Occultiste (Démon)
+| Nain
+| 1
+| +3
+|-
+|rowspan="3"|B.
 |[[Kimiko]] 
 |Moine
 |Tieffeline
 | 3 
-| Initiée (r3)
+| +1
 |-
 |[[Yuki]] 
 |Barbare (Berserk)
 | Humaine
 | 1
-| Novice (r1)
+| -1
+|-
+| [[Kana]]
+| Barbare (Berserk) 
+| Demi-Elfe
+| 1
+| +1
 |-
 |Bri.
 |[[Moineau]] 
 |Moine
 |Demi-Orc
 |1
-|Novice (r1)
+|+0
 |-
 |Armo.
 |[[Shklonk]] 
 |Barbare
 |Demi-Orc
 |1
-|Novice (r1)
+|+0
+|Mao.
+|[[Gaalak]] 
+|Guerrier
+|Demi-Orc
+|1
+|+1
 |}
 
 = Progression =
@@ -194,7 +230,7 @@ La chronologie de leurs aventures peut être suivie ici : [[chronologie de la co
 |colspan="2"| Kalepo, camarade de la compagnie, demande aux aventuriers de déposer ses cendres dans la gloriette des Illustres magiciens, sur son île natale.
 |-
 |2x2
-|[[Suivre le fil]] · Rituel de l'Araignée
+|[[Suivre le fil]] · Rituel de l'Araignée · Nains
 |21 Septembre 2024
 |-
 | Résumé
@@ -229,7 +265,7 @@ La chronologie de leurs aventures peut être suivie ici : [[chronologie de la co
 |colspan="2"| Venus récupérer une relique sacrée pour le rituel de [[Oshran]], deux aventuriers se trouvent mêlées à la disparition d'acolytes par des goules.
 |-
 |2x7
-|[[Les Mines de Phlantar]] · Cité-Libre
+|[[Les Mines de Phlantar]] · Cité-Libre · Nains
 |26 Avril 2025
 |-
 | Résumé
@@ -251,7 +287,7 @@ sont éparpillés dans le domaine. Une étrange créature semble rôder aussi...
 |colspan="2"| Les Protecteurs de Phlantar envoient des membres obtenir le soutien politique et logistique du contrebandier Halfelin [[Nim Bragos]]. Ce support se pait d'un service à lui rendre : récuperer un mysterieux coffre transporté par un groupe de mercenaires au travers les montagnes. 
 |-
 |2x10
-|[[Une profonde et grouillante obscurité]] · Cité-Libre · Horde de l'Asticot
+|[[Une profonde et grouillante obscurité]] · Cité-Libre · Horde de l'Asticot · Nains
 |31 décembre 2025
 |-
 | Résumé
@@ -270,6 +306,20 @@ sont éparpillés dans le domaine. Une étrange créature semble rôder aussi...
 |-
 | Résumé
 |colspan="2"| La rôdeuse [[Grumble]] et la roublarde [[Sass]] sont envoyées par [[Takis]] en Kyrm enquêter sur l'un des potentiels assassins du Pélerin [[Calan]], ambassadeur de Phlantar et bientôt invité de la cité du dieu [[Kumynr]].
+|-
+|2x13
+|[[Le bal des Seigneurs]] · Reine-Liche · Vampires · Démons
+|9 juillet 2026 ?
+|-
+| Résumé
+|colspan="2"| Sous la direction de la gobeline [[Grumble]], une nouvelle équipe doit infiltrer le bal d'un seigneur de [[Azrem]] sur le retour afin de s'emparer de la coupe des ossements royaux. Il s'agit là de rembourser une dette auprès du culte de [[Sulimo]]. 
+|-
+|2x14
+|[[Le contrebandier perdu]] · Esprit-Crystal · Démons · Nains
+|16 juillet 2026
+|-
+| Résumé
+|colspan="2"| Deux agents de la mystérieuse faction de la Brigade des Monstres sont envoyés retrouver un Contrebandier en territoire du prince-Marchand [[Flavian de Pydemian]] afin de s'emparer d'une sphère de connaissance qui contiendrait des secrets sur l' [[Esprit-Crystal]]. 
 |}
 
 
@@ -283,11 +333,11 @@ sont éparpillés dans le domaine. Une étrange créature semble rôder aussi...
 |[[Kalepo]] · [[Lucienne]] · [[Kodan]] · [[Kargut]] · [[Tibal]] · [[Garlan]]
 |-
 |Opposants
-|Graine Malefique · [[Turian]] et les Soeurs Guenaudes · [[Berth]] · [[Norag]] · [[Esprit-Crystal]] · Chasseur Nocturne · Père [[Regiban]] · Crâne Murmurant (Reine-Liche [[Azaramine]]) · escouade de l' [[Asticot]] · Krazen le Geant de Feu · Horacio Altarim
+|Graine Malefique · [[Turian]] et les Soeurs Guenaudes · [[Berth]] · [[Norag]] · [[Esprit-Crystal]] · Chasseur Nocturne · Père [[Regiban]] · Crâne Murmurant (Reine-Liche [[Azaramine]]) · escouade de l' [[Asticot]] · Krazen le Geant de Feu · Horacio Altarim · les Vampires d'Azrem 
 |-
 | Autres
 | [[Onegia]] · [[Augal]] · [[Zakin]] · [[Oshran]] · [[Forel]] · [[Nim Bragos]] · [[Takis]]
 |-
 !Lieux
-|colspan="2"|[[Ilzagal]] · [[Irthos Rasvim]] · Morteforet (Clans Nains) · [[Verbois]] · [[Azrem]] · Cratère des Cristaux · Longues Plaines · Vermeillon · Cryptes de la famille Arnolt
+|colspan="2"|[[Ilzagal]] · [[Irthos Rasvim]] · Morteforet (Clans Nains) · [[Verbois]] · [[Azrem]] · Cratère des Cristaux · Longues Plaines · Vermeillon · Cryptes de la famille Arnolt · Côte Sableuse (Pydémian)
 |}
