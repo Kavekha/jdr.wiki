@@ -22,7 +22,7 @@
 | Paladin (Serment de la Vengeance)
 |-
 | Niveau
-| 5
+| 5 [ 2 / 10 ]
 |-
 |Lieu
 | [[Irthos Rasvim]]
