@@ -34,7 +34,7 @@
 |[[Nei]] · [[Sass]]
 |-
 |Affiliations connues
-| [[Académie du Savoir]]
+| [[Académie du Savoir]] · [[Brigade des Monstres]]
 |-
 |Religion
 |Inconnue
@@ -45,7 +45,7 @@
 |Vivante
 |-
 |Nombre de missions
-| 4
+| 5
 |-
 !colspan="2"|Apparitions
 |-
@@ -59,7 +59,7 @@
 |[[Suivre le fil]]
 |-
 |Dernière rencontre
-|[[Jeux d'Espions]]
+|[[Le bal des seigneurs]]
 |}
 
 = Apparence =
@@ -76,8 +76,19 @@ A la recherche d'un ingrédient à [[Verbois]] pour [[Oshran]], [[Grumble]] et [
 == La Cité Libre de Phlantar ==
 [[Grumble]] part en eclaireur à Kyrm pour repérer de potentiels assassins contre le Pélerin [[Calan]], en préparation d'importantes négociations.
 
+== L'ancienne Empire d'Azrem ==
+Pour payée une dette envers le culte de [[Sulimo]], [[Grumble]] mène une équipe récupérer la coupe des ossements royaux et éliminent deux rejetons vampires. Leur créateur reste inconnu à ce stade.
 
 = Informations =
 == Objets ==
-* Bracelets d'archer
+* Bracelets d'archer (Offert par le Loup Garou Blanc [[Kodan]])
+* Anneau de Barrière mentale (Offert par l'équipe après [[Le Bal des seigneurs]] et son infiltration réussie)
+* Or : 
 
+== Réputation ==
+* Académie : +5 (Récupération des ingrédients du Rituel)
+* Brigade des Monstres : +10? (Faction d'origine)
+* Nains des Collines : -4 (Hostilité naturelle car gobeline, réduite par le début d'aide apportée à Morteforêt)
+* Loups garous blancs : +2 (Aide contre les [[Fils de Norag]]
+* Phlantar : +1 (Assistance pour assurer la sécurité de [[Calan]])
+* Culte de Sulimo : +2 (Récupération de la Coupe d'ossements royaux & paiement de la dette de [[Gagon]])
