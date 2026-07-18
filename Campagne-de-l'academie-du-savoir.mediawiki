@@ -169,31 +169,32 @@ La chronologie de leurs aventures peut être suivie ici : [[chronologie de la co
 | 1
 | -1
 |-
-| [[Kana]]
-| Barbare (Berserk) 
-| Demi-Elfe
+|[[Kana]]
+|Barbare (Berserk) 
+|Demi-Elfe
 | 1
 | +1
 |-
-|Bri.
+|rowspan="1"|Bri.
 |[[Moineau]] 
 |Moine
 |Demi-Orc
-|1
-|+0
+| 1
+| +0
 |-
-|Armo.
+|rowspan="1"|Armo.
 |[[Shklonk]] 
 |Barbare
 |Demi-Orc
-|1
-|+0
-|Mao.
+| 1
+| +0
+|-
+|rowspan="1"|Mao.
 |[[Gaalak]] 
 |Guerrier
 |Demi-Orc
-|1
-|+1
+| 1
+| +1
 |}
 
 = Progression =
