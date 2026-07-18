@@ -22,7 +22,7 @@
 | Rôdeur (Chasseur)
 |-
 | Niveau
-| 5
+| 5 ( 2 / 10 )
 |-
 |Lieu
 | [[Pydemian]]
