@@ -62,4 +62,12 @@ Cette chronologie suit les aventures d'une compagnie de membres de l'Académie d
 | Jour 86
 | Notre duo [[Sass]] et [[Grumble]] sont envoyés par [[Takis]] dans la cité de Kyrm pour espionner un mage du nom de Horacio Altarim soupçonné d'être un potentiel assassin contre le pélerin [[Calan]], représentant de la cité Libre de Phlantar.
 |[[Jeux d'espions|2x12]]
+|-
+| Jour 95
+| La renommée [[Grumble]] mène une équipe de son choix à la cité d'Azrem pour payer une dette contractée auprès du culte de [[Sulimo]]. Infiltrant le palais d'un seigneur sur le retour, le groupe doit se procurer la Coupe d'Ossements Royaux.
+|[[Le bal des Seigneurs|2x13]]
+|-
+| Jour 97
+| La Brigade des Monstres envoie depuis Kyrm deux de ses nouveaux agents pour récuperer une Sphère de Connaissance, ou au moins empêcher que des factions adverses l'obtiennent. Cette sphère est susceptible de réveler les points faibles de l' [[Esprit-Crystal]], mais aussi des methodes de controle que le Prince-Marchand [[Flavian de Pydemian]] pourrait vouloir.
+|[[Le contrebandier perdu|2x14]]
 |}
