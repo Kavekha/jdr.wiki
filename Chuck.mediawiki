@@ -22,16 +22,16 @@
 | 22 ans.
 |-
 |Lieu
-| En compagnie de [[Schabernack]]
+| Temple de [[Sulimo]] (Fer'Hala)
 |-
 |Connexions
 |[[Schabernack]] · [[Brombrix]] · [[Mirork]]
 |-
 |Affiliations connues
-|Equipage de [[Schabernack]] · [[Equipage du Goellant Sanguinaire]] (Anciennement)
+|Equipage de [[Schabernack]] (Anciennement) · [[Equipage du Goellant Sanguinaire]] (Anciennement)
 |-
 |Position
-| Mousaillon
+| Hôte de [[Sulimo]]
 |-
 | Expertise
 | Escamotage
@@ -42,7 +42,7 @@
 !colspan="2"|Statut
 |-
 |statut
-|Vivant
+|Vivant (Grièvement blessé)
 |-
 !colspan="2"|Apparitions
 |-
@@ -56,19 +56,22 @@
 |[[Le Naufrage du Goellant Sanguinaire]]
 |-
 |Dernière rencontre
-|[[Chasse à la goule]]
+|[[Un étrange acceuil]]
 |-
 |Nombre de sessions
-|8
+|10
 |}
 
 = Apparence =
 Il a une 20aine d'années, un œil plus petit que l'autre et un bandana rouge au front. Il se bats avec un coutelas et une arbalète.
 
-= Thu-Na-Rog, l'île du Naufrage =
+= Aventures =
+== Thu-Na-Rog, l'île du Naufrage ==
 Chuck a été recruté dans l'équipage du Goellant Sanguinaire du Capitaine [[Xorn]] en même temps que [[Schabernack]]. Souvent maltraité, il a fini par accepté de trahir le capitaine avec[[Schabernack]] et trouver le trésor des Brumes Mortelles en emportant [[Brombrix]]. 
 
+== Ile de l'Oracle ==
+Il est grièvement blessé dans le combat sur le Joyaux des Océans, après le départ de l'Ile de l'Oracle, par les mercenaires de [[Pallagorn]] recrutés par [[Agatrid]] pour enlever des savants, notamment [[Thrys]]. 
 
 = Apparitions =
 == Présence ==
-* De [[Le Naufrage du Goellant Sanguinaire]] à [[Chasse à la goule]].
+* De [[Le Naufrage du Goellant Sanguinaire]] à [[Un étrange acceuil]].
