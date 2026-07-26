@@ -122,7 +122,16 @@ Cette dépense est équivalente à Niv x Niv x 10 pièces d'or. Le but est d'enc
 |-
 | Résumé
 |colspan="2"| Une course poursuite maritime s'engage entre nos Héros et les Mercenaires de Pallagorn. Le Prêtre [[Filifar]] tente l'impossible pour les repousser et conduire ses prisonniers sur Fer'Hala pour le compte du géant [[Agatrid]].
+|-
+|3x10
+|[[Un étrange acceuil]]
+|26 juillet 2026
+|-
+| Résumé
+|colspan="2"| Nos héros arrivent à Fer'Hala avec un plan d'action pour récuperer le Disque et se faire un peu d'or, avant de prendre connaissance de l'histoire de l'Ile et de ses trésors. Assistés par le Calice d'Argent dans un conflit avec les fidèles de [[Pallagorn]], ils naviguent en eau trouble entre [[Finn Aldon]] et les suivants de [[Alidane]].
 |}
+
+
 
 = Infos =
 
@@ -140,5 +149,5 @@ Cette dépense est équivalente à Niv x Niv x 10 pièces d'or. Le but est d'enc
 | [[Nisski]] · [[Relukkas]] · [[Mornok]] · [[Raxil Firosk]] · [[Druzza]] · [[Naugnovi]] · [[Agatrid]] · [[Fille des Orages]]
 |-
 !Lieux
-|colspan="2"|Thur-Na-Rog · Passage des îlots · Ile de l'Oracle · L'Oubliette
+|colspan="2"|Thur-Na-Rog · Passage des îlots · Ile de l'Oracle · L'Oubliette · Fer'Hala
 |}
