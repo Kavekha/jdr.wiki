@@ -56,16 +56,17 @@
 |[[Invités de l'Empire]]
 |-
 |Dernière rencontre
-|[[Les Révelations de l'Oracle]]
+|[[Un étrange acceuil]]
 |-
 |Nombre de sessions
-|4
+|7
 |}
 
 = Apparence =
 Un jeune Ogrillon aux cheveux de paille. Utilise une Fronde & Marteau.
 
-= Entre Thu-Na-Rog et l'Ile de l'Oracle =
+= Aventures =
+== Entre Thu-Na-Rog et l'Ile de l'Oracle ==
 Razug faisait parti des Ogres du Phare de l'Aube en direction de l'ile de l'Oracle pour en apprendre plus sur sa destiné.  
 
 Avant d'arriver sur l'ile, Razug a été désigné aux voyageurs ogres comme prix à payer par la capitaine [[Druzza]]. Il s'est retrouvé enchainé et enfermé dans la cale du Messager Sans Peur et déposé en même temps que [[Schabernack]] et son groupe à l'Oubliette.
@@ -76,7 +77,7 @@ Il est aidé par [[Brombrix]] lorsqu'ils doivent trouver refuge dans les cellule
 
 = Apparitions =
 == Présence ==
-* Depuis [[Invités de l'Empire]] jusqu'à [[Chasse à la goule]]
+* Depuis [[Invités de l'Empire]] jusqu'à [[Un étrange acceuil]]
 
 = Notes =
 * Assommé par les Gardes Gobelours de l'Oubliette pendant [[Invités de l'Empire]].
