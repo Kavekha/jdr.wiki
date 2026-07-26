@@ -22,7 +22,7 @@
 | Guerrier (Chevalier écho)
 |-
 | Niveau
-| 3 (3720 xp)
+| 4 (5630 xp) 
 |-
 |Lieu
 | Retrouvé dans les tréfonds de la mer par le Capitaine [[Xorn]].
@@ -56,10 +56,10 @@
 |[[Le Naufrage du Goellant Sanguinaire]]
 |-
 |Dernière rencontre
-|[[Chasse à la goule]]
+|[[Un étrange acceuil]]
 |-
 |Sessions
-| 8
+| 10
 |}
 
 = Apparence =
@@ -84,6 +84,7 @@ Je suis une source d'énergie avec une armure. Pendant la [[chasse à la goule]]
 == Objets magiques ==
 * Gemme de fumée des ténèbres, transformée par [[Thrys]] à partir de la gemme d'illumination volée à [[Adrick]]
 * Armure adaptative
+* Amulette mécanique
 
 == Motivations ==
 * Etre libre.
