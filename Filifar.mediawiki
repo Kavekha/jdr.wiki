@@ -56,7 +56,7 @@
 |[[Chasse à la goule]]
 |-
 |Nombre de sessions
-|1
+|3
 |}
 
 = Apparence =
@@ -73,3 +73,5 @@ Filifar et ses alliés profitent que nos héros soient occupés pour fuir vers F
 = Apparitions =
 == Présence ==
 * Prêtre du Temple de Pallagorn sur l'Ile de l'Oracle pendant [[Chasse à la goule]].
+* Conduit le Joyau de l'Océan vers Fer'Hala, avant que les Héros l'intercepte. Il est gravement blessé pendant cette [[Traque en haute mer]].
+* Arrivé à Fer'Hala, ses alliés du culte de [[Pallagorn]] paie pour sa libération. Il révèle quelques informations sur [[Agatrid]] avant, et apprends l'existence de l'Ile des Brumes Mortelles par [[Brombrix]], au grand damn de [[Finn Aldon]].
