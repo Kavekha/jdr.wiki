@@ -1,0 +1,85 @@
+{| class="wikitable"
+!colspan="2"|Un étrange acceuil
+|-
+|Campagne
+|[[Campagne des Archipels]]
+|-
+|Arc
+|Le trésor des Brumes Mortelles
+|-
+|Episode
+|3x10
+|-
+|Date
+|26 juillet 2026
+|-
+| Avec
+| [[Schabernack]] · [[Brombrix]]
+|-
+| Lieu
+| Fer'Hala
+|-
+| Antagoniste(s)
+| [[Filifar]] · Ludikrat
+|-
+!colspan="2"| Ordre
+|-
+|Précédent
+|Suivant
+|-
+|[[Traque en haute mer]]
+|
+|}
+
+= Déroulement =
+== De nouveaux invités ==
+== Un plan d'action à choisir ==
+== Interrogatoire et jeux dangereux ==
+== Échange de prisonniers ==
+== Le Calice d'Argent et Alidane ==
+
+= Personnages = 
+== Déjà connus ==
+* [[Chuck]], second de [[Schabernack]]. Grièvement blessé.
+* [[Mirork]], jeune pirate demi-orc en colère !!
+* [[Razug]], jeune ogre emprisonné.
+* [[Thrys]], jeune naine experte en objets magiques, à la recherche de l'Ile-Machine de Fregoreim.
+* [[Filifar]], prêtre de Pallagorn.
+* [[Lakjin]], le Troll des mercenaires de Pallagorn.
+* [[Eyndor]], le genesi mercenaire de Pallagorn.
+* [[Moussemendel]], Auto-gnome du Comptoir Nain, enlevé par [[Filifar]] et les mercenaires de Pallagorn.
+* [[Finn Aldon]], halfelin de Kalynr, enlevé par [[Filifar]] et les mercenaires de Pallagorn.
+* [[Angevin Holomor]], un barde humain faisant parti des prisonniers. Invité à rejoindre l'Equipage de [[Schabernack]].
+* [[Rellukas]], araakokra membre du Calice d'Argent.
+
+== Nouveaux ==
+* [[Algetri du Blaireau]], gnome berserker plus petit que sa hache, membre du Calice d'Argent. 
+
+
+== Mentionnés ==
+* [[Jeshol]], second du capitaine [[Xorn]], naufragé une nouvelle fois.
+* [[Malori]], goliath à la peau grise, cicatrice de cockatrice, naufragé une nouvelle fois.
+* [[Adrick]], de l'équipage de [[Jeshol]], naufragé une nouvelle fois.
+* Fargrum (Nom inconnu), Ogre-zombi de l'équipage de [[Jeshol]].
+* [[Agatrid]] le géant, recruteur des mercenaires de Pallagorn, réclamant des Savants.
+* [[Xorn]], capitaine trahi et protégé de l' [[Immortel]]. 
+* [[Shangala Caradoom]], la Liche de Fer'Hala.
+* L' [[Immortel]].
+* [[Melumi]], l'unique Dragon des Archipels. 
+
+
+= Notes =
+* L'aventure se déroule le 21° jour après le naufrage.
+* 1160 xp
+* Environ 500 pièces d'or de gagner, avec l'échange de prisonniers et la résolution de la libération de [[Moussemendel]].
+
+== Objectifs ==
+* L'objectif "Aller à Fer'Hala" a été résolu. 
+
+== Blessures & fatigue ==
+Aucune personne n'a été blessée ou assommée. 
+
+== Conséquences ==
+* Les Mercenaires de [[Pallagorn]] ont été échangés contre 300 pièces d'or. 
+* [[Finn Aldon]] est plus ou moins piégé par [[Schabernack]] et se trouve en danger au sein du temple de Alidane.
+* Le Calice d'Argent va vouloir en savoir plus sur leurs aventures et leur conflit avec [[Palagorn]]. 
