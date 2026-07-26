@@ -56,18 +56,19 @@
 |[[Le Naufrage du Goellant Sanguinaire]]
 |-
 |Dernière rencontre
-|[[Chasse à la goule]]
+|[[Un étrange acceuil]]
 |-
 |Nombre de sessions
-|8
+|10
 |}
 
 = Apparence =
 
-= Thu-Na-Rog, l'île du Naufrage =
+= Aventures =
+== Thu-Na-Rog, l'île du Naufrage ==
 Mirork fait parti des derniers recrues de l'équipage du Goellant Sanguinaire du Capitaine [[Xorn]]. Comme [[Chuck]], il n'a pas participé à l'assaut contre l'ile de [[Schabernack]]. Souvent maltraité, il a fini par accepté de trahir le capitaine avec[[Schabernack]] et trouver le trésor des Brumes Mortelles en emportant [[Brombrix]]. 
 
 
 = Apparitions =
 == Présence ==
-* De [[Le Naufrage du Goellant Sanguinaire]] à [[Chasse à la goule]].
+* De [[Le Naufrage du Goellant Sanguinaire]] à [[Un étrange acceuil]].
