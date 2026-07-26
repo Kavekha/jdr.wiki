@@ -22,7 +22,7 @@
 | Sorcier (Tempête)
 |-
 | Niveau
-| 3 (3720 xp)
+| 4 (5630 xp)
 |-
 |Lieu
 | Membre de l'équipage du Capitaine [[Xorn]] depuis la destruction de son village.
@@ -56,10 +56,10 @@
 |[[Le Naufrage du Goellant Sanguinaire]]
 |-
 |Dernière rencontre
-|[[Chasse à la goule]]
+|[[Un étrange acceuil]]
 |-
 |Sessions
-|8
+|10
 |}
 
 = Apparence =
@@ -81,8 +81,10 @@
 * Amulette de cicatrisation
 
 == Motivations ==
+=== En cours ===
 * Venger sa famille et son village en tuant le capitaine [[Xorn]].   
 * Trouver le trésor des Brumes Mortelles.
+=== Accomplies ===
 * Rencontrer l' [[Oracle]].
 * Trouver un bateau.
 * Recruter un équipage.
