@@ -56,16 +56,16 @@
 |[[Plans B]]
 |-
 |Dernière rencontre
-|[[Chasse à la goule]]
+|[[Un étrange acceuil]]
 |-
 |Nombre de sessions
-|3
+|5
 |}
 
 = Apparence =
 
-
-= L'Ile de l'Oracle =
+= Aventures =
+== L'Ile de l'Oracle ==
 La jeune Naine se présente à [[Brombrix]] comme une étudiante des Forgeliers, et lui demande s'il compte se rendre sur l'Ile-Machine de Fregoreim où les Nains construisent une nouvelle génération de Forgeliers.  
 
 Elle propose à [[Brombrix]] d'explorer ses capacités mais bien qu'elle soit convaincue de leur présence, elle n'est pas capable de les activer dans les conditions de la prison. Elle sera en mesure par contre de transformer la gemme d'Illumination de [[Adrick]] pour capturer une partie de la fumée du gardien ténébreux de l'Oubliette.
@@ -74,10 +74,12 @@ Elle rejoint l'équipage et participe à l'évasion de l'Oubliette.
 
 Elle est enlevée lorsqu'elle était seule à l'auberge sur l'Ile de l'Oracle par les alliés de [[Filifar]] : [[Eryndor]] et [[Lakjin]] le Troll. Depuis le temple de Pallagorn, elle est emportée en bateau en direction de Fer'Hala, pour être livrée à [[Agatrid]] selon les documents.
 
+== Ile de Fer'Hala ==
+Elle est libérée par nos héros et travaille au comptoir Nain avec [[Moussemendel]], pour identifier la nature de la gemme de fumée ténébreuse.
 
 = Apparitions =
 == Présence ==
-* De [[Plans B]] à [[Chasse à la goule]]
+* De [[Plans B]] à [[Un étrange acceuil]]
 
 = Notes =
 * Assommée par l'otyugh lors de l'évasion de l'Oubliette. Elle manque d'y mourir. 
