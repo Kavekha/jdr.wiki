@@ -1,0 +1,76 @@
+{| class="wikitable"
+!colspan="2"|Angevin Holomor
+|-
+|Type
+|NPC
+|-
+!colspan="2"|Informations
+|-
+| Autres noms 
+| 
+|-
+|Ascendance
+| Humain
+|-
+|Classe
+| Barde
+|-
+|Niveau
+| 3
+|-
+|Age
+|26 ans.
+|-
+|Lieu
+| En compagnie de [[Schabernack]]
+|-
+|Connexions
+|[[Schabernack]]
+|-
+|Affiliations connues
+|Equipage de [[Schabernack]]
+|-
+|Position
+| Mousaillon
+|-
+| Expertise
+| Connaissances
+|-
+|Religion
+| Inconnue
+|-
+!colspan="2"|Statut
+|-
+|statut
+|Vivant
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+||[[Campagne des Archipels]]
+|-
+|Mentionné dans
+|[[[Traque en haute mer]]
+|-
+|Première rencontre
+|[[Traque en haute mer]]
+|-
+|Dernière rencontre
+|[[Un étrange acceuil]]
+|-
+|Nombre de sessions
+|2
+|}
+
+= Apparence =
+
+= Aventures =
+== Ile de Fer'Hala ==
+Il fait parti des prisonniers du Joyau des Océans destiné à informer [[Agatrid]]. Il est libéré par nos héros et propose de les rejoindre.
+
+= Apparitions =
+== Présence ==
+* De [[[Traque en haute merB]] à [[Un étrange acceuil]]
+
+= Notes =
+* 
