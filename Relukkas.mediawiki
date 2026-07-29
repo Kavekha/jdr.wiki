@@ -22,16 +22,16 @@
 | Inconnu
 |-
 |Lieu
-| Thu-Na-Rog (En voyage)
+| Thu-Na-Rog (En mission) · Fer'Hala
 |-
 |Connexions
 |[[Brombrix]]
 |-
 |Affiliations connues
-| Inconnue, mais opposée à l' [[Immortel]] et semble connaitre les Forgeliers. 
+| Calice d'Argent (opposée à l' [[Immortel]] et semble connaitre les Forgeliers)
 |-
 |Position
-| Inconnue
+| Ecuyer du Calice d'Argent
 |-
 |Religion
 | Inconnue
@@ -53,15 +53,19 @@
 |[[Quartier libre]]
 |-
 |Dernière rencontre
-|[[Quartier libre]]
+|[[Un étrange acceuil]]
 |-
 |Nombre de sessions
-|1
+|2
 |}
 
 = Apparence =
 
-= Aventures avec les Pirates Malgré Eux =
+= Aventures =
+== Thu-Na-Rog ==
 Relukkas rencontre [[Brombrix]] à Thu-Na-Rug et réalise qu'il s'agit d'un Forgelier. Il l'invite à le rejoindre lui et ses alliés pour s'opposé à l'eveil de l' [[Immortel]], la créature qui régna sur les Mort-Vivants dans l'Archipel il y a mille ans et que [[Finn Aldon]] et le Capitaine [[Xorn]] semblent vouloir libérer. 
 
 Non seulement [[Brombrix]] repoussera l'offre de l'Aarakocra, mais il le fera accusé d'avoir volé une gemme à [[Adrick]] de l'équipage du capitaine [[Xorn]], l'obligeant à quitter les lieux au plus vite comme [[Nesski]] le souhaitait. 
+
+== Ile de Fer'Hala ==
+Nos héros le retrouvent lors de l'échange avec les fidèles de Pallagorn, à leur arrivée. Il invite [[Brombrix]] dans la base du Calice d'Argent.
