@@ -1,0 +1,70 @@
+{| class="wikitable"
+!colspan="2"|Meluni
+|-
+|Type
+|NPC
+|-
+!colspan="2"|Informations
+|-
+| Autres noms 
+| L'Unique
+|-
+|Ascendance
+| Dragon 
+|-
+|Classe
+| ?? 
+|-
+|Niveau
+| ??
+|-
+|Age
+| Plus de 1000 ans.
+|-
+|Lieu
+| Fer'Hala?
+|-
+|Connexions
+|[[Immortel]] · [[Shangala Caradoom]]
+|-
+|Affiliations connues
+|[[Kalynr]]
+|-
+|Position
+|Inconnue
+|-
+|Religion
+|[[Kalynr]]
+|-
+!colspan="2"|Statut
+|-
+|statut
+| Inconnu
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+||[[Campagne des Archipels]]
+|-
+|Mentionné dans
+|[[Un étrange acceuil]]
+|-
+|Première rencontre
+|
+|-
+|Dernière rencontre
+|
+|-
+|Nombre de sessions
+|0
+|}
+
+= Apparence =
+
+
+= Aventures =
+== Ile de Fer'Hala ==
+
+= Apparitions =
+== Mentions ==
+* [[Un étrange acceuil]], comme le seul Dragon pouvant parcourir les Archipels.
