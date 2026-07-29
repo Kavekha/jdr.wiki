@@ -1,0 +1,70 @@
+{| class="wikitable"
+!colspan="2"|Shangala Caradoom
+|-
+|Type
+|NPC
+|-
+!colspan="2"|Informations
+|-
+| Autres noms 
+| La Liche
+|-
+|Ascendance
+| Mort-Vivant
+|-
+|Classe
+| ?? 
+|-
+|Niveau
+| ??
+|-
+|Age
+| Plus de 1000 ans.
+|-
+|Lieu
+| Fer'Hala?
+|-
+|Connexions
+|[[Immortel]] · [[Meluni]]
+|-
+|Affiliations connues
+|[[Kalynr]]
+|-
+|Position
+| Maitresse de Fer'Hala (Anciennement) · Inconnue
+|-
+|Religion
+|[[Kalynr]]
+|-
+!colspan="2"|Statut
+|-
+|statut
+| Détruite (Officiellement)
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+||[[Campagne des Archipels]]
+|-
+|Mentionné dans
+|[[Un étrange acceuil]]
+|-
+|Première rencontre
+|
+|-
+|Dernière rencontre
+|
+|-
+|Nombre de sessions
+|0
+|}
+
+= Apparence =
+
+
+= Aventures =
+== Ile de Fer'Hala ==
+
+= Apparitions =
+== Mentions ==
+* [[Un étrange acceuil]], comme la Morte-Vivante qui dirigeait l'ile il y a plus d'un millénaire.
