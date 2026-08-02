@@ -32,8 +32,9 @@ La chronologie de ces évènements : [[Chronologie des pirates des Archipels]].
 |}
 
 = Progression =
-Pour note : outre l'expérience, il est requis du temps et des dépenses pour passer au niveau suivant.
+Outre l'expérience, il est requis du temps et des dépenses pour passer au niveau suivant.
 Cette dépense est équivalente à Niv x Niv x 10 pièces d'or. Le but est d'encourager la chasse aux trésors.  
+On gagne aussi de l'experience avec les trésors, au rythme de 1 po par pièce d'or.
 
 {| class="wikitable"
 !Niveau
