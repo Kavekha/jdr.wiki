@@ -16,19 +16,19 @@ La chronologie de ces évènements : [[Chronologie des pirates des Archipels]].
 | [[Brombrix]]
 | Guerrier
 | Forelier
-| 4 (4470 xp)
+| 4 (5630 xp)
 |-
 | rowspan="1"|G.
 | [[Schabernack]]
 | Sorcière
 | Humain
-| 4 (4470 xp)
+| 4 (5630 xp)
 |-
 |B.
 |[[Lyra]] 
 |Druide
 |Humaine
-| 1 (330 xp)
+| 2 (330 xp)
 |}
 
 = Progression =
