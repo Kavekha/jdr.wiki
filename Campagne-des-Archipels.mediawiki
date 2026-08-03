@@ -141,13 +141,13 @@ On gagne aussi de l'experience avec les trésors, au rythme de 1 po par pièce d
 |-
 !rowspan="3"|Personnes
 |Alliés
-| [[Chuck]] · [[Mirork]] · [[Razug]] · [[Volimer]] · [[Thrys]]
+| [[Chuck]] · [[Mirork]] · [[Razug]] · [[Volimer]] · [[Thrys]] · [[Angevin Holomor]] · [[Relukkas]]
 |-
 |Opposants
-| [[Xorn]] · [[Finn Aldon]] · [[Jeshol]] · [[Equipage du Goellant Sanguinaire]] · [[Azzgoth]] · [[Zargoruk]] · [[Serevandes]] · [[Logonog]] · [[Tazzik Drokthar]] · [[Filifar]]
+| [[Xorn]] · [[Finn Aldon]] · [[Jeshol]] · [[Equipage du Goellant Sanguinaire]] · [[Azzgoth]] · [[Zargoruk]] · [[Serevandes]] · [[Logonog]]  · [[Filifar]] · [[Immortel]] 
 |-
 | Autres
-| [[Nisski]] · [[Relukkas]] · [[Mornok]] · [[Raxil Firosk]] · [[Druzza]] · [[Naugnovi]] · [[Agatrid]] · [[Fille des Orages]]
+| [[Nisski]] · [[Relukkas]] · [[Mornok]] · [[Raxil Firosk]] · [[Druzza]] · [[Naugnovi]] · [[Agatrid]] · [[Fille des Orages]] · [[Tazzik Drokthar]] · [[Shangala Caradoom]] · [[Meluni]]
 |-
 !Lieux
 |colspan="2"|Thur-Na-Rog · Passage des îlots · Ile de l'Oracle · L'Oubliette · Fer'Hala
