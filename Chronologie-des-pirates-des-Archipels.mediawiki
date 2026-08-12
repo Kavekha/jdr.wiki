@@ -67,4 +67,8 @@ Cette chronologie suit les aventures du pirate [[Schabernack]] et son complice [
 | Jour 95 (23)
 | Après des reflexions stratégiques sur la suite de leur voyage, nos Héros décident de débarquer à Fer'Halas où ils sont acceuillis par des membres du Culte de Pallagorn venus récuperer leurs prisonniers et recoivent l'etrange assistance des membres du Calice d'Argent, de [[Alidane]].
 | [[Un étrange acceuil|3x10]]
+|-
+| Jour 98 (26)
+| Nos héros et leur équipage arrivent dans les parties hautes des piques montagneux et découvrent l'une des entrées vers les Cryptes de la liche [[Shangala Caradoom]].
+| [[L'appel de la montagne foudroyée|3x11]]
 |}
