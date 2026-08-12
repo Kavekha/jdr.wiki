@@ -16,13 +16,13 @@ La chronologie de ces évènements : [[Chronologie des pirates des Archipels]].
 | [[Brombrix]]
 | Guerrier
 | Forelier
-| 4 (5630 xp)
+| 5 (6910 xp)
 |-
 | rowspan="1"|G.
 | [[Schabernack]]
 | Sorcière
 | Humain
-| 4 (5630 xp)
+| 5 (6910 xp)
 |-
 |B.
 |[[Lyra]] 
@@ -52,6 +52,10 @@ On gagne aussi de l'experience avec les trésors, au rythme de 1 po par pièce d
 |4
 |[[Traque en haute mer]]
 |9
+|-
+|5
+|[[L'appel de la montagne foudroyée]]
+|11
 |}
 
 
@@ -130,6 +134,13 @@ On gagne aussi de l'experience avec les trésors, au rythme de 1 po par pièce d
 |-
 | Résumé
 |colspan="2"| Nos héros arrivent à Fer'Hala avec un plan d'action pour récuperer le Disque et se faire un peu d'or, avant de prendre connaissance de l'histoire de l'Ile et de ses trésors. Assistés par le Calice d'Argent dans un conflit avec les fidèles de [[Pallagorn]], ils naviguent en eau trouble entre [[Finn Aldon]] et les suivants de [[Alidane]].
+|-
+|3x11
+|[[L'appel de la montagne foudroyée]]
+|12 aout 2026
+|-
+| Résumé
+|colspan="2"| Au matin, la ville d'Arugaren voit arriver le Cyclope [[Helgast]] aux cotés de la capitaine [[Druza]] et du mage [[Logonog]] de l'Empire Hobgobelin. [[Brombrix]] décide de sa propre initiative de partir seul vers la montagne foudroyée, sans réellement comprendre pourquoi.
 |}
 
 
@@ -144,10 +155,10 @@ On gagne aussi de l'experience avec les trésors, au rythme de 1 po par pièce d
 | [[Chuck]] · [[Mirork]] · [[Razug]] · [[Volimer]] · [[Thrys]] · [[Angevin Holomor]] · [[Relukkas]]
 |-
 |Opposants
-| [[Xorn]] · [[Finn Aldon]] · [[Jeshol]] · [[Equipage du Goellant Sanguinaire]] · [[Azzgoth]] · [[Zargoruk]] · [[Serevandes]] · [[Logonog]]  · [[Filifar]] · [[Immortel]] 
+| [[Xorn]] · [[Finn Aldon]] · [[Jeshol]] · [[Equipage du Goellant Sanguinaire]] · [[Azzgoth]] · [[Zargoruk]] · [[Serevandes]] · [[Logonog]]  · [[Filifar]] · [[Immortel]] · [[Helgast]] · [[Druzza]]
 |-
 | Autres
-| [[Nisski]] · [[Relukkas]] · [[Mornok]] · [[Raxil Firosk]] · [[Druzza]] · [[Naugnovi]] · [[Agatrid]] · [[Fille des Orages]] · [[Tazzik Drokthar]] · [[Shangala Caradoom]] · [[Meluni]]
+| [[Nisski]] · [[Relukkas]] · [[Mornok]] · [[Raxil Firosk]] · [[Naugnovi]] · [[Agatrid]] · [[Fille des Orages]] · [[Tazzik Drokthar]] · [[Shangala Caradoom]] · [[Meluni]]
 |-
 !Lieux
 |colspan="2"|Thur-Na-Rog · Passage des îlots · Ile de l'Oracle · L'Oubliette · Fer'Hala
