@@ -69,7 +69,7 @@
 * Il reste un jour avant la venue de la Grande Tempète Orientale.
 * 1280 xp
 * Tatouage Mascarade pour [[Schabernack]].
-* Un parchemin de Reveil, en possession de [[Rellukas]]. 
+* Un parchemin de Reveil, en possession de [[Relukkas]]. 
 
 
 == Objectifs ==
@@ -79,12 +79,12 @@
 
 
 == Blessures & fatigue ==
-* [[Rellukas]] et [[Angevin]] ont tous les deux été assommés par le Mastodonte Squelettique.
-* [[Brombrix]] a été tué par des Arbres-Fléaux. [[Rellukas]] a consommé l'un de ses deux parchemins de Reveil pour le sauver.
+* [[Relukkas]] et [[Angevin Holomor]] ont tous les deux été assommés par le Mastodonte Squelettique.
+* [[Brombrix]] a été tué par des Arbres-Fléaux. [[Relukkas]] a consommé l'un de ses deux parchemins de Reveil pour le sauver.
 
 == Conséquences ==
 * Les navires de [[Druzza]] ont apporté à Fer'Hala les derniers avis de recherche : [[Schabernack]] a 250 po, [[Brombrix]] a 50 po (informations uniquement).
 * [[Finn Aldon]] est mis à l'écart, et sa rencontre avec [[Jeshol]] va lui faire découvrir qu'il est le dupe dans cette affaire.
-* [[Rellukas]] a pleine confiance en [[Brombrix]], mais celui-ci craint de lui réveler qu'il est un pirate.
+* [[Relukkas]] a pleine confiance en [[Brombrix]], mais celui-ci craint de lui réveler qu'il est un pirate.
 * La Banshee Morwenne arrive aux vestiges de la légion. Va-t-elle trouver le Disque avant nos héros?
 * Un oeuf de l' [[Oracle]] a été libéré, mais pour quelles conséquences?
