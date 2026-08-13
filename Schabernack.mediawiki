@@ -22,7 +22,7 @@
 | Sorcier (Tempête)
 |-
 | Niveau
-| 4 (5630 xp)
+| 5
 |-
 |Lieu
 | Membre de l'équipage du Capitaine [[Xorn]] depuis la destruction de son village.
@@ -34,7 +34,7 @@
 |[[Chuck]] · [[Brombrix]] · [[Lyra]]
 |-
 |Affiliations connues
-| [[Equipage du Goellant Sanguinaire]] (Anciennement)
+| [[Equipage du Goellant Sanguinaire]] (Anciennement) · son propre équipage (Aucun nom)
 |-
 |Religion
 | Inconnue
@@ -42,7 +42,7 @@
 !colspan="2"|Statut
 |-
 |statut
-|Vivante
+|Vivant
 |-
 !colspan="2"|Apparitions
 |-
@@ -56,16 +56,16 @@
 |[[Le Naufrage du Goellant Sanguinaire]]
 |-
 |Dernière rencontre
-|[[Un étrange acceuil]]
+|[[L'appel de la montagne foudroyée]]
 |-
 |Sessions
-|10
+|11
 |}
 
 = Apparence =
 = Aventures avec le Capitaine Xorn =
 
-= Souvenirs & Rêves =
+== Souvenirs & Rêves ==
 * En prenant la gemme d'illumination volée à [[Adrick]], Schabernack voit à l'interieur des nuages et la pluie, recouvert par le bruit de l'orage. La foudre frappe soudainement et le silence se fait, laissant la place à un chant lointain.
 * Lors de la traversée du Passage des Ilots, Schabernack est attaquée par des Harpies transportant un Chien-Elementaire. Schabernack a eu l'impression que cette créature, qui produisait la tempête, tentait de lui parler. Elle n'a pas été capable de la comprendre. 
 
@@ -73,17 +73,22 @@
 * Un menteur hors pair, très intimidant. 
 * Assommé par [[Jeshol]] lors du [[Le Naufrage du Goellant Sanguinaire]]. 
 * Assommé par les gardes Hobgobelins pendant la tentative d'évasion à l'Oubliette pendant [[Invités de l'Empire]].
+
 == Affiche de recherche ==
 * L'Empire Hobgobelin mets 200 pièces d'or sur sa tête, mort ou vif, dans l'Ile de l'Oracle ([[Chasse à la Goule]]).
+* A Fer'Hala, sa tête est désormais à 250 pièces d'or mort ou vif ([[L'appel de la montagne foudroyée]]).
 
 == Objets magiques ==
 * Baguette de mage de guerre +1
 * Amulette de cicatrisation
+* Tatouage de la Mascarade
+
 
 == Motivations ==
 === En cours ===
 * Venger sa famille et son village en tuant le capitaine [[Xorn]].   
 * Trouver le trésor des Brumes Mortelles.
+* Parler à la tempête
 === Accomplies ===
 * Rencontrer l' [[Oracle]].
 * Trouver un bateau.
