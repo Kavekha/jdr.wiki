@@ -1,0 +1,41 @@
+Un météore s'est écrasé dans une forêt à l'Est de la Principauté de Pydemian, au milieu d'un terrier d'Ankhegs. Des membres de l'Académie découvrent des créatures possédés par des éclats d'un cristal, et malheureusement sont obligés de battre en retraite sous le nombre sans parvenir à éliminer la cause du problème. 
+
+Bien qu'aucun groupe depuis s'y est attaqué frontalement, il apparait que l'Esprit-Cristal commence à dominer la région et menacer le monde.
+Comment pourra-t-il être vaincu? D'où vient-il? Quel est son objectif?
+
+=== Héros & Héroïnes === 
+* [[Barbara]]
+* [[Jager]]  
+* [[Kimiko]]  
+* [[Bartoloméo]]
+* [[Sass]]
+* [[Tûnn]]
+* [[Mona]]
+* [[Grumble]]
+* [[Oishii]]
+* [[Yume]]
+
+
+== Aventures ==
+{| class="wikitable"
+!No
+|Titre
+| Statut
+|-
+|1
+|[[Au centre du cratère]]
+|Défaite
+|-
+|2
+|[[La Joie des Espaces Extra dimensionnels]]
+|Victoire
+|-
+|3
+|[[Jeux d'espions]]
+|Victoire
+|-
+|4
+|[[Le Contrebandier perdu]]
+|Victoire
+|}
+
