@@ -1,0 +1,45 @@
+Quand l'Académie et le Clan Ossépée ont demandé au groupe de capturer le chef des Oxideurs, ils ne pensaient pas que cela se retournerait contre eux. La destruction de la seule mine de Sombre-Acier de la région les mets en grande difficulté, et donne raison à la République d'Amaldie et son désir d'independance de Brise-Wyrm et des Princes-Marchands.  
+
+La Cité-Libre est désormais une base d'opérations pour nos héros, mais surtout l'endroit menacé par toutes les factions politiques du Bassin. Combien de temps nos héros parviendront-ils à la garder vivante?
+
+
+=== Héros & Héroïnes === 
+* [[Gagonn]]
+* [[Kylus]]
+* [[Gagonn]]
+* [[Sass]]
+* [[Bartoloméo]]
+* [[Laya]]
+* [[Silk]]
+* [[Dynamite]]
+* [[Moineau]]
+* [[Shklonk]]
+* [[Jager]]
+* [[Yuki]]
+* [[Galpine]]
+* [[Grumble]]
+
+
+== Aventures ==
+{| class="wikitable"
+!No
+|Titre
+| Statut
+|-
+|1
+|[[Les Mines de Phlantar]]
+|Victoire
+|-
+|2
+|[[Traque dans les Neiges]]
+|Victoire
+|-
+|3
+|[[Une profonde et grouillante obscurité]]
+|Défaite
+|-
+|4
+|[[Jeux d'espions]]
+|Victoire
+|}
+
