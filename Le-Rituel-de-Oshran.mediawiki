@@ -1,0 +1,35 @@
+Des membres de l'Académie sont mis au service de l'Archimage [[Oshran]] et son familier [[Nababubon]] le pseudo-dragon. Ces derniers leur demandent de s'approprier divers ingredients nécessaires pour résoudre le problème qui frappe une ville Naine des Collines : la destruction de la flore dans la région, et peut-être bientot celle de la faune.
+
+Quelle est la motivation de l'Archimage? Pourquoi les Nains sont-ils visés?
+
+=== Héros & Héroïnes === 
+* [[Grumble]]
+* [[Nei]]  
+* [[Xinox]]  
+* [[Gagonn]]
+* [[Sass]]
+
+== Aventures ==
+
+{| class="wikitable"
+!No
+|Titre
+| Statut
+|-
+|1
+|[[Suivre le fil]]
+|Victoire
+|-
+|2
+|[[Pleine lune]]
+|Victoire
+|-
+|3
+|[[Les Cryptes de Azaramin]]
+|Victoire
+|-
+|4
+|[[Des cendres aux cendres]]
+|Victoire
+|}
+
