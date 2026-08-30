@@ -13,7 +13,7 @@
 | Aarakocra
 |-
 |Classe
-| ?
+| Rodeur NPC
 |-
 |Niveau
 | 2 
@@ -53,10 +53,10 @@
 |[[Quartier libre]]
 |-
 |Dernière rencontre
-|[[Un étrange acceuil]]
+|[[A la recherche de la Marque]]
 |-
 |Nombre de sessions
-|2
+|4
 |}
 
 = Apparence =
@@ -69,3 +69,8 @@ Non seulement [[Brombrix]] repoussera l'offre de l'Aarakocra, mais il le fera ac
 
 == Ile de Fer'Hala ==
 Nos héros le retrouvent lors de l'échange avec les fidèles de Pallagorn, à leur arrivée. Il invite [[Brombrix]] dans la base du Calice d'Argent.
+
+= Apparitions =
+== Présence ==
+* [[Quartier libre]], où nos héros mettent l'équipage de [[Xorn]] sur son dos pour le faire partir.
+* De [[Un étrange acceuil]] à [[A la recherche de la Marque]], au sein de l'équipage de [[Schabernack]] et [[Brombrix]].
