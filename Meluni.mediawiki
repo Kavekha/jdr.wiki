@@ -13,13 +13,13 @@
 | Dragon 
 |-
 |Classe
-| ?? 
+| Dracoliche ?
 |-
 |Niveau
 | ??
 |-
 |Age
-| Plus de 1000 ans.
+| Plus de 1500 ans.
 |-
 |Lieu
 | Fer'Hala?
@@ -64,7 +64,11 @@
 
 = Aventures =
 == Ile de Fer'Hala ==
+Nos héros y découvrent son antre et la possibilité qu'elle ait choisie d'être transformée en Dracoliche pour mieux servir [[Kalynr]].
+
 
 = Apparitions =
 == Mentions ==
 * [[Un étrange acceuil]], comme le seul Dragon pouvant parcourir les Archipels.
+* [[L'appel de la montagne foudroyée]], dans la vision de [[Brombrix]] où la Dragonne élimine plusieurs navires Forgeliers et provoque son naufrage.
+* [[A la recherche de la Marque]], où nos héros visitent son antre et découvre qu'elle sert [[Kalynr]] et voulait devenir, ou est devenue, une Dracoliche.
