@@ -56,14 +56,15 @@
 |[[Le Naufrage du Goellant Sanguinaire]]
 |-
 |Dernière rencontre
-|[[L'appel de la montagne foudroyée]]
+|[[A la recherche de la Marque]]
 |-
 |Sessions
-|11
+|12
 |}
 
 = Apparence =
-= Aventures avec le Capitaine Xorn =
+= Aventures =
+
 
 == Souvenirs & Rêves ==
 * En prenant la gemme d'illumination volée à [[Adrick]], Schabernack voit à l'interieur des nuages et la pluie, recouvert par le bruit de l'orage. La foudre frappe soudainement et le silence se fait, laissant la place à un chant lointain.
@@ -88,7 +89,9 @@
 === En cours ===
 * Venger sa famille et son village en tuant le capitaine [[Xorn]].   
 * Trouver le trésor des Brumes Mortelles.
-* Parler à la tempête
+* Liberer la Marque de Tempête
+* Resoudre le mystère de l'emprisonnement de la [[Fille des Orages]].
+
 === Accomplies ===
 * Rencontrer l' [[Oracle]].
 * Trouver un bateau.
