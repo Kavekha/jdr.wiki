@@ -13,25 +13,25 @@
 | Halfelin
 |-
 |Classe
-| Prêtre (Tombe) 
+| Prêtre (Connaissance) 
 |-
 |Niveau
-| 7
+| 2 (npc) / 7
 |-
 |Age
 | 37 ans.
 |-
 |Lieu
-| ?
+| Fer'Hala 
 |-
 |Connexions
-|[[Xorn]]
+|[[Xorn]] · [[Schabernack]]
 |-
 |Affiliations connues
-|[[Equipage du Goellant Sanguinaire]]
+|[[Equipage du Goellant Sanguinaire]] · Equipage de [[Schabernack]]
 |-
 |Position
-|Conseiller du Capitaine [[Xorn]] au sein de l' [[Equipage du Goellant Sanguinaire]]
+|Conseiller du Capitaine [[Xorn]]
 |-
 |Religion
 |[[Kalynr]]
@@ -53,10 +53,10 @@
 |[[Le Naufrage du Goellant Sanguinaire]]
 |-
 |Dernière rencontre
-|[[Un étrange acceuil]]
+|[[L'appel de la montagne foudroyée]]
 |-
 |Nombre de sessions
-|5
+|6
 |}
 
 = Apparence =
@@ -69,12 +69,13 @@ Avec la trahison de [[Schabernack]], le Pretre de [[Kalynr]] a perdu l'Armure Vi
 On apprends qu'il avait pour garde du corps le troll [[Lakjin]] des mercenaires de Pallagorn menés par [[Filifar]]. Il aurait rencontré une ancienne connaissance le prêtre halfelin Linton Ulfer, pour obtenir des informations sur un sujet inconnu.
 
 == Ile de Fer'Hala ==
-Nos héros le retrouvent quand ils libèrent les prisonniers du Joyau des Océans commandé par [[Filifar]]. Ils décident de lui faire croire qu'ils travaillent toujours pour le capitaine [[Xorn]].
+Nos héros le retrouvent quand ils libèrent les prisonniers du Joyau des Océans commandé par [[Filifar]]. Ils décident de lui faire croire qu'ils travaillent toujours pour le capitaine [[Xorn]]. Le Prêtre se sépare d'eux quand ils décident d'explorer les cryptes de la Liche [[Shangala Caradoom]] plutot que de partir au point de rencontre avec [[Xorn]], inventé par [[Schabernack]].
 
 = Apparition =
 == Présence ==
-* De [[Le Naufrage du Goellant Sanguinaire]] à [[Quartier Libre]]
-* De [[Traque en haute mer]] à [[Un étrange acceuil]]
+* De [[Le Naufrage du Goellant Sanguinaire]] à [[Quartier Libre]] au sein de l'équipage du capitaine [[Xorn]].
+* De [[Traque en haute mer]] à [[L'appel de la montagne foudroyée]] au sein de l'équipage du capitaine [[Schabernack]].
+
 == Mentionné ==
 * [[Chasse à la goule]]
 
