@@ -10,7 +10,7 @@
 | ??
 |-
 |Ascendance
-| ??
+| Géante des Tempêtes · Demi-Déesse
 |-
 |Classe
 | ??
@@ -19,19 +19,19 @@
 | ?
 |-
 |Age
-| ?? ans
+| 1500 ans?
 |-
 |Lieu
-| Inconnue
+| Fer'Hala? 
 |-
 |Connexions
-| ?
+| [[Voix des Tempêtes]] · [[Shangala Caradoom]] · [[Aruugan]]
 |-
 |Affiliations connues
-| ?
+| La [[Voix des Tempêtes]] · Les Royaumes Géants
 |-
 |Position
-| ?
+| Fille de la [[Voix des Tempêtes]]
 |-
 |Religion
 | Inconnue
@@ -39,7 +39,7 @@
 !colspan="2"|Statut
 |-
 |statut
-|Inconnu
+|Emprisonnée? · Corps sans âme? · Âme perdue
 |-
 !colspan="2"|Apparitions
 |-
@@ -62,8 +62,9 @@
 = Apparence =
 
 
-= Ile de l'Oracle =
+= Aventures =
 
 = Apparitions =
 == Mentions ==
 * [[Les Révelations de l'Oracle]] lors d'une conversation entre l' [[Oracle]] et le gouverneur [[Tazzik Drokthar]].
+* [[A la recherche de la Marque]], il est découvert qu'elle a été emprisonnée par la liche [[Shangala Caradoom]], que les foudres qui frappent l'île sont un message d'appel à l'aide qu'elle a placé dans une Marque de Tempête, qu'elle est la fille de la [[Voix des Tempêtes]] et qu'elle aurait été libérée par l'Empereur Hobgobelin [[Aruugan]].
