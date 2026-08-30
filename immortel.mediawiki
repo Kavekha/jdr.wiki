@@ -7,7 +7,7 @@
 !colspan="2"|Informations
 |-
 | Autres noms 
-| ?
+| Le Conquerant?
 |-
 |Ascendance
 | Mort-Vivant?
@@ -19,16 +19,16 @@
 | ??
 |-
 |Age
-| Plus de 1000 ans.
+| Plus de 1500 ans.
 |-
 |Lieu
 | ?
 |-
 |Connexions
-|[[Xorn]] · [[Finn Aldon]] · [[Shangala Caradoom]] · [[Meluni]]
+|[[Xorn]] · [[Finn Aldon]] · [[Shangala Caradoom]] · [[Meluni]] · Noaske la Momie.
 |-
 |Affiliations connues
-|[[Kalynr]]
+|[[Kalynr]] · [[Shangala Caradoom]]
 |-
 |Position
 | Seigneur dominant l'Archipel, à la tête des Morts-Vivants?
@@ -50,22 +50,28 @@
 |[[Quartier Libre]]
 |-
 |Première rencontre
-|
+| [[Le Naufrage du Goellant Sanguinaire]]
 |-
 |Dernière rencontre
-|
+| [[Le Naufrage du Goellant Sanguinaire]]
 |-
 |Nombre de sessions
-|0
+|1
 |}
 
 = Apparence =
 
-
-= Thu-Na-Rog, l'île du Naufrage =
+= Aventures =
+== Thu-Na-Rog, l'île du Naufrage ==
 L'existence de l'Immortel est révélé à nos héros par [[Relukkas]] comme un danger terrible sur le retour que les Forgeliers ont combattus par le passé et que [[Xorn]] servirait. Pour [[Relukkas]], [[Brombrix]] doit l'affronter à nouveau. Nos héros pensent que l'ombre de [[Xorn]] apperçue serait celle de l'Immortel. 
 
+== Fer'Hala ==
+Il est découvert dans les Cryptes de la liche [[Shangala Caradoom]] que l'Immortel a fait un Pacte avec elle et [[Kalynr]], et [[Schabernack]] s'est apperçu qu'il s'agissait de l'ombre ayant protégé le Capitaine [[Xorn]] de sa tentative d'assassinat lors du naufrage.
+
 = Apparitions =
+== Présence ==
+* [[Le Naufrage du Goellant Sanguinaire]], comme l'ombre qui sauve le capitaine [[Xorn]].
+
 == Mentions ==
 * [[Quartier libre]], par [[Relukkas]] qui pense [[Brombrix]] comme le héros qui s'opposera à lui.
 * [[Un étrange acceuil]], où [[Relukkas]] le mentionne comme l'ennemi du Calice d'Argent et de [[Alidane]]. 
