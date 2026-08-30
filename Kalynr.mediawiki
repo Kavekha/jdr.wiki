@@ -13,13 +13,13 @@
 |[[Divinités independantes]]
 |-
 | Autres noms 
-| 
+| Le Dieu des Savoirs interdits
 |-
 |Sphères d'influence 
 | Recherche · Nouveauté · Exploration.
 |-
 |Symbole
-|Une main ouverte avec un symbole d'infini sur la paume.
+|Une main ouverte avec un symbole d'infini sur la paume · un crâne brisé d'où sort des symboles
 |-
 |Alignement
 |Chaotique Neutre
@@ -39,10 +39,10 @@
 |?
 |-
 |Domaine(s)
-|Vie · Tombe
+|Vie · Tombe · Connaissance
 |-
 |Temples majeurs
-|Inconnu
+|Inconnu · Cryptes de la Liche
 |-
 |Cultes connues
 |La Cabale des Cent Vérités
@@ -79,11 +79,21 @@
 == Académie du Savoir ==
 * Les membres [[Xinox]] et [[Gagonn]] ont éliminés un prêtre corrompu de [[Alidane]] tombé sous l'influence de [[Kalynr]]. Ils ont empéchés la résurrection de [[Azaramine]]. 
 
-== Pirates malgré eux ==
+== Archipels ==
 * L'équipage du capitaine [[Xorn]] compte parmi ses membres honoraires le prêtre [[Finn Aldon]], un halfelin au service du Dieu et encourageant à percer la protection de Brumes Mortelles entourant un important trésor. 
+* La Liche [[Shangala Caradoom]] le sert, tout comme l'humain [[Immortel]], protecteur du capitaine [[Xorn]], qui en serait l'Avatar.
+* La Dragonne [[Meluni]] le sert aussi et est devenue une Dracoliche pour le servir. Semble vouloir en devenir l'Avatar.
 
 = Agents =
-* Reine-Liche [[Azaramine]] : Phylactère est une énorme émeraude, propriété d'un marchand quelconque.
-* [[Regiban]] : Prêtre corrompu tué, dont l'Ame appartient désormais au Dieu.  
-* [[Finn Aldon]] : Un Prêtre des Archipels.
-* [[Xorn]] : Protégé de l'Immortel.
+== Avatars connus ==
+* L' [[Immortel]], dominant les Archipels pour lui. Destin inconnu après son affrontement contre les Géants des Tempêtes et le Second Empire Hobgobelin.
+
+== Représentants de haut niveau ==
+* Reine-Liche [[Azaramine]]: Phylactère est une énorme émeraude, propriété d'un marchand quelconque.
+* [[Shangala Caradoom]]: A affronté les Géants de la [[Voix des Tempêtes]] pour [[Kalynr]]. Aurait été détruite par l'Empereur Hobgobelin [[Aruugan]].
+* [[Meluni]]: Dracoliche seule capable des Vols de Dragons à intervenir dans les Archipels.
+
+== Agents == 
+* [[Regiban]]: Prêtre corrompu tué, dont l'Ame appartient désormais au Dieu. 
+* [[Finn Aldon]]: Un Prêtre des Archipels.
+* [[Xorn]]: Protégé de l' [[Immortel]].
