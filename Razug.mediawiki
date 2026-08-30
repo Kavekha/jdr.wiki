@@ -56,17 +56,17 @@
 |[[Invités de l'Empire]]
 |-
 |Dernière rencontre
-|[[Un étrange acceuil]]
+|[L'appel de la montagne foudroyée]]
 |-
 |Nombre de sessions
-|7
+|8
 |}
 
 = Apparence =
 Un jeune Ogrillon aux cheveux de paille. Utilise une Fronde & Marteau.
 
 = Aventures =
-== Entre Thu-Na-Rog et l'Ile de l'Oracle ==
+== L'Ile de l'Oracle ==
 Razug faisait parti des Ogres du Phare de l'Aube en direction de l'ile de l'Oracle pour en apprendre plus sur sa destiné.  
 
 Avant d'arriver sur l'ile, Razug a été désigné aux voyageurs ogres comme prix à payer par la capitaine [[Druzza]]. Il s'est retrouvé enchainé et enfermé dans la cale du Messager Sans Peur et déposé en même temps que [[Schabernack]] et son groupe à l'Oubliette.
@@ -75,9 +75,13 @@ Lors de la tentative d'évasion de [[Schabernack]], Razug s'y associe et parvien
 
 Il est aidé par [[Brombrix]] lorsqu'ils doivent trouver refuge dans les cellules quand la Noire Fumée se repends dans la cour de la prison. 
 
+== Fer'Hala ==
+Quand l'une des entrées des Cryptes de la liche [[Shangala Caradoom]], il craint d'y rencontrer son destin dévoilé par l' [[Oracle]] : être tué par des morts-vivants. Il décide de revenir à la capitale en compagnie de [[Finn Aldon]], et de s'en séparer comme demandé par [[Schabernack]].
+
+
 = Apparitions =
 == Présence ==
-* Depuis [[Invités de l'Empire]] jusqu'à [[Un étrange acceuil]]
+* Depuis [[Invités de l'Empire]] jusqu'à [[L'appel de la montagne foudroyée]]
 
 = Notes =
 * Assommé par les Gardes Gobelours de l'Oubliette pendant [[Invités de l'Empire]].
