@@ -53,21 +53,25 @@
 |[[Invités de l'Empire]]
 |-
 |Dernière rencontre
-|[[Invités de l'Empire]]
+|[[L'appel de la montagne foudroyée]]
 |-
 |Nombre de sessions
-|1
+|2
 |}
 
 = Apparence =
 Une femme forte à la peau rouge éclatante, cheveux courts et bleutés. Deux grandes boucles d'oreille. Rapière. 
 
 = Aventures =
-== Entre Thu-Na-Rog et l'Ile de l'Oracle ==
+== l'Ile de l'Oracle ==
 Le Messager Sans Peur, bateau de la capitaine Druzza, intercepte le Phare de l'Aube. Informée par [[Azzagoth]] de la nature du forgelier [[Brombrix]] et de la relation de [[Schabernack]] avec le pirate [[Xorn]], Druzza invite le groupe au bord de son navire.
 
 Elle les conduira et les livrera au gardien de l'Oubliette, le gobelours [[Zargoruk]] et ses terribles Bargeshs. Son mage [[Logonog]] restera sur place.
 
+== Fer'Hala ==
+Elle escorte [[Helgast]] le Cyclope sur l'île, et apporte les avis de recherche de nos héros.
+
 = Apparitions =
 == Présence ==
-* [[Invités de l'Empire]]
+* [[Invités de l'Empire]], elle capture nos héros et les conduit à l'Oubliette.
+* [[L'appel de la montagne foudroyée]], où nos héros assistent à son arrivée en compagnie du cyclope [[Helgast]] à l'ile Fer'Hala.
