@@ -56,10 +56,10 @@
 |[[Le Naufrage du Goellant Sanguinaire]]
 |-
 |Dernière rencontre
-|[[L'appel de la montagne foudroyée]]
+|[[A la recherche de la Marque]]
 |-
 |Sessions
-| 11
+| 12
 |}
 
 = Apparence =
@@ -87,9 +87,12 @@ Je suis une source d'énergie avec une armure. Pendant la [[chasse à la goule]]
 * Gemme de fumée des ténèbres, transformée par [[Thrys]] à partir de la gemme d'illumination volée à [[Adrick]]
 * Armure adaptative
 * Amulette mécanique, donné par [[Relukkas]] dans [[Un étrange acceuil]].
+* Bouclier Boomerang, récupéré dans les Cryptes en héritage de la Forgelière Muravia.
+* Armure des Défunts, découvert dans les Cryptes de la liche [[Shangala Caradoom]] comme outil pour interroger les morts.
 
 == Motivations ==
 * Etre libre.
 * Eviter de tuer des gens, les proteger.  
 * Sauver le Monde, c'est son Destin !
 * Explorer la Crypte de la liche [[Shangala Caradoom]]
+* Liberer la [[Fille des Orages]] 
