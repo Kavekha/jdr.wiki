@@ -53,24 +53,29 @@
 |[[Invités de l'Empire]]
 |-
 |Dernière rencontre
-|[[Les Révelations de l'Oracle]]
+|[[L'appel de la montagne foudroyée]]
 |-
 |Nombre de sessions
-|2
+|3
 |}
 
 = Apparence =
 Un male à la peau rouge sombre pleine de symboles magiques violets. 
 
 = Aventures =
-== Entre Thu-Na-Rog et l'Ile de l'Oracle ==
+==  l'Ile de l'Oracle ==
 Le Messager Sans Peur, bateau de la capitaine [[Druzza]], intercepte le Phare de l'Aube. Informée par [[Azzgoth]] de la nature du forgelier [[Brombrix]] et de la relation de [[Schabernack]] avec le pirate [[Xorn]], Logonog encourage [[Druzza]] à inviter le groupe au bord de son navire.
 
 Il escorte [[Schabernack]] et ses camarades vers l'Oubliette, et les affronte lors de leur tentative d'évasion, assommant le pauvre sorcier avec un trait traçant d'une terrible violence. 
 
 On le retrouve au coté du gouverneur [[Tazzik Drokthar]] lors de sa visite à l' [[Oracle]]. Il participe à la traque de nos héros. 
 
+== Fer'Hala ==
+Il accompagne la capitaine [[Druzza]] et [[Helgast]] le Cyclope.
+
+
 = Apparitions =
 == Présence ==
-* [[Invités de l'Empire]]
-* [[Les Révelations de l'Oracle]]
+* [[Invités de l'Empire]], où il empèche l'évasion de [[Schabernack]] lors d'un affrontement mage contre mage.
+* [[Les Révelations de l'Oracle]], où il tente de capturer nos héros.
+* [[L'appel de la montagne foudroyée]], où il arrive à Fer'Hala en compagnie de la Capitaine [[Druzza]] et le cyclope [[Helgast]].
