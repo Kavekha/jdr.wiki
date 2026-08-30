@@ -1,0 +1,75 @@
+{| class="wikitable"
+!colspan="2"|Helgast
+|-
+|Type
+|NPC
+|-
+!colspan="2"|Informations
+|-
+| Autres noms 
+| Le Cyclope
+|-
+|Ascendance
+| Cyclope
+|-
+|Classe
+| Paladin
+|-
+|Niveau
+| 7
+|-
+|Age
+| 50 ans.
+|-
+|Lieu
+| Fer'Hala
+|-
+|Connexions
+|[[Agastrid]]
+|-
+|Affiliations connues
+| Royaume des Géants · Second Empire Hobgobelin
+|-
+|Position
+| Fer'Hala
+|-
+|Religion
+| Inconnue
+|-
+!colspan="2"|Statut
+|-
+|statut
+|Vivant
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+||[[Campagne des Archipels]]
+|-
+|Mentionné dans
+|[[Chasse à la goule]]
+|-
+|Première rencontre
+|[[Traque en haute mer]]
+|-
+|Dernière rencontre
+|[[L'appel de la montagne foudroyée]]
+|-
+|Nombre de sessions
+|2
+|}
+
+= Apparence =
+
+
+= Aventures =
+==  l'Ile de l'Oracle ==
+Sa présence est mentionnée dans les rumeurs, en tant que Cyclope que l'Empire aurait acceuilli.
+
+== Fer'Hala ==
+On l'apperçoit avec la capitaine [[Druzza]]. Il est accompagné par des Géants des Collines en charge d'assurer la protection des Cryptes de la Liche contre les aventuriers.
+
+
+= Apparitions =
+== Présence ==
+* [[L'appel de la montagne foudroyée]], où il arrive à Fer'Hala en compagnie de la Capitaine [[Druzza]] et de ses soldats géants des collines.
