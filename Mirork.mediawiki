@@ -13,10 +13,10 @@
 | Demi-Orc
 |-
 |Classe
-| Aucune
+| Berserk NPC
 |-
 |Niveau
-| 0
+| 2
 |-
 |Age
 | 19 ans.
@@ -56,10 +56,10 @@
 |[[Le Naufrage du Goellant Sanguinaire]]
 |-
 |Dernière rencontre
-|[[Un étrange acceuil]]
+|[[A la recherche de la Marque]]
 |-
 |Nombre de sessions
-|10
+|12
 |}
 
 = Apparence =
@@ -71,4 +71,4 @@ Mirork fait parti des derniers recrues de l'équipage du Goellant Sanguinaire du
 
 = Apparitions =
 == Présence ==
-* De [[Le Naufrage du Goellant Sanguinaire]] à [[Un étrange acceuil]].
+* De [[Le Naufrage du Goellant Sanguinaire]] à [[A la recherche de la Marque]].
