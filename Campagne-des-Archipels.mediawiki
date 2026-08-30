@@ -15,14 +15,14 @@ La chronologie de ces évènements : [[Chronologie des pirates des Archipels]].
 | rowspan="1"| M. 
 | [[Brombrix]]
 | Guerrier
-| Forelier
-| 5 (6910 xp)
+| Forgelier
+| 5 (8410 xp)
 |-
 | rowspan="1"|G.
 | [[Schabernack]]
 | Sorcière
 | Humain
-| 5 (6910 xp)
+| 5 (8410 xp)
 |-
 |B.
 |[[Lyra]] 
