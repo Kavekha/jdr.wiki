@@ -71,4 +71,8 @@ Cette chronologie suit les aventures du pirate [[Schabernack]] et son complice [
 | Jour 98 (26)
 | Nos héros et leur équipage arrivent dans les parties hautes des piques montagneux et découvrent l'une des entrées vers les Cryptes de la liche [[Shangala Caradoom]].
 | [[L'appel de la montagne foudroyée|3x11]]
+|-
+| Jour 100 (28)
+| La Cage de la [[Fille des Orages]] est découverte lors de l'exploration des Cryptes de la liche.
+| [[A la recherche de la Marque|3x12]]
 |}
