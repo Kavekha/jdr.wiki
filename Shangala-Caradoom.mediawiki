@@ -19,7 +19,7 @@
 | ??
 |-
 |Age
-| Plus de 1000 ans.
+| Plus de 1500 ans.
 |-
 |Lieu
 | Fer'Hala?
@@ -64,7 +64,9 @@
 
 = Aventures =
 == Ile de Fer'Hala ==
+Elle a dominé la région avant que le general [Aruugan]], futur premier empereur du Second Empire Hobgobelin, ne la tue et libère la [[Fille des Orages]] si l'on en croit la gravure dans les cryptes.
 
 = Apparitions =
 == Mentions ==
 * [[Un étrange acceuil]], comme la Morte-Vivante qui dirigeait l'ile il y a plus d'un millénaire.
+* [[A la recherche de la Marque]], comme celle qui a capturé la [[Fille des Orages]] et qui fut vaincue par l'empereur [[Aruugan]].
