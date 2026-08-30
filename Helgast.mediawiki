@@ -50,7 +50,7 @@
 |[[Chasse à la goule]]
 |-
 |Première rencontre
-|[[Traque en haute mer]]
+|[[Les Révelations de l'Oracle]]
 |-
 |Dernière rencontre
 |[[L'appel de la montagne foudroyée]]
@@ -72,4 +72,5 @@ On l'apperçoit avec la capitaine [[Druzza]]. Il est accompagné par des Géants
 
 = Apparitions =
 == Présence ==
+* [[Les Révelations de l'Oracle]], où il apparait dans la vision de [[Schabernack]].
 * [[L'appel de la montagne foudroyée]], où il arrive à Fer'Hala en compagnie de la Capitaine [[Druzza]] et de ses soldats géants des collines.
