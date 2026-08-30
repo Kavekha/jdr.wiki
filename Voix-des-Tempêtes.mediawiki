@@ -1,5 +1,5 @@
 {| class="wikitable"
-!colspan="2"|Voix de la Tempete
+!colspan="2"|La Voix des Tempêtes
 |-
 |Type
 |NPC
@@ -7,28 +7,28 @@
 !colspan="2"|Informations
 |-
 | Autres noms 
-| 
+| Voix de la Tempete
 |-
 |Ascendance
-| ?
+| Géant des Tempêtes · Divinité?
 |-
 |Dangerosité
 | ?
 |-
 |Age
-| Inconnu
+| Des milliers d'années?
 |-
 |Lieu
-| ?
+| Royaumes des Géants? · Plans Divins?
 |-
 |Connexions
-| Empire Hobgobelin
+| [[Fille des Orages]]
 |-
 |Affiliations connues
-| ?
+| Royaumes des Géants
 |-
 |Position
-| ?
+| A la tête des Géants des Tempêtes?
 |-
 |Religion
 | ?
@@ -65,6 +65,11 @@ Le nom de la Voix de la Tempête est mentionné pour la première fois par des m
 
 Une hypothèse de [[Brombrix]] et [[Schabernack]] est que cette Voix soit liée à l'Ile-Tempête au Nord-Ouest de l'Ile de l'Oracle, ou bien à ce géant passé par Thu-Na-Rog, ou encore avec ce chien-élémentaire captif des Harpies. 
 
+== Ile de Fer'Hala ==
+On y découvre que la foudre qui frappe la montagne est un message destiné à la Voix des Tempêtes par la [[Fille des Orages]], enlevée par la liche [[Shangala Caradoom]]. C'est cela qui aurait provoqué la levée des armées Forgeliers et le naufrage de [[Brombrix]].
+Selon une gravure laissée là par les Hobgobelins dans les cryptes de la liche vaincue, l'Empereur hobgobelin [[Aruugan]] aurait libéré la [[Fille des Orages]] et l'aurait rendu à la Voix des Tempêtes, recevant en retour sa bénédiction. 
+
 = Apparitions =
 == Mentions ==
 * [[Invités de l'Empire]]
+* [[A la recherche de la Marque]], où la Voix des Tempêtes est à l'origine de l'assaut contre la Liche [[Shangala Caradoom]] il y a 1000 ans pour libérer la [[Fille des Orages]], pendant lequel [[Brombrix]] a fait naufrage.
