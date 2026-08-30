@@ -13,10 +13,10 @@
 | Humain
 |-
 |Classe
-| Barde
+| Barde NPC
 |-
 |Niveau
-| 3
+| 2
 |-
 |Age
 |26 ans.
@@ -56,21 +56,20 @@
 |[[Traque en haute mer]]
 |-
 |Dernière rencontre
-|[[Un étrange acceuil]]
+|[[A la recherche de la Marque]]
 |-
 |Nombre de sessions
-|2
+|4
 |}
 
 = Apparence =
 
 = Aventures =
 == Ile de Fer'Hala ==
-Il fait parti des prisonniers du Joyau des Océans destiné à informer [[Agatrid]]. Il est libéré par nos héros et propose de les rejoindre.
+Il fait parti des prisonniers du Joyau des Océans destiné à informer [[Agatrid]]. Il est libéré par nos héros et propose de les rejoindre. Il les accompagne dans l'exploration des Cryptes de [[Shangala Caradoom]].
 
 = Apparitions =
 == Présence ==
-* De [[Traque en haute mer]] à [[Un étrange acceuil]]
+* De [[Traque en haute mer]] à [[A la recherche de la Marque]]
 
 = Notes =
-* 
