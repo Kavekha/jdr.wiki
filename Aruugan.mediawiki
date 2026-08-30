@@ -1,0 +1,70 @@
+{| class="wikitable"
+!colspan="2"|Aruugan
+|-
+|Type
+|NPC
+|-
+!colspan="2"|Informations
+|-
+| Autres noms 
+| Le Général · Le Premier Empereur du Second Empire Hobgobelin · Béni par les Tempêtes
+|-
+|Ascendance
+| Hobgobelin
+|-
+|Dangerosité
+| ?
+|-
+|Age
+| Inconnu
+|-
+|Lieu
+| Inconnu
+|-
+|Connexions
+| 
+|-
+|Affiliations connues
+| Second Empire Hobgobelin · Empereurs Protecteurs
+|-
+|Position
+| Inconnu
+|-
+|Religion
+| Empereurs Hobgobelins
+|-
+!colspan="2"|Statut
+|-
+|statut
+| Inconnu · décédé?
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+||[[Campagne des Archipels]]
+|-
+|Mentionné dans
+|[[Un étrange acceuil]]
+|-
+|Première rencontre
+|
+|-
+|Dernière rencontre
+|
+|-
+|Nombre de sessions
+|0
+|}
+
+= Apparence =
+Inconnue.
+
+= Aventures =
+== Ile de Fer'Hala ==
+L'Empereur est cité comme le général à l'origine de la capitale Aruugaren, et le vainqueur contre la liche [[Shangala Caradoom]].
+Dans les Cryptes, il y est découvert une gravure annonçant que Aruugan est celui qui a libéré la [[Fille des Orages]] en échange de la benediction de la [[Voix des Tempêtes]].
+
+= Apparitions =
+== Mentions ==
+* [[Un étrange acceuil]]
+* [[A la recherche de la Marque]], comme celui qui a libéré la [[Fille des Orages]] il y a 1000 ans.
