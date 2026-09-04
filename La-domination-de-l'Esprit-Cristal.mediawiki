@@ -21,21 +21,26 @@ Comment pourra-t-il être vaincu? D'où vient-il? Quel est son objectif?
 !No
 |Titre
 | Statut
+| Résultat
 |-
 |1
 |[[Au centre du cratère]]
 |Défaite
+| L' [[Esprit-Crystal]] reste en place et dispose désormais d'une armée d'Ankhegs pour se répendre.
 |-
 |2
 |[[La Joie des Espaces Extra dimensionnels]]
 |Victoire
+| Le Royaume de Monarat dispose d'un objet magique puissant, le Diapason, pour porter atteinte à l' [[Esprit-Crystal]].
 |-
 |3
 |[[Jeux d'espions]]
 |Victoire
+| Un Agent de l' [[Esprit-Crystal]] est vaincu dans la cité de Kyrm, bien que d'autres pourraient être présents.
 |-
 |4
 |[[Le Contrebandier perdu]]
-|Victoire
+|Défaite
+| La Sphere de Connaissance susceptible de dévoiler les faiblesses de l' [[Esprit-Crystal]] est perdu dans l'océan. 
 |}
 
