@@ -18,14 +18,16 @@ Pour l'instant, l'Académie n'y est impliqué que par effet de bord : en chercha
 !No
 |Titre
 | Statut
+| Résultat
 |-
 |1
 |[[Les Cryptes de Azaramin]]
 |Défaite
+|L'Emeraude du Crâne géant de la Reine-liche a été vendu à un marchand inconnu pour ressuciter [[Gagonn]].
 |-
 |2
 |[[Le Bal des Seigneurs]]
 |Victoire
-
+| La Coupe des Ossements Royaux a été récupérée et confiée au Culte de [[Sulimo]].
 |}
 
