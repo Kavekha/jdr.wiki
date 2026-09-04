@@ -15,21 +15,26 @@ Quelle est la motivation de l'Archimage? Pourquoi les Nains sont-ils visés?
 !No
 |Titre
 | Statut
+| Résultat
 |-
 |1
 |[[Suivre le fil]]
 |Victoire
+| L'ingredient pour le Rituel est récupéré.
 |-
 |2
 |[[Pleine lune]]
 |Victoire
+| L'ingrédient pour le Rituel est récupéré.
 |-
 |3
 |[[Les Cryptes de Azaramin]]
 |Victoire
+| L'ingrédient pour le Rituel est récupéré.
 |-
 |4
 |[[Des cendres aux cendres]]
 |Victoire
+| L'ingredient pour le Rituel est récupéré.
 |}
 
