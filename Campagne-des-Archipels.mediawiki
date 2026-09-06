@@ -148,6 +148,13 @@ On gagne aussi de l'experience avec les trésors, au rythme de 1 po par pièce d
 |-
 | Résumé
 |colspan="2"| Nos héros pénètrent dans les Cryptes de la liche [[Shangala Caradoom]] et y découvrent de nombreux squelettes. Ils pensent être à la recherche d'une prisonnière, dont les foudres qui frappent l'ile seraient porteuses du message d'appel au secours.
+|-
+|3x13
+|[[Attaques dans les escaliers]]
+|6 septembre 2026
+|-
+| Résumé
+|colspan="2"| Nos héros tentent de se rendre au sommet de la montagne, affrontant squelettes, gobelours et hobgobelins sur leur remontée depuis les catacombes.
 |}
 
 
