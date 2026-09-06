@@ -56,10 +56,10 @@
 |[[Traque en haute mer]]
 |-
 |Dernière rencontre
-|[[A la recherche de la Marque]]
+|[[Attaques dans les escaliers]]
 |-
 |Nombre de sessions
-|4
+|5
 |}
 
 = Apparence =
@@ -70,7 +70,7 @@ Il fait parti des prisonniers du Joyau des Océans destiné à informer [[Agatri
 
 = Apparitions =
 == Présence ==
-* De [[Traque en haute mer]] à [[A la recherche de la Marque]]
+* De [[Traque en haute mer]] à [[Attaques dans les escaliers]]
 
 = Notes =
 == Blessures & fatigue ==
