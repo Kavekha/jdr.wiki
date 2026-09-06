@@ -13,28 +13,28 @@
 | Géant des Tempêtes
 |-
 |Classe
-| Chevalier Occulte
+| Moine de la Voie de la Foudre
 |-
-|Niveau
-| ?
+|Dangerosité
+| 8
 |-
 |Age
 | 36 ans
 |-
 |Lieu
-| Inconnue
+| Fer'Hala (Base d'opérations)
 |-
 |Connexions
 | ?
 |-
 |Affiliations connues
-| ?
+| Royaumes Géants
 |-
 |Position
-| ?
+| Prétendant à la Couronne Royale
 |-
 |Religion
-| Inconnue
+| Voix des Tempêtes
 |-
 !colspan="2"|Statut
 |-
@@ -53,10 +53,10 @@
 |[[Les Révelations de l'Oracle]]
 |-
 |Dernière rencontre
-|[[Les Révelations de l'Oracle]]
+|[[Attaques dans les escaliers]]
 |-
 |Nombre de sessions
-|1
+|2
 |}
 
 = Apparence =
@@ -71,6 +71,9 @@ Il est responsable de la destruction de plusieurs habitations, ce qui permets à
 
 D'après les écrits trouvés par [[Schabernack]] sous le Temple, [[Agatrid]] aurait receuilli [[Filifar]] pour récuperer des Savants et les lui conduire dans la ville principale de l'Ile de Fer'Hala. 
 
+== Ile de Fer'Hala ==
+Nos héros croisent sa route pour la récupération de la Marque des Tempêtes, au sommet du Pic Foudroyé au dessus des Cryptes de la Liche [[Shangala Caradoom]].
+
 
 = Apparitions =
 * Apperçu pour la première fois lors de [[Les Révelations de l'Oracle]], dans une vision de [[Schabernack]]. 
@@ -80,3 +83,4 @@ D'après les écrits trouvés par [[Schabernack]] sous le Temple, [[Agatrid]] au
 * [[Les Révelations de l'Oracle]] lors d'une couversation entre l' [[Oracle]] et le gouverneur [[Tazzik Drokthar]].
 * [[Chasse à la Goule]], où on découvre qu'il a recruté [[Filifar]] pour capturer des savants, dont [[Thrys]]. 
 * [[Un étrange acceuil]], où on apprends qu'il explore les Cryptes à la recherche d'un trésor ou des artefacts liés aux Géants ou à la Liche de Fer'Hala.
+* [[Attaques dans les escaliers]], où il escalade le Pic Foudroyé pour s'emparer de la Marque des Tempêtes. 
