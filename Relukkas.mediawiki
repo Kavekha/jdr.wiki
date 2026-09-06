@@ -53,10 +53,10 @@
 |[[Quartier libre]]
 |-
 |Dernière rencontre
-|[[A la recherche de la Marque]]
+|[[Attaques dans les escaliers]]
 |-
 |Nombre de sessions
-|4
+|5
 |}
 
 = Apparence =
@@ -77,4 +77,4 @@ Nos héros le retrouvent lors de l'échange avec les fidèles de Pallagorn, à l
 = Apparitions =
 == Présence ==
 * [[Quartier libre]], où nos héros mettent l'équipage de [[Xorn]] sur son dos pour le faire partir.
-* De [[Un étrange acceuil]] à [[A la recherche de la Marque]], au sein de l'équipage de [[Schabernack]] et [[Brombrix]].
+* De [[Un étrange acceuil]] à [[Attaques dans les escaliers]], au sein de l'équipage de [[Schabernack]] et [[Brombrix]].
