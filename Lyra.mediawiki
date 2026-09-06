@@ -22,7 +22,7 @@
 | Druidesse
 |-
 | Niveau
-| 1 (330 xp)
+| 4 (3050 xp)
 |-
 |Lieu
 | Passagère clandestine du Goellant Sanguinaire du Capitaine [[Xorn]]. Née à Xandar. 
@@ -56,10 +56,10 @@
 |[[Le Naufrage du Goellant Sanguinaire]]
 |-
 |Dernière rencontre
-|[[Le Naufrage du Goellant Sanguinaire]]
+|[[Attaques dans les escaliers]]
 |-
 |Sessions
-| 1
+| 2
 |}
 
 = Apparence =
