@@ -15,8 +15,8 @@
 |Classe
 | Paladin
 |-
-|Niveau
-| 7
+|Dangerosité
+| 8
 |-
 |Age
 | 50 ans.
@@ -31,7 +31,7 @@
 | Royaume des Géants · Second Empire Hobgobelin
 |-
 |Position
-| Fer'Hala
+| Fer'Hala (Expedition)
 |-
 |Religion
 | Inconnue
@@ -53,10 +53,10 @@
 |[[Les Révelations de l'Oracle]]
 |-
 |Dernière rencontre
-|[[L'appel de la montagne foudroyée]]
+|[[Attaques dans les escaliers]]
 |-
 |Nombre de sessions
-|2
+|3
 |}
 
 = Apparence =
@@ -73,4 +73,4 @@ On l'apperçoit avec la capitaine [[Druzza]]. Il est accompagné par des Géants
 = Apparitions =
 == Présence ==
 * [[Les Révelations de l'Oracle]], où il apparait dans la vision de [[Schabernack]].
-* [[L'appel de la montagne foudroyée]], où il arrive à Fer'Hala en compagnie de la Capitaine [[Druzza]] et de ses soldats géants des collines.
+* De [[L'appel de la montagne foudroyée]] à [[Attaques dans les escaliers]], où il arrive à Fer'Hala en compagnie de la Capitaine [[Druzza]] et de ses soldats géants des collines pour récupérer la Marque des Tempêtes.
