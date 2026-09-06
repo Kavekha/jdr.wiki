@@ -56,10 +56,10 @@
 |[[Le Naufrage du Goellant Sanguinaire]]
 |-
 |Dernière rencontre
-|[[A la recherche de la Marque]]
+|[[Attaques dans les escaliers]]
 |-
 |Nombre de sessions
-|12
+|13
 |}
 
 = Apparence =
@@ -73,4 +73,4 @@ Mirork fait parti des derniers recrues de l'équipage du Goellant Sanguinaire du
 
 = Apparitions =
 == Présence ==
-* De [[Le Naufrage du Goellant Sanguinaire]] à [[A la recherche de la Marque]].
+* De [[Le Naufrage du Goellant Sanguinaire]] à [[Attaques dans les escaliers]].
