@@ -1,0 +1,64 @@
+{| class="wikitable"
+!colspan="2"|Bralgoth
+|-
+|Type
+|NPC
+|-
+!colspan="2"|Informations
+|-
+| Autres noms 
+| Maitre des Cyclones · Le Souverrain
+|-
+|Ascendance
+| Fomorien (Ligné Titanesque)
+|-
+|Dangerosité
+| Très élevée
+|-
+|Age
+| 3000 ans?
+|-
+|Lieu
+| Maelstorm (Domaine) 
+|-
+|Connexions
+| [[Voix des Tempêtes]] · [[Helgast]]
+|-
+|Affiliations connues
+| La [[Voix des Tempêtes]] · Les Royaumes Géants
+|-
+|Position
+| Seigneur Titan ?
+|-
+|Religion
+| Inconnue
+|-
+!colspan="2"|Statut
+|-
+|statut
+| Inconnu
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+||[[Campagne des Archipels]]
+|-
+|Mentionné dans
+|[[Combat au sommet]]
+|-
+|Première rencontre
+|[[Combat au sommet]]
+|-
+|Dernière rencontre
+|[[Combat au sommet]]
+|-
+|Nombre de sessions
+|1
+|}
+
+= Apparence =
+Plusieurs machoires superposées, un oeil gigantesque et un oeil plus petit ressemblant à un oeil de chat. Difforme du corps.
+
+= Aventures = 
+== Fer'Hala ==
+Nos héros apperçoivent le visage de [[Bralgoth]] au centre de la tempete au dessus de Fer'Hala, où il téléporte [[Helgast]] dans son Domaine après la vision de la Marque des Tempêtes indiquant où se trouve l'Ame de la [[Fille des Orages]]. 
