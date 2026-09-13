@@ -53,10 +53,10 @@
 |[[Quartier libre]]
 |-
 |Dernière rencontre
-|[[Attaques dans les escaliers]]
+|[[Combat au sommet]]
 |-
 |Nombre de sessions
-|5
+|6
 |}
 
 = Apparence =
@@ -77,4 +77,4 @@ Nos héros le retrouvent lors de l'échange avec les fidèles de Pallagorn, à l
 = Apparitions =
 == Présence ==
 * [[Quartier libre]], où nos héros mettent l'équipage de [[Xorn]] sur son dos pour le faire partir.
-* De [[Un étrange acceuil]] à [[Attaques dans les escaliers]], au sein de l'équipage de [[Schabernack]] et [[Brombrix]].
+* De [[Un étrange acceuil]] à [[Combat au sommet]], au sein de l'équipage de [[Schabernack]] et [[Brombrix]] lors de l'exploration de la Crypte. Il rejoint officiellement l'équipage à ce moment-là.
