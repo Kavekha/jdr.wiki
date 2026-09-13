@@ -155,6 +155,13 @@ On gagne aussi de l'experience avec les trésors, au rythme de 1 po par pièce d
 |-
 | Résumé
 |colspan="2"| Nos héros tentent de se rendre au sommet de la montagne, affrontant squelettes, gobelours et hobgobelins sur leur remontée depuis les catacombes.
+|-
+|3x14
+|[[Combat au sommet]]
+|13 septembre 2026
+|-
+| Résumé
+|colspan="2"| Au Pic Foudroyé, [[Schabernack]] et son équipage font face à [[Helgast]] et [[Agatrid]] pour récuperer la puissance de la Marque des Tempêtes et connaitre le destin de la [[Fille des Orages]].
 |}
 
 
@@ -166,13 +173,13 @@ On gagne aussi de l'experience avec les trésors, au rythme de 1 po par pièce d
 |-
 !rowspan="3"|Personnes
 |Alliés
-| [[Chuck]] · [[Mirork]] · [[Razug]] · [[Volimer]] · [[Thrys]] · [[Angevin Holomor]] · [[Relukkas]]
+| [[Chuck]] · [[Mirork]] · [[Razug]] · [[Volimer]] · [[Thrys]] · [[Angevin Holomor]] · [[Relukkas]] · [[Quylinn]]
 |-
 |Opposants
-| [[Xorn]] · [[Finn Aldon]] · [[Jeshol]] · [[Equipage du Goellant Sanguinaire]] · [[Azzgoth]] · [[Zargoruk]] · [[Serevandes]] · [[Logonog]]  · [[Filifar]] · [[Immortel]] · [[Helgast]] · [[Druzza]]
+| [[Xorn]] · [[Finn Aldon]] · [[Jeshol]] · [[Equipage du Goellant Sanguinaire]] · [[Azzgoth]] · [[Zargoruk]] · [[Serevandes]] · [[Logonog]]  · [[Filifar]] · [[Immortel]] · [[Helgast]] · [[Druzza]] · [[Agatrid]] · [[Bralgoth]]
 |-
 | Autres
-| [[Nisski]] · [[Relukkas]] · [[Mornok]] · [[Raxil Firosk]] · [[Naugnovi]] · [[Agatrid]] · [[Fille des Orages]] · [[Tazzik Drokthar]] · [[Shangala Caradoom]] · [[Meluni]]
+| [[Nisski]] · [[Mornok]] · [[Raxil Firosk]] · [[Naugnovi]] · [[Fille des Orages]] · [[Tazzik Drokthar]] · [[Shangala Caradoom]] · [[Meluni]]
 |-
 !Lieux
 |colspan="2"|Thur-Na-Rog · Passage des îlots · Ile de l'Oracle · L'Oubliette · Fer'Hala · Les Cryptes de la Liche
