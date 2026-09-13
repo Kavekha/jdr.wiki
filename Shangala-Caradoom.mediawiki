@@ -50,13 +50,13 @@
 |[[Un étrange acceuil]]
 |-
 |Première rencontre
-|
+|[[Combat au sommet]]
 |-
 |Dernière rencontre
-|
+|[[Combat au sommet]]
 |-
 |Nombre de sessions
-|0
+|1
 |}
 
 = Apparence =
@@ -70,3 +70,5 @@ Elle a dominé la région avant que le general [Aruugan]], futur premier empereu
 == Mentions ==
 * [[Un étrange acceuil]], comme la Morte-Vivante qui dirigeait l'ile il y a plus d'un millénaire.
 * [[A la recherche de la Marque]], comme celle qui a capturé la [[Fille des Orages]] et qui fut vaincue par l'empereur [[Aruugan]].
+== Présence ==
+*[[Combat au sommet]], dans la vision des Elus de la Marque des Tempêtes, quand ils voient le destin de la Fille des Orages entre ses mains.
