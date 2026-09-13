@@ -53,10 +53,10 @@
 |[[Attaques dans les escaliers]]
 |-
 |Dernière rencontre
-|[[Attaques dans les escaliers]]
+|[[Combat au sommet]]
 |-
 |Nombre de sessions
-|1
+|2
 |}
 
 = Apparence =
@@ -73,3 +73,4 @@ Nos héros la libèrent des cellules des Cryptes de la Liche [[Shangala Caradoom
 = Apparitions =
 == Présence ==
 * [[Attaques dans les escaliers]], libérée par [[Brombrix]] de sa cellule.
+* [[Combat au sommet]], pour la récuperation de la Marque et la fin de la Foudre sur Fer'Hala.
