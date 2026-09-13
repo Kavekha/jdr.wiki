@@ -25,16 +25,16 @@
 | Fer'Hala
 |-
 |Connexions
-|[[Agatrid]]
+|[[Agatrid]] · [[Bralgoth]]
 |-
 |Affiliations connues
 | Royaume des Géants · Second Empire Hobgobelin
 |-
 |Position
-| Fer'Hala (Expedition)
+| Coeur du Maelstorm (Domaine de [[Bralgoth]])
 |-
 |Religion
-| Inconnue
+| [[Bralgoth]] et les Fomoriens
 |-
 !colspan="2"|Statut
 |-
@@ -53,10 +53,10 @@
 |[[Les Révelations de l'Oracle]]
 |-
 |Dernière rencontre
-|[[Attaques dans les escaliers]]
+|[[Combat au sommet]]
 |-
 |Nombre de sessions
-|3
+|4
 |}
 
 = Apparence =
@@ -67,10 +67,11 @@
 Sa présence est mentionnée dans les rumeurs, en tant que Cyclope que l'Empire aurait acceuilli.
 
 == Fer'Hala ==
-On l'apperçoit avec la capitaine [[Druzza]]. Il est accompagné par des Géants des Collines en charge d'assurer la protection des Cryptes de la Liche contre les aventuriers.
+On l'apperçoit avec la capitaine [[Druzza]]. Il est accompagné par des Géants des Collines en charge d'assurer la protection des Cryptes de la Liche contre les aventuriers. 
+Il affronte nos héros au sommet pour le controle de la Marque des Tempêtes. Il échoue mais obtient la vision, et son souverrain [[Bralgoth]] l'emporte dans son Domaine pour planifier la suite.
 
 
 = Apparitions =
 == Présence ==
 * [[Les Révelations de l'Oracle]], où il apparait dans la vision de [[Schabernack]].
-* De [[L'appel de la montagne foudroyée]] à [[Attaques dans les escaliers]], où il arrive à Fer'Hala en compagnie de la Capitaine [[Druzza]] et de ses soldats géants des collines pour récupérer la Marque des Tempêtes.
+* De [[L'appel de la montagne foudroyée]] à [[Combat au sommetAttaques dans les escaliers]], où il arrive à Fer'Hala en compagnie de la Capitaine [[Druzza]] et de ses soldats géants des collines pour récupérer la Marque des Tempêtes.
