@@ -13,7 +13,7 @@
 | Dragon 
 |-
 |Classe
-| Dracoliche ?
+| Dracoliche
 |-
 |Niveau
 | ??
@@ -50,13 +50,13 @@
 |[[Un étrange acceuil]]
 |-
 |Première rencontre
-|
+|[[L'appel de la montagne foudroyée]]
 |-
 |Dernière rencontre
-|
+|[[Combat au sommet]]
 |-
 |Nombre de sessions
-|0
+|2
 |}
 
 = Apparence =
@@ -64,7 +64,8 @@
 
 = Aventures =
 == Ile de Fer'Hala ==
-Nos héros y découvrent son antre et la possibilité qu'elle ait choisie d'être transformée en Dracoliche pour mieux servir [[Kalynr]].
+Nos héros y découvrent son antre et la possibilité qu'elle ait choisie d'être transformée en Dracoliche pour mieux servir [[Kalynr]]. 
+Pour la Liche [[Shangala Caradoom]] qu'elle servait, Meluni a emporté l'Ame de la [[Fille des Orages]] dans une gemme, sur l'ile de naissance de [[Schabernack]].
 
 
 = Apparitions =
@@ -72,3 +73,5 @@ Nos héros y découvrent son antre et la possibilité qu'elle ait choisie d'êtr
 * [[Un étrange acceuil]], comme le seul Dragon pouvant parcourir les Archipels.
 * [[L'appel de la montagne foudroyée]], dans la vision de [[Brombrix]] où la Dragonne élimine plusieurs navires Forgeliers et provoque son naufrage.
 * [[A la recherche de la Marque]], où nos héros visitent son antre et découvre qu'elle sert [[Kalynr]] et voulait devenir, ou est devenue, une Dracoliche.
+== Présence ==
+* [[Combat au sommet]], dans la vision de [[Schabernack]] où l'Ame de la [[Fille des Orages]] est emportée.
