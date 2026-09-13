@@ -1,0 +1,87 @@
+{| class="wikitable"
+!colspan="2"|Combat au sommet
+|-
+|Campagne
+|[[Campagne des Archipels]]
+|-
+|Arc
+|Le trésor des Brumes Mortelles
+|-
+|Episode
+|3x14
+|-
+|Date
+|13 septembre 2026
+|-
+| Avec
+| [[Schabernack]] · [[Brombrix]]
+|-
+| Lieu
+| Pic Foudroyé (Fer'Hala)
+|-
+| Antagoniste(s)
+| [[Helgast]] · Empire Hobgobelin · [[Agatrid]] · [[Druzza]]
+|-
+!colspan="2"| Ordre
+|-
+|Précédent
+|Suivant
+|-
+|[[Attaques dans les escaliers]]
+|
+|}
+
+= Déroulement =
+== Resister à l'attaque des deux géants  ==
+== Exploiter l'opposition des géants ==
+== Affrontement pour la marque ==
+== Vision de l'Ame de la Fille des Orages ==
+== La suite de l'aventure ==
+== Ce qui se passe ailleurs ==
+
+
+= Personnages = 
+== Déjà connus ==
+* [[Mirork]], jeune pirate demi-orc vénal à la recherche d'un trésor.
+* [[Angevin Holomor]], barde humain habitué de Fer'Hala et chercheur d'histoires à raconter.
+* [[Quylinn]], la goliath druidesse souhaitant mettre fin aux foudres qui frappent l'ile.
+* [[Relukkas]], araakokra membre du Calice d'Argent.
+* [[Agatrid]] le géant, contaminé et devenu zombi, meurt dans le combat tué par [[Brombrix]].
+* [[Helgast]] le Cyclope, serviteur de [[Bralgoth]] le Maitre des Cyclones.
+* Capitaine [[Druzza]], donnant des ordres aux soldats gobelours pour assister [[Helgast]].
+* [[Shangala Caradoom]], apperçue dans la vision de la Marque des Tempêtes.
+* [[Meluni]], la Dracoliche, apperçue dans la vision de la Marque des Tempêtes.
+
+== Mentionnés ==
+* La [[Fille des Orages]],  que chercheraient les prétendants à la couronne royale [[Agatrid]] et [[Helgast]].
+* [[Xorn]], quand [[Schabernack]] révèle l'origine de son équipage à [[Quylinn]]. 
+
+
+
+= Notes =
+* L'aventure se déroule le 30° jour après le naufrage.
+* La Grande Tempète Orientale était apporté par le Maitre des Cyclones [[Bralgoth]] et s'est retirée après la vision de la marque des tempêtes.
+* [[Agatrid]] est tué, rongé par la maladie, décapité par [[Brombrix]].
+* [[Helgast]] est récupéré par [[Bralgoth]] à la fin du combat.
+* [[Brombrix]] révèle à [[Relukkas]] qu'il est un "gentil" pirate, oeuvrant pour liberer la [[Fille des Orages]] ainsi que protéger les faibles.
+* [[Quylinn]] propose aux héros de réveler leur victoire à Buv Chantorage, son mentor, et voir si il lui conseillera de les accompagner.
+* Le Navire Vert de l'Armada de [[Xorn]] a été largement frappé par la marine de l'Empire, interrompant leur recherche du Disque.
+* [[Razug]] et [[Finn Aldon]] se sont fait capturés par l'Empire.
+* 1150 xp
+
+== Objectifs ==
+* L'objectif "Liberer la Marque des Tempêtes" a été accompli.
+* L'objectif "Rencontrer Buv Chantorage au Campement pour recruter Quylinn" a été ajouté.
+* L'objectif "Liberer Razug" a été ajouté.
+* L'objectif "Liberer l'Ame de la Fille des Orages" a été ajouté.
+
+
+== Blessures & fatigue ==
+Personne n'a été blessé ou assommé. 
+
+== Conséquences ==
+* La Grande Tempête s'est retiré.
+* Les éclairs cessent de frapper Fer'Hala.
+* L'un des rivals pour la Couronne a été tué.
+* La Capitaine [[Druzza]] a toujours l'opportunité de récuperer la Peste Zombiesque.
+* L'Empire peut prétendre être à l'origine de la fin de la tempete et de la foudre.
