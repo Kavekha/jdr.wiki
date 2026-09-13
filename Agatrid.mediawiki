@@ -25,7 +25,7 @@
 | Fer'Hala (Base d'opérations)
 |-
 |Connexions
-| ?
+| [[Helgast]]
 |-
 |Affiliations connues
 | Royaumes Géants
@@ -39,8 +39,10 @@
 !colspan="2"|Statut
 |-
 |statut
-|Vivant
+| Décapité durant le [[Combat au sommet]].
 |-
+|Tué par
+| [[Brombrix]]
 !colspan="2"|Apparitions
 |-
 |Campagne
@@ -53,10 +55,10 @@
 |[[Les Révelations de l'Oracle]]
 |-
 |Dernière rencontre
-|[[Attaques dans les escaliers]]
+|[[Combat au sommet]]
 |-
 |Nombre de sessions
-|2
+|3
 |}
 
 = Apparence =
@@ -72,7 +74,7 @@ Il est responsable de la destruction de plusieurs habitations, ce qui permets à
 D'après les écrits trouvés par [[Schabernack]] sous le Temple, [[Agatrid]] aurait receuilli [[Filifar]] pour récuperer des Savants et les lui conduire dans la ville principale de l'Ile de Fer'Hala. 
 
 == Ile de Fer'Hala ==
-Nos héros croisent sa route pour la récupération de la Marque des Tempêtes, au sommet du Pic Foudroyé au dessus des Cryptes de la Liche [[Shangala Caradoom]].
+Nos héros croisent sa route pour la récupération de la Marque des Tempêtes, au sommet du Pic Foudroyé au dessus des Cryptes de la Liche [[Shangala Caradoom]]. Il sera mordu par un zombie et décapité par [[Brombrix]]. 
 
 
 = Apparitions =
@@ -84,3 +86,4 @@ Nos héros croisent sa route pour la récupération de la Marque des Tempêtes, 
 * [[Chasse à la Goule]], où on découvre qu'il a recruté [[Filifar]] pour capturer des savants, dont [[Thrys]]. 
 * [[Un étrange acceuil]], où on apprends qu'il explore les Cryptes à la recherche d'un trésor ou des artefacts liés aux Géants ou à la Liche de Fer'Hala.
 * [[Attaques dans les escaliers]], où il escalade le Pic Foudroyé pour s'emparer de la Marque des Tempêtes. 
+* [[Combat au sommet]], où il affronte nos héros et est tué par [[Brombrix]]. 
