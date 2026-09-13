@@ -53,10 +53,10 @@
 |[[Invités de l'Empire]]
 |-
 |Dernière rencontre
-|[[L'appel de la montagne foudroyée]]
+|[[Combat au sommet]]
 |-
 |Nombre de sessions
-|2
+|3
 |}
 
 = Apparence =
