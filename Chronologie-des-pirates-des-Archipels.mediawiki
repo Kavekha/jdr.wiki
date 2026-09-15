@@ -75,4 +75,8 @@ Cette chronologie suit les aventures du pirate [[Schabernack]] et son complice [
 | Jour 100 (28)
 | La Cage de la [[Fille des Orages]] est découverte lors de l'exploration des Cryptes de la liche.
 | [[A la recherche de la Marque|3x12]]
+|-
+| Jour 102 (30)
+| Le géant [[Agatrid]] est tué, la Marque des Tempêtes est obtenue par [[Schabernack]], l'emplacement de l'Ame de la [[Fille des Orages]] lui est révélé ainsi qu'au cyclope [[Helgast]]. La Grande Tempête et les Foudres prennent fin sur Fer'Hala.
+| [[Combat au sommet|3x14]]
 |}
