@@ -56,10 +56,10 @@
 |[[Le Naufrage du Goellant Sanguinaire]]
 |-
 |Dernière rencontre
-|[[Attaques dans les escaliers]]
+|[[Combat au sommet]]
 |-
 |Sessions
-|13
+|14
 |}
 
 = Apparence =
@@ -83,17 +83,17 @@
 * Baguette de mage de guerre +1
 * Amulette de cicatrisation
 * Tatouage de la Mascarade
+* Marque de la Tempête (Dormante)
 
 
 == Motivations ==
 === En cours ===
 * Venger sa famille et son village en tuant le capitaine [[Xorn]].   
 * Trouver le trésor des Brumes Mortelles.
-* Liberer la Marque de Tempête
-* Resoudre le mystère de l'emprisonnement de la [[Fille des Orages]].
 
 === Accomplies ===
 * Rencontrer l' [[Oracle]].
 * Trouver un bateau.
 * Recruter un équipage.
-
+* Liberer la Marque de Tempête
+* Resoudre le mystère de l'emprisonnement de la [[Fille des Orages]].
