@@ -56,10 +56,10 @@
 |[[Le Naufrage du Goellant Sanguinaire]]
 |-
 |Dernière rencontre
-|[[Attaques dans les escaliers]]
+|[[Combat au sommet]]
 |-
 |Sessions
-| 13
+| 14
 |}
 
 = Apparence =
@@ -92,9 +92,11 @@ a l'aventure n°12,j'ai trouver un bouclier d'une ancienne guerriere forgeliere 
 * Bouclier Boomerang, récupéré dans les Cryptes en héritage de la Forgelière Muravia.
 * Armure des Défunts, découvert dans les Cryptes de la liche [[Shangala Caradoom]] comme outil pour interroger les morts.
 
-== Motivations ==
+== Objectifs ==
+=== Actuels ===
 * Etre libre.
 * Eviter de tuer des gens, les proteger.  
 * Sauver le Monde, c'est son Destin !
+=== Accomplis ===
 * Explorer la Crypte de la liche [[Shangala Caradoom]]
 * Liberer la [[Fille des Orages]] 
