@@ -25,7 +25,7 @@
 | Thur-Na-Rog
 |-
 |Connexions
-|[[Xorn]] · [[Malori]]
+|[[Xorn]] · [[Malori]] · [[Adrick]]
 |-
 |Affiliations connues
 |[[Equipage du Goellant Sanguinaire]]
@@ -53,13 +53,14 @@
 |[[Le Naufrage du Goellant Sanguinaire]]
 |-
 |Dernière rencontre
-|[[Chasse à la goule]]
+|[[A la lumière des feux d'artifice]]
 |-
 |Nombre de sessions
-|4
+|5
 |}
 
 = Apparence =
+Un demi-elfe taciturne avec deux cimetères. 
 
 = Aventures =
 == Thu-Na-Rog, l'île du Naufrage ==
@@ -68,9 +69,15 @@ Jeshol fait parti des survivants du naufrage du Goellant Sanguinaire. Il n'a pas
 == Ile de l'Oracle ==
 Il cherche nos héros sur l'Ile de l'Oracle, ainsi que [[Finn Aldon]]. Son bateau, gardé par [[Malori]], est saboté par [[Brombrix]]. Le bateau coule lorsqu'il poursuit nos héros, l'obligeant à mettre en place un radeau de secours.
 
+== Fer'Hala ==
+Il travaille à l'évasion de [[Finn Aldon]] de l'Observatoire, tandis que le groupe de héros cherche à libérer [[Razug]]. 
+
+
 = Apparitions =
 == Présence ==
 * De [[Le Naufrage du Goellant Sanguinaire]] à [[Quartier Libre]].
 * Pendant [[Chasse à la Goule]].
+* [[A la lumière des feux d'artifice]]
+
 == Mentionné ==
 * [[Un étrange acceuil]]
