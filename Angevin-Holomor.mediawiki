@@ -13,10 +13,10 @@
 | Humain
 |-
 |Classe
-| Barde NPC
+| Barde du Collège du Savoir
 |-
 |Niveau
-| 2
+| 3
 |-
 |Age
 |26 ans.
