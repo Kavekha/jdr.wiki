@@ -13,10 +13,10 @@
 | Demi-Orc
 |-
 |Classe
-| Berserk NPC
+| Berserk
 |-
 |Niveau
-| 2
+| 3
 |-
 |Age
 | 19 ans.
