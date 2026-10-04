@@ -56,10 +56,10 @@
 |[[Le Naufrage du Goellant Sanguinaire]]
 |-
 |Dernière rencontre
-|[[Combat au sommet]]
+|[[A la lumière des feux d'artifice]]
 |-
 |Nombre de sessions
-|14
+|15
 |}
 
 = Apparence =
@@ -71,6 +71,9 @@ Mirork fait parti des derniers recrues de l'équipage du Goellant Sanguinaire du
 == Blessures & fatigue ==
 * Mirork a été assommé par le Squelette Géant lors de l'exploration des Cryptes de la Liche [[Shangala Caradoom]].
 
+== Informations ==
+* Semble detester les Drakeides qu'il appelle esclavagistes.
+
 = Apparitions =
 == Présence ==
-* De [[Le Naufrage du Goellant Sanguinaire]] à [[Combat au sommet]].
+* De [[Le Naufrage du Goellant Sanguinaire]] à [[A la lumière des feux d'artifice]].
