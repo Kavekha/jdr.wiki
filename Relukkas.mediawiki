@@ -13,13 +13,13 @@
 | Aarakocra
 |-
 |Classe
-| Rodeur NPC
+| Rodeur Chasseur
 |-
 |Niveau
-| 2 
+| 3
 |-
 |Age
-| Inconnu
+| 12 ans
 |-
 |Lieu
 | Thu-Na-Rog (En mission) · Fer'Hala
