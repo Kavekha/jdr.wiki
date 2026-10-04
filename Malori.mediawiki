@@ -53,10 +53,10 @@
 |[[Le Naufrage du Goellant Sanguinaire]]
 |-
 |Dernière rencontre
-|[[Chasse à la goule]]
+|[[A la lumière des feux d'artifice]]
 |-
 |Nombre de sessions
-|4
+|5
 |}
 
 = Apparence =
@@ -75,5 +75,7 @@ Le capitaine [[Xorn]] pour punition lui a imposé de partir avec [[Jeshol]] pour
 == Présence ==
 * De [[Le Naufrage du Goellant Sanguinaire]] à [[Quartier Libre]].
 * De [[Chasse à la goule]].
+* [[A la lumière des feux d'artifice]]
 == Mentionné ==
 * [[Un étrange acceuil]]
+
