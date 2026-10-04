@@ -13,10 +13,10 @@
 | Goliath des Tempêtes
 |-
 |Classe
-| Druidesse NPC
+| Druidesse du Cercle de la Lune
 |-
 |Niveau
-| 2 
+| 3
 |-
 |Age
 | La vingtaine
