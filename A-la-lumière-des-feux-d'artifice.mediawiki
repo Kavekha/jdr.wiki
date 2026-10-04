@@ -20,7 +20,7 @@
 | Montagnes de Fer'Hala · Aruugaren · L'Observatoire
 |-
 | Antagoniste(s)
-| Empire Hobgobelin · [[Jeshol]]
+| Empire Hobgobelin · [[Jeshol]] · Shelgik
 |-
 !colspan="2"| Ordre
 |-
@@ -32,7 +32,25 @@
 |}
 
 = Déroulement =
-
+== Retour à la ville ==
+* Decision de se rendre à Aruugaren plutot qu'au camp de Guerel'Teren. [[Quylinn]] les accompagne.
+* Le groupe croise une patrouille, et [[Brombrix]] les mets au défi. Le groupe intervient et emprisonne le chef de patrouille.
+* [[Brombrix]] et [[Mirork]] se cachent dans un chariot pour entrer dans la capitale. [[Mirork]] est reperé. [[Schabernack]] déguisé en Hobgobelin intervient avant que les renforts gobelours interviennent.
+== Retrouver Thrys ==
+* C'est la fête dans la ville à la gloire du Commandant [[Marek Skarr]].
+* Le groupe apprends la capture de [[Razug]] et son emprisonnement à la prison de l'Observatoire. 
+* Au Comptoir, le groupe retrouve [[Thrys]]. Elle partage avec eux des objets magiques.
+* Elle explique qu'elle a appris l'emprisonnement de [[Finn Aldon]] et a commencé à recruter [[Jeshol]] et sa troupe.
+* Elle craint que [[Moussemendel]] les trahissent auprès du commandant [[Marek Skarr]] : le groupe vole un peu d'or et des potions.
+== Préparatifs ==
+* Le groupe croise [[Jeshol]] sur le chemin vers l'auberge des Survivants de l'Observatoire.
+* A l'auberge, en mentant sur son lien avec [[Xorn]], [[Schabernack]] parvient à acheter un plan de la prison.
+* Le groupe prépare un plan d'action.
+* [[Relukkas]], [[Quylinn]], [[Mirork]] et [[Thrys]] sont laissés en arrière pour assurer les diversions nécessaires.
+* [[Brombrix]], [[Schabernack]] et [[Angevin Holomor]] volent une barque et pénètrent dans les sous-sols abandonnés de l'Observatoire.
+== Les sous-sols ==
+* Dans l'obscurité, le trio est attaqué par des Perceurs et une Mante Obscure. 
+* Le groupe trouve le passage vers les cellules abandonnées, mais doit faire face à un Poudding Noir acide.
 
 = Personnages = 
 == Déjà connus ==
@@ -45,6 +63,7 @@
 
 == Nouveaux ==
 * [[Fargrum]], Ogre-Zombi de l'équipage de la Capitaine Banshee [[Morwenne]].
+* Shelgik, Hobgobelin tête de patrouille, assommé et volé de son équipement.
 
 == Mentionnés ==
 * Capitaine [[Druzza]], donnant des ordres aux soldats gobelours pour assister [[Helgast]].
@@ -57,10 +76,11 @@
 
 
 = Notes =
-* 1100 xp (11 250xp)
+* 1100 xp (11.250xp)
 
 == Objectifs ==
-Aucune progression. 
+* Nos héros ont récupéré [[Thrys]].
+* Nos héros ont pénétrés dans la prison de l'Observatoire.
 
 
 == Blessures & fatigue ==
@@ -68,3 +88,5 @@ Personne n'a été blessé ou assommé.
 
 == Conséquences ==
 * [[Jeshol]] et ses équipiers savent que [[Schabernack]] et [[Brombrix]] sont présents à Aruugaren.
+* La patrouille du Hobgobelin Shelgik a rencontré le groupe.
+* [[Moussemendel]] l'auto-gnome a été volé par [[Thrys]] et ses compères, et leur en voudra certainement.
