@@ -56,10 +56,10 @@
 |[[Plans B]]
 |-
 |Dernière rencontre
-|[[Un étrange acceuil]]
+|[[A la lumière des feux d'artifice]]
 |-
 |Nombre de sessions
-|5
+|6
 |}
 
 = Apparence =
@@ -80,6 +80,7 @@ Elle est libérée par nos héros et travaille au comptoir Nain avec [[Moussemen
 = Apparitions =
 == Présence ==
 * De [[Plans B]] à [[Un étrange acceuil]]
+* [[A la lumière des feux d'artifice]], où elle rejoint à nouveau l'équipage.
 
 = Notes =
 * Assommée par l'otyugh lors de l'évasion de l'Oubliette. Elle manque d'y mourir. 
