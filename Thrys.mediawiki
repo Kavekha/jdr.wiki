@@ -13,10 +13,10 @@
 | Naine
 |-
 |Classe
-| Aucune
+| Artificière Cartographe
 |-
 |Niveau
-| 0 ( 9 pv )
+| 3
 |-
 |Age
 | 18 ans.
