@@ -53,10 +53,10 @@
 |[[Le Naufrage du Goellant Sanguinaire]]
 |-
 |Dernière rencontre
-|[[Chasse à la goule]]
+|[[A la lumière des feux d'artifice]]
 |-
 |Nombre de sessions
-|4
+|5
 |}
 
 = Apparence =
@@ -73,5 +73,7 @@ Adrick est aux cotés de [[Jeshol]] lors de la course poursuite de nos héros. L
 == Présence ==
 * De [[Le Naufrage du Goellant Sanguinaire]] à [[Un visage dans la tempete]]
 * Pendant [[Chasse à la goule]].
+* [[A la lumière des feux d'artifice]]
+
 == Mentionné ==
 * [[Un étrange acceuil]]
