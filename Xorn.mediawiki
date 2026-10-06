@@ -7,7 +7,7 @@
 !colspan="2"|Informations
 |-
 | Autres noms 
-| Le Capitaine
+| Le Capitaine · Le Protégé de l' [[Immortel]] · Le Bras d'Acier · Le Pistolier de la Mort
 |-
 |Ascendance
 | Humain
@@ -16,7 +16,7 @@
 | Occultiste (Protégé du Non-Mort).  
 |-
 |Niveau
-| 6
+| ?
 |-
 |Age
 | 43 ans.
@@ -25,10 +25,10 @@
 | ?
 |-
 |Connexions
-|[[Equipage du Goellant Sanguinaire]] · [[Finn Aldon]]
+|[[Equipage du Goellant Sanguinaire]] · [[Finn Aldon]] · [[Morwenne]]
 |-
 |Affiliations connues
-|[[Equipage du Goellant Sanguinaire]] · L' [[immortel]] 
+|[[Equipage du Goellant Sanguinaire]] · L' [[immortel]] · Corsaire Fantôme
 |-
 |Position
 |Capitaine du Goellant Sanguinaire
@@ -60,7 +60,7 @@
 |}
 
 = Apparence =
-
+Une barbe noire épaisse, des petits yeux cruels. Un bras en métal et un pistolet accroché à son torse.
 
 = Thu-Na-Rog, l'île du Naufrage =
 Le naufrage du Goellant Sanguinaire lui a couté une partie de son trésor, de son équipage et l'Armure Vivante [[Brombrix]] qu'il venait de récuperer avec [[Finn Aldon]], à cause de la trahison de [[Schabernack]]. 
@@ -75,3 +75,4 @@ Le naufrage du Goellant Sanguinaire lui a couté une partie de son trésor, de s
 * [[Un étrange acceuil]]
 * [[A la recherche de la Marque]], où l'on apprends par les statues du temple de [[Kalynr]] que l' [[Immortel]] est son Protecteur.
 * [[Combat au sommet]], où [[Schabernack]] révèle à [[Quylinn]] l'origine de son équipage.
+* [[A la lumière des feux d'artifice]], comme allié de [[Morwenne]] mais aussi pour obtenir un prix sur la carte de l'Observatoire à l'auberge des Survivants de l'Observatoire.
