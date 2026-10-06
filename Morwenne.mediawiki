@@ -1,0 +1,72 @@
+{| class="wikitable"
+!colspan="2"| Morwenne
+|-
+|Type
+|NPC
+|-
+!colspan="2"|Informations
+|-
+| Autres noms 
+| La Capitaine Banshee · La Lame Umbrale
+|-
+|Ascendance
+| ?
+|-
+|Classe
+| ?
+|-
+|Niveau
+| ?
+|-
+|Age
+| ? ans.
+|-
+|Lieu
+| Aruugaren (Fer'Hala)
+|-
+|Connexions
+|[[Xorn]] · [[Fargrum]]
+|-
+|Affiliations connues
+| Le Corsaire Fantôme (Armada de [[Xorn]])
+|-
+|Position
+| Capitaine du Corsaire Fantôme
+|-
+|Religion
+| Inconnue
+|-
+!colspan="2"|Statut
+|-
+|statut
+|Morte-Vivante
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+||[[Campagne des Archipels]]
+|-
+|Mentionné dans
+|[[A la lumière des feux d'artifice]]
+|-
+|Première rencontre
+|
+|-
+|Dernière rencontre
+|
+|-
+|Nombre de sessions
+|0
+|}
+
+= Apparence =
+Elle n'a pas été rencontrée.
+
+= Aventures =
+== Fer'Hala ==
+Nos héros rencontrent l'ogre zombi [[Fargrum]], qui mentionne pour la première fois le Corsaire Fantôme et sa terrifiante capitaine.
+
+
+= Apparitions =
+== Mentionné ==
+* [[A la lumière des feux d'artifice]], comme capitaine de l'équipage de [[Fargrum]].
