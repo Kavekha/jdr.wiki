@@ -56,7 +56,7 @@
 |[[Invités de l'Empire]]
 |-
 |Dernière rencontre
-|[L'appel de la montagne foudroyée]]
+|[[L'appel de la montagne foudroyée]]
 |-
 |Nombre de sessions
 |8
@@ -81,7 +81,9 @@ Quand l'une des entrées des Cryptes de la liche [[Shangala Caradoom]], il crain
 
 = Apparitions =
 == Présence ==
-* Depuis [[Invités de l'Empire]] jusqu'à [[L'appel de la montagne foudroyée]]
+* Depuis [[Invités de l'Empire]] jusqu'à [[L'appel de la montagne foudroyée]] où il craint la mort par les Mort-Vivants et retourne à Aruugaren.
+== Mentionné ==
+* [[A la lumière des feux d'artifice]], où l'on apprends qu'il a été capturé par l'Empire et enfermé à l'Observatoire.
 
 = Notes =
 * Assommé par les Gardes Gobelours de l'Oubliette pendant [[Invités de l'Empire]].
