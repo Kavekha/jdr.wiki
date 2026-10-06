@@ -83,7 +83,7 @@
 == Objectifs ==
 * Nos héros ont récupéré [[Thrys]].
 * Nos héros ont pénétrés dans la prison de l'Observatoire.
-* L'objectif "Libérer [[Razug]] a été ajouté.
+* L'objectif "Libérer [[Razug]]" a été ajouté.
 * L'objectif "Trouver une source d'energie féerique pour [[Trylver]]" a été ajouté.
 
 
