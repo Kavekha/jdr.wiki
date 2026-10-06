@@ -16,7 +16,7 @@
 | Guerrier
 |-
 |Niveau
-| 4
+| 5
 |-
 |Age
 | 25 ans.
