@@ -47,7 +47,7 @@
 ||[[Campagne des Archipels]]
 |-
 |Mentionné dans
-|[[Traque en haute mer]]
+|[[Chasse à la goule]]
 |-
 |Première rencontre
 |[[Traque en haute mer]]
@@ -72,4 +72,5 @@ L'autognome fait parti des prisonniers du culte de [[Pallagorn]] pour le compte 
 == Présence ==
 * De [[Traque en haute mer]] à [[Un étrange acceuil]], quand nos héros le libèrent et le conduisent à Fer'Hala.
 == Mentionné ==
+* [[Chasse à la goule]], où le Comptoir Nain propose une récompense pour qui le trouvera après sa disparition.
 * [[A la lumière des feux d'artifice]].
