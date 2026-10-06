@@ -1,0 +1,72 @@
+{| class="wikitable"
+!colspan="2"| Marek Skarr
+|-
+|Type
+|NPC
+|-
+!colspan="2"|Informations
+|-
+| Autres noms 
+| Commandant Marek Skarr le Glorieux, Vainqueur de l'Esprit de la Liche
+|-
+|Ascendance
+| Hobgobelin
+|-
+|Classe
+| ?
+|-
+|Niveau
+| ?
+|-
+|Age
+| ? ans.
+|-
+|Lieu
+| Aruugaren (Fer'Hala)
+|-
+|Connexions
+|[[Druzza]] · [[Tazzik Drokthar]]
+|-
+|Affiliations connues
+| Second Empire Hobgobelin
+|-
+|Position
+| Commandant de Fer'Hala
+|-
+|Religion
+| Impériale
+|-
+!colspan="2"|Statut
+|-
+|statut
+|Vivant
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+||[[Campagne des Archipels]]
+|-
+|Mentionné dans
+|[[A la lumière des feux d'artifice]]
+|-
+|Première rencontre
+|
+|-
+|Dernière rencontre
+|
+|-
+|Nombre de sessions
+|0
+|}
+
+= Apparence =
+Il n'a pas été rencontré.
+
+= Aventures =
+== Fer'Hala ==
+Le Commandant de Fer'Hala s'est approprié la gloire de nos héros après la fin de la Marque de la Tempête et des éclairs qui dévastaient la région.
+
+
+= Apparitions =
+== Mentionné ==
+* [[A la lumière des feux d'artifice]], lors de la fête en son honneur.
