@@ -1,0 +1,72 @@
+{| class="wikitable"
+!colspan="2"| Fargrum
+|-
+|Type
+|NPC
+|-
+!colspan="2"|Informations
+|-
+| Autres noms 
+| L'Ogre qui pue
+|-
+|Ascendance
+| Zombie (Ogre)
+|-
+|Classe
+| Barbare
+|-
+|Niveau
+| 5
+|-
+|Age
+| 22 ans.
+|-
+|Lieu
+| Aruugaren (Fer'Hala)
+|-
+|Connexions
+|[[Jeshol]] · [[Morwenne]]
+|-
+|Affiliations connues
+| Le Corsaire Fantôme (Armada de [[Xorn]])
+|-
+|Position
+| Mousaillon
+|-
+|Religion
+| Inconnue
+|-
+!colspan="2"|Statut
+|-
+|statut
+| Mort-Vivant
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+||[[Campagne des Archipels]]
+|-
+|Mentionné dans
+|[[A la lumière des feux d'artifice]]
+|-
+|Première rencontre
+|[[A la lumière des feux d'artifice]]
+|-
+|Dernière rencontre
+|[[A la lumière des feux d'artifice]]
+|-
+|Nombre de sessions
+|1
+|}
+
+= Apparence =
+Un ogre à la peau putride, et dont un oeil manque de tomber à chaque fois.
+
+= Aventures =
+== Fer'Hala ==
+Il est rencontré en compagnie de [[Jeshol]] et son groupe dans la ville d'Aruugaren, pendant les fêtes en l'honneur de [[Marek Skarr]], alors qu'ils préparent l'évasion de [[Finn Aldon]].
+
+
+= Apparitions =
+== Présence ==
+* [[A la lumière des feux d'artifice]], lorsqu'il croise avec [[Jeshol]] nos héros pendant les préparatifs de l'évasion de [[Finn Aldon]].
