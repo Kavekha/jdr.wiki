@@ -1,0 +1,76 @@
+{| class="wikitable"
+!colspan="2"|Trylver
+|-
+|Type
+|NPC
+|-
+!colspan="2"|Informations
+|-
+| Autres noms 
+| Gemme des Tenebres
+|-
+|Ascendance
+| Fae?
+|-
+|Classe
+| ?
+|-
+|Niveau
+| ?
+|-
+|Age
+| ?
+|-
+|Lieu
+| L'Oubliette (Ile de l'Oracle)
+|-
+|Connexions
+|[[Brombrix]] 
+|-
+|Affiliations connues
+|[[Equipage du Goellant Sanguinaire]] · Empire Hobgobelin (Anciennement)
+|-
+|Position
+| Objet magique · Gardien féerique de l'Oubliette
+|-
+|Religion
+| Inconnue
+|-
+!colspan="2"|Statut
+|-
+|statut
+|Vivant
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+||[[Campagne des Archipels]]
+|-
+|Mentionné dans
+|[[Plans B]]
+|-
+|Première rencontre
+|[[Plans B]]
+|-
+|Dernière rencontre
+|[[A la lumière des feux d'artifice]]
+|-
+|Nombre de sessions
+|6
+|}
+
+= Apparence =
+Une silhouette de fumée avec des yeux lumineux vivant dans une gemme. 
+
+= Aventures =
+== Ile de l'Oracle ==
+L'Oubliette utilise une sombre fumée mortelle pour maitriser les prisonniers : [[Brombrix]] parvient à la capturer avec la Gemme d'Illumination modifiée par [[Thrys]]. Il croit appercevoir dans la gemme des yeux et donne à l'habitant le nom de Trylver.
+
+== Fer'Hala ==
+L'étude de [[Thrys]] au Comptoir-Nain permets de réveler l'origine faerique de Trylver et reveler la nécessité de récuperer de l'energie féerique pour le renforcer.
+
+
+= Apparitions =
+== Présence ==
+* [[Plans B]] à [[Un étrange acceuil]], où [[Brombrix]] l'enferme dans la gemme d'illumination.
+* [[A la lumière des feux d'artifice]], où l'on découvre son apparence.
