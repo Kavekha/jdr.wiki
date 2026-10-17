@@ -56,10 +56,10 @@
 |[[Invités de l'Empire]]
 |-
 |Dernière rencontre
-|[[L'appel de la montagne foudroyée]]
+|[[La Grande évasion]]
 |-
 |Nombre de sessions
-|8
+|9
 |}
 
 = Apparence =
@@ -77,14 +77,16 @@ Il est aidé par [[Brombrix]] lorsqu'ils doivent trouver refuge dans les cellule
 
 == Fer'Hala ==
 Quand l'une des entrées des Cryptes de la liche [[Shangala Caradoom]], il craint d'y rencontrer son destin dévoilé par l' [[Oracle]] : être tué par des morts-vivants. Il décide de revenir à la capitale en compagnie de [[Finn Aldon]], et de s'en séparer comme demandé par [[Schabernack]].
+Capturé par l'Empire, il est libéré par nos héros. 
 
 
 = Apparitions =
 == Présence ==
 * Depuis [[Invités de l'Empire]] jusqu'à [[L'appel de la montagne foudroyée]] où il craint la mort par les Mort-Vivants et retourne à Aruugaren.
 == Mentionné ==
-* [[A la lumière des feux d'artifice]], où l'on apprends qu'il a été capturé par l'Empire et enfermé à l'Observatoire.
+* [[A la lumière des feux d'artifice]] à [[La Grande évasion]], où il est enfermé à l'Observatoire puis libéré par ses compagnons.
 
 = Notes =
 * Assommé par les Gardes Gobelours de l'Oubliette pendant [[Invités de l'Empire]].
-* Assomé par un otyugh lors de l'évasion de l'Oubliette. 
+* Assommé par un otyugh lors de l'évasion de l'Oubliette. 
+* Assommé par les gardes Gobelours et chevaliers Hobgobelins de [[Druzza]] de l'Observatoire.
