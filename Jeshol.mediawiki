@@ -72,12 +72,14 @@ Il cherche nos héros sur l'Ile de l'Oracle, ainsi que [[Finn Aldon]]. Son batea
 == Fer'Hala ==
 Il travaille à l'évasion de [[Finn Aldon]] de l'Observatoire, tandis que le groupe de héros cherche à libérer [[Razug]]. 
 
+= Notes =
+* Il est assommé par [[Angevin Holomor]] lors de [[La Grande évasion]] de l'Observatoire. 
 
 = Apparitions =
 == Présence ==
 * De [[Le Naufrage du Goellant Sanguinaire]] à [[Quartier Libre]].
 * Pendant [[Chasse à la Goule]].
-* [[A la lumière des feux d'artifice]]
+* [[A la lumière des feux d'artifice]] et [[La Grande évasion]], pendant la libération de [[Finn Aldon]].
 
 == Mentionné ==
 * [[Un étrange acceuil]]
