@@ -53,14 +53,14 @@
 |[[Invités de l'Empire]]
 |-
 |Dernière rencontre
-|[[Combat au sommet]]
+|[[La Grande évasion]]
 |-
 |Nombre de sessions
-|3
+|4
 |}
 
 = Apparence =
-Une femme forte à la peau rouge éclatante, cheveux courts et bleutés. Deux grandes boucles d'oreille. Rapière. 
+Une femme forte à la peau rouge bleuté et une crinière rougeoyante. Deux grandes boucles d'oreille. Rapière. 
 
 = Aventures =
 == l'Ile de l'Oracle ==
@@ -75,5 +75,7 @@ Elle escorte [[Helgast]] le Cyclope sur l'île, et apporte les avis de recherche
 == Présence ==
 * [[Invités de l'Empire]], elle capture nos héros et les conduit à l'Oubliette.
 * [[L'appel de la montagne foudroyée]], où nos héros assistent à son arrivée en compagnie du cyclope [[Helgast]] à l'ile Fer'Hala.
+* [[La Grande évasion]], où elle assiste [[Serevandes]] contre nos héros et l'évasion de [[Razug]]. Ses chevaliers sauvent la dernière Capsule. 
+
 == Mentionnée ==
 * [[A la lumière des feux d'artifice]], comme étant revenue à Aarugaren.
