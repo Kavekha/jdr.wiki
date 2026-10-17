@@ -7,16 +7,16 @@
 !colspan="2"|Informations
 |-
 | Autres noms 
-| Le Tortionnaire
+| Le Tortionnaire, aux doigts cruels
 |-
 |Ascendance
 | Tiefelin
 |-
 |Classe
-| Inconnu
+| Occultiste
 |-
 |Niveau
-| ?
+| 7
 |-
 |Age
 | Inconnu
@@ -25,7 +25,7 @@
 | L'Oubliette (Ile de l'Oracle)
 |-
 |Connexions
-| [[Zargoruk]] · [[Tazzik Drokhtar]]
+| [[Zargoruk]] · [[Tazzik Drokhtar]] · [[Druzza]]
 |-
 |Affiliations connues
 | Empire Hobgobelin · Colonie de l'Ile des Predictions (Ile de l'Oracle)
@@ -53,10 +53,10 @@
 |[[Invités de l'Empire]]
 |-
 |Dernière rencontre
-|[[Invités de l'Empire]]
+|[[La Grande évasion]]
 |-
 |Nombre de sessions
-|1
+|2
 |}
 
 = Apparence =
@@ -64,8 +64,9 @@ La créature a la peau violette et sur les os tant elle est maigichonne, presque
 
 = Aventures =
 == Ile de l'Oracle ==
-Le tieffelin s'attache à poser les questions importantes à [[Brombrix]], notamment comprendre la raison de la présence du Forgelier et si l'Accord entre l'Empire et la [[Voix de la Tempete]] tient toujours. Il obtient des informations aussi sur la destination supposé du groupe de [[Schabernack]] et la fausse information, à laquelle il croit, d'un talisman que le Forgelier ou le capitaine [[Xorn]] rechercherait. 
+Le tieffelin s'attache à poser les questions importantes à [[Brombrix]], notamment comprendre la raison de la présence du Forgelier et si l'Accord entre l'Empire et la [[Voix de la Tempête]] tient toujours. Il obtient des informations aussi sur la destination supposé du groupe de [[Schabernack]] et la fausse information, à laquelle il croit, d'un talisman que le Forgelier ou le capitaine [[Xorn]] rechercherait. 
 
 = Apparitions =
 == Présence ==
 * [[Invités de l'Empire]]
+* [[La grande évasion]], où il tente d'experimenter la Peste Zombiesque sur les prisonniers de l'Observatoire. 
