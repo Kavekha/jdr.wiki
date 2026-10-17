@@ -13,10 +13,10 @@
 | Humain
 |-
 |Classe
-| Roublard
+| Magicien
 |-
 |Niveau
-| 1
+| 3
 |-
 |Age
 | 22 ans
@@ -53,10 +53,10 @@
 |[[Le Naufrage du Goellant Sanguinaire]]
 |-
 |Dernière rencontre
-|[[A la lumière des feux d'artifice]]
+|[[La Grande évasion]]
 |-
 |Nombre de sessions
-|5
+|6
 |}
 
 = Apparence =
@@ -73,7 +73,7 @@ Adrick est aux cotés de [[Jeshol]] lors de la course poursuite de nos héros. L
 == Présence ==
 * De [[Le Naufrage du Goellant Sanguinaire]] à [[Un visage dans la tempete]]
 * Pendant [[Chasse à la goule]].
-* [[A la lumière des feux d'artifice]]
+* [[A la lumière des feux d'artifice]] à [[La Grande évasion]] pour la libération de [[Finn Aldon]].
 
 == Mentionné ==
 * [[Un étrange acceuil]]
