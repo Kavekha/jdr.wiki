@@ -53,10 +53,10 @@
 |[[Le Naufrage du Goellant Sanguinaire]]
 |-
 |Dernière rencontre
-|[[L'appel de la montagne foudroyée]]
+|[[La Grande évasion]]
 |-
 |Nombre de sessions
-|6
+|7
 |}
 
 = Apparence =
@@ -75,6 +75,7 @@ Nos héros le retrouvent quand ils libèrent les prisonniers du Joyau des Océan
 == Présence ==
 * De [[Le Naufrage du Goellant Sanguinaire]] à [[Quartier Libre]] au sein de l'équipage du capitaine [[Xorn]].
 * De [[Traque en haute mer]] à [[L'appel de la montagne foudroyée]] au sein de l'équipage du capitaine [[Schabernack]].
+* [[La Grande évasion]], où il est libéré de l'Observatoire par [[Jeshol]] et ses alliés. 
 
 == Mentionné ==
 * [[Chasse à la goule]]
