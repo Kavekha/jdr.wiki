@@ -56,10 +56,10 @@
 |[[Le Naufrage du Goellant Sanguinaire]]
 |-
 |Dernière rencontre
-|[[A la lumière des feux d'artifice]]
+|[[La Grande évasion]]
 |-
 |Sessions
-|15
+|16
 |}
 
 = Apparence =
@@ -72,6 +72,7 @@
 * Un menteur hors pair, très intimidant. 
 * Assommé par [[Jeshol]] lors du [[Le Naufrage du Goellant Sanguinaire]]. 
 * Assommé par les gardes Hobgobelins pendant la tentative d'évasion à l'Oubliette pendant [[Invités de l'Empire]].
+* Assommé par deux fois lors de l'évasion de [[Razug]] à l'Observatoire. 
 
 == Affiche de recherche ==
 * L'Empire Hobgobelin mets 200 pièces d'or sur sa tête, mort ou vif, dans l'Ile de l'Oracle ([[Chasse à la Goule]]).
@@ -95,3 +96,4 @@
 * Recruter un équipage.
 * Liberer la Marque de Tempête
 * Resoudre le mystère de l'emprisonnement de la [[Fille des Orages]].
+* Libérer [[Razug]]
