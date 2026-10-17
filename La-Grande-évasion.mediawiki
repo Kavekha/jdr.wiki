@@ -1,0 +1,80 @@
+{| class="wikitable"
+!colspan="2"|La Grande évasion
+|-
+|Campagne
+|[[Campagne des Archipels]]
+|-
+|Arc
+|Le trésor des Brumes Mortelles
+|-
+|Episode
+|3x16
+|-
+|Date
+|17 octobre 2026
+|-
+| Avec
+| [[Schabernack]] · [[Brombrix]]
+|-
+| Lieu
+| L'Observatoire (Fer'Hala)
+|-
+| Antagoniste(s)
+| [[Serevandes]] · [[Jeshol]] · [[Druzza]]
+|-
+!colspan="2"| Ordre
+|-
+|Précédent
+|Suivant
+|-
+|[[A la lumière des feux d'artifice]]
+|
+|}
+
+= Déroulement =
+== Fuir le Pouding ==
+== Rencontre avec un Fantôme ==
+== L'étage des prisonniers politiques ==
+== Rassemblement de prisonniers ==
+== Le grand combat ==
+== La fuite == 
+
+= Personnages = 
+== Déjà connus ==
+* [[Mirork]], jeune pirate demi-orc vénal à la recherche d'un trésor.
+* [[Angevin Holomor]], barde humain habitué de Fer'Hala et chercheur d'histoires à raconter.
+* [[Quylinn]], la goliath druidesse souhaitant mettre fin aux foudres qui frappent l'ile.
+* [[Relukkas]], araakokra membre du Calice d'Argent.
+* [[Thrys]], naine cartographe.
+* [[Jeshol]], [[Adrick]] et [[Malori]], membres de l'équipage de [[Xorn]].
+* Capitaine [[Druzza]], donnant des ordres aux soldats gobelours pour assister [[Helgast]].
+* [[Finn Aldon]], prisonnier à l'Observatoire comme [[Razug]].
+* [[Razug]], emprisonné à l'Observatoire.
+* [[Serevandes]] aux Doigts Cruels, tortionnaire à la tête des experience sur les prisonniers.
+
+== Mentionnés ==
+* [[Shangala Caradoom]], apperçue dans la vision de la Marque des Tempêtes.
+* [[Xorn]], quand [[Schabernack]] révèle l'origine de son équipage à [[Quylinn]]. 
+* Le Commandant [[Marek Skarr]] le Glorieux, Destructeur de l'Esprit de la Liche.
+
+
+= Notes =
+* 1500 xp (12.750xp)
+
+== Objectifs ==
+* L'objectif "Libérer [[Razug]]" est accompli.
+* L'objectif "Trouver une source d'energie féerique pour [[Trylver]]" a été ajouté.
+
+
+== Blessures & fatigue ==
+* [[Angevin Holomor]] a été assommé.
+* [[Schabernack]] a été assommé deux fois.
+* [[Razug]] a été assommé une fois.
+
+
+== Conséquences ==
+* [[Jeshol]] et ses équipiers ont réussis à sauver [[Finn Aldon]].
+* [[Finn Aldon]] sait désormais que [[Schabernack]] a trahi.
+* [[Brombrix]] a détruit deux des trois capsules de peste zombiesque.
+* Les Chevaliers de [[Druzza]] sont parvenus à sauver la dernière capsule.
+* [[Serevandes]] semble avoir été possédé par le Fantôme de l'Observatoire. 
