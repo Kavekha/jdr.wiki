@@ -53,10 +53,10 @@
 |[[Attaques dans les escaliers]]
 |-
 |Dernière rencontre
-|[[A la lumière des feux d'artifice]]
+|[[La Grande évasion]]
 |-
 |Nombre de sessions
-|3
+|4
 |}
 
 = Apparence =
@@ -74,4 +74,4 @@ Nos héros la libèrent des cellules des Cryptes de la Liche [[Shangala Caradoom
 == Présence ==
 * [[Attaques dans les escaliers]], libérée par [[Brombrix]] de sa cellule.
 * [[Combat au sommet]], pour la récuperation de la Marque et la fin de la Foudre sur Fer'Hala.
-* [[A la lumière des feux d'artifice]], où elle assiste nos héros pour libérer [[Razug]].
+* [[A la lumière des feux d'artifice]] et [[La Grande évasion]], où elle assiste nos héros pour libérer [[Razug]].
