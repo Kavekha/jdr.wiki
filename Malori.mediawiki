@@ -53,10 +53,10 @@
 |[[Le Naufrage du Goellant Sanguinaire]]
 |-
 |Dernière rencontre
-|[[A la lumière des feux d'artifice]]
+|[[La Grande évasion]]
 |-
 |Nombre de sessions
-|5
+|6
 |}
 
 = Apparence =
@@ -75,7 +75,8 @@ Le capitaine [[Xorn]] pour punition lui a imposé de partir avec [[Jeshol]] pour
 == Présence ==
 * De [[Le Naufrage du Goellant Sanguinaire]] à [[Quartier Libre]].
 * De [[Chasse à la goule]].
-* [[A la lumière des feux d'artifice]]
+* [[A la lumière des feux d'artifice]] à [[La Grande évasion]], où il assomme [[Angevin Holomor]] pendant la libération de [[Finn Aldon]].
+
 == Mentionné ==
 * [[Un étrange acceuil]]
 
