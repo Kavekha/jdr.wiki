@@ -56,10 +56,10 @@
 |[[Le Naufrage du Goellant Sanguinaire]]
 |-
 |Dernière rencontre
-|[[A la lumière des feux d'artifice]]
+|[[La Grande évasion]]
 |-
 |Sessions
-| 15
+| 16
 |}
 
 = Apparence =
@@ -80,6 +80,7 @@ a l'aventure n°12,j'ai trouver un bouclier d'une ancienne guerriere forgeliere 
 * Assommé par [[Jeshol]] lors du [[Le Naufrage du Goellant Sanguinaire]]. 
 * Assommé par les Harpies lors de leur voyage vers l'Ile de l'Oracle et sauvé par [[Raxil Firosk]] pendant [[Un visage dans la tempete]]. 
 * Assommé par les gardes Hobgobelins pendant la tentative d'évasion à l'Oubliette pendant [[Invités de l'Empire]].
+* Tué par des tréants dans la forêt de Fer'Hala autour des Cryptes, et ressucité par [[Relukkas]]. 
 
 == Affiche de recherche ==
 * L'Empire Hobgobelin mets 100 pièces d'or à qui donnera des informations conduisant à sa capture en vie. L'affiche est diffusée sur l'Ile de l'Oracle. Elle ne lui ressemble pas assez pour qu'il soit clairement identifié comme un Forgelier ([[Chasse à la Goule]]).
