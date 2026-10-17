@@ -53,10 +53,10 @@
 |[[Quartier libre]]
 |-
 |Dernière rencontre
-|[[A la lumière des feux d'artifice]]
+|[[La Grande évasion]]
 |-
 |Nombre de sessions
-|7
+|8
 |}
 
 = Apparence =
@@ -78,4 +78,4 @@ Nos héros le retrouvent lors de l'échange avec les fidèles de Pallagorn, à l
 == Présence ==
 * [[Quartier libre]], où nos héros mettent l'équipage de [[Xorn]] sur son dos pour le faire partir.
 * De [[Un étrange acceuil]] à [[Combat au sommet]], au sein de l'équipage de [[Schabernack]] et [[Brombrix]] lors de l'exploration de la Crypte. Il rejoint officiellement l'équipage à ce moment-là.
-* De [[A la lumière des feux d'artifice]]..
+* De [[A la lumière des feux d'artifice]] à [[La Grande évasion]].
