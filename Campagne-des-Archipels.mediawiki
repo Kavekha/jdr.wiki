@@ -16,13 +16,13 @@ La chronologie de ces évènements : [[Chronologie des pirates des Archipels]].
 | [[Brombrix]]
 | Guerrier
 | Forgelier
-| 5 (11.260 xp)
+| 5 (12.750 xp)
 |-
 | rowspan="1"|G.
 | [[Schabernack]]
 | Sorcière
 | Humain
-| 5 (11.260 xp)
+| 5 (12.750 xp)
 |-
 |B.
 |[[Lyra]] 
@@ -196,5 +196,5 @@ On gagne aussi de l'experience avec les trésors, selon la quantité.
 | [[Nisski]] · [[Mornok]] · [[Raxil Firosk]] · [[Naugnovi]] · [[Fille des Orages]] · [[Tazzik Drokthar]] · [[Shangala Caradoom]] · [[Meluni]]
 |-
 !Lieux
-|colspan="2"|Thur-Na-Rog · Passage des îlots · Ile de l'Oracle · L'Oubliette · Fer'Hala · Les Cryptes de la Liche
+|colspan="2"|Thur-Na-Rog · Passage des îlots · Ile de l'Oracle · L'Oubliette · Fer'Hala · Les Cryptes de la Liche · L'Observatoire
 |}
