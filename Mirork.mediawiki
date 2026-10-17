@@ -56,10 +56,10 @@
 |[[Le Naufrage du Goellant Sanguinaire]]
 |-
 |Dernière rencontre
-|[[A la lumière des feux d'artifice]]
+|[[La Grande évasion]]
 |-
 |Nombre de sessions
-|15
+|16
 |}
 
 = Apparence =
@@ -76,4 +76,4 @@ Mirork fait parti des derniers recrues de l'équipage du Goellant Sanguinaire du
 
 = Apparitions =
 == Présence ==
-* De [[Le Naufrage du Goellant Sanguinaire]] à [[A la lumière des feux d'artifice]].
+* De [[Le Naufrage du Goellant Sanguinaire]] à [[La Grande évasion]].
