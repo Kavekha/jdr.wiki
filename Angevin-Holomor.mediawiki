@@ -56,22 +56,23 @@
 |[[Traque en haute mer]]
 |-
 |Dernière rencontre
-|[[A la lumière des feux d'artifice]]
+|[[La Grande évasion]]
 |-
 |Nombre de sessions
-|7
+|8
 |}
 
 = Apparence =
 
 = Aventures =
 == Ile de Fer'Hala ==
-Il fait parti des prisonniers du Joyau des Océans destiné à informer [[Agatrid]]. Il est libéré par nos héros et propose de les rejoindre. Il les accompagne dans l'exploration des Cryptes de [[Shangala Caradoom]].
+Il fait parti des prisonniers du Joyau des Océans destiné à informer [[Agatrid]]. Il est libéré par nos héros et propose de les rejoindre. Il les accompagne dans l'exploration des Cryptes de [[Shangala Caradoom]] et l'évasion de [[Razug]] de l'Observatoire.
 
 = Apparitions =
 == Présence ==
-* De [[Traque en haute mer]] à [[A la lumière des feux d'artifice]]
+* De [[Traque en haute mer]] à [[La Grande évasion]]
 
 = Notes =
 == Blessures & fatigue ==
 * Angevin Holomor a été assommé par le Mastodonte Squelettique devant l'entrée des Cryptes de la Liche [[Shangala Caradoom]].
+* Il est assommé par [[Malori]] lors de l'évasion de [[Razug]], après avoir lui-même assomé [[Jeshol]]. 
