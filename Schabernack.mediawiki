@@ -137,7 +137,7 @@ colspan="6" | Progression
 | Création
 !colspan="5"| Doué (Investigation, Intuition, Perception)
 |-
-| Historique (Marin)
+| Historique (Pirate)
 !colspan="5"| Bagarreur de Taverne
 |-
 | Niveau 4 (Stat)
