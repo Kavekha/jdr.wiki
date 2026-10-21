@@ -97,3 +97,53 @@
 * Liberer la Marque de Tempête
 * Resoudre le mystère de l'emprisonnement de la [[Fille des Orages]].
 * Libérer [[Razug]]
+
+= Fiche de personnage = 
+
+{| class="wikitable"
+!colspan="6"|Schabernack
+|-
+|Classe
+|Sorcier des Tempêtes
+|Niveau
+| 5
+| Points de vie Max
+| 34
+|-
+!colspan="6"| Statistiques
+|-
+| Force 
+| Dexterité
+| Constitution
+| Intelligence
+| Sagesse
+| Charisme
+|-
+| 11
+| 12
+| 17
+| 12
+| 12
+| 18
+|-
+!colspan="2"| Compétences maitrisées |
+!colspan="4"| Acrobatie, Discrétion, Investigation, Intuition, Perception, Intimidation, Tromperie
+|-
+| Or
+!colspan="5" | 297 po
+|-
+colspan="6" | Progression
+|-
+| Création
+!colspan="5"| Doué (Investigation, Intuition, Perception)
+|-
+| Historique (Marin)
+!colspan="5"| Bagarreur de Taverne
+|-
+| Niveau 4 (Stat)
+!colspan="5"| +2 Constitution
+|-
+| Niveau 4 (Talent)
+!colspan="5" | Gaillard +1 constitution
+|}
+
