@@ -145,5 +145,8 @@ colspan="6" | Progression
 |-
 | Niveau 4 (Talent)
 !colspan="5" | Gaillard +1 constitution
+|-
+| Niveau 5 (Special)
+!colspan="5" | Marque de Tempête +1 State (A attribuer)
 |}
 
