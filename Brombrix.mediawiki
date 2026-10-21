@@ -101,3 +101,49 @@ a l'aventure n°12,j'ai trouver un bouclier d'une ancienne guerriere forgeliere 
 === Accomplis ===
 * Explorer la Crypte de la liche [[Shangala Caradoom]]
 * Liberer la [[Fille des Orages]] 
+
+
+= Fiche de personnage =
+{| class="wikitable"
+!colspan="6"|Brombrix
+|-
+|Classe
+|Guerrier Chevalier Echo
+|Niveau
+| 5
+| Points de vie Max
+| 39
+|-
+!colspan="6"| Statistiques
+|-
+| Force 
+| Dexterité
+| Constitution
+| Intelligence
+| Sagesse
+| Charisme
+|-
+| 16
+| 14
+| 17
+| 12
+| 10
+| 10
+|-
+!colspan="2"| Compétences maitrisées |
+!colspan="4"| Acrobatie, Medecine, Perception
+|-
+| Or
+!colspan="5" | ?? po
+|-
+colspan="6" | Progression
+|-
+| Historique (Marin)
+!colspan="5"| Bagarreur de Taverne
+|-
+| Niveau 4 (Stat)
+!colspan="5"| +2 Constitution
+|-
+| Niveau 4 (Talent)
+!colspan="5" | Gaillard +1 constitution
+|}
