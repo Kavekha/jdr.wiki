@@ -83,14 +83,30 @@
 | Anciens membres
 | 
 |-
+!rowspan="4"|[[Kazmil-Urshul]]
+| Base 
+| Inconnue
+|-
+| Conseillers
+| 
+|-
+| Membres connus
+| 
+|-
+| Anciens membres
+| 
+|-
 |}
 
 
 
 = Relations =
 * Compagnie du Dragon
-** Animosité - Niveau 1 [1/4] : Le groupe a capturé [[Flavian de Pydemian]] et l'a livré aux [[Guilde des Voleurs|Souffres-Douleurs]] qui se sont emparés d'une partie de ses secrets. Le groupe a aussi pénétrer le Palais avant de fuir. Ils sont aussi suspectés d'avoir libéré [[Mitsuha]]. Cela a conduit à la mise à prix de la tête de [[Jager]]. 
+** Animosité - Niveau 1 [3/4] : Le groupe a capturé [[Flavian de Pydemian]] et l'a livré aux [[Guilde des Voleurs|Souffres-Douleurs]] qui se sont emparés d'une partie de ses secrets. Le groupe a aussi pénétrer le Palais avant de fuir. Ils sont aussi suspectés d'avoir libéré [[Mitsuha]]. Cela a conduit à la mise à prix de la tête de [[Jager]]. 
 ** Amitié - Niveau 0 [0/0] : A ce stade, le Prince ne pense pas qu'il soit possible de négocier avec eux.
 * Compagnie de l'Académie ([[Jager]])
 ** Animosité - Niveau 1 [1/4] : la présence de [[Jager]] attire les chasseurs de Prime et la vengeance du Prince [[Flavian de Pydemian]] si la situation se présente. 
+** Amitié - Niveau 0 [0/0] : A ce stade, le groupe n'a pas travaillé avec les Prince-Marchands. 
+* Compagnie des Pirates
+** Animosité - Niveau 1 [2/4] : Le groupe est associé au Pirate [[Xorn]] mais n'a effectué aucune action contre l'un des Princes-Marchands pour le moment.
 ** Amitié - Niveau 0 [0/0] : A ce stade, le groupe n'a pas travaillé avec les Prince-Marchands. 
