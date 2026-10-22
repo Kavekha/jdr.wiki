@@ -30,7 +30,7 @@
 |
 |-
 |Neutres
-|
+|[[Empire Hobgobelin]]
 |-
 !colspan="2"|Histoire
 |-
@@ -56,34 +56,34 @@
 |
 |-
 | Initiés (Rang 3)
-| [[Barbara]] · [[Nei]] · [[Acabadabra]] · [[Pavi]] · [[Bartoloméo]] · [[Jager]] · [[Kylus]] · [[Kimiko]]
+| [[Grumble]] · [[Acabadabra]] · [[Bartoloméo]] · [[Sass]] · [[Dynamite]] · [[Eldeth]] · [[Jager]] · [[Kylus]]
 |-
 | Apprentis (Rang 2) 
-| [[Grumble]] · [[Gagonn]] · [[Soulélé]] · [[Sass]] · [[Tûnn]]
+|  [[Barbara]] · [[Gagonn]] · [[Silk]] · [[Laya]] · [[Galpine]]· [[Nei]] · [[Soulélé]] · [[Xinox]] · [[Zoï]] · [[Kimiko]] · [[Yuki]]               
 |-
 | Novices (Rang 1) 
-| [[Lenain]] · [[Mona]] · [[Xinox]]
+|[[Mona]] · [[Lenain]] · [[Oishii]] · [[Tûnn]] · [[Yume]]
 |-
 | Aspirants (Rang 0)
-| [[Celestio]]
+| [[Kana]]
 |-
 | Anciens membres
-|[[Kalepo]] 
+|[[Kalepo]] · [[Celestio]] · [[Pavi]]
 |}
 
 == Hierarchie ==
 * Aspirants : Mission d'épreuve pour rejoindre l'Académie.
 * Novices : Premier rang après une épreuve, pour les non-mages.
-* Apprentis : S'atteint après une mission accomplie, ou rang de début pour les mages intermédiaires.
-* Initiés : S'atteint après trois missions accomplies, ou rang de début pour les mages.
-* Compagnons : S'atteint après six missions accomplies.
+* Apprentis : S'atteint après une mission accomplie pour l'Academie, ou rang de début pour les mages intermédiaires.
+* Initiés : S'atteint après trois missions accomplies pour l'Academie ou rang de début pour les mages.
+* Compagnons : S'atteint après cinq missions réussies pour l'Academie.
 * Maitres : S'atteint après dix missions ou un accomplissement particulier. Indépendance et moyens.
 
 == Salaires mensuels ==
-* Aspirants : 2 pièces d'or, 1 potion mineure de soin.
-* Novices : 5 pièces d'or, 1 potion de soin.
-* Apprentis : 10 pièces d'or, 2 potions de soin.
-* Initiés : 20 pièces d'or, 2 potions de soin majeures.
-* Compagnons : 30 pièces d'or, 3 potions de soins majeures.
-* Maitres : 45 pièces d'or, 2 potions de soins suprêmes. 
+* Aspirants : 10 pièces d'or, 1 potion mineure de soin.
+* Novices : 20 pièces d'or, 1 potion de soin.
+* Apprentis : 30 pièces d'or, 2 potions de soin.
+* Initiés : 40 pièces d'or, 2 potions de soin majeures.
+* Compagnons : 60 pièces d'or, 3 potions de soins majeures.
+* Maitres : 120 pièces d'or, 2 potions de soins suprêmes. 
 
