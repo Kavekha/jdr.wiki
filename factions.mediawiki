@@ -1,26 +1,27 @@
 = Système de relation =
-Les relations avec une Faction sont estimées sur deux aspects : 
+Les relations avec une Faction sont estimées sur deux aspects :   
 * Inimité
 * Amitié
-Ces deux aspects sont independants. 
-Chaque relation demande 4 points pour passer au niveau suivant.
-1 point - Une action mineure en faveur ou défaveur, sans aucune répercussion directe.
-2 points - une action mineure avec des repercussions.
-4 points - une action importante qui contre-carre un plan de la faction.
+Ces deux aspects sont independants.
+Chaque relation demande 4 points pour passer au niveau suivant.  
+* 1 point - Une action mineure en faveur ou défaveur, sans aucune répercussion directe.  
+* 2 points - une action mineure avec des repercussions.  
+* 4 points - une action importante qui contre-carre un plan de la faction.   
 
 == Inimité ==
-Niveau 1 : connait l'existence du groupe.
-Niveau 2 : se méfie du groupe et le surveille s'il le croise.
-Niveau 3 : surveille le groupe.
-Niveau 4 : tentative régulière d'élimination ou capture.
-Niveau 5 : force dédiée à leur affaiblissement et destruction.
+* Niveau 1 : connait l'existence du groupe.   
+* Niveau 2 : se méfie du groupe et le surveille s'il le croise.   
+* Niveau 3 : surveille le groupe.   
+* Niveau 4 : tentative régulière d'élimination ou capture.  
+* Niveau 5 : force dédiée à leur affaiblissement et destruction.   
 
 == Amitié ==
-Niveau 1 : voit favorablement le groupe par défaut.
-Niveau 2 : prêt à l'assister de façon mineure dans un échange de bonne volonté.
-Niveau 3 : prêt à l'assister si cela ne va pas à l'encontre de sa mission directe.
-Niveau 4 : alliance
-Niveau 5 : Considéré comme membres à part entière.
+* Niveau 1 : voit favorablement le groupe par défaut.  
+* Niveau 2 : prêt à l'assister de façon mineure dans un échange de bonne volonté.   
+* Niveau 3 : prêt à l'assister si cela ne va pas à l'encontre de sa mission directe.   
+* Niveau 4 : alliance  
+* Niveau 5 : Considéré comme membres à part entière.  
+
 
 = Organisations politiques=
 * [[Académie du Savoir]]
