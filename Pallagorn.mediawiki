@@ -69,3 +69,11 @@
 |Dernière rencontre
 |
 |}
+
+== Relations ==
+* Compagnie du Dragon
+** Inimité Niveau 0 [2/4] : A voler le Disque des Révélations en premier lieu.
+** Amitié Niveau 1 [1/4] : Le groupe a affronté ses ennemis de l' [[Oeil des Abysses]] a plusieurs reprises et lui a fourni des informations pour obtenir le Disque des Révélations.
+* Compagnie des Pirates
+** Inimité Niveau 1 [2/4] : S'est opposé au Culte de Pallagorn, a notamment blessé l'un de ses prêtres et volé un navire sacré.
+** Amitié Niveau 0 [1/4] : A pu résoudre pacifiquement la libération des prisonniers.
