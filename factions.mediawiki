@@ -42,7 +42,12 @@ Chaque relation demande 4 points pour passer au niveau suivant.
 ** [[Dévoreur | Elus du Dévoreur]]
 ** [[Norag|Fils de Norag]]
 * [[Porteurs de Civilisation]]
+** [[Pallagorn]]
+** [[Alidane]]
+** [[Hansë]]
 * [[Divinités independantes]]
+** [[Artedar]]
+
 
 
 = Familles =
