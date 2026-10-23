@@ -1,0 +1,81 @@
+{| class="wikitable"
+!colspan="2"|Empire Hobgobelin
+|-
+|Autres noms
+|Le Second Empire Hobgobelin · L'Empire du Général Aruugan
+|-
+|Type
+| Domination · Faerie · Mers
+|-
+|Base
+| "Premier Pas sur Ce Monde"
+|-
+|Objectifs
+|Conquerir les Archipels · Dominer le Monde Faerique qui les a banni
+|-
+!colspan="2"|Membres
+|-
+|Individus
+|500 000
+|-
+|Ascendances
+|Hobgobelins (Elite) · Gobelours et goblinoïdes (Soldats) · Autres
+|-
+!colspan="2"|Relations diplomatiques
+|-
+|Allégeance
+|Aucune
+|-
+|Alliés
+| Royaumes Géants (Pacte)
+|-
+|Ennemis
+|[[Immortel]] · [[Kalynr]] · Pirates de l'Archipel ([[Xorn]]) · Dragons 
+|-
+!colspan="2"|Histoire
+|-
+|Date de création
+| Il y a mille ans, après la chute de [[Shangala Caradoom]].
+|}
+
+= Organisation =
+{| class="wikitable"
+!colspan="4"|Second Empire Hobgobelin
+|-
+! Empereur
+|colspan="2" | [[Thargun]]
+|-
+| Chancelier
+|colspan="2" | Inconnu
+|-
+| Grand General
+|colspan="2" | Inconnu
+|-
+|rowspan="5"| Colonie des Archipels
+| Gouverneur
+| 
+|-
+| Commandant
+| [[Marek Skarr]]
+|-
+| Conseiller
+| [[Serevandes]]
+|-
+| Agents connus
+| [[Druzza]] · [[Logonog]] · [[Azzgoth]]
+|-
+| Anciens agents
+|
+|}
+
+== Second Empire Hobgobelin ==
+Il s'agit de l'une des grandes forces d'opposition de la [[Campagne des Archipels]], mais principalement dans la Colonie des Archipels.
+* Compagnie des Pirates
+** Animosité - Niveau 0 [3/4]: Les actions du groupe ne sont pas assez importantes pour atteindre les oreilles de l'Empereur.
+** Amitié - Niveau 0 [0/4]: Aucune interaction positive à ce stade.
+
+== Colonie des Archipels ==
+Il s'agit de la région principale où se déroule la [[Campagne des Archipels]].
+* Compagnie des Pirates
+** Animosité - Niveau 2 [2/4]: Deux évasions, une intervention contre leur allié [[Helgast]] et la prise de la Marque des Tempêtes.
+** Amitié - Niveau 0 [0/4]: Aucune interaction positive à ce stade.
