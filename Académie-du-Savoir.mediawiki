@@ -80,10 +80,14 @@
 * Maitres : S'atteint après dix missions ou un accomplissement particulier. Indépendance et moyens.
 
 == Salaires mensuels ==
-* Aspirants : 10 pièces d'or, 1 potion mineure de soin.
+* Aspirants : 10 pièces d'or.
 * Novices : 20 pièces d'or, 1 potion de soin.
 * Apprentis : 30 pièces d'or, 2 potions de soin.
-* Initiés : 40 pièces d'or, 2 potions de soin majeures.
-* Compagnons : 60 pièces d'or, 3 potions de soins majeures.
-* Maitres : 120 pièces d'or, 2 potions de soins suprêmes. 
+* Initiés : 40 pièces d'or, 1 potions de soin majeures.
+* Compagnons : 60 pièces d'or, 2 potions de soins majeures.
+* Maitres : 120 pièces d'or, 1 potions de soins suprêmes. 
 
+== Relations ==
+* Compagnie de l'Academie
+** Inimité Niveau 1 [3/4] : A laissé l' [[Esprit Crystal]] se répendre. [[Phlantar]] libérée. Perdu la Sphere de Connaissances.
+** Amitié Niveau 2 [3/4] : Obtention des ingredients divers pour le grand rituel de [[Oshran]].
