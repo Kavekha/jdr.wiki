@@ -73,7 +73,7 @@ Une Créature-Dieu vénérée par Orcs, Trolls, Hobgobelins, Gnolls et Gobelins 
 = Relations avec les aventuriers =
 * Compagnie du Dragon:
 ** Inimité - Niveau 1 [2/4] : Les aventuriers ont empêchés la troupe du [[Docteur Boum-Boum]] d'ouvrir une brèche dans la Basse-ville qui aurait permis aux armées de [[Vashnu]] de s'emparer de la Cité. Ils n'ont été identifiés que plus tard par [[Hagren]] lors de l'assaut de Pydemian. [[Hagren]] les traque pour venger la mort de [[Shaeleg]].
-** Amitié - Niveau 0 [1/4] : leur courage a été remarqué par [[Hagren]], mais rien de plus.
+** Amitié - Niveau 0 [3/4] : leur courage a été remarqué par [[Hagren]]. Le groupe s'oppose à l' [[Oeil des Abysses]].
 * Compagnie de l'Académie
 ** Inimité - Niveau 0 [2/4] : Des rencontres qui n'ont pas portées préjudices à la Horde du Dévoreur.
 ** Amitié - Niveau 0 [1/4] : le groupe compte des races sensibles à ses valeurs.
