@@ -1,0 +1,74 @@
+{| class="wikitable"
+!colspan="2"|Ge'arran
+|-
+|Joueur
+|Mao.
+|-
+!colspan="2"|Informations
+|-
+| Autres noms 
+| Ge'arran Nölda De Nàk · Le beau gosse ultime orc
+|-
+|Ascendance
+|Demi-Orc
+|-
+|Age
+|?? ans
+|-
+| Historique
+| Garde
+|-
+| Classe
+| Guerrier (Champion)
+|-
+| Niveau
+| 5
+|-
+|Lieu
+| ?
+|-
+| Famille
+| Inconnue
+|-
+|Connexions
+|[[Grumble]] · [[Eldeth]] · [[Zoï]] · [[Kana]]
+|-
+|Affiliations connues
+| [[Académie du Savoir]]
+|-
+|Religion
+|Inconnue
+|-
+!colspan="2"|Statut
+|-
+|statut
+|Vivant
+|-
+!colspan="2"|Apparitions
+|-
+|Campagne
+|[[Campagne de l'academie du savoir|Académie du Savoir]]
+|-
+|Mentionné dans
+|[[Le bal des Seigneurss]]
+|-
+|Première rencontre
+|[[Le bal des Seigneurs]]
+|-
+|Dernière rencontre
+|[[Le bal des Seigneurs]]
+|-
+|Sessions
+|1
+|}
+
+
+= Apparence =
+
+
+= Aventures avec l'Académie du Savoir =
+== Azrem et les fidèles de la Reine-Liche ==
+Il a participé à la reprise de la Coupe d'Ossements Sacrés pour le compte du Culte de [[Sulimo]], et la destruction des Vampires qui en avaient pris possession.
+
+= Notes =
+== Objets magiques ==
