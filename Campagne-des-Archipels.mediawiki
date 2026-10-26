@@ -176,8 +176,14 @@ On gagne aussi de l'experience avec les trésors, selon la quantité.
 |-
 | Résumé
 |colspan="2"| En pénétrant dans l'Observatoire, nos héros découvrent que leurs rivaux menés par [[Jeshol]] sont là aussi. Les prisonniers sont rassemblés comme sujets d'experience par [[Serevandes]] avec la protection de la capitaine [[Druzza]]. 
+|-
+|3x17
+|[[Le Disque des Forgeliers]]
+|24 octobre 2026
+|-
+| Résumé
+|colspan="2"|Au campement des Goliaths de [[Quylinn]], où ils viennent chercher un bateau pour partir à la recherche du Disque des Forgeliers, nos héros font la mauvaise rencontre de l'équipage du Corsaire Fantôme et du Second de la Capitaine Banshee [[Morwenne]].
 |}
-
 
 
 = Infos =
@@ -190,11 +196,11 @@ On gagne aussi de l'experience avec les trésors, selon la quantité.
 | [[Chuck]] · [[Mirork]] · [[Razug]] · [[Volimer]] · [[Thrys]] · [[Angevin Holomor]] · [[Relukkas]] · [[Quylinn]]
 |-
 |Opposants
-| [[Xorn]] · [[Finn Aldon]] · [[Jeshol]] · [[Equipage du Goellant Sanguinaire]] · [[Azzgoth]] · [[Zargoruk]] · [[Serevandes]] · [[Logonog]]  · [[Filifar]] · [[Immortel]] · [[Helgast]] · [[Druzza]] · [[Agatrid]] · [[Bralgoth]]
+| [[Xorn]] · [[Finn Aldon]] · [[Jeshol]] · [[Equipage du Goellant Sanguinaire]] · [[Azzgoth]] · [[Zargoruk]] · [[Serevandes]] · [[Logonog]]  · [[Filifar]] · [[Immortel]] · [[Helgast]] · [[Druzza]] · [[Agatrid]] · [[Bralgoth]] · [[Femur]] · [[Morwenne]]
 |-
 | Autres
 | [[Nisski]] · [[Mornok]] · [[Raxil Firosk]] · [[Naugnovi]] · [[Fille des Orages]] · [[Tazzik Drokthar]] · [[Shangala Caradoom]] · [[Meluni]]
 |-
 !Lieux
-|colspan="2"|Thur-Na-Rog · Passage des îlots · Ile de l'Oracle · L'Oubliette · Fer'Hala · Les Cryptes de la Liche · L'Observatoire
+|colspan="2"|Thur-Na-Rog · Passage des îlots · Ile de l'Oracle · L'Oubliette · Fer'Hala · Les Cryptes de la Liche · L'Observatoire · Les Vestiges de la Grande Flotte
 |}
