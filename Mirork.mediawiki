@@ -56,10 +56,10 @@
 |[[Le Naufrage du Goellant Sanguinaire]]
 |-
 |Dernière rencontre
-|[[La Grande évasion]]
+|[[Le Disque des Forgeliers]]
 |-
 |Nombre de sessions
-|16
+|17
 |}
 
 = Apparence =
@@ -76,4 +76,4 @@ Mirork fait parti des derniers recrues de l'équipage du Goellant Sanguinaire du
 
 = Apparitions =
 == Présence ==
-* De [[Le Naufrage du Goellant Sanguinaire]] à [[La Grande évasion]].
+* De [[Le Naufrage du Goellant Sanguinaire]] à [[Le Disque des Forgeliers]].
