@@ -53,10 +53,10 @@
 |[[Attaques dans les escaliers]]
 |-
 |Dernière rencontre
-|[[La Grande évasion]]
+|[[Le Disque des Forgeliers]]
 |-
 |Nombre de sessions
-|4
+|5
 |}
 
 = Apparence =
@@ -65,6 +65,7 @@ Une grande goliath de 2,40m, avec une belle musculature. Elle a une longue cheve
 = Aventures =
 == Ile de Fer'Hala ==
 Nos héros la libèrent des cellules des Cryptes de la Liche [[Shangala Caradoom]]. Elle accompagnait [[Agatrid]] dans sa mission de s'emparer de la Marque des Tempêtes, avant que celui-ci ne se retourne contre elle et l'enferme pour qu'il ne dénonce pas la morsure zombiesque qu'il a subit. 
+Elle assiste nos héros lors de l'exploration sous marine pour détourner l'attention du gardien des Vestiges.
 
 = Notes =
 == Blessures & fatigue ==
@@ -75,3 +76,4 @@ Nos héros la libèrent des cellules des Cryptes de la Liche [[Shangala Caradoom
 * [[Attaques dans les escaliers]], libérée par [[Brombrix]] de sa cellule.
 * [[Combat au sommet]], pour la récuperation de la Marque et la fin de la Foudre sur Fer'Hala.
 * [[A la lumière des feux d'artifice]] et [[La Grande évasion]], où elle assiste nos héros pour libérer [[Razug]].
+* [[Le Disque des Forgeliers]]
