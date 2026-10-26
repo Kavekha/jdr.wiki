@@ -1,0 +1,82 @@
+{| class="wikitable"
+!colspan="2"|Le Disque des Forgeliers
+|-
+|Campagne
+|[[Campagne des Archipels]]
+|-
+|Arc
+|Le trésor des Brumes Mortelles
+|-
+|Episode
+|3x17
+|-
+|Date
+|24 octobre 2026
+|-
+| Avec
+| [[Schabernack]] · [[Brombrix]]
+|-
+| Lieu
+| Guerel'Teren (Fer'Hala) · Vestiges de la Grande Flotte
+|-
+| Antagoniste(s)
+| [[Femur]] · Equipage du Capitaine [[Morwenne]] · Gardien des Vestiges
+|-
+!colspan="2"| Ordre
+|-
+|Précédent
+|Suivant
+|-
+|[[La Grande évasion]]
+|
+|}
+
+= Déroulement =
+== Départ vers le Campement ==
+== Rencontre avec Buv Chassorage, Géant des Nuages ==
+== Le secret du Corsaire Fantome ==
+== En grande difficulté ==
+== Exploration marine ==
+== Les coordonnées du Disque ==
+== Le navire sous les eaux ==
+
+
+= Personnages = 
+== Déjà connus ==
+* [[Mirork]], jeune pirate demi-orc vénal à la recherche d'un trésor.
+* [[Angevin Holomor]], barde humain habitué de Fer'Hala et chercheur d'histoires à raconter.
+* [[Quylinn]], la goliath druidesse souhaitant mettre fin aux foudres qui frappent l'ile.
+* [[Relukkas]], araakokra membre du Calice d'Argent.
+* [[Thrys]], naine cartographe.
+* [[Razug]], emprisonné à l'Observatoire.
+
+== Nouveaux ==
+* [[Femur]] le Griffecendre, Second de la Capitaine banshee [[Morwenne]] du Corsaire Fantôme.
+* [[Baas]] le Désossé, de l'équipage du Corsaire Fantôme.
+
+== Mentionnés ==
+* [[Finn Aldon]], prisonnier à l'Observatoire comme [[Razug]].
+* [[Shangala Caradoom]], apperçue dans la vision de la Marque des Tempêtes.
+* [[Xorn]], quand [[Schabernack]] révèle l'origine de son équipage à [[Quylinn]]. 
+* Le Commandant [[Marek Skarr]] le Glorieux, Destructeur de l'Esprit de la Liche.
+* La Capitaine [[Morwenne]] la Banshee à la Lame d'Ombres.
+
+
+= Notes =
+* 1350 xp (14.100xp, niveau 6)
+
+== Objectifs ==
+* L'objectif "Récuperer le Disque" est accompli.
+* L'objectif "Récuperer un bateau" est accompli.
+
+
+== Blessures & fatigue ==
+* [[Schabernack]] a été assommé.
+* [[Brombrix]] a été assommé.
+
+
+== Conséquences ==
+* [[Femur]] et l'équipage du Corsaire Fantome connait le groupe.
+* [[Schabernack]] et [[Brombrix]] ont dû donner de l'or et des objets magiques pour sauver leur équipage de la mort.
+* Le bateau a été volé à la protection du Gardien des Vestiges, mis en place par l'Empire Hobgobelin et [[Pallagorn]]. 
+* L'équipage a acquis le Disque et connait désormais l'emplacement de l'Ile des Brumes, à 20 jours de voyage. 
