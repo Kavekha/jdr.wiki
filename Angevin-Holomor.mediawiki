@@ -56,10 +56,10 @@
 |[[Traque en haute mer]]
 |-
 |Dernière rencontre
-|[[La Grande évasion]]
+|[[Le Disque des Forgeliers]]
 |-
 |Nombre de sessions
-|8
+|9
 |}
 
 = Apparence =
@@ -70,7 +70,7 @@ Il fait parti des prisonniers du Joyau des Océans destiné à informer [[Agatri
 
 = Apparitions =
 == Présence ==
-* De [[Traque en haute mer]] à [[La Grande évasion]]
+* De [[Traque en haute mer]] à [[Le Disque des Forgeliers]]
 
 = Notes =
 == Blessures & fatigue ==
