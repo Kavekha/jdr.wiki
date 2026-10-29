@@ -1,0 +1,62 @@
+{| class="wikitable"
+!colspan="2"| 
+|-
+|Campagne
+|[[Campagne de l'academie du savoir |Academie du Savoir]]
+|-
+|Episode
+|2x15
+|-
+|Date
+| 29 octobre 2026
+|-
+| Avec
+| [[Oishii]] · [[Yume]]
+|-
+| Lieu
+| Amerâtre (Terres naines)
+|-
+| Antagoniste(s)
+| Maude l'Acariatre · Kraggen le Peritios
+|- 
+|Alliés
+| Brynn · Barley · Telma
+|-
+!colspan="2"| Ordre
+|-
+|Précédent
+|Suivant
+|-
+|[[Le contrebandier perdu]]
+|
+|}
+
+= Déroulement =
+== La traversée en bateau ==
+== L'attaque du temple ==
+== Une affaire de medecine ==
+== Rencontre avec le Bourgmestre ==
+== Jeux d'enfant ==
+== L'Oeuf ==
+== L'attaque du Peritios ==
+== La menace derrière les oiseaux ==
+== Dans la gueule de la Baleine ==
+== Conclusion ==
+
+= Personnages =
+== Nouveaux ==
+
+== Mentionnés ==
+* [[Grumble]]
+* [[Jager]]
+
+= Notes =
+* 4 xp (Rattrapage).
+* +1 Réputation avec l'Academie du Savoir
+
+== conséquences ==
+* La Sphère de Connaissance a été retrouvée.
+* Le Démon de [[Zoï]] et l'Archifée de [[Yumé]] ont le plaisir de la mort d'un ancien adversaire.
+* Les Nains sont très reconnaissants d'avoir été sauvé par le groupe.
+* La renaissance du Roi Mange-Coeur a été empéchée.
+* Une nouvelle Gueunaude a été vaincue.
