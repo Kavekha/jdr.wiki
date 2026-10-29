@@ -53,8 +53,8 @@ La chronologie de leurs aventures peut être suivie ici : [[chronologie de la co
 | [[Oishii]]
 | Roublarde
 | Dhampyr
-| 1
-| +1
+| 2
+| +2
 |-
 | rowspan="3"| N.
 | [[Acabadabra]]  
@@ -127,8 +127,8 @@ La chronologie de leurs aventures peut être suivie ici : [[chronologie de la co
 | [[Yume]]
 | Occultiste (Archifée) 
 | Changelin
-| 1
-| +2
+| 2
+| +3
 |-
 |Am.
 |[[Celestio]] 
@@ -153,8 +153,8 @@ La chronologie de leurs aventures peut être suivie ici : [[chronologie de la co
 | [[Zoï]] Tête-de-Glantier
 | Occultiste (Démon)
 | Nain
-| 1
-| +3
+| 2
+| +4
 |-
 |rowspan="3"|B.
 |[[Kimiko]] 
@@ -172,8 +172,8 @@ La chronologie de leurs aventures peut être suivie ici : [[chronologie de la co
 |[[Kana]]
 |Barbare (Berserk) 
 |Demi-Elfe
-| 1
-| +1
+| 2
+| +2
 |-
 |rowspan="1"|Bri.
 |[[Moineau]] 
@@ -193,8 +193,8 @@ La chronologie de leurs aventures peut être suivie ici : [[chronologie de la co
 |[[Ge'arran]] 
 |Guerrier
 |Demi-Orc
-| 1
-| +1
+| 2
+| +2
 |}
 
 = Progression =
