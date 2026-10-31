@@ -11,7 +11,7 @@
 | 29 octobre 2026
 |-
 | Avec
-| [[Oishii]] · [[Yume]]
+| [[Oishii]] · [[Yume]] · [[Zoï]] · [[Kana]] · [[Ge'arran]]
 |-
 | Lieu
 | Amerâtre (Terres naines)
@@ -45,6 +45,12 @@
 
 = Personnages =
 == Nouveaux ==
+* Maude l'Acariatre 
+* Kraggen le Peritios
+* Brynn
+* Barley 
+* Telma
+* Mouldaun le Pretre de [[Pallagorn]]
 
 == Mentionnés ==
 * [[Grumble]]
