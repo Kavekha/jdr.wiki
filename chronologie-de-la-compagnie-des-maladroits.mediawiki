@@ -70,4 +70,8 @@ Cette chronologie suit les aventures d'une compagnie de membres de l'Académie d
 | Jour 97
 | La Brigade des Monstres envoie depuis Kyrm deux de ses nouveaux agents pour récuperer une Sphère de Connaissance, ou au moins empêcher que des factions adverses l'obtiennent. Cette sphère est susceptible de réveler les points faibles de l' [[Esprit-Crystal]], mais aussi des methodes de controle que le Prince-Marchand [[Flavian de Pydemian]] pourrait vouloir.
 |[[Le contrebandier perdu|2x14]]
+|-
+| Jour 116
+| Une équipe menée par [[Zoï]] se rends à Amerâtre pour y récupérer la Sphère de connaissance. Elle affronte une gueunaude à l'origine d'attaques d'oiseaux sur le village, mettant fin à son projet de ressuciter le Roi Mange-Coeur.
+|[[Du ciel surgit un oiseau noir|2x15]]
 |}
